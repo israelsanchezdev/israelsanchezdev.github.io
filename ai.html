@@ -222,7 +222,7 @@ body { padding: 0 max(16px, env(safe-area-inset-left,0px)); }
     <div class="sblock">
       <h3>Sources</h3>
       <div style="font-size:11px;color:var(--muted);line-height:1.8">
-        The Verge · VentureBeat · Wired · MIT Tech Review · TechCrunch · Ars Technica · Reddit AI
+        The Verge · VentureBeat · Wired · MIT Tech Review · TechCrunch · Ars Technica · Reddit AI · CISA · Krebs on Security · Dark Reading · SANS ISC · Bellingcat · CyberScoop · Partnership on AI · AI Incident DB
       </div>
     </div>
   </aside>
@@ -242,17 +242,30 @@ body { padding: 0 max(16px, env(safe-area-inset-left,0px)); }
 
 <script>
 const RSS_FEEDS = [
-  { url: 'https://www.theverge.com/ai-artificial-intelligence/rss/index.xml', source: 'The Verge' },
-  { url: 'https://venturebeat.com/category/ai/feed/',                          source: 'VentureBeat' },
-  { url: 'https://www.wired.com/feed/tag/ai/latest/rss',                       source: 'Wired' },
-  { url: 'https://www.technologyreview.com/topic/artificial-intelligence/feed/',source: 'MIT Tech Review' },
-  { url: 'https://techcrunch.com/category/artificial-intelligence/feed/',       source: 'TechCrunch' },
-  { url: 'https://feeds.arstechnica.com/arstechnica/technology-lab',            source: 'Ars Technica' },
+  // Tech news
+  { url: 'https://www.theverge.com/ai-artificial-intelligence/rss/index.xml',  source: 'The Verge' },
+  { url: 'https://venturebeat.com/category/ai/feed/',                           source: 'VentureBeat' },
+  { url: 'https://www.wired.com/feed/tag/ai/latest/rss',                        source: 'Wired' },
+  { url: 'https://www.technologyreview.com/topic/artificial-intelligence/feed/', source: 'MIT Tech Review' },
+  { url: 'https://techcrunch.com/category/artificial-intelligence/feed/',        source: 'TechCrunch' },
+  { url: 'https://feeds.arstechnica.com/arstechnica/technology-lab',             source: 'Ars Technica' },
+  // OSINT / Threat Intel
+  { url: 'https://www.cisa.gov/news-events/cybersecurity-advisories/feed',       source: 'CISA' },
+  { url: 'https://krebsonsecurity.com/feed/',                                    source: 'Krebs on Security' },
+  { url: 'https://www.darkreading.com/rss.xml',                                  source: 'Dark Reading' },
+  { url: 'https://isc.sans.edu/rssfeed_full.xml',                                source: 'SANS ISC' },
+  { url: 'https://www.bellingcat.com/feed/',                                     source: 'Bellingcat' },
+  { url: 'https://cyberscoop.com/feed/',                                         source: 'CyberScoop' },
+  { url: 'https://partnershiponai.org/feed/',                                    source: 'Partnership on AI' },
+  { url: 'https://incidentdatabase.ai/rss.xml',                                  source: 'AI Incident DB' },
 ];
 
 const AI_TERMS = ['ai','artificial intelligence','machine learning','llm','large language model',
   'chatgpt','openai','anthropic','deepmind','gemini','claude','gpt','llama','mistral',
-  'generative ai','neural network','rlhf','transformer','diffusion model'];
+  'generative ai','neural network','rlhf','transformer','diffusion model',
+  'deepfake','deep fake','synthetic media','disinformation','autonomous weapon','autonomous system',
+  'facial recognition','surveillance tech','algorithmic','ai-generated','ai powered',
+  'ai incident','ai advisory','ai vulnerability'];
 
 const CRIT_KW  = ['critical','breach','exploit','cve','zero-day','jailbreak','attack campaign','data leak','hack'];
 const HIGH_KW  = ['vulnerability','dangerous','harmful','deceptive','injection','bypass','threat','misuse','safety concern'];
