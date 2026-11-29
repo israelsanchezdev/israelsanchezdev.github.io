@@ -307,55 +307,62 @@ function timeAgo(dateStr) {
   const days = Math.floor(h/24); return [`${days}d ago`, h];
 }
 
+function parseXML(text, source) {
+  const xml = new DOMParser().parseFromString(text, 'text/xml');
+  return [...xml.querySelectorAll('item,entry')].map(it => ({
+    title:  it.querySelector('title')?.textContent?.trim() || '',
+    desc:   (it.querySelector('description,summary,content')?.textContent || '').replace(/<[^>]+>/g,' ').trim().slice(0,280),
+    link:   it.querySelector('link')?.textContent?.trim() || it.querySelector('link')?.getAttribute('href') || '',
+    date:   it.querySelector('pubDate,published,updated,dc\\:date')?.textContent?.trim() || '',
+    source,
+  })).filter(i => i.title);
+}
+
 async function fetchFeed(feedUrl, source) {
-  // Try rss2json first (reliable CORS-enabled JSON conversion)
+  const cb = Date.now(); // cache-buster
+  const opts = { cache: 'no-store', signal: AbortSignal.timeout(9000) };
+
+  // 1. allorigins raw pass-through (no server-side caching)
+  try {
+    const r = await fetch(`https://api.allorigins.win/raw?url=${encodeURIComponent(feedUrl)}&_cb=${cb}`, opts);
+    if (r.ok) { const items = parseXML(await r.text(), source); if (items.length) return items; }
+  } catch(e) {}
+
+  // 2. corsproxy.io pass-through
+  try {
+    const r = await fetch(`https://corsproxy.io/?${encodeURIComponent(feedUrl)}`, opts);
+    if (r.ok) { const items = parseXML(await r.text(), source); if (items.length) return items; }
+  } catch(e) {}
+
+  // 3. rss2json fallback (cached, but better than nothing)
   try {
     const r = await fetch(
       `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(feedUrl)}&count=20`,
-      { signal: AbortSignal.timeout(9000) }
+      opts
     );
     if (r.ok) {
       const d = await r.json();
       if (d.status === 'ok' && d.items?.length) {
         return d.items.map(it => ({
-          title:   (it.title || '').trim(),
-          desc:    (it.description || it.content || '').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim().slice(0,280),
-          link:    it.link || '',
-          date:    it.pubDate || '',
+          title: (it.title || '').trim(),
+          desc:  (it.description || it.content || '').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim().slice(0,280),
+          link:  it.link || '',
+          date:  it.pubDate || '',
           source,
         })).filter(i => i.title);
       }
     }
   } catch(e) {}
 
-  // Fallback: raw XML via CORS proxy
-  for (const proxy of [
-    `https://api.allorigins.win/raw?url=${encodeURIComponent(feedUrl)}`,
-    `https://corsproxy.io/?${encodeURIComponent(feedUrl)}`,
-  ]) {
-    try {
-      const r = await fetch(proxy, { signal: AbortSignal.timeout(9000) });
-      if (!r.ok) continue;
-      const xml = new DOMParser().parseFromString(await r.text(), 'text/xml');
-      const items = [...xml.querySelectorAll('item')].map(it => ({
-        title:  it.querySelector('title')?.textContent?.trim() || '',
-        desc:   (it.querySelector('description,summary')?.textContent || '').replace(/<[^>]+>/g,' ').trim().slice(0,280),
-        link:   it.querySelector('link')?.textContent?.trim() || '',
-        date:   it.querySelector('pubDate,published,updated')?.textContent?.trim() || '',
-        source,
-      })).filter(i => i.title);
-      if (items.length) return items;
-    } catch(e) {}
-  }
   return [];
 }
 
 async function fetchReddit() {
   const subs = 'artificial+MachineLearning+AIethics+OpenAI+singularity+ChatGPT+StableDiffusion';
-  const url   = `https://www.reddit.com/r/${subs}.json?limit=50&sort=new&raw_json=1`;
+  const url   = `https://www.reddit.com/r/${subs}.json?limit=50&sort=new&raw_json=1&_cb=${Date.now()}`;
   for (const src of [
-    () => fetch(url, { headers: { Accept: 'application/json' }, signal: AbortSignal.timeout(9000) }),
-    () => fetch(`https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`, { signal: AbortSignal.timeout(9000) }),
+    () => fetch(url, { headers: { Accept: 'application/json' }, cache: 'no-store', signal: AbortSignal.timeout(9000) }),
+    () => fetch(`https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`, { cache: 'no-store', signal: AbortSignal.timeout(9000) }),
   ]) {
     try {
       const r = await src();
