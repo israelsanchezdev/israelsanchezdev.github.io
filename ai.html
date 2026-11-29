@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Threat Monitor</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root {
+  --bg:       #080d14;
+  --surface:  #0f1824;
+  --surface2: #162030;
+  --border:   #1e2d3f;
+  --fg:       #e2eaf4;
+  --muted:    #6b8299;
+  --accent:   #00cfff;
+  --adim:     #003d4d;
+
+  --crit: #ff3b5c; --crit-d: #2a0912;
+  --high: #ff8c37; --high-d: #2a1500;
+  --med:  #f5c842; --med-d:  #2a2200;
+  --low:  #2ecc97; --low-d:  #002a1f;
+  --info: #4fa3f7; --info-d: #001a35;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--bg); color: var(--fg); font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 14px; min-height: 100%; }
+body { padding: 0 max(16px, env(safe-area-inset-left,0px)); }
+
+/* header */
+.hdr {
+  position: sticky; top: 0; z-index: 20;
+  background: var(--bg); border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  padding: 13px 0;
+}
+.hdr-brand { display: flex; align-items: center; gap: 9px; flex: 1; min-width: 180px; }
+.hdr-brand h1 { font-size: 16px; font-weight: 700; letter-spacing: -.02em; }
+.live-dot {
+  width: 8px; height: 8px; border-radius: 50%; background: var(--crit); flex-shrink: 0;
+  animation: pulse 2s ease-in-out infinite;
+}
+@keyframes pulse {
+  0%,100% { box-shadow: 0 0 0 0 rgba(255,59,92,.5); }
+  50%      { box-shadow: 0 0 0 5px rgba(255,59,92,0); }
+}
+.hdr-meta { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--muted); display: flex; gap: 14px; flex-wrap: wrap; }
+.search-wrap { position: relative; flex: 0 0 210px; }
+.search-wrap input {
+  width: 100%; background: var(--surface2); border: 1px solid var(--border);
+  border-radius: 8px; padding: 7px 12px 7px 32px;
+  font-family: 'Space Grotesk', sans-serif; font-size: 13px; color: var(--fg); outline: none;
+  transition: border-color .15s;
+}
+.search-wrap input::placeholder { color: var(--muted); }
+.search-wrap input:focus { border-color: var(--accent); }
+.si { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
+.refresh-btn {
+  font-family: 'Space Grotesk', sans-serif; font-size: 12px; font-weight: 500;
+  padding: 5px 11px; border-radius: 7px; border: 1px solid var(--border);
+  background: var(--surface2); color: var(--muted); cursor: pointer; transition: all .15s;
+}
+.refresh-btn:hover { border-color: var(--accent); color: var(--accent); }
+.refresh-btn:disabled { opacity: .4; cursor: not-allowed; }
+
+/* filters */
+.filters {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  padding: 9px 0; border-bottom: 1px solid var(--border);
+}
+.flabel { font-size: 10px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.chips { display: flex; gap: 5px; flex-wrap: wrap; }
+.chip {
+  font-size: 11px; font-weight: 500; padding: 3px 10px; border-radius: 20px;
+  border: 1px solid var(--border); background: transparent; color: var(--muted);
+  cursor: pointer; transition: all .15s; white-space: nowrap;
+}
+.chip:hover { border-color: var(--accent); color: var(--accent); }
+.chip.active { background: var(--accent); border-color: var(--accent); color: #000; }
+.chip.sc.active { background: var(--crit); border-color: var(--crit); color: #fff; }
+.chip.sh.active { background: var(--high); border-color: var(--high); color: #000; }
+.chip.sm.active { background: var(--med);  border-color: var(--med);  color: #000; }
+.chip.sl.active { background: var(--low);  border-color: var(--low);  color: #000; }
+.chip.sc:hover  { border-color:var(--crit);color:var(--crit); }
+.chip.sh:hover  { border-color:var(--high);color:var(--high); }
+.chip.sm:hover  { border-color:var(--med); color:var(--med);  }
+.chip.sl:hover  { border-color:var(--low); color:var(--low);  }
+.vdiv { width: 1px; height: 18px; background: var(--border); flex-shrink: 0; }
+
+/* layout */
+.layout {
+  display: grid; grid-template-columns: 210px 1fr;
+  gap: 18px; padding-block: 18px; align-items: start;
+}
+@media (max-width: 680px) { .layout { grid-template-columns: 1fr; } .sidebar { display: none; } }
+
+/* sidebar */
+.sidebar { position: sticky; top: 108px; display: flex; flex-direction: column; gap: 14px; }
+.sblock { background: var(--surface); border: 1px solid var(--border); border-radius: 9px; padding: 13px 14px; }
+.sblock h3 { font-size: 10px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
+.srow { display: flex; align-items: center; justify-content: space-between; padding: 4px 0; gap: 6px; }
+.srow + .srow { border-top: 1px solid var(--border); }
+.sname { font-size: 12px; color: var(--fg); display: flex; align-items: center; gap: 6px; }
+.sdot  { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
+.snum  { font-family: 'JetBrains Mono', monospace; font-size: 12px; font-variant-numeric: tabular-nums; }
+.citem { display: flex; align-items: center; justify-content: space-between; padding: 4px 0; font-size: 11px; color: var(--muted); }
+.citem + .citem { border-top: 1px solid var(--border); }
+.cnum  { font-family: 'JetBrains Mono', monospace; font-size: 10px; background: var(--surface2); border-radius: 4px; padding: 1px 5px; }
+
+/* feed */
+.feed { display: flex; flex-direction: column; gap: 9px; }
+.empty { text-align: center; padding: 50px 20px; color: var(--muted); font-size: 13px; display: none; }
+
+/* skeleton */
+.skel-wrap { display: flex; flex-direction: column; gap: 9px; }
+.skel-card { background: var(--surface); border: 1px solid var(--border); border-radius: 9px; padding: 14px 16px; }
+.skel-line {
+  height: 11px; border-radius: 3px; margin-bottom: 8px;
+  background: linear-gradient(90deg,#1a2535 25%,#243040 50%,#1a2535 75%);
+  background-size: 400px 100%; animation: shimmer 1.4s infinite;
+}
+@keyframes shimmer { 0%{background-position:-400px 0} 100%{background-position:400px 0} }
+
+/* card */
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 9px;
+  overflow: hidden; display: grid; grid-template-columns: 4px 1fr;
+  animation: slidein .25s ease both; transition: border-color .15s, transform .15s;
+  text-decoration: none; cursor: pointer;
+}
+.card:hover { border-color: var(--accent); transform: translateY(-1px); }
+@keyframes slidein { from{opacity:0;transform:translateY(-5px)} to{opacity:1;transform:translateY(0)} }
+.cstripe { width: 4px; }
+.cstripe.crit{background:var(--crit)} .cstripe.high{background:var(--high)}
+.cstripe.med{background:var(--med)}   .cstripe.low{background:var(--low)}
+.cstripe.info{background:var(--info)}
+.cbody { padding: 13px 15px; display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+.ctop  { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+.sbadge {
+  font-family: 'JetBrains Mono', monospace; font-size: 9px; font-weight: 500;
+  letter-spacing: .06em; padding: 2px 6px; border-radius: 3px; flex-shrink: 0;
+}
+.sbadge.crit{background:var(--crit-d);color:var(--crit);border:1px solid var(--crit)}
+.sbadge.high{background:var(--high-d);color:var(--high);border:1px solid var(--high)}
+.sbadge.med {background:var(--med-d); color:var(--med); border:1px solid var(--med)}
+.sbadge.low {background:var(--low-d); color:var(--low); border:1px solid var(--low)}
+.sbadge.info{background:var(--info-d);color:var(--info);border:1px solid var(--info)}
+.catbadge {
+  font-size: 10px; font-weight: 500; padding: 2px 7px; border-radius: 3px;
+  background: var(--surface2); color: var(--muted); border: 1px solid var(--border);
+}
+.newbadge {
+  font-family: 'JetBrains Mono', monospace; font-size: 9px; font-weight: 500;
+  padding: 2px 5px; border-radius: 3px; background: var(--adim); color: var(--accent);
+  border: 1px solid var(--accent); animation: blink 1.5s ease-in-out 3;
+}
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:.4} }
+.ctitle { font-size: 14px; font-weight: 600; line-height: 1.35; color: var(--fg); }
+.cdesc  { font-size: 12px; line-height: 1.6; color: var(--muted); }
+.cfoot  { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 1px; }
+.csrc   { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--accent); }
+.ctime  { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--muted); }
+.tags   { display: flex; gap: 4px; flex-wrap: wrap; }
+.tag    { font-size: 10px; padding: 1px 6px; border-radius: 20px; background: var(--surface2); color: var(--muted); border: 1px solid var(--border); }
+</style>
+</head>
+<body>
+
+<div class="hdr">
+  <div class="hdr-brand">
+    <div class="live-dot"></div>
+    <h1>AI Threat Monitor</h1>
+  </div>
+  <div class="hdr-meta">
+    <span id="alert-count">—</span>
+    <span>Updated <span id="last-updated">—</span></span>
+  </div>
+  <div class="search-wrap">
+    <svg class="si" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+    <input type="text" id="search" placeholder="Search alerts…" autocomplete="off">
+  </div>
+  <button class="refresh-btn" id="rbtn" onclick="manualRefresh()">↻ Refresh</button>
+</div>
+
+<div class="filters">
+  <span class="flabel">Severity</span>
+  <div class="chips" id="sev-chips">
+    <button class="chip active" data-sev="all">All</button>
+    <button class="chip sc" data-sev="crit">Critical</button>
+    <button class="chip sh" data-sev="high">High</button>
+    <button class="chip sm" data-sev="med">Medium</button>
+    <button class="chip sl" data-sev="low">Low</button>
+    <button class="chip"    data-sev="info">Info</button>
+  </div>
+  <div class="vdiv"></div>
+  <span class="flabel">Category</span>
+  <div class="chips" id="cat-chips">
+    <button class="chip active" data-cat="all">All</button>
+    <button class="chip" data-cat="AI Safety">Safety</button>
+    <button class="chip" data-cat="AI Security">Security</button>
+    <button class="chip" data-cat="AI Policy">Policy</button>
+    <button class="chip" data-cat="Model Releases">Models</button>
+    <button class="chip" data-cat="Industry">Industry</button>
+  </div>
+</div>
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="sblock">
+      <h3>By Severity</h3>
+      <div class="srow"><span class="sname"><span class="sdot" style="background:var(--crit)"></span>Critical</span><span class="snum" id="c-crit">—</span></div>
+      <div class="srow"><span class="sname"><span class="sdot" style="background:var(--high)"></span>High</span><span class="snum" id="c-high">—</span></div>
+      <div class="srow"><span class="sname"><span class="sdot" style="background:var(--med)"></span>Medium</span><span class="snum" id="c-med">—</span></div>
+      <div class="srow"><span class="sname"><span class="sdot" style="background:var(--low)"></span>Low</span><span class="snum" id="c-low">—</span></div>
+      <div class="srow"><span class="sname"><span class="sdot" style="background:var(--info)"></span>Info</span><span class="snum" id="c-info">—</span></div>
+    </div>
+    <div class="sblock">
+      <h3>By Category</h3>
+      <div id="cat-stats"></div>
+    </div>
+    <div class="sblock">
+      <h3>Sources</h3>
+      <div style="font-size:11px;color:var(--muted);line-height:1.8">
+        The Verge · VentureBeat · Wired · MIT Tech Review · TechCrunch · Ars Technica · Reddit AI
+      </div>
+    </div>
+  </aside>
+
+  <main>
+    <div class="feed" id="feed">
+      <div class="skel-wrap" id="skels">
+        <div class="skel-card"><div class="skel-line" style="width:30%"></div><div class="skel-line" style="width:85%"></div><div class="skel-line" style="width:65%"></div></div>
+        <div class="skel-card"><div class="skel-line" style="width:25%"></div><div class="skel-line" style="width:90%"></div><div class="skel-line" style="width:70%"></div></div>
+        <div class="skel-card"><div class="skel-line" style="width:35%"></div><div class="skel-line" style="width:75%"></div><div class="skel-line" style="width:55%"></div></div>
+        <div class="skel-card"><div class="skel-line" style="width:28%"></div><div class="skel-line" style="width:88%"></div><div class="skel-line" style="width:60%"></div></div>
+      </div>
+    </div>
+    <div class="empty" id="empty">No alerts match current filters.</div>
+  </main>
+</div>
+
+<script>
+const RSS_FEEDS = [
+  { url: 'https://www.theverge.com/ai-artificial-intelligence/rss/index.xml', source: 'The Verge' },
+  { url: 'https://venturebeat.com/category/ai/feed/',                          source: 'VentureBeat' },
+  { url: 'https://www.wired.com/feed/tag/ai/latest/rss',                       source: 'Wired' },
+  { url: 'https://www.technologyreview.com/topic/artificial-intelligence/feed/',source: 'MIT Tech Review' },
+  { url: 'https://techcrunch.com/category/artificial-intelligence/feed/',       source: 'TechCrunch' },
+  { url: 'https://feeds.arstechnica.com/arstechnica/technology-lab',            source: 'Ars Technica' },
+];
+
+const AI_TERMS = ['ai','artificial intelligence','machine learning','llm','large language model',
+  'chatgpt','openai','anthropic','deepmind','gemini','claude','gpt','llama','mistral',
+  'generative ai','neural network','rlhf','transformer','diffusion model'];
+
+const CRIT_KW  = ['critical','breach','exploit','cve','zero-day','jailbreak','attack campaign','data leak','hack'];
+const HIGH_KW  = ['vulnerability','dangerous','harmful','deceptive','injection','bypass','threat','misuse','safety concern'];
+const MED_KW   = ['regulation','policy','legislation','ban','investigation','warning','compliance','executive order'];
+const MODEL_KW = ['release','launched','unveiled','announced','new model','gpt-','claude-','gemini ','llama ','mistral '];
+const SEC_KW   = ['jailbreak','exploit','vulnerability','cve','attack','injection','bypass','hack','breach','malware','adversarial'];
+const SAF_KW   = ['alignment','safety','harmful','misuse','dangerous','deceptive','emergent','agi','guardrail','red team','hallucination'];
+const POL_KW   = ['regulation','law','policy','government','eu ai','ftc','congress','executive order','compliance','legislation','ban'];
+
+function classify(title, desc) {
+  const t = (title + ' ' + desc).toLowerCase();
+  let cat = 'Industry';
+  if (SEC_KW.some(k => t.includes(k)))  cat = 'AI Security';
+  else if (SAF_KW.some(k => t.includes(k))) cat = 'AI Safety';
+  else if (POL_KW.some(k => t.includes(k))) cat = 'AI Policy';
+  else if (MODEL_KW.some(k => t.includes(k))) cat = 'Model Releases';
+
+  let sev = 'info';
+  if (CRIT_KW.some(k => t.includes(k)))  sev = 'crit';
+  else if (HIGH_KW.some(k => t.includes(k))) sev = 'high';
+  else if (MED_KW.some(k => t.includes(k)))  sev = 'med';
+  else if (cat === 'AI Security' || cat === 'AI Safety') sev = 'low';
+
+  return { cat, sev };
+}
+
+function isAI(title, desc) {
+  const t = (title + ' ' + desc).toLowerCase();
+  return AI_TERMS.some(k => t.includes(k));
+}
+
+function timeAgo(dateStr) {
+  if (!dateStr) return ['Recently', 999];
+  const d = new Date(dateStr);
+  if (isNaN(d)) return ['Recently', 999];
+  const h = Math.floor((Date.now() - d) / 3600000);
+  if (h < 1) { const m = Math.max(1, Math.floor((Date.now()-d)/60000)); return [`${m}m ago`, 0]; }
+  if (h < 24) return [`${h}h ago`, h];
+  const days = Math.floor(h/24); return [`${days}d ago`, h];
+}
+
+async function fetchFeed(feedUrl, source) {
+  // Try rss2json first (reliable CORS-enabled JSON conversion)
+  try {
+    const r = await fetch(
+      `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(feedUrl)}&count=20`,
+      { signal: AbortSignal.timeout(9000) }
+    );
+    if (r.ok) {
+      const d = await r.json();
+      if (d.status === 'ok' && d.items?.length) {
+        return d.items.map(it => ({
+          title:   (it.title || '').trim(),
+          desc:    (it.description || it.content || '').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim().slice(0,280),
+          link:    it.link || '',
+          date:    it.pubDate || '',
+          source,
+        })).filter(i => i.title);
+      }
+    }
+  } catch(e) {}
+
+  // Fallback: raw XML via CORS proxy
+  for (const proxy of [
+    `https://api.allorigins.win/raw?url=${encodeURIComponent(feedUrl)}`,
+    `https://corsproxy.io/?${encodeURIComponent(feedUrl)}`,
+  ]) {
+    try {
+      const r = await fetch(proxy, { signal: AbortSignal.timeout(9000) });
+      if (!r.ok) continue;
+      const xml = new DOMParser().parseFromString(await r.text(), 'text/xml');
+      const items = [...xml.querySelectorAll('item')].map(it => ({
+        title:  it.querySelector('title')?.textContent?.trim() || '',
+        desc:   (it.querySelector('description,summary')?.textContent || '').replace(/<[^>]+>/g,' ').trim().slice(0,280),
+        link:   it.querySelector('link')?.textContent?.trim() || '',
+        date:   it.querySelector('pubDate,published,updated')?.textContent?.trim() || '',
+        source,
+      })).filter(i => i.title);
+      if (items.length) return items;
+    } catch(e) {}
+  }
+  return [];
+}
+
+async function fetchReddit() {
+  const subs = 'artificial+MachineLearning+AIethics+OpenAI+singularity+ChatGPT+StableDiffusion';
+  const url   = `https://www.reddit.com/r/${subs}.json?limit=50&sort=new&raw_json=1`;
+  for (const src of [
+    () => fetch(url, { headers: { Accept: 'application/json' }, signal: AbortSignal.timeout(9000) }),
+    () => fetch(`https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`, { signal: AbortSignal.timeout(9000) }),
+  ]) {
+    try {
+      const r = await src();
+      if (!r.ok) continue;
+      const d = await r.json();
+      const posts = d?.data?.children;
+      if (!posts?.length) continue;
+      return posts.map(({ data: p }) => ({
+        title:  p.title || '',
+        desc:   (p.selftext || '').slice(0, 240),
+        link:   p.url || '',
+        date:   new Date(p.created_utc * 1000).toISOString(),
+        source: 'Reddit r/' + p.subreddit,
+      })).filter(i => i.title);
+    } catch(e) {}
+  }
+  return [];
+}
+
+let ALL = [];
+let activeSev = 'all', activeCat = 'all', searchQ = '';
+
+function esc(s) {
+  return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+function renderCard(a) {
+  const tags = (a.tags||[]).map(t => `<span class="tag">#${esc(t)}</span>`).join('');
+  const href = a.link ? ` href="${esc(a.link)}" target="_blank" rel="noopener"` : '';
+  return `<a class="card"${href}>
+    <div class="cstripe ${a.sev}"></div>
+    <div class="cbody">
+      <div class="ctop">
+        <span class="sbadge ${a.sev}">${a.sev.toUpperCase()}</span>
+        <span class="catbadge">${esc(a.cat)}</span>
+        ${a.isNew ? '<span class="newbadge">NEW</span>' : ''}
+      </div>
+      <div class="ctitle">${esc(a.title)}</div>
+      ${a.desc ? `<div class="cdesc">${esc(a.desc)}</div>` : ''}
+      <div class="cfoot">
+        <span class="csrc">${esc(a.source)}</span>
+        <span class="ctime">${esc(a.time)}</span>
+        ${tags ? `<div class="tags">${tags}</div>` : ''}
+      </div>
+    </div>
+  </a>`;
+}
+
+function getFiltered() {
+  return ALL.filter(a => {
+    if (activeSev !== 'all' && a.sev !== activeSev) return false;
+    if (activeCat !== 'all' && a.cat !== activeCat) return false;
+    if (searchQ) {
+      const q = searchQ.toLowerCase();
+      if (![a.title, a.desc, a.source, ...(a.tags||[])].some(s => s.toLowerCase().includes(q))) return false;
+    }
+    return true;
+  });
+}
+
+function renderFeed() {
+  const feed = document.getElementById('feed');
+  const empty = document.getElementById('empty');
+  const f = getFiltered();
+  document.getElementById('skels')?.remove();
+  if (!f.length) { feed.innerHTML = ''; empty.style.display = 'block'; }
+  else { empty.style.display = 'none'; feed.innerHTML = f.map(renderCard).join(''); }
+  document.getElementById('alert-count').textContent = `${f.length} alert${f.length!==1?'s':''}`;
+}
+
+function renderSidebar() {
+  const counts = {crit:0,high:0,med:0,low:0,info:0};
+  const cats = {};
+  ALL.forEach(a => { counts[a.sev]=(counts[a.sev]||0)+1; cats[a.cat]=(cats[a.cat]||0)+1; });
+  ['crit','high','med','low','info'].forEach(s => document.getElementById('c-'+s).textContent = counts[s]||0);
+  document.getElementById('cat-stats').innerHTML = Object.entries(cats)
+    .sort((a,b)=>b[1]-a[1])
+    .map(([c,n]) => `<div class="citem"><span>${esc(c)}</span><span class="cnum">${n}</span></div>`)
+    .join('');
+}
+
+async function loadAll() {
+  const btn = document.getElementById('rbtn');
+  btn.disabled = true; btn.textContent = '↻ Loading…';
+
+  const [rssResults, redditItems] = await Promise.all([
+    Promise.all(RSS_FEEDS.map(f => fetchFeed(f.url, f.source))),
+    fetchReddit(),
+  ]);
+
+  const raw = [...rssResults.flat(), ...redditItems];
+  const seen = new Set();
+  const items = [];
+
+  const sevOrder = {crit:0,high:1,med:2,low:3,info:4};
+
+  raw.forEach(item => {
+    if (!item.title || seen.has(item.title.toLowerCase())) return;
+    if (!isAI(item.title, item.desc)) return;
+    seen.add(item.title.toLowerCase());
+    const { cat, sev } = classify(item.title, item.desc);
+    const [timeStr, hours] = timeAgo(item.date);
+    // Extract simple tags from title keywords
+    const allKw = [...SEC_KW, ...SAF_KW, ...POL_KW];
+    const titleLow = item.title.toLowerCase();
+    const tags = allKw.filter(k => titleLow.includes(k)).slice(0, 3);
+    items.push({ ...item, cat, sev, time: timeStr, isNew: hours < 6, tags });
+  });
+
+  items.sort((a,b) => sevOrder[a.sev] - sevOrder[b.sev]);
+  ALL = items.slice(0, 50);
+
+  const now = new Date();
+  document.getElementById('last-updated').textContent =
+    now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
+  renderSidebar();
+  renderFeed();
+  btn.disabled = false; btn.textContent = '↻ Refresh';
+}
+
+function manualRefresh() { ALL = []; document.getElementById('feed').innerHTML =
+  document.getElementById('skels')?.outerHTML ||
+  '<div class="skel-wrap" id="skels"><div class="skel-card"><div class="skel-line" style="width:85%"></div></div></div>';
+  loadAll(); }
+
+document.getElementById('sev-chips').addEventListener('click', e => {
+  const b = e.target.closest('[data-sev]'); if (!b) return;
+  document.querySelectorAll('#sev-chips .chip').forEach(c => c.classList.remove('active'));
+  b.classList.add('active'); activeSev = b.dataset.sev; renderFeed();
+});
+document.getElementById('cat-chips').addEventListener('click', e => {
+  const b = e.target.closest('[data-cat]'); if (!b) return;
+  document.querySelectorAll('#cat-chips .chip').forEach(c => c.classList.remove('active'));
+  b.classList.add('active'); activeCat = b.dataset.cat; renderFeed();
+});
+document.getElementById('search').addEventListener('input', e => {
+  searchQ = e.target.value.trim(); renderFeed();
+});
+
+// Auto-refresh every 4 hours
+setInterval(loadAll, 4 * 60 * 60 * 1000);
+loadAll();
+</script>
+</body>
+</html>
