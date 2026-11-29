@@ -1,0 +1,1441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Monitor — Global Intelligence Dashboard</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <style>
+    :root {
+      --bg:          #0a0a0a;
+      --bg2:         #111111;
+      --bg3:         #161616;
+      --border:      #242424;
+      --border2:     #1c1c1c;
+      --text:        #d4d4d4;
+      --dim:         #666;
+      --dim2:        #444;
+      --accent:      #34d399;
+      --accent-dim:  rgba(52,211,153,.12);
+      --accent-glow: rgba(52,211,153,.25);
+      --red:         #f87171;
+      --font: 'SF Mono','Monaco','Cascadia Code','Fira Code','Consolas',monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      height: 100%;
+      overflow: hidden;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 12px;
+      -webkit-font-smoothing: antialiased;
+    }
+    #shell { display: flex; flex-direction: column; height: 100vh; }
+
+    /* ── HEADER ── */
+    #header {
+      height: 40px;
+      flex-shrink: 0;
+      background: var(--bg2);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 14px;
+      gap: 10px;
+    }
+    .h-left  { display: flex; align-items: center; gap: 10px; }
+    .h-right { display: flex; align-items: center; gap: 10px; }
+    .logo {
+      font-size: 12px; font-weight: 700; color: var(--accent);
+      letter-spacing: .12em; text-transform: uppercase;
+      display: flex; align-items: center; gap: 6px;
+    }
+    .logo-icon {
+      width: 18px; height: 18px;
+      border: 1.5px solid var(--accent); border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .logo-icon::after {
+      content: ''; width: 6px; height: 6px;
+      background: var(--accent); border-radius: 50%;
+    }
+    .tag { font-size: 9px; padding: 1px 6px; border-radius: 2px; letter-spacing: .08em; font-weight: 600; }
+    .tag-live { background: var(--accent-dim); color: var(--accent); border: 1px solid rgba(52,211,153,.3); }
+    .tag-osint { background: rgba(255,255,255,.04); color: var(--dim); border: 1px solid var(--border); }
+    .pulse-dot {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--accent); box-shadow: 0 0 0 0 var(--accent-glow);
+      animation: pulse-ring 2s ease-out infinite;
+    }
+    @keyframes pulse-ring {
+      0%   { box-shadow: 0 0 0 0 var(--accent-glow); }
+      70%  { box-shadow: 0 0 0 6px transparent; }
+      100% { box-shadow: 0 0 0 0 transparent; }
+    }
+    #clock { font-size: 11px; color: var(--dim); letter-spacing: .06em; font-variant-numeric: tabular-nums; }
+    #status-bar { display: flex; align-items: center; gap: 6px; }
+    .src-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--dim2); transition: background .4s; }
+    .src-dot.ok  { background: var(--accent); }
+    .src-dot.err { background: var(--red); }
+
+    /* ── MAIN ── */
+    #main { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
+
+    /* ── TOP ROW: map + live feed side by side ── */
+    #top-row {
+      height: 46%;
+      min-height: 220px;
+      flex-shrink: 0;
+      display: flex;
+      border-bottom: 1px solid var(--border);
+    }
+    #map-wrap {
+      flex: 1;
+      position: relative;
+      border-right: 1px solid var(--border);
+      min-width: 0;
+    }
+    #map { width: 100%; height: 100%; }
+
+    .map-hud {
+      position: absolute; top: 8px; left: 8px; z-index: 900;
+      display: flex; flex-wrap: wrap; gap: 4px; pointer-events: none;
+    }
+    .hud-chip {
+      font-size: 9px; padding: 2px 8px;
+      background: rgba(10,10,10,.82); border: 1px solid var(--border);
+      color: var(--dim); backdrop-filter: blur(6px); border-radius: 2px;
+      letter-spacing: .06em; pointer-events: all; cursor: default; user-select: none;
+    }
+    .hud-chip.on { color: var(--accent); border-color: rgba(52,211,153,.35); }
+
+    /* Leaflet overrides */
+    .leaflet-popup-content-wrapper {
+      background: #141414; color: var(--text);
+      border: 1px solid var(--border); border-radius: 3px;
+      box-shadow: 0 4px 20px rgba(0,0,0,.6);
+      font-family: var(--font); font-size: 11px; padding: 0;
+    }
+    .leaflet-popup-content { margin: 0; width: auto !important; }
+    .leaflet-popup-tip-container { display: none; }
+    .leaflet-popup-close-button { color: var(--dim) !important; top: 4px !important; right: 6px !important; }
+    .leaflet-control-zoom a {
+      background: var(--bg2) !important; color: var(--dim) !important; border-color: var(--border) !important;
+    }
+    .leaflet-control-zoom a:hover { color: var(--text) !important; }
+
+    /* Earthquake popup */
+    .eq-pop { padding: 10px 14px; min-width: 190px; }
+    .eq-pop-mag { font-size: 13px; font-weight: 700; margin-bottom: 4px; }
+    .eq-pop-place { color: var(--text); margin-bottom: 2px; }
+    .eq-pop-meta { color: var(--dim); font-size: 10px; line-height: 1.7; }
+
+    /* Conflict popup */
+    .conf-pop { padding: 10px 14px; min-width: 210px; }
+    .conf-pop-title { font-size: 12px; font-weight: 700; margin-bottom: 5px; }
+    .conf-pop-detail { font-size: 11px; color: var(--text); line-height: 1.55; }
+    .conf-pop-type {
+      display: inline-block; font-size: 9px; font-weight: 700;
+      letter-spacing: .08em; text-transform: uppercase;
+      padding: 1px 5px; border-radius: 2px; margin-bottom: 5px;
+    }
+
+    /* ── LIVE PANEL (beside map) ── */
+    #live-panel {
+      width: 36%;
+      min-width: 260px;
+      max-width: 480px;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      background: var(--bg2);
+    }
+    .live-hd {
+      height: 34px; flex-shrink: 0;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 10px; border-bottom: 1px solid var(--border2);
+      background: var(--bg3);
+    }
+    .live-title {
+      font-size: 9px; font-weight: 700; letter-spacing: .14em;
+      text-transform: uppercase; color: var(--dim);
+      display: flex; align-items: center; gap: 6px;
+    }
+    .live-tabs { display: flex; gap: 3px; align-items: center; }
+    .live-tab {
+      font-family: var(--font); font-size: 9px; padding: 2px 7px;
+      background: transparent; color: var(--dim);
+      border: 1px solid var(--border); border-radius: 2px;
+      cursor: pointer; letter-spacing: .06em; transition: all .15s;
+    }
+    .live-tab:hover { color: var(--text); border-color: var(--dim); }
+    .live-tab.active { background: rgba(239,68,68,.12); color: #f87171; border-color: rgba(239,68,68,.35); }
+    .live-input-wrap {
+      display: flex; gap: 4px; padding: 5px 8px;
+      background: var(--bg3); border-bottom: 1px solid var(--border2);
+      align-items: center; flex-shrink: 0;
+    }
+    .live-input {
+      flex: 1; font-family: var(--font); font-size: 10px;
+      background: #0e0e0e; color: var(--text);
+      border: 1px solid var(--border); border-radius: 2px;
+      padding: 3px 7px; outline: none;
+    }
+    .live-input:focus { border-color: var(--dim); }
+    .live-input::placeholder { color: var(--dim2); font-size: 9px; }
+    .live-btn {
+      font-family: var(--font); font-size: 9px; padding: 3px 9px;
+      background: rgba(52,211,153,.1); color: var(--accent);
+      border: 1px solid rgba(52,211,153,.3); border-radius: 2px;
+      cursor: pointer; letter-spacing: .06em; white-space: nowrap;
+    }
+    .live-btn:hover { background: rgba(52,211,153,.18); }
+    #live-frame-wrap {
+      flex: 1; background: #000; overflow: hidden; position: relative;
+    }
+    .live-loading {
+      position: absolute; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; background: #000;
+      color: var(--dim); font-size: 11px; gap: 10px; text-align: center; padding: 20px;
+    }
+    .live-loading-spinner {
+      width: 22px; height: 22px; border: 2px solid var(--border2);
+      border-top-color: var(--accent); border-radius: 50%;
+      animation: spin-live .75s linear infinite; flex-shrink: 0;
+    }
+    @keyframes spin-live { to { transform: rotate(360deg); } }
+    #live-iframe {
+      width: 100%; height: 100%; border: none; display: block;
+    }
+    .live-note {
+      position: absolute; inset: 0;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      gap: 8px; color: var(--dim); font-size: 10px;
+      background: #080808; text-align: center; padding: 16px;
+      pointer-events: none;
+    }
+    .red-dot {
+      display: inline-block; width: 6px; height: 6px;
+      border-radius: 50%; background: #ef4444;
+      animation: pulse-ring 1.2s ease-out infinite;
+      margin-right: 4px;
+    }
+
+    /* ── PANELS ── */
+    #panels-scroll { flex: 1; overflow-y: auto; overflow-x: hidden; }
+    #panels-scroll::-webkit-scrollbar { width: 4px; }
+    #panels-scroll::-webkit-scrollbar-track { background: transparent; }
+    #panels-scroll::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+    #panels-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 0;
+      background: var(--border2);
+    }
+    .panel {
+      background: var(--bg2); display: flex; flex-direction: column;
+      min-height: 280px; max-height: 380px;
+      border-right: 1px solid var(--border2); border-bottom: 1px solid var(--border2);
+    }
+    .panel-hd {
+      height: 34px; flex-shrink: 0;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 12px; border-bottom: 1px solid var(--border2); background: var(--bg3);
+    }
+    .panel-title {
+      font-size: 9px; font-weight: 700; letter-spacing: .14em;
+      text-transform: uppercase; color: var(--dim);
+      display: flex; align-items: center; gap: 6px;
+    }
+    .panel-title-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--accent); opacity: .6; }
+    .panel-sub { font-size: 9px; color: var(--dim2); letter-spacing: .04em; }
+    .panel-body { flex: 1; overflow-y: auto; }
+    .panel-body::-webkit-scrollbar { width: 3px; }
+    .panel-body::-webkit-scrollbar-track { background: transparent; }
+    .panel-body::-webkit-scrollbar-thumb { background: var(--border2); }
+    .empty { padding: 20px 14px; color: var(--dim2); font-size: 11px; text-align: center; }
+
+    /* ── NEWS ── */
+    .news-row {
+      padding: 7px 12px; border-bottom: 1px solid var(--border2);
+      cursor: pointer; transition: background .1s;
+    }
+    .news-row:hover { background: #141414; }
+    .news-row:last-child { border-bottom: none; }
+    .news-hl {
+      font-size: 11px; color: var(--text); line-height: 1.45; margin-bottom: 4px;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .news-meta { display: flex; align-items: center; gap: 6px; font-size: 9px; color: var(--dim2); }
+    .news-sub {
+      color: var(--accent); font-size: 9px; background: var(--accent-dim);
+      border: 1px solid rgba(52,211,153,.2); padding: 0 5px; border-radius: 2px;
+      font-weight: 600; letter-spacing: .04em; text-transform: uppercase; flex-shrink: 0;
+    }
+
+    /* ── MARKETS ── */
+    .mktsection {
+      padding: 5px 12px 2px; font-size: 9px; color: var(--dim2);
+      letter-spacing: .1em; text-transform: uppercase;
+      border-bottom: 1px solid var(--border2); background: rgba(255,255,255,.015);
+    }
+    .mkt-row {
+      display: grid; grid-template-columns: 46px 1fr 90px 54px;
+      align-items: center; gap: 6px; padding: 5px 12px;
+      border-bottom: 1px solid var(--border2);
+    }
+    .mkt-row:last-child { border-bottom: none; }
+    .mkt-sym { font-size: 11px; font-weight: 700; color: var(--text); }
+    .mkt-name { font-size: 10px; color: var(--dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .mkt-price { font-size: 11px; color: var(--text); text-align: right; font-variant-numeric: tabular-nums; }
+    .mkt-chg { font-size: 10px; text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+    .pos { color: var(--accent); } .neg { color: var(--red); } .neu { color: var(--dim); }
+
+    /* ── COUNTRY RISK INDEX ── */
+    .cri-row {
+      display: flex; align-items: center; gap: 6px; padding: 4px 12px;
+      border-bottom: 1px solid var(--border2); cursor: pointer; transition: background .1s;
+    }
+    .cri-row:hover { background: #141414; }
+    .cri-row:last-child { border-bottom: none; }
+    .cri-rank { font-size: 9px; color: var(--dim2); width: 18px; text-align: right; flex-shrink: 0; }
+    .cri-flag { font-size: 15px; flex-shrink: 0; line-height: 1; }
+    .cri-name { font-size: 11px; color: var(--text); flex: 1; }
+    .cri-trend { font-size: 10px; color: var(--dim2); width: 14px; text-align: center; flex-shrink: 0; }
+    .cri-bar-wrap { width: 52px; height: 3px; background: #1e1e1e; border-radius: 2px; flex-shrink: 0; overflow: hidden; }
+    .cri-bar-fill { height: 100%; border-radius: 2px; }
+    .cri-score { font-size: 10px; font-weight: 700; width: 26px; text-align: right; flex-shrink: 0; }
+    .rc5 { color: #ef4444; } .rc4 { color: #f97316; } .rc3 { color: #fbbf24; }
+    .rc2 { color: #a3e635; } .rc1 { color: var(--accent); }
+
+    /* ── STRIKE REPORTS ── */
+    .strike-row {
+      padding: 7px 12px; border-bottom: 1px solid var(--border2);
+      cursor: pointer; transition: background .1s;
+    }
+    .strike-row:hover { background: #1a1111; }
+    .strike-row:last-child { border-bottom: none; }
+    .strike-hl {
+      font-size: 11px; color: var(--text); line-height: 1.45; margin-bottom: 4px;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .strike-hl mark { background: rgba(239,68,68,.18); color: #fca5a5; border-radius: 2px; padding: 0 2px; }
+    .strike-meta { display: flex; align-items: center; gap: 6px; font-size: 9px; color: var(--dim2); }
+    .strike-sub {
+      color: #f87171; font-size: 9px;
+      background: rgba(239,68,68,.1); border: 1px solid rgba(239,68,68,.25);
+      padding: 0 5px; border-radius: 2px; font-weight: 600;
+      letter-spacing: .04em; text-transform: uppercase; flex-shrink: 0;
+    }
+
+    /* ── FOOTER ── */
+    #footer {
+      height: 22px; flex-shrink: 0; background: var(--bg2);
+      border-top: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between; padding: 0 14px;
+    }
+    .ft-left, .ft-right { display: flex; align-items: center; gap: 8px; font-size: 9px; color: var(--dim2); }
+    .ft-divider { width: 1px; height: 10px; background: var(--border); }
+
+    /* ── SKELETON ── */
+    @keyframes shimmer {
+      0%   { background-position: -400px 0; }
+      100% { background-position:  400px 0; }
+    }
+    .skel {
+      height: 12px; border-radius: 2px; margin: 8px 12px;
+      background: linear-gradient(90deg, #1a1a1a 25%, #222 50%, #1a1a1a 75%);
+      background-size: 400px 100%; animation: shimmer 1.4s infinite;
+    }
+
+    /* ── OSINT INTEL PANEL ── */
+    .otabs { display: flex; gap: 3px; flex-wrap: wrap; }
+    .otab {
+      font-family: var(--font); font-size: 9px; padding: 2px 6px;
+      background: transparent; color: var(--dim);
+      border: 1px solid var(--border); border-radius: 2px;
+      cursor: pointer; letter-spacing: .06em; transition: all .15s; white-space: nowrap;
+    }
+    .otab:hover { color: var(--text); border-color: var(--dim); }
+    .otab.active { background: rgba(129,140,248,.12); color: #a5b4fc; border-color: rgba(129,140,248,.35); }
+    .osint-row {
+      padding: 7px 12px; border-bottom: 1px solid var(--border2);
+      cursor: pointer; transition: background .1s;
+    }
+    .osint-row:hover { background: #121220; }
+    .osint-row:last-child { border-bottom: none; }
+    .osint-hl {
+      font-size: 11px; color: var(--text); line-height: 1.45; margin-bottom: 4px;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .osint-meta { display: flex; align-items: center; gap: 6px; font-size: 9px; color: var(--dim2); }
+    .osint-src {
+      font-size: 9px; padding: 0 5px; border-radius: 2px; font-weight: 600;
+      letter-spacing: .04em; text-transform: uppercase; flex-shrink: 0;
+    }
+    .os-violet { color: #a5b4fc; background: rgba(129,140,248,.1); border: 1px solid rgba(129,140,248,.25); }
+    .os-orange { color: #fb923c; background: rgba(251,146,60,.1);  border: 1px solid rgba(251,146,60,.25); }
+    .os-sky    { color: #38bdf8; background: rgba(56,189,248,.1);  border: 1px solid rgba(56,189,248,.25); }
+    .os-green  { color: #4ade80; background: rgba(74,222,128,.1);  border: 1px solid rgba(74,222,128,.25); }
+    .empty a { color: var(--accent); text-decoration: none; }
+    .empty a:hover { text-decoration: underline; }
+
+    /* ── THREAT WATCH PANEL ── */
+    .ttab {
+      font-family: var(--font); font-size: 9px; padding: 2px 6px;
+      background: transparent; color: var(--dim);
+      border: 1px solid var(--border); border-radius: 2px;
+      cursor: pointer; letter-spacing: .06em; transition: all .15s; white-space: nowrap;
+    }
+    .ttab:hover { color: var(--text); border-color: var(--dim); }
+    .ttab.active { background: rgba(244,114,182,.12); color: #f9a8d4; border-color: rgba(244,114,182,.35); }
+    .threat-row {
+      padding: 7px 12px; border-bottom: 1px solid var(--border2);
+      cursor: pointer; transition: background .1s;
+    }
+    .threat-row:hover { background: #1a1118; }
+    .threat-row:last-child { border-bottom: none; }
+    .threat-hl {
+      font-size: 11px; color: var(--text); line-height: 1.45; margin-bottom: 4px;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .threat-hl mark { background: rgba(244,114,182,.15); color: #fda4af; border-radius: 2px; padding: 0 2px; }
+    .threat-meta { display: flex; align-items: center; gap: 6px; font-size: 9px; color: var(--dim2); }
+    .threat-src {
+      font-size: 9px; padding: 0 5px; border-radius: 2px; font-weight: 600;
+      letter-spacing: .04em; text-transform: uppercase; flex-shrink: 0;
+    }
+    .ts-pink  { color: #f9a8d4; background: rgba(244,114,182,.1); border: 1px solid rgba(244,114,182,.25); }
+    .ts-amber { color: #fbbf24; background: rgba(251,191,36,.1);  border: 1px solid rgba(251,191,36,.25); }
+    .ts-teal  { color: #2dd4bf; background: rgba(45,212,191,.1);  border: 1px solid rgba(45,212,191,.25); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 700px) {
+      #top-row { flex-direction: column; height: auto; }
+      #map-wrap { height: 240px; flex: none; border-right: none; border-bottom: 1px solid var(--border); }
+      #live-panel { width: 100%; min-width: 0; max-width: none; height: 260px; }
+    }
+  </style>
+</head>
+<body>
+<div id="shell">
+
+  <!-- HEADER -->
+  <header id="header">
+    <div class="h-left">
+      <div class="logo"><div class="logo-icon"></div>World Monitor</div>
+      <span class="tag tag-live">LIVE</span>
+      <span class="tag tag-osint">OSINT</span>
+      <div class="pulse-dot"></div>
+    </div>
+    <div class="h-right">
+      <div id="status-bar">
+        <span class="src-dot" id="dot-eq"     title="USGS Earthquakes"></span>
+        <span class="src-dot" id="dot-news"   title="News"></span>
+        <span class="src-dot" id="dot-mkt"    title="Markets"></span>
+        <span class="src-dot" id="dot-osint"  title="OSINT Feeds"></span>
+        <span class="src-dot" id="dot-threat" title="Threat Watch"></span>
+      </div>
+      <div class="ft-divider"></div>
+      <span id="clock">--:--:-- UTC</span>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <div id="main">
+
+    <!-- TOP ROW: map left, live feed right -->
+    <div id="top-row">
+
+      <!-- MAP -->
+      <div id="map-wrap">
+        <div id="map"></div>
+        <div class="map-hud">
+          <span class="hud-chip on" id="hud-eq">&#9889; EQ M&ge;4.5</span>
+          <span class="hud-chip on" id="hud-cf">&#9632; CONFLICTS</span>
+          <span class="hud-chip" id="hud-eq-count">&mdash;</span>
+        </div>
+      </div>
+
+      <!-- LIVE FEED PANEL -->
+      <div id="live-panel">
+        <div class="live-hd">
+          <div class="live-title"><span class="red-dot"></span>Live Feed</div>
+          <div class="live-tabs">
+            <button class="live-tab active" onclick="setChannel(0)">Al Jazeera</button>
+            <button class="live-tab"        onclick="setChannel(1)">France 24</button>
+            <button class="live-tab"        onclick="setChannel(2)">DW News</button>
+            <button class="live-tab"        onclick="setChannel(3)">Sky News</button>
+          </div>
+        </div>
+        <div class="live-input-wrap">
+          <input id="live-custom-url" class="live-input" type="text"
+            placeholder="Paste YouTube URL or video ID&hellip;" />
+          <button class="live-btn" onclick="loadCustomURL()">&#9654; Load</button>
+        </div>
+        <div id="live-frame-wrap">
+          <div class="live-loading">
+            <div class="live-loading-spinner"></div>
+            Fetching live stream&hellip;
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /top-row -->
+
+    <!-- PANELS -->
+    <div id="panels-scroll">
+      <div id="panels-grid">
+
+        <!-- LIVE NEWS -->
+        <div class="panel">
+          <div class="panel-hd">
+            <div class="panel-title"><div class="panel-title-dot"></div>Live News</div>
+            <span class="panel-sub" id="news-sub">loading&hellip;</span>
+          </div>
+          <div class="panel-body" id="news-body">
+            <div class="skel" style="width:85%"></div>
+            <div class="skel" style="width:70%"></div>
+            <div class="skel" style="width:90%"></div>
+            <div class="skel" style="width:60%"></div>
+          </div>
+        </div>
+
+        <!-- MARKETS -->
+        <div class="panel">
+          <div class="panel-hd">
+            <div class="panel-title"><div class="panel-title-dot"></div>Markets</div>
+            <span class="panel-sub" id="mkt-sub">loading&hellip;</span>
+          </div>
+          <div class="panel-body" id="mkt-body">
+            <div class="skel" style="width:80%"></div>
+            <div class="skel" style="width:65%"></div>
+            <div class="skel" style="width:75%"></div>
+            <div class="skel" style="width:55%"></div>
+          </div>
+        </div>
+
+        <!-- COUNTRY RISK INDEX -->
+        <div class="panel">
+          <div class="panel-hd">
+            <div class="panel-title"><div class="panel-title-dot"></div>Country Risk Index</div>
+            <span class="panel-sub">CRI &middot; composite</span>
+          </div>
+          <div class="panel-body" id="cri-body">
+            <div class="skel" style="width:90%"></div>
+            <div class="skel" style="width:70%"></div>
+            <div class="skel" style="width:80%"></div>
+          </div>
+        </div>
+
+        <!-- STRIKE REPORTS -->
+        <div class="panel">
+          <div class="panel-hd">
+            <div class="panel-title">
+              <div class="panel-title-dot" style="background:#ef4444;box-shadow:0 0 4px #ef4444;opacity:1"></div>
+              Strike Reports
+            </div>
+            <span class="panel-sub" id="strike-panel-sub">loading&hellip;</span>
+          </div>
+          <div class="panel-body" id="strike-body">
+            <div class="skel" style="width:88%"></div>
+            <div class="skel" style="width:72%"></div>
+            <div class="skel" style="width:81%"></div>
+            <div class="skel" style="width:65%"></div>
+          </div>
+        </div>
+
+        <!-- OSINT INTELLIGENCE -->
+        <div class="panel">
+          <div class="panel-hd">
+            <div class="panel-title">
+              <div class="panel-title-dot" style="background:#a5b4fc;box-shadow:0 0 4px #a5b4fc;opacity:1"></div>
+              OSINT Intelligence
+            </div>
+            <div class="otabs">
+              <button class="otab active" onclick="setOsintTab(0)">Signals</button>
+              <button class="otab"        onclick="setOsintTab(1)">Bellingcat</button>
+              <button class="otab"        onclick="setOsintTab(2)">ISW</button>
+              <button class="otab"        onclick="setOsintTab(3)">UN OCHA</button>
+            </div>
+          </div>
+          <div class="panel-body" id="osint-body">
+            <div class="skel" style="width:88%"></div>
+            <div class="skel" style="width:72%"></div>
+            <div class="skel" style="width:84%"></div>
+            <div class="skel" style="width:60%"></div>
+          </div>
+        </div>
+
+        <!-- THREAT WATCH -->
+        <div class="panel">
+          <div class="panel-hd">
+            <div class="panel-title">
+              <div class="panel-title-dot" style="background:#f9a8d4;box-shadow:0 0 4px #f9a8d4;opacity:1"></div>
+              Threat Watch
+            </div>
+            <div class="otabs">
+              <button class="ttab active" onclick="setThreatTab(0)">Cyber</button>
+              <button class="ttab"        onclick="setThreatTab(1)">CISA</button>
+              <button class="ttab"        onclick="setThreatTab(2)">Diplomatic</button>
+            </div>
+          </div>
+          <div class="panel-body" id="threat-body">
+            <div class="skel" style="width:86%"></div>
+            <div class="skel" style="width:70%"></div>
+            <div class="skel" style="width:80%"></div>
+            <div class="skel" style="width:55%"></div>
+          </div>
+        </div>
+
+      </div><!-- /panels-grid -->
+    </div><!-- /panels-scroll -->
+  </div><!-- /main -->
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="ft-left">
+      <span>USGS &middot; Reddit &middot; CoinGecko &middot; YouTube &middot; Bellingcat &middot; ISW &middot; UN OCHA &middot; CISA</span>
+      <div class="ft-divider"></div>
+      <span id="eq-footer">earthquakes: &mdash;</span>
+    </div>
+    <div class="ft-right">
+      <span id="last-refresh">&mdash;</span>
+    </div>
+  </footer>
+</div>
+
+<script>
+/* ── CLOCK ── */
+function fmtUTC(d) {
+  const p = n => String(n).padStart(2,'0');
+  return `${p(d.getUTCHours())}:${p(d.getUTCMinutes())}:${p(d.getUTCSeconds())} UTC`;
+}
+function tick() { document.getElementById('clock').textContent = fmtUTC(new Date()); }
+setInterval(tick, 1000); tick();
+
+function setDot(id, st) { const e = document.getElementById(id); if (e) e.className = 'src-dot '+st; }
+function setLastRefresh() {
+  document.getElementById('last-refresh').textContent = 'refreshed ' + fmtUTC(new Date());
+}
+
+/* ── HELPERS ── */
+function esc(s) {
+  return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+function timeAgo(ts) {
+  const s = Math.floor((Date.now()-ts)/1000);
+  if (s<60) return s+'s ago';
+  if (s<3600) return Math.floor(s/60)+'m ago';
+  if (s<86400) return Math.floor(s/3600)+'h ago';
+  return Math.floor(s/86400)+'d ago';
+}
+
+/* ── MAP ── */
+const map = L.map('map',{
+  center:[20,10], zoom:2, minZoom:1, maxZoom:10,
+  zoomControl:false, attributionControl:false, worldCopyJump:true,
+});
+L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{
+  maxZoom:19, subdomains:'abcd',
+}).addTo(map);
+L.control.zoom({position:'bottomright'}).addTo(map);
+
+const eqLayer      = L.layerGroup().addTo(map);
+const conflictLayer = L.layerGroup().addTo(map);
+
+/* ── CONFLICT ZONE MARKERS ── */
+const CONFLICTS = [
+  {
+    lat:32.65, lon:51.67, country:'Iran', type:'Airstrike',
+    title:'Iran — Airstrike Reports',
+    detail:'Isfahan region: Fajr Pool, Kaveh Abtik, Police Crossroad. Ongoing Israeli strike activity.',
+    color:'#ef4444'
+  },
+  {
+    lat:50.0, lon:36.2, country:'Ukraine', type:'Missile Strike',
+    title:'Ukraine — Missile Strikes',
+    detail:'Russian ballistic and cruise missile attacks on Kharkiv, Kyiv, energy infrastructure.',
+    color:'#f97316'
+  },
+  {
+    lat:47.8, lon:35.2, country:'Ukraine', type:'Artillery',
+    title:'Ukraine — Front Line Activity',
+    detail:'Heavy artillery exchanges in Zaporizhzhia and Donetsk oblasts.',
+    color:'#f97316'
+  },
+  {
+    lat:31.5, lon:34.47, country:'Gaza', type:'Airstrike',
+    title:'Gaza — Ongoing Operations',
+    detail:'IDF airstrikes across northern and central Gaza. Reported civilian casualties.',
+    color:'#ef4444'
+  },
+  {
+    lat:32.2, lon:35.3, country:'West Bank', type:'Military Op',
+    title:'West Bank — IDF Operations',
+    detail:'Active operations in Jenin and Tulkarm refugee camps.',
+    color:'#fbbf24'
+  },
+  {
+    lat:33.5, lon:36.3, country:'Syria', type:'Airstrike',
+    title:'Syria — Airstrikes',
+    detail:'Israeli strikes targeting Iranian-linked weapons depots near Damascus.',
+    color:'#f97316'
+  },
+  {
+    lat:15.35, lon:44.2, country:'Yemen', type:'Strike',
+    title:'Yemen — Houthi Activity',
+    detail:'Houthi drone and missile launches toward Red Sea shipping and Israel.',
+    color:'#fbbf24'
+  },
+  {
+    lat:14.5, lon:44.0, country:'Yemen', type:'Airstrike',
+    title:'Yemen — Coalition Strikes',
+    detail:'US/UK airstrikes on Houthi military positions and radar sites.',
+    color:'#ef4444'
+  },
+  {
+    lat:15.6, lon:32.5, country:'Sudan', type:'Conflict',
+    title:'Sudan — Civil War',
+    detail:'RSF vs SAF clashes in Khartoum and El Fasher, Darfur. Ongoing atrocities reported.',
+    color:'#f97316'
+  },
+  {
+    lat:4.0, lon:28.0, country:'DR Congo', type:'Conflict',
+    title:'DR Congo — M23 Advance',
+    detail:'M23 rebel offensive in eastern DRC, Goma region under threat.',
+    color:'#f97316'
+  },
+  {
+    lat:32.5, lon:53.7, country:'Iran', type:'Military Activity',
+    title:'Iran — Nuclear Sites',
+    detail:'Elevated military readiness reported around Natanz and Fordow facilities.',
+    color:'#ef4444'
+  },
+];
+
+function conflictIcon(color) {
+  return L.divIcon({
+    className: '',
+    html: `<div style="
+      width:12px;height:12px;border-radius:50%;
+      background:${color};
+      border:2px solid rgba(255,255,255,.25);
+      box-shadow:0 0 10px ${color},0 0 4px ${color};
+    "></div>`,
+    iconSize: [12,12],
+    iconAnchor: [6,6],
+  });
+}
+
+function typeColor(type) {
+  if (type==='Airstrike')       return '#ef4444';
+  if (type==='Missile Strike')  return '#f97316';
+  if (type==='Artillery')       return '#fbbf24';
+  if (type==='Military Activity') return '#ef4444';
+  return '#fbbf24';
+}
+function typeBg(type) {
+  if (type==='Airstrike')       return 'rgba(239,68,68,.15)';
+  if (type==='Missile Strike')  return 'rgba(249,115,22,.15)';
+  if (type==='Artillery')       return 'rgba(251,191,36,.15)';
+  return 'rgba(251,191,36,.15)';
+}
+
+CONFLICTS.forEach(c => {
+  const m = L.marker([c.lat, c.lon], { icon: conflictIcon(c.color) });
+  m.bindPopup(`
+    <div class="conf-pop">
+      <span class="conf-pop-type" style="color:${typeColor(c.type)};background:${typeBg(c.type)};border:1px solid ${typeColor(c.type)}44">${c.type}</span>
+      <div class="conf-pop-title" style="color:${c.color}">${esc(c.title)}</div>
+      <div class="conf-pop-detail">${esc(c.detail)}</div>
+    </div>
+  `);
+  conflictLayer.addLayer(m);
+});
+
+/* ── EARTHQUAKES ── */
+function magColor(m) {
+  if (m>=7.5) return '#ef4444'; if (m>=6.5) return '#f97316';
+  if (m>=5.5) return '#fbbf24'; if (m>=4.5) return '#a3e635';
+  return '#34d399';
+}
+async function loadEQ() {
+  try {
+    const r = await fetch('https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.geojson');
+    if (!r.ok) throw new Error('USGS '+r.status);
+    const d = await r.json();
+    eqLayer.clearLayers();
+    const feats = d.features||[];
+    feats.forEach(f => {
+      const [lon,lat,dep] = f.geometry.coordinates;
+      const mag=f.properties.mag, place=f.properties.place||'Unknown';
+      const time=f.properties.time, col=magColor(mag);
+      const circle = L.circleMarker([lat,lon],{
+        radius:Math.max(3,(mag-2)*3.5), fillColor:col, color:col,
+        weight:1, opacity:0.9, fillOpacity:0.28,
+      });
+      circle.bindPopup(`
+        <div class="eq-pop">
+          <div class="eq-pop-mag" style="color:${col}">M${mag.toFixed(1)}</div>
+          <div class="eq-pop-place">${esc(place)}</div>
+          <div class="eq-pop-meta">${timeAgo(time)}<br>Depth: ${dep?.toFixed(0)??'?'} km<br>${new Date(time).toUTCString()}</div>
+        </div>`);
+      eqLayer.addLayer(circle);
+    });
+    const cnt=feats.length;
+    document.getElementById('hud-eq-count').textContent = cnt+' EQ / 30d';
+    document.getElementById('eq-footer').textContent = 'earthquakes: '+cnt+' (M\u22654.5, 30d)';
+    setDot('dot-eq','ok');
+  } catch(e) {
+    console.warn('[EQ]',e);
+    document.getElementById('hud-eq-count').textContent='unavailable';
+    setDot('dot-eq','err');
+  }
+}
+loadEQ();
+
+/* ── REDDIT FETCH HELPER (tries direct → allorigins → corsproxy) ── */
+async function redditFetch(subs, limit=40, sort='new') {
+  const path = `https://www.reddit.com/r/${subs}.json?limit=${limit}&sort=${sort}&raw_json=1`;
+  const attempts = [
+    () => fetch(path, { headers:{ Accept:'application/json' } }),
+    () => fetch(`https://api.allorigins.win/raw?url=${encodeURIComponent(path)}`),
+    () => fetch(`https://corsproxy.io/?${encodeURIComponent(path)}`),
+  ];
+  for (const attempt of attempts) {
+    try {
+      const ctrl = new AbortController();
+      const tid  = setTimeout(() => ctrl.abort(), 9000);
+      const r    = await attempt();
+      clearTimeout(tid);
+      if (!r.ok) continue;
+      const d = await r.json();
+      const posts = d.data?.children;
+      if (posts?.length) return posts;
+    } catch(e) { /* try next */ }
+  }
+  return null;
+}
+
+/* ── LIVE NEWS (multi-source RSS) ── */
+const NEWS_FEEDS = [
+  { name:'Al Jazeera',   url:'https://www.aljazeera.com/xml/rss/all.xml' },
+  { name:'BBC World',    url:'https://feeds.bbci.co.uk/news/world/rss.xml' },
+  { name:'DW News',      url:'https://rss.dw.com/xml/rss-en-all' },
+  { name:'The Guardian', url:'https://www.theguardian.com/world/rss' },
+];
+async function loadNews() {
+  const body=document.getElementById('news-body'), sub=document.getElementById('news-sub');
+  body.innerHTML = skels(4);
+  try {
+    const results = await Promise.allSettled(NEWS_FEEDS.map(f => fetchRSS(f.url)));
+    const all = [];
+    results.forEach((r, i) => {
+      if (r.status==='fulfilled' && r.value)
+        r.value.forEach(item => all.push({ ...item, _src: NEWS_FEEDS[i].name }));
+    });
+    if (!all.length) throw new Error('all feeds failed');
+    all.sort((a,b) => {
+      const da = a.date ? new Date(a.date).getTime() : 0;
+      const db = b.date ? new Date(b.date).getTime() : 0;
+      return db - da;
+    });
+    sub.textContent = 'rss \u00b7 '+fmtUTC(new Date());
+    body.innerHTML = all.slice(0,50).map(item=>`
+      <div class="news-row" onclick="window.open('${esc(item.link)}','_blank','noopener')">
+        <div class="news-hl">${esc(item.title)}</div>
+        <div class="news-meta">
+          <span class="news-sub">${esc(item._src)}</span>
+          <span>${fmtRSSDate(item.date)}</span>
+        </div>
+      </div>`).join('');
+    setDot('dot-news','ok');
+  } catch(e) {
+    console.warn('[News]',e);
+    body.innerHTML='<div class="empty">News unavailable.</div>';
+    sub.textContent='error'; setDot('dot-news','err');
+  }
+}
+loadNews();
+setInterval(loadNews, 5*60*1000);
+
+/* ── MARKETS ── */
+const CRYPTO_IDS = 'bitcoin,ethereum,solana,ripple,binancecoin,cardano,dogecoin,litecoin';
+const CRYPTO_META = [
+  {id:'bitcoin',sym:'BTC',name:'Bitcoin'},{id:'ethereum',sym:'ETH',name:'Ethereum'},
+  {id:'solana',sym:'SOL',name:'Solana'},{id:'ripple',sym:'XRP',name:'XRP'},
+  {id:'binancecoin',sym:'BNB',name:'BNB'},{id:'cardano',sym:'ADA',name:'Cardano'},
+  {id:'dogecoin',sym:'DOGE',name:'Dogecoin'},{id:'litecoin',sym:'LTC',name:'Litecoin'},
+];
+function fmtPrice(p) {
+  if (p>=10000) return '$'+p.toLocaleString('en',{maximumFractionDigits:0});
+  if (p>=100)   return '$'+p.toLocaleString('en',{maximumFractionDigits:2});
+  if (p>=1)     return '$'+p.toFixed(3);
+  return '$'+p.toFixed(5);
+}
+function chgClass(c) { return c==null?'neu':c>=0?'pos':'neg'; }
+function chgStr(c)   { return c==null?'\u2014':(c>=0?'+':'')+c.toFixed(2)+'%'; }
+
+async function loadMarkets() {
+  const body=document.getElementById('mkt-body'), sub=document.getElementById('mkt-sub');
+  try {
+    const r = await fetch(
+      `https://api.coingecko.com/api/v3/simple/price?ids=${CRYPTO_IDS}&vs_currencies=usd&include_24hr_change=true`);
+    if (!r.ok) throw new Error('CoinGecko '+r.status);
+    const d = await r.json();
+    sub.textContent = 'coingecko \u00b7 '+fmtUTC(new Date());
+    const rows = CRYPTO_META.map(m=>{
+      const e=d[m.id]; if(!e) return '';
+      return `<div class="mkt-row">
+        <span class="mkt-sym">${esc(m.sym)}</span>
+        <span class="mkt-name">${esc(m.name)}</span>
+        <span class="mkt-price">${fmtPrice(e.usd)}</span>
+        <span class="mkt-chg ${chgClass(e.usd_24h_change)}">${chgStr(e.usd_24h_change)}</span>
+      </div>`;
+    }).join('');
+    body.innerHTML = `
+      <div class="mktsection">Crypto &middot; 24h change</div>${rows}
+      <div class="mktsection" style="margin-top:4px">Equities / Commodities</div>
+      <div class="empty" style="font-size:10px;padding:10px 12px;">
+        Equity feeds require an API key (Yahoo Finance, Polygon.io, etc.)
+      </div>`;
+    setDot('dot-mkt','ok');
+  } catch(e) {
+    console.warn('[Markets]',e);
+    body.innerHTML='<div class="empty">Market data unavailable.</div>';
+    sub.textContent='error'; setDot('dot-mkt','err');
+  }
+}
+loadMarkets();
+setInterval(loadMarkets, 60*1000);
+
+/* ── COUNTRY RISK INDEX ── */
+const CRI = [
+  {name:'Russia',      flag:'\uD83C\uDDF7\uD83C\uDDFA',score:96,lat:61,  lon:105, trend:'\u2191'},
+  {name:'Gaza',        flag:'\uD83C\uDDF5\uD83C\uDDF8',score:95,lat:31.5,lon:34.5,trend:'\u2191'},
+  {name:'Sudan',       flag:'\uD83C\uDDF8\uD83C\uDDE9',score:93,lat:15,  lon:30,  trend:'\u2191'},
+  {name:'North Korea', flag:'\uD83C\uDDF0\uD83C\uDDF5',score:90,lat:40,  lon:127, trend:'\u2192'},
+  {name:'Ukraine',     flag:'\uD83C\uDDFA\uD83C\uDDE6',score:88,lat:49,  lon:32,  trend:'\u2191'},
+  {name:'Myanmar',     flag:'\uD83C\uDDF2\uD83C\uDDF2',score:88,lat:21,  lon:96,  trend:'\u2192'},
+  {name:'Somalia',     flag:'\uD83C\uDDF8\uD83C\uDDF4',score:87,lat:6,   lon:46,  trend:'\u2191'},
+  {name:'Yemen',       flag:'\uD83C\uDDFE\uD83C\uDDEA',score:85,lat:16,  lon:48,  trend:'\u2192'},
+  {name:'Syria',       flag:'\uD83C\uDDF8\uD83C\uDDFE',score:83,lat:35,  lon:38,  trend:'\u2193'},
+  {name:'Iran',        flag:'\uD83C\uDDEE\uD83C\uDDF7',score:81,lat:32,  lon:53,  trend:'\u2191'},
+  {name:'Haiti',       flag:'\uD83C\uDDED\uD83C\uDDF9',score:78,lat:19,  lon:-72, trend:'\u2191'},
+  {name:'Ethiopia',    flag:'\uD83C\uDDEA\uD83C\uDDF9',score:76,lat:9,   lon:40,  trend:'\u2193'},
+  {name:'DR Congo',    flag:'\uD83C\uDDE8\uD83C\uDDE9',score:74,lat:-4,  lon:24,  trend:'\u2191'},
+  {name:'Venezuela',   flag:'\uD83C\uDDFB\uD83C\uDDEA',score:70,lat:8,   lon:-66, trend:'\u2193'},
+  {name:'Iraq',        flag:'\uD83C\uDDEE\uD83C\uDDF6',score:67,lat:33,  lon:44,  trend:'\u2193'},
+  {name:'Afghanistan', flag:'\uD83C\uDDE6\uD83C\uDDEB',score:65,lat:33,  lon:65,  trend:'\u2192'},
+  {name:'Pakistan',    flag:'\uD83C\uDDF5\uD83C\uDDF0',score:62,lat:30,  lon:70,  trend:'\u2191'},
+  {name:'Israel',      flag:'\uD83C\uDDEE\uD83C\uDDF1',score:61,lat:31,  lon:35,  trend:'\u2191'},
+  {name:'Niger',       flag:'\uD83C\uDDF3\uD83C\uDDEA',score:58,lat:17,  lon:8,   trend:'\u2192'},
+  {name:'Mali',        flag:'\uD83C\uDDF2\uD83C\uDDF1',score:55,lat:17,  lon:-4,  trend:'\u2192'},
+  {name:'China (SCS)', flag:'\uD83C\uDDE8\uD83C\uDDF3',score:52,lat:35,  lon:105, trend:'\u2191'},
+  {name:'Taiwan',      flag:'\uD83C\uDDF9\uD83C\uDDFC',score:50,lat:24,  lon:121, trend:'\u2191'},
+  {name:'Libya',       flag:'\uD83C\uDDF1\uD83C\uDDFE',score:49,lat:27,  lon:17,  trend:'\u2192'},
+  {name:'Lebanon',     flag:'\uD83C\uDDF1\uD83C\uDDE7',score:47,lat:34,  lon:36,  trend:'\u2193'},
+];
+function criColorStr(s) {
+  if(s>=85)return'#ef4444';if(s>=70)return'#f97316';if(s>=55)return'#fbbf24';if(s>=35)return'#a3e635';return'#34d399';
+}
+function criClass(s) {
+  if(s>=85)return'rc5';if(s>=70)return'rc4';if(s>=55)return'rc3';if(s>=35)return'rc2';return'rc1';
+}
+function renderCRI() {
+  const sorted=[...CRI].sort((a,b)=>b.score-a.score);
+  document.getElementById('cri-body').innerHTML = sorted.map((c,i)=>`
+    <div class="cri-row" onclick="map.flyTo([${c.lat},${c.lon}],5,{duration:1.6})">
+      <span class="cri-rank">${i+1}</span>
+      <span class="cri-flag">${c.flag}</span>
+      <span class="cri-name">${esc(c.name)}</span>
+      <span class="cri-trend">${c.trend}</span>
+      <div class="cri-bar-wrap"><div class="cri-bar-fill" style="width:${c.score}%;background:${criColorStr(c.score)}"></div></div>
+      <span class="cri-score ${criClass(c.score)}">${c.score}</span>
+    </div>`).join('');
+}
+renderCRI();
+
+/* ── STRIKE REPORTS ── */
+const STRIKE_KEYWORDS = [
+  'missile','airstrike','air strike','strike','explosion','explode',
+  'rocket','ballistic','drone attack','drone strike','intercept',
+  'shelling','bombardment','artillery','blast','destroy',
+  'shoot down','shot down','casualties','killed','wounded',
+  'bomb','bombing','warplane','fighter jet','hypersonic',
+  'kamikaze','shahed','cruise missile','s-300','s-400','patriot',
+  'iron dome','warship','navy strike',
+];
+const STRIKE_SUBS = 'worldnews+geopolitics+CredibleDefense+UkraineWarVideoReport+ukraine+iran';
+
+function highlightKeywords(title) {
+  let t=esc(title);
+  STRIKE_KEYWORDS.forEach(k=>{
+    const re=new RegExp('('+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi');
+    t=t.replace(re,'<mark>$1</mark>');
+  });
+  return t;
+}
+async function loadStrikes() {
+  const body=document.getElementById('strike-body'), sub=document.getElementById('strike-panel-sub');
+  try {
+    const posts = await redditFetch(STRIKE_SUBS, 100);
+    if (!posts || !posts.length) throw new Error('all attempts failed');
+    const strikes=posts.filter(({data:p})=>{
+      const text=(p.title+' '+(p.selftext||'')).toLowerCase();
+      return STRIKE_KEYWORDS.some(k=>text.includes(k));
+    });
+    sub.textContent=strikes.length+' reports \u00b7 '+fmtUTC(new Date());
+    if (!strikes.length) { body.innerHTML='<div class="empty">No recent strike reports found.</div>'; return; }
+    body.innerHTML=strikes.slice(0,40).map(({data:p})=>`
+      <div class="strike-row" onclick="window.open('${esc(p.url)}','_blank','noopener')">
+        <div class="strike-hl">${highlightKeywords(p.title)}</div>
+        <div class="strike-meta">
+          <span class="strike-sub">${esc(p.subreddit)}</span>
+          <span>${timeAgo(p.created_utc*1000)}</span>
+          <span>\u25b2 ${(p.score||0).toLocaleString()}</span>
+        </div>
+      </div>`).join('');
+  } catch(e) {
+    console.warn('[Strikes]',e);
+    body.innerHTML='<div class="empty">Strike data unavailable.</div>';
+    sub.textContent='error';
+  }
+}
+loadStrikes();
+setInterval(loadStrikes, 3*60*1000);
+
+/* ═══════════════════════════════════════════════════════════════
+   YOUTUBE LIVE FEED
+   Dynamically resolves the current live stream video ID from
+   each channel's /live page via a CORS proxy (avoids stale
+   hardcoded IDs and channels that disable embedding).
+   Falls back to a direct link + paste-URL instructions.
+═══════════════════════════════════════════════════════════════ */
+const YT_CHANNELS = [
+  { label:'Al Jazeera', handle:'AlJazeeraEnglish' },
+  { label:'France 24',  handle:'FRANCE24English' },
+  { label:'DW News',    handle:'DWNews' },
+  { label:'Sky News',   handle:'SkyNews' },
+];
+
+async function fetchLiveVideoId(handle) {
+  const liveUrl = `https://www.youtube.com/@${handle}/live`;
+  const reList  = [
+    /"videoId":"([A-Za-z0-9_-]{11})"/,
+    /watch\?v=([A-Za-z0-9_-]{11})/,
+    /"url":"\/watch\?v=([A-Za-z0-9_-]{11})"/,
+    /embed\/([A-Za-z0-9_-]{11})/,
+  ];
+  function scanHtml(html) {
+    for (const re of reList) { const m = html.match(re); if (m) return m[1]; }
+    return null;
+  }
+
+  /* Strategy 1: YouTube oEmbed — public CORS-enabled API, returns embed HTML with video ID */
+  try {
+    const ctrl = new AbortController();
+    const tid  = setTimeout(() => ctrl.abort(), 8000);
+    const r    = await fetch(
+      `https://www.youtube.com/oembed?url=${encodeURIComponent(liveUrl)}&format=json`,
+      { signal: ctrl.signal }
+    );
+    clearTimeout(tid);
+    if (r.ok) {
+      const d   = await r.json();
+      const vid = scanHtml(d.html || '');
+      if (vid) return vid;
+    }
+  } catch(e) { /* fall through */ }
+
+  /* Strategy 2: allorigins /get — JSON wrapper exposes final redirect URL */
+  try {
+    const ctrl = new AbortController();
+    const tid  = setTimeout(() => ctrl.abort(), 10000);
+    const r    = await fetch(
+      `https://api.allorigins.win/get?url=${encodeURIComponent(liveUrl)}`,
+      { signal: ctrl.signal }
+    );
+    clearTimeout(tid);
+    if (r.ok) {
+      const j   = await r.json();
+      const m   = (j.status?.url||'').match(/[?&]v=([A-Za-z0-9_-]{11})/);
+      if (m) return m[1];
+      const vid = scanHtml(j.contents || '');
+      if (vid) return vid;
+    }
+  } catch(e) { /* fall through */ }
+
+  /* Strategy 3: raw proxy HTML scan */
+  for (const proxy of [
+    `https://api.allorigins.win/raw?url=${encodeURIComponent(liveUrl)}`,
+    `https://corsproxy.io/?${encodeURIComponent(liveUrl)}`,
+  ]) {
+    try {
+      const ctrl = new AbortController();
+      const tid  = setTimeout(() => ctrl.abort(), 9000);
+      const r    = await fetch(proxy, { signal: ctrl.signal });
+      clearTimeout(tid);
+      if (!r.ok) continue;
+      const vid = scanHtml(await r.text());
+      if (vid) return vid;
+    } catch(e) { /* try next */ }
+  }
+  return null;
+}
+
+function showLiveState(html) {
+  const wrap = document.getElementById('live-frame-wrap');
+  wrap.innerHTML = html;
+}
+
+function restoreIframe(vid) {
+  showLiveState(`<iframe id="live-iframe"
+    src="https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&modestbranding=1&rel=0&iv_load_policy=3"
+    allow="autoplay; encrypted-media; fullscreen" allowfullscreen
+    style="width:100%;height:100%;border:none;display:block;"></iframe>`);
+}
+
+async function setChannel(idx) {
+  document.querySelectorAll('.live-tab').forEach((t,i)=>t.classList.toggle('active',i===idx));
+  const ch = YT_CHANNELS[idx];
+  showLiveState(`<div class="live-loading">
+    <div class="live-loading-spinner"></div>
+    Fetching live stream&hellip;
+  </div>`);
+  const vid = await fetchLiveVideoId(ch.handle);
+  if (vid) {
+    restoreIframe(vid);
+  } else {
+    showLiveState(`<div class="live-loading">
+      <div style="color:var(--red);font-size:13px;">&#9888;</div>
+      Could not auto-load live stream.<br>
+      <a href="https://www.youtube.com/@${ch.handle}/live" target="_blank"
+         style="color:var(--accent);text-decoration:none;margin-top:4px;display:inline-block;">
+        Open ${ch.label} on YouTube &nearr;
+      </a>
+      <small style="color:var(--dim2);display:block;margin-top:6px;line-height:1.6;">
+        Copy the URL from your browser,<br>paste it above, then click Load.
+      </small>
+    </div>`);
+  }
+}
+
+function extractVideoId(url) {
+  url = url.trim();
+  if (/^[A-Za-z0-9_-]{11}$/.test(url)) return url;
+  let m = url.match(/youtu\.be\/([A-Za-z0-9_-]{11})/); if (m) return m[1];
+  m = url.match(/[?&]v=([A-Za-z0-9_-]{11})/);          if (m) return m[1];
+  m = url.match(/\/live\/([A-Za-z0-9_-]{11})/);         if (m) return m[1];
+  m = url.match(/\/embed\/([A-Za-z0-9_-]{11})/);        if (m) return m[1];
+  return null;
+}
+function loadCustomURL() {
+  const raw = document.getElementById('live-custom-url').value;
+  const vid = extractVideoId(raw);
+  if (!vid) { alert('Could not extract a YouTube video ID.\nTry pasting the full URL from your browser.'); return; }
+  document.querySelectorAll('.live-tab').forEach(t=>t.classList.remove('active'));
+  restoreIframe(vid);
+}
+
+// Load first channel on boot
+setChannel(0);
+
+/* ═══════════════════════════════════════════════════════════════
+   RSS FETCH HELPER
+   Primary: rss2json.com (returns parsed JSON, handles CORS well)
+   Fallback: raw XML via allorigins → corsproxy.io + DOMParser
+═══════════════════════════════════════════════════════════════ */
+async function fetchRSS(feedUrl) {
+  /* ── Attempt 1: rss2json.com ── */
+  try {
+    const ctrl = new AbortController();
+    const tid  = setTimeout(() => ctrl.abort(), 9000);
+    const r    = await fetch(
+      `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(feedUrl)}&count=25`,
+      { signal: ctrl.signal }
+    );
+    clearTimeout(tid);
+    if (r.ok) {
+      const d = await r.json();
+      if (d.status === 'ok' && d.items?.length) {
+        return d.items.map(it => ({
+          title: it.title?.trim() || '',
+          link:  it.link || it.guid || '',
+          date:  it.pubDate || '',
+          desc:  (it.description || it.content || '')
+                 .replace(/<[^>]*>/g,'').replace(/\s+/g,' ').trim().slice(0,150),
+        })).filter(i => i.title);
+      }
+    }
+  } catch(e) { /* fall through */ }
+
+  /* ── Attempts 2+: raw XML proxies ── */
+  const proxies = [
+    `https://api.allorigins.win/raw?url=${encodeURIComponent(feedUrl)}`,
+    `https://corsproxy.io/?${encodeURIComponent(feedUrl)}`,
+  ];
+  for (const proxy of proxies) {
+    try {
+      const ctrl = new AbortController();
+      const tid  = setTimeout(() => ctrl.abort(), 9000);
+      const r    = await fetch(proxy, { signal: ctrl.signal });
+      clearTimeout(tid);
+      if (!r.ok) continue;
+      const text = await r.text();
+      const doc  = new DOMParser().parseFromString(text, 'text/xml');
+      const items = [...doc.querySelectorAll('item')].map(it => ({
+        title: it.querySelector('title')?.textContent?.trim() || '',
+        link:  it.querySelector('link')?.textContent?.trim() || '',
+        date:  it.querySelector('pubDate,published,updated')?.textContent?.trim() || '',
+        desc:  (it.querySelector('description,summary')?.textContent || '')
+               .replace(/<[^>]*>/g,'').replace(/\s+/g,' ').trim().slice(0,150),
+      })).filter(i => i.title);
+      if (items.length) return items;
+    } catch(e) { /* try next */ }
+  }
+  return null;
+}
+
+function fmtRSSDate(s) {
+  if (!s) return '';
+  const d = new Date(s);
+  return isNaN(d) ? s.slice(0,16) : d.toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'});
+}
+
+function skels(n) {
+  const w = [85,70,80,60,75,65];
+  return Array.from({length:n},(_,i)=>`<div class="skel" style="width:${w[i%w.length]}%"></div>`).join('');
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   OSINT INTELLIGENCE PANEL
+   Tabs: Reddit Signals · Bellingcat · ISW · UN OCHA ReliefWeb
+═══════════════════════════════════════════════════════════════ */
+let osintTabIdx = 0;
+const OSINT_SUBS = 'OSINT+UkraineIntelReport+geopoliticsnews+NorthKoreaNews+CredibleDefense+CredibleIntelligence';
+
+async function loadOsintSignals() {
+  const body = document.getElementById('osint-body');
+  body.innerHTML = skels(4);
+  const posts = await redditFetch(OSINT_SUBS, 50);
+  if (!posts || !posts.length) {
+    body.innerHTML = '<div class="empty">OSINT signals unavailable.</div>';
+    setDot('dot-osint','err'); return;
+  }
+  body.innerHTML = posts.slice(0,35).map(({data:p}) => `
+    <div class="osint-row" onclick="window.open('${esc(p.url)}','_blank','noopener')">
+      <div class="osint-hl">${esc(p.title)}</div>
+      <div class="osint-meta">
+        <span class="osint-src os-violet">${esc(p.subreddit)}</span>
+        <span>${timeAgo(p.created_utc*1000)}</span>
+        <span>\u25b2 ${(p.score||0).toLocaleString()}</span>
+      </div>
+    </div>`).join('');
+  setDot('dot-osint','ok');
+}
+
+async function loadBellingcat() {
+  const body = document.getElementById('osint-body');
+  body.innerHTML = skels(4);
+  const items = await fetchRSS('https://www.bellingcat.com/feed/');
+  if (!items) {
+    body.innerHTML = `<div class="empty">Bellingcat feed unavailable via proxy.<br>
+      <a href="https://www.bellingcat.com" target="_blank" rel="noopener">Open bellingcat.com &nearr;</a></div>`;
+    setDot('dot-osint','err'); return;
+  }
+  body.innerHTML = items.slice(0,20).map(it => `
+    <div class="osint-row" onclick="window.open('${esc(it.link)}','_blank','noopener')">
+      <div class="osint-hl">${esc(it.title)}</div>
+      <div class="osint-meta">
+        <span class="osint-src os-orange">Bellingcat</span>
+        <span>${fmtRSSDate(it.date)}</span>
+        ${it.desc ? `<span style="color:var(--dim2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:160px">${esc(it.desc)}</span>` : ''}
+      </div>
+    </div>`).join('');
+  setDot('dot-osint','ok');
+}
+
+async function loadISW() {
+  const body = document.getElementById('osint-body');
+  body.innerHTML = skels(4);
+  const items = await fetchRSS('https://www.understandingwar.org/rss.xml');
+  if (!items) {
+    body.innerHTML = `<div class="empty">ISW feed unavailable via proxy.<br>
+      <a href="https://www.understandingwar.org" target="_blank" rel="noopener">Open understandingwar.org &nearr;</a></div>`;
+    setDot('dot-osint','err'); return;
+  }
+  body.innerHTML = items.slice(0,15).map(it => `
+    <div class="osint-row" onclick="window.open('${esc(it.link)}','_blank','noopener')">
+      <div class="osint-hl">${esc(it.title)}</div>
+      <div class="osint-meta">
+        <span class="osint-src os-sky">ISW</span>
+        <span>${fmtRSSDate(it.date)}</span>
+      </div>
+    </div>`).join('');
+  setDot('dot-osint','ok');
+}
+
+async function loadReliefWeb() {
+  const body = document.getElementById('osint-body');
+  body.innerHTML = skels(4);
+  try {
+    const r = await fetch(
+      'https://api.reliefweb.int/v1/reports?appname=worldmonitor&limit=20&sort[]=date:desc'
+      +'&fields[include][]=title&fields[include][]=date.created&fields[include][]=url_alias&fields[include][]=source'
+    );
+    if (!r.ok) throw new Error('ReliefWeb '+r.status);
+    const d = await r.json();
+    const items = d.data || [];
+    if (!items.length) throw new Error('empty');
+    body.innerHTML = items.map(it => {
+      const f   = it.fields;
+      const dt  = f['date.created']
+        ? new Date(f['date.created']).toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'}) : '';
+      const src = (f.source?.[0]?.name || 'UN OCHA').slice(0,18);
+      const url = 'https://reliefweb.int' + (f.url_alias || '');
+      return `<div class="osint-row" onclick="window.open('${esc(url)}','_blank','noopener')">
+        <div class="osint-hl">${esc(f.title)}</div>
+        <div class="osint-meta">
+          <span class="osint-src os-green">${esc(src)}</span>
+          <span>${dt}</span>
+        </div>
+      </div>`;
+    }).join('');
+    setDot('dot-osint','ok');
+  } catch(e) {
+    console.warn('[ReliefWeb]',e);
+    body.innerHTML = `<div class="empty">UN OCHA feed unavailable.<br>
+      <a href="https://reliefweb.int" target="_blank" rel="noopener">Open reliefweb.int &nearr;</a></div>`;
+    setDot('dot-osint','err');
+  }
+}
+
+function setOsintTab(idx) {
+  osintTabIdx = idx;
+  document.querySelectorAll('.otab').forEach((t,i) => t.classList.toggle('active', i===idx));
+  if      (idx===0) loadOsintSignals();
+  else if (idx===1) loadBellingcat();
+  else if (idx===2) loadISW();
+  else if (idx===3) loadReliefWeb();
+}
+setOsintTab(0);
+setInterval(() => setOsintTab(osintTabIdx), 5*60*1000);
+
+/* ═══════════════════════════════════════════════════════════════
+   THREAT WATCH PANEL
+   Tabs: Cyber (Reddit) · CISA Advisories RSS · UN News RSS
+═══════════════════════════════════════════════════════════════ */
+let threatTabIdx = 0;
+const CYBER_SUBS = 'netsec+cybersecurity+ReverseEngineering+Malware+hacking';
+const CYBER_KW   = [
+  'apt','nation-state','state-sponsored','critical infrastructure',
+  'zero-day','0-day','ransomware','supply chain','espionage',
+  'backdoor','ics','scada','exploit','vulnerability','cve',
+  'breach','data leak','hack','intrusion','malware','trojan',
+  'botnet','ddos','phishing','spear-phishing','credential',
+  'cyberattack','cyber attack','threat actor','campaign',
+  'fsb','gru','lazarus','cozy bear','fancy bear','volt typhoon',
+];
+
+function highlightCyber(title) {
+  let t = esc(title);
+  CYBER_KW.forEach(k => {
+    const re = new RegExp('('+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi');
+    t = t.replace(re,'<mark>$1</mark>');
+  });
+  return t;
+}
+
+async function loadCyberIntel() {
+  const body = document.getElementById('threat-body');
+  body.innerHTML = skels(4);
+  const posts = await redditFetch(CYBER_SUBS, 100);
+  if (!posts) {
+    body.innerHTML = '<div class="empty">Cyber intel unavailable.</div>';
+    setDot('dot-threat','err'); return;
+  }
+  const filtered = posts.filter(({data:p}) => {
+    const text = (p.title+' '+(p.selftext||'')).toLowerCase();
+    return CYBER_KW.some(k => text.includes(k));
+  });
+  if (!filtered.length) {
+    body.innerHTML = '<div class="empty">No matching cyber threat signals.</div>';
+    return;
+  }
+  body.innerHTML = filtered.slice(0,35).map(({data:p}) => `
+    <div class="threat-row" onclick="window.open('${esc(p.url)}','_blank','noopener')">
+      <div class="threat-hl">${highlightCyber(p.title)}</div>
+      <div class="threat-meta">
+        <span class="threat-src ts-pink">${esc(p.subreddit)}</span>
+        <span>${timeAgo(p.created_utc*1000)}</span>
+        <span>\u25b2 ${(p.score||0).toLocaleString()}</span>
+      </div>
+    </div>`).join('');
+  setDot('dot-threat','ok');
+}
+
+async function loadCISA() {
+  const body = document.getElementById('threat-body');
+  body.innerHTML = skels(4);
+  const items = await fetchRSS('https://www.cisa.gov/cybersecurity-advisories/all.xml');
+  if (!items) {
+    body.innerHTML = `<div class="empty">CISA feed unavailable via proxy.<br>
+      <a href="https://www.cisa.gov/news-events/cybersecurity-advisories" target="_blank" rel="noopener">Open CISA advisories &nearr;</a></div>`;
+    setDot('dot-threat','err'); return;
+  }
+  body.innerHTML = items.slice(0,20).map(it => `
+    <div class="threat-row" onclick="window.open('${esc(it.link)}','_blank','noopener')">
+      <div class="threat-hl">${esc(it.title)}</div>
+      <div class="threat-meta">
+        <span class="threat-src ts-amber">CISA</span>
+        <span>${fmtRSSDate(it.date)}</span>
+        ${it.desc ? `<span style="color:var(--dim2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:150px">${esc(it.desc)}</span>` : ''}
+      </div>
+    </div>`).join('');
+  setDot('dot-threat','ok');
+}
+
+async function loadDiplomatic() {
+  const body = document.getElementById('threat-body');
+  body.innerHTML = skels(4);
+  const items = await fetchRSS('https://news.un.org/feed/subscribe/en/news/all/rss.xml');
+  if (!items) {
+    body.innerHTML = `<div class="empty">UN News feed unavailable via proxy.<br>
+      <a href="https://news.un.org" target="_blank" rel="noopener">Open news.un.org &nearr;</a></div>`;
+    setDot('dot-threat','err'); return;
+  }
+  body.innerHTML = items.slice(0,20).map(it => `
+    <div class="threat-row" onclick="window.open('${esc(it.link)}','_blank','noopener')">
+      <div class="threat-hl">${esc(it.title)}</div>
+      <div class="threat-meta">
+        <span class="threat-src ts-teal">UN News</span>
+        <span>${fmtRSSDate(it.date)}</span>
+      </div>
+    </div>`).join('');
+  setDot('dot-threat','ok');
+}
+
+function setThreatTab(idx) {
+  threatTabIdx = idx;
+  document.querySelectorAll('.ttab').forEach((t,i) => t.classList.toggle('active', i===idx));
+  if      (idx===0) loadCyberIntel();
+  else if (idx===1) loadCISA();
+  else if (idx===2) loadDiplomatic();
+}
+setThreatTab(0);
+setInterval(() => setThreatTab(threatTabIdx), 5*60*1000);
+
+/* ── REFRESH TICKER ── */
+setLastRefresh();
+setInterval(setLastRefresh, 60*1000);
+</script>
+</body>
+</html>
