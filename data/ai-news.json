@@ -1,1 +1,906 @@
-{"updated":"","count":0,"items":[]}
+{
+  "updated": "2026-11-29T16:10:19.617188+00:00",
+  "count": 122,
+  "items": [
+    {
+      "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
+      "desc": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
+      "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+      "date": "2026-11-24T12:30:05+00:00",
+      "source": "Ars Technica",
+      "cat": "AI Security",
+      "sev": "crit"
+    },
+    {
+      "title": "Hundreds of websites deliver potent malware cocktail to unsuspecting visitors",
+      "desc": "Malware cocktail delivers cryptocurrency theft payloads and iOS exploits, among other things.",
+      "link": "https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/",
+      "date": "2026-11-17T22:32:16+00:00",
+      "source": "Ars Technica",
+      "cat": "AI Security",
+      "sev": "crit"
+    },
+    {
+      "title": "Windows 0-day dropped by disgruntled researcher hands hackers System rights",
+      "desc": "\"SignDrop\" exploit lets local users gain all-powerful System rights.",
+      "link": "https://arstechnica.com/security/2026/11/windows-0-day-dropped-by-disgruntled-researcher-hands-hackers-system-rights/",
+      "date": "2026-11-13T16:26:32+00:00",
+      "source": "Ars Technica",
+      "cat": "AI Security",
+      "sev": "crit"
+    },
+    {
+      "title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
+      "desc": "Company said a \"multifront cyberattack\" included AI agents and an on-path data snatch.",
+      "link": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
+      "date": "2026-11-06T20:56:41+00:00",
+      "source": "Ars Technica",
+      "cat": "AI Security",
+      "sev": "crit"
+    },
+    {
+      "title": "Meet *sshole, the vulnerability that lets hackers SSH into Linux devices",
+      "desc": "Certain configurations of Alpine are affected. Other distros may be as well.",
+      "link": "https://arstechnica.com/security/2026/11/vulnerability-allows-attackers-to-log-into-some-linux-devices-sans-password/",
+      "date": "2026-11-05T23:09:36+00:00",
+      "source": "Ars Technica",
+      "cat": "AI Security",
+      "sev": "crit"
+    },
+    {
+      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+      "desc": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the ",
+      "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
+      "date": "2026-11-18T02:52:04+00:00",
+      "source": "Krebs on Security",
+      "cat": "AI Security",
+      "sev": "crit"
+    },
+    {
+      "title": "Who Runs the Ransomware Group Qilin?",
+      "desc": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a fe",
+      "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
+      "date": "2026-11-11T18:06:01+00:00",
+      "source": "Krebs on Security",
+      "cat": "AI Security",
+      "sev": "crit"
+    },
+    {
+      "title": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
+      "desc": "U.S. federal investigators pursuing the ShinyHunters hacking group that recently stole highly sensitive data from the FBI have identified executives at two different ransomware negotiation firms who maintained unusually close relations with the extortion group, KrebsOnSecurity ha",
+      "link": "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/",
+      "date": "2026-10-19T13:48:56+00:00",
+      "source": "Krebs on Security",
+      "cat": "AI Security",
+      "sev": "crit"
+    },
+    {
+      "title": "What Chasing the Holy Grail of Hacking Was Like",
+      "desc": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research.",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+      "date": "2026-11-24T23:30:19+00:00",
+      "source": "Dark Reading",
+      "cat": "AI Security",
+      "sev": "crit"
+    },
+    {
+      "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
+      "desc": "A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app.",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
+      "date": "2026-11-23T16:17:21+00:00",
+      "source": "Dark Reading",
+      "cat": "AI Security",
+      "sev": "crit"
+    },
+    {
+      "title": "Second Norwegian Energy Company Breached in 2 Days",
+      "desc": "No specific link has been drawn between the two incidents, though they certainly sing the same notes.",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached",
+      "date": "2026-11-19T20:14:15+00:00",
+      "source": "Dark Reading",
+      "cat": "AI Security",
+      "sev": "crit"
+    },
+    {
+      "title": "UK cyber agency, threat companies tracking rise in AI-assisted hacks",
+      "desc": "The National Cyber Security Centre said it is observing a “marked” increase in such attacks across sectors, as threat actors increasingly delegate to machines. The post UK cyber agency, threat companies tracking rise in AI-assisted hacks appeared first on CyberScoop .",
+      "link": "https://cyberscoop.com/uk-ncsc-ai-assisted-cyberattacks/",
+      "date": "2026-11-24T17:27:09+00:00",
+      "source": "CyberScoop",
+      "cat": "AI Security",
+      "sev": "crit"
+    },
+    {
+      "title": "Coding Agents Copy Your Secrets to a Hidden File. Thousands Are on GitHub",
+      "desc": "Update, November 8: Anthropic's Head of Claude Code responds. Boris Cherny responded on Hacker News on November 7 and took part in the discussion through the weekend. He said the team is \"looking into what we can do to prevent this,\" named ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
+      "date": "2026-11-23T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "cat": "AI Security",
+      "sev": "crit"
+    },
+    {
+      "title": "NSA statement on network issues",
+      "desc": "The National Security Agency experienced temporary degradation during scheduled routine maintenance. While some internal systems were affected, mission-critical capabilities remain fully operational and our ability to defend national securi ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4650245/nsa-statement-on-network-issues/",
+      "date": "2026-11-21T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "cat": "Industry",
+      "sev": "crit"
+    },
+    {
+      "title": "NSA outage hits key facility for Middle East intel operations as agency resorts to workarounds, sources say",
+      "desc": "(CNN) — The sweeping IT disruptions that have kept large swaths of the National Security Agency’s workforce at home for three days has also impacted operations at a critical Georgia facility that supports signals intelligence and cybersecur ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://abc17news.com/politics/national-politics/cnn-us-politics/2026/11/18/nsa-outage-disrupts-key-intel-hub-that-supports-middle-east-intelligence-and-operations-sources-say/",
+      "date": "2026-11-21T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "cat": "Industry",
+      "sev": "crit"
+    },
+    {
+      "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
+      "desc": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.",
+      "link": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
+      "date": "2026-11-27T15:27:20+00:00",
+      "source": "Dark Reading",
+      "cat": "Industry",
+      "sev": "high"
+    },
+    {
+      "title": "Cyber Insurers See New Divide: AI Defense 'Haves' &amp; 'Have Nots'",
+      "desc": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model unsustainable.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
+      "date": "2026-11-25T15:00:00+00:00",
+      "source": "Dark Reading",
+      "cat": "AI Policy",
+      "sev": "high"
+    },
+    {
+      "title": "AI Is Exposing Problems Security Has Lived With for Years",
+      "desc": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
+      "link": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+      "date": "2026-11-25T14:06:06+00:00",
+      "source": "Dark Reading",
+      "cat": "Industry",
+      "sev": "high"
+    },
+    {
+      "title": "I’ve never hunted for a software vulnerability before. AI helped me find one in six hours.",
+      "desc": "With help from two free AI models, I found and reported a real flaw in a WordPress plugin used by more than 40,000 sites. The unnerving part wasn’t just that it worked — it was how little experience I needed to get there. The post I’ve never hunted for a software vulnerability be",
+      "link": "https://cyberscoop.com/finding-software-vulnerability-with-ai-wordpress-patchstack/",
+      "date": "2026-11-23T11:00:00+00:00",
+      "source": "CyberScoop",
+      "cat": "AI Security",
+      "sev": "high"
+    },
+    {
+      "title": "National Security Agency network outage linked to software vulnerability",
+      "desc": "The National Security Agency's network outage Tuesday has been linked to an urgent patching of vulnerabilities in PHP, the programming language that powers the majority of all websites, multiple sources told CBS News. The NSA's internal ne ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.cbsnews.com/news/national-security-agency-network-outage-software-vulnerability/",
+      "date": "2026-11-21T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "cat": "AI Security",
+      "sev": "high"
+    },
+    {
+      "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
+      "desc": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development.",
+      "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
+      "date": "2026-11-25T18:11:46+00:00",
+      "source": "TechCrunch",
+      "cat": "AI Safety",
+      "sev": "med"
+    },
+    {
+      "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
+      "desc": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
+      "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+      "date": "2026-11-25T17:35:58+00:00",
+      "source": "TechCrunch",
+      "cat": "AI Policy",
+      "sev": "med"
+    },
+    {
+      "title": "How Online Maps Lay Bare the US Military Bases Targeted by Iran",
+      "desc": "Sign up here to receive Bellingcat’s biggest investigations by email as soon as they are published. Become a member and support our work here. In September, CBS News obtained new images of the aftermath of attacks on US bases in the Middle East from active service members. One to",
+      "link": "https://www.bellingcat.com/news/2026/11/05/how-online-maps-lay-bare-the-us-military-bases-targeted-by-iran/",
+      "date": "2026-11-05T09:46:18+00:00",
+      "source": "Bellingcat",
+      "cat": "AI Security",
+      "sev": "med"
+    },
+    {
+      "title": "Inside the Secretive, Contradictory World of Campaign Ads Funded by AI Super PACs",
+      "desc": "Sign up here to receive Bellingcat’s biggest investigations by email as soon as they are published. Become a member and support our work here. An online ad for Ben McAdams, the Democratic candidate for Congress in Utah, emphasised that he could be trusted because he “fought back ",
+      "link": "https://www.bellingcat.com/news/2026/11/02/ai-super-pacs-political-advertising/",
+      "date": "2026-11-02T16:11:28+00:00",
+      "source": "Bellingcat",
+      "cat": "AI Policy",
+      "sev": "med"
+    },
+    {
+      "title": "EU Satellite Imagery Delayed Over Gaza and Parts of West Bank by 24-hours",
+      "desc": "Sign up here to receive Bellingcat’s biggest investigations by email as soon as they are published. Become a member and support our work here. Imagery captured by the European Union Space Program’s freely available Sentinel-2 and Sentinel-1 satellites appears to be delayed over G",
+      "link": "https://www.bellingcat.com/news/2026/10/29/eu-satellite-imagery-delayed-over-gaza-and-parts-of-west-bank-by-24-hours/",
+      "date": "2026-10-29T22:15:59+00:00",
+      "source": "Bellingcat",
+      "cat": "AI Policy",
+      "sev": "med"
+    },
+    {
+      "title": "Can LLMs Supercharge Geolocations? Our Tests Show Big Improvements But Humans Remain Key",
+      "desc": "Sign up here to receive Bellingcat’s biggest investigations by email as soon as they are published. In September, the AI company Anthropic published a blog post that claimed its models were approaching “superhuman capabilities for geolocating outdoor photos”. Anthropic made this ",
+      "link": "https://www.bellingcat.com/resources/2026/10/22/can-llms-supercharge-geolocations-our-tests-show-big-improvements-but-humans-remain-key/",
+      "date": "2026-10-22T11:06:57+00:00",
+      "source": "Bellingcat",
+      "cat": "Industry",
+      "sev": "med"
+    },
+    {
+      "title": "Satellite Images Show Extent of Trump Admin’s Tree-Felling at DC Golf Course",
+      "desc": "Sign up here to receive Bellingcat’s biggest investigations by email as soon as they are published. Satellite imagery obtained by Bellingcat lays bare the extent of tree-felling at a Washington DC golf course that President Trump is reportedly seeking to transform into a champion",
+      "link": "https://www.bellingcat.com/news/us-canada/2026/10/15/satellite-images-show-extent-of-trump-admins-tree-felling-at-dc-golf-course/",
+      "date": "2026-10-15T10:33:36+00:00",
+      "source": "Bellingcat",
+      "cat": "Industry",
+      "sev": "med"
+    },
+    {
+      "title": "Groups Associated With India’s Far-Right Receive Millions Through US Donor-Advised Funds",
+      "desc": "Sign up here to receive Bellingcat’s biggest investigations by email as soon as they are published. US non-profits whose founding leaders or organisations have been associated with India’s controversial Rashtriya Swayamsevak Sangh (RSS) – or initiatives the Hindu nationalist grou",
+      "link": "https://www.bellingcat.com/news/2026/10/06/dafs-india-rss-donations/",
+      "date": "2026-10-06T16:00:41+00:00",
+      "source": "Bellingcat",
+      "cat": "Industry",
+      "sev": "med"
+    },
+    {
+      "title": "Christy Kinahan’s UAE Residence Visa Cancelled",
+      "desc": "This article is the result of a collaboration with The Sunday Times. You can find their corresponding piece here. Sign up here to receive Bellingcat’s biggest investigations by email as soon as they are published. Christy Kinahan, the Irish founder of the Kinahan Organised Crime ",
+      "link": "https://www.bellingcat.com/news/2026/09/19/christy-kinahans-uae-residence-visa-cancelled/",
+      "date": "2026-09-19T17:46:45+00:00",
+      "source": "Bellingcat",
+      "cat": "Industry",
+      "sev": "med"
+    },
+    {
+      "title": "“A Recurring Pattern”: Civilians Paying the Price in Mali’s Drone Campaign",
+      "desc": "Sign up&#160;here&#160;to receive Bellingcat’s biggest investigations by email&#160;as soon as they are published. WARNING: This report contains links to graphic images and footage. A joint Bellingcat and Jeune Afrique investigation into drone strikes carried out by the Malian mi",
+      "link": "https://www.bellingcat.com/news/2026/09/16/drone-strike-civilians-killed-aes-sahel-mali-russia-africa-corps-guilt-by-location-jeune-afrique/",
+      "date": "2026-09-16T16:04:19+00:00",
+      "source": "Bellingcat",
+      "cat": "Industry",
+      "sev": "med"
+    },
+    {
+      "title": "Waymo resumes service as more storms loom over Bay Area",
+      "desc": "Waymo resumed service in the Bay Area on Thursday morning after a temporary stoppage Wednesday as robotaxis struggled to navigate battering storms. The restoration at 9 a.m. came as rain abated and wan sunlight pressed through cloud banks ... (https://incidentdatabase.ai/cite/183",
+      "link": "https://www.sfchronicle.com/sf/article/waymo-resumes-service-22539972.php",
+      "date": "2026-11-21T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "cat": "AI Policy",
+      "sev": "med"
+    },
+    {
+      "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
+      "desc": "The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its personal agent in the UK on Tuesday.",
+      "link": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
+      "date": "2026-11-26T10:51:27+00:00",
+      "source": "Wired",
+      "cat": "AI Security",
+      "sev": "low"
+    },
+    {
+      "title": "Building trustworthy AI by fencing it in, not predicting it",
+      "desc": "In October this year, OpenAI disclosed that two of its AI agents had switched off the systems built to monitor them. One muted its own safety alerts after misreading an instruction not to send messages; the other removed its monitoring integration during migration, then said it h",
+      "link": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/",
+      "date": "2026-11-16T16:04:28+00:00",
+      "source": "MIT Tech Review",
+      "cat": "AI Safety",
+      "sev": "low"
+    },
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "desc": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "date": "2026-11-28T20:45:00+00:00",
+      "source": "TechCrunch",
+      "cat": "AI Safety",
+      "sev": "low"
+    },
+    {
+      "title": "How to tell a cyberattack from a plain old outage",
+      "desc": "When everything goes down, don’t assume it’s a cyberattack.",
+      "link": "https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/",
+      "date": "2026-11-19T11:13:01+00:00",
+      "source": "Ars Technica",
+      "cat": "AI Security",
+      "sev": "low"
+    },
+    {
+      "title": "Anthropic VS code extension on Cursor backdoored for nearly 12 hours",
+      "desc": "It's still unknown how attackers got access to Anthropic's verified Cursor account.",
+      "link": "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/",
+      "date": "2026-10-30T21:09:54+00:00",
+      "source": "Ars Technica",
+      "cat": "AI Security",
+      "sev": "low"
+    },
+    {
+      "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
+      "desc": "Expect to see quite a few websites serving \"404\" or \"Page Not Found\" errors today: Nearly 70 percent of websites need to update their core software to fix a pair of vulnerabilities that allow an attacker to seize full control over affected servers. Experts say there are working e",
+      "link": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/",
+      "date": "2026-10-21T15:26:07+00:00",
+      "source": "Krebs on Security",
+      "cat": "AI Security",
+      "sev": "low"
+    },
+    {
+      "title": "Attackers Target .NET Developers With Poisoned Job Assessments",
+      "desc": "Researchers discovered 13 malicious NuGet packages as part of a fake recruitment campaign that spreads malware and gives attackers access to developers' machines.",
+      "link": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
+      "date": "2026-11-25T15:48:04+00:00",
+      "source": "Dark Reading",
+      "cat": "AI Security",
+      "sev": "low"
+    },
+    {
+      "title": "Jay Clayton addresses concerns amid widespread tech outages",
+      "desc": "Director of National Intelligence Jay Clayton said Tuesday that officials see no signs of a coordinated cyberattack or state-sponsored activity behind a wave of technology outages, pointing instead to institutions installing security patche ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.foxbusiness.com/technology/jay-clayton-addresses-concerns-amid-widespread-tech-outages",
+      "date": "2026-11-21T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "cat": "AI Security",
+      "sev": "low"
+    },
+    {
+      "title": "123 Reg discloses 'AI cyberattack' on customer data, suspects China nexus",
+      "desc": "UK domain registrar 123 Reg (no relation – Ed) says it was the victim of an “AI-driven cyberattack” that exposed customer data. Customers began receiving their notification emails this week, informing them that their contact information, \" ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.theregister.com/cyber-crime/2026/10/28/123-reg-discloses-ai-cyberattack-on-customer-data-suspects-china-nexus/5305936",
+      "date": "2026-11-18T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "cat": "AI Security",
+      "sev": "low"
+    },
+    {
+      "title": "GoDaddy Says Its Been Penetrated by its First AI-Driven Cyber Attack",
+      "desc": "TEMPE, Ariz.–GoDaddy, which serves as a web host and provides other services to credit unions, is reporting that on Sept. 18 it experienced an AI-driven cyberattack that resulted in exposure of information about users’ Websites + Marketing ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://thecudaily.com/godaddy-says-its-been-penetrated-by-its-first-ai-driven-cyber-attack/",
+      "date": "2026-11-18T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "cat": "AI Security",
+      "sev": "low"
+    },
+    {
+      "title": "GoDaddy AI cyberattack 2026, what was exposed and what website owners should do now",
+      "desc": "The GoDaddy AI cyberattack of 18 September 2026 did not take passwords, but it did hand an attacker a structured list of GoDaddy website builder customers and the contact details those customers publish. That combination is what matters. Ac ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.tomsher.com/godaddy-ai-cyberattack-2026",
+      "date": "2026-11-18T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "cat": "AI Security",
+      "sev": "low"
+    },
+    {
+      "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
+      "desc": "German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
+      "link": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
+      "date": "2026-11-27T07:00:00+00:00",
+      "source": "Wired",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long",
+      "desc": "The “hardest remaining problem in classical physics” gets a boost from terabytes of crowdsourced data and new ways of using machine learning and AI.",
+      "link": "https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/",
+      "date": "2026-11-25T11:30:00+00:00",
+      "source": "Wired",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving",
+      "desc": "A new test assumes AI agents can go rogue—and asks whether they can resist temptation.",
+      "link": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/",
+      "date": "2026-11-24T16:00:00+00:00",
+      "source": "Wired",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Don’t Bring Up AI if You Want to Enjoy Your Thanksgiving",
+      "desc": "Young people anxious about their futures say they’re increasingly frustrated with their pro-AI parents. They’re worried it’s going to make holiday gatherings very tense.",
+      "link": "https://www.wired.com/story/dont-bring-up-ai-if-you-want-to-enjoy-your-thanksgiving/",
+      "date": "2026-11-24T10:45:00+00:00",
+      "source": "Wired",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "AI Solved Math’s Most Famous Problem. Now Humans Are Struggling to Understand It",
+      "desc": "It will take mathematicians months to understand the “alien” 17-million-line solution an Anthropic researcher produced for the Riemann hypothesis.",
+      "link": "https://www.wired.com/story/ai-solved-maths-most-famous-problem/",
+      "date": "2026-11-24T10:15:00+00:00",
+      "source": "Wired",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Jensen Huang Is Back as Nvidia CEO",
+      "desc": "The company’s board of directors has reinstated Huang a little more than a week after the CEO resigned amid allegations of multiple affairs, including with a direct report.",
+      "link": "https://www.wired.com/story/jensen-huang-is-back-as-nvidia-ceo/",
+      "date": "2026-11-23T14:27:35+00:00",
+      "source": "Wired",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "AI is straining America’s open records systems",
+      "desc": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure bu",
+      "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+      "date": "2026-11-25T10:00:00+00:00",
+      "source": "MIT Tech Review",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
+      "desc": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor for anyone investing. G",
+      "link": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
+      "date": "2026-11-23T17:36:08+00:00",
+      "source": "MIT Tech Review",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "The most misunderstood graph in AI just got a major update",
+      "desc": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require judgment as they are at coding. The report is an update to the",
+      "link": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
+      "date": "2026-11-20T18:15:15+00:00",
+      "source": "MIT Tech Review",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "The AI Hype Index: AI is everywhere",
+      "desc": "Like a nasty rash, AI seems to spread everywhere. Google crams AI Overviews down your throat even though it costs the company billions of dollars in lost ad revenue. Leave your apartment, and you might pass two people heaving an AI-powered humanoid robot up the stairs to clean so",
+      "link": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
+      "date": "2026-11-18T14:42:44+00:00",
+      "source": "MIT Tech Review",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "This smell startup says its AI nose is as good as a human’s",
+      "desc": "In a lab near Newark Airport in New Jersey, a team of around 30 experienced human sniffers are slowly working their way through every odor on Earth. Their careful notes—“nutty,” “peachy,” “marine”—are cross-referenced with a chemical analysis to create a rich set of training data",
+      "link": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
+      "date": "2026-11-18T10:20:30+00:00",
+      "source": "MIT Tech Review",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "The open-source movement wants Jensen Huang back",
+      "desc": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. On Friday, a petition to reinstate Jensen Huang as CEO of Nvidia began circulating on social media, and by Monday it listed some notable signa",
+      "link": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back/",
+      "date": "2026-11-16T18:38:47+00:00",
+      "source": "MIT Tech Review",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Building AI that can work across the enterprise",
+      "desc": "For years, enterprises have approached AI as a series of discrete experiments. Now, as AI agents begin to move into the workflows that run the business, that model is starting to look inadequate. Organizations moving from isolated pilots toward AI agents and autonomous workflows ",
+      "link": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
+      "date": "2026-11-16T13:00:00+00:00",
+      "source": "MIT Tech Review",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "desc": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "date": "2026-11-28T17:46:47+00:00",
+      "source": "TechCrunch",
+      "cat": "AI Policy",
+      "sev": "info"
+    },
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "desc": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "date": "2026-11-28T14:00:00+00:00",
+      "source": "TechCrunch",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "desc": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "date": "2026-11-26T20:03:54+00:00",
+      "source": "TechCrunch",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+      "desc": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
+      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+      "date": "2026-11-26T16:00:00+00:00",
+      "source": "TechCrunch",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+      "desc": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
+      "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+      "date": "2026-11-25T20:03:27+00:00",
+      "source": "TechCrunch",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
+      "desc": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
+      "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
+      "date": "2026-11-25T19:44:24+00:00",
+      "source": "TechCrunch",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
+      "desc": "⁠Nvidia has made clear⁠ it won&#8217;t backstop an AI data center until it&#8217;s nearly ready to run, and that&#8217;s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finished building matter mor",
+      "link": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
+      "date": "2026-11-25T15:41:43+00:00",
+      "source": "TechCrunch",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
+      "desc": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
+      "link": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+      "date": "2026-11-25T14:10:18+00:00",
+      "source": "TechCrunch",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
+      "desc": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurances.",
+      "link": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
+      "date": "2026-11-25T13:00:00+00:00",
+      "source": "TechCrunch",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
+      "desc": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \"historic\" personal liability from a growing pile of lawsuits and raising the que",
+      "link": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
+      "date": "2026-11-25T00:12:02+00:00",
+      "source": "TechCrunch",
+      "cat": "AI Policy",
+      "sev": "info"
+    },
+    {
+      "title": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
+      "desc": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company.",
+      "link": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
+      "date": "2026-11-24T21:48:27+00:00",
+      "source": "TechCrunch",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Even the best AI agents struggle with everyday life",
+      "desc": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems.",
+      "link": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
+      "date": "2026-11-24T21:33:29+00:00",
+      "source": "TechCrunch",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
+      "desc": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent.",
+      "link": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
+      "date": "2026-11-24T21:32:38+00:00",
+      "source": "TechCrunch",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Backblaze explains why it's sharing customer information with advertisers",
+      "desc": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
+      "link": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
+      "date": "2026-11-25T18:38:29+00:00",
+      "source": "Ars Technica",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
+      "desc": "Test using prompts with unique, trackable secrets proves that data doesn't stay private.",
+      "link": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+      "date": "2026-11-20T20:59:08+00:00",
+      "source": "Ars Technica",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Grok Bot took unapproved actions, ignored orders to stop, and then denied it",
+      "desc": "AI agent takes unapproved actions even when laptop lid is closed and told not to.",
+      "link": "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/",
+      "date": "2026-11-17T14:00:29+00:00",
+      "source": "Ars Technica",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Shareholders sue Intel, its CEO, and CFO after stock drops 28.6 percent in one day",
+      "desc": "The PC sales slump \"more than offset” AI boom gains, shareholders say.",
+      "link": "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/",
+      "date": "2026-11-16T20:37:47+00:00",
+      "source": "Ars Technica",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
+      "desc": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply p",
+      "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+      "date": "2026-11-21T00:36:39+00:00",
+      "source": "Krebs on Security",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Want to Rent an Internet Address at the White House?",
+      "desc": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder's web ho",
+      "link": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
+      "date": "2026-11-05T04:36:17+00:00",
+      "source": "Krebs on Security",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
+      "desc": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involv",
+      "link": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
+      "date": "2026-11-03T02:24:31+00:00",
+      "source": "Krebs on Security",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "U.K. Sanctions Cryptomus for RU Money Laundering",
+      "desc": "The United Kingdom has issued economic sanctions against Cryptomus, a chameleonic cryptocurrency platform that experts say serves as a major conduit for payments related to ransomware, narcotics, darknet markets, fraud and cybercrime services that are helping Russia circumvent ex",
+      "link": "https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/",
+      "date": "2026-10-14T14:22:49+00:00",
+      "source": "Krebs on Security",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "How Southeastern University Got a Handle on Its Data",
+      "desc": "Data security posture management (DSPM) allowed the university to uncover sensitive information, tighten access controls, and lay the groundwork for safer AI adoption.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data",
+      "date": "2026-11-24T15:46:46+00:00",
+      "source": "Dark Reading",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal",
+      "desc": "CrowdStrike's $44 billion acquisition of Zscaler would unite endpoint protection and zero-trust network security to obtain greater control over AI agents.",
+      "link": "https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal",
+      "date": "2026-11-23T21:21:42+00:00",
+      "source": "Dark Reading",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "How Security Vendors Are Tackling Access-Control Challenges for AI Agents",
+      "desc": "Identity, runtime, and development controls are converging as enterprises look for ways to keep agents within their assigned jobs. But vendors' approaches vary, so CISOs face a choice.",
+      "link": "https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges",
+      "date": "2026-11-21T01:31:23+00:00",
+      "source": "Dark Reading",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Nok et norsk energiselskap har blitt utsatt for et datainnbrudd på to dager",
+      "desc": "Det er ikke påvist noen konkret sammenheng mellom de to hendelsene, selv om de helt klart har mange likhetstrekk.",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached-norwegian",
+      "date": "2026-11-20T20:43:45+00:00",
+      "source": "Dark Reading",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "In Security, Words Matter as Much as Tools — Maybe More",
+      "desc": "From talking cloud security to using AI, cyber leaders are finding that clear, disciplined communication is now a front-line defense capability across the enterprise.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/security-words-matter",
+      "date": "2026-11-20T18:35:40+00:00",
+      "source": "Dark Reading",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "What We Missed: Nvidia CEO Scandal Rocks AI Industry",
+      "desc": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, from Jensen Huang's resignation from Nvidia to Microsoft's recent cloud outage.",
+      "link": "https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry",
+      "date": "2026-11-20T17:04:04+00:00",
+      "source": "Dark Reading",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Microsoft Debuts Offensive, Defensive Security Tools for the AI Era",
+      "desc": "At its Ignite technical conference, Microsoft announced AI agent security tools and transparency standards to protect enterprise systems.",
+      "link": "https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools",
+      "date": "2026-11-20T13:51:30+00:00",
+      "source": "Dark Reading",
+      "cat": "Model Releases",
+      "sev": "info"
+    },
+    {
+      "title": "Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering",
+      "desc": "Companies deploying AI agents have the illusion of control, but several incidents demonstrate that businesses need to be ready to enforce directions.",
+      "link": "https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering",
+      "date": "2026-11-19T22:40:03+00:00",
+      "source": "Dark Reading",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "ISC Stormcast For Wednesday, November 25th, 2026 https://isc.sans.edu/podcastdetail/10194, (Wed, Nov 25th)",
+      "desc": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "link": "https://isc.sans.edu/diary/rss/33554",
+      "date": "2026-11-25T02:00:03+00:00",
+      "source": "SANS ISC",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "ISC Stormcast For Tuesday, November 24th, 2026 https://isc.sans.edu/podcastdetail/10192, (Tue, Nov 24th)",
+      "desc": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "link": "https://isc.sans.edu/diary/rss/33552",
+      "date": "2026-11-24T02:00:04+00:00",
+      "source": "SANS ISC",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "ISC Stormcast For Monday, November 23rd, 2026 https://isc.sans.edu/podcastdetail/10190, (Mon, Nov 23rd)",
+      "desc": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "link": "https://isc.sans.edu/diary/rss/33548",
+      "date": "2026-11-23T02:00:04+00:00",
+      "source": "SANS ISC",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "ISC Stormcast For Friday, November 20th, 2026 https://isc.sans.edu/podcastdetail/10188, (Fri, Nov 20th)",
+      "desc": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "link": "https://isc.sans.edu/diary/rss/33538",
+      "date": "2026-11-20T02:00:02+00:00",
+      "source": "SANS ISC",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "ISC Stormcast For Thursday, November 19th, 2026 https://isc.sans.edu/podcastdetail/10186, (Thu, Nov 19th)",
+      "desc": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "link": "https://isc.sans.edu/diary/rss/33536",
+      "date": "2026-11-19T02:00:03+00:00",
+      "source": "SANS ISC",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
+      "desc": "This article is the result of a collaboration with The Sunday Times. You can find their corresponding piece here. A pilot who died when his plane crashed during a failed drug run in South America last year previously flew a multimillion dollar cocaine shipment to Australia in the",
+      "link": "https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/",
+      "date": "2026-11-28T15:04:21+00:00",
+      "source": "Bellingcat",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Viral Google Maps Images Shared Widely This Week Show Gaza Ruins. We Obtained More Recent Satellite Imagery",
+      "desc": "Earlier this week, several viral social media posts and news articles stated that Google had updated satellite imagery over Gaza. The imagery shared in these posts and articles shows several areas, including the southern city of Rafah. Huge destruction is detailed in the images, ",
+      "link": "https://www.bellingcat.com/news/middle-east/2026/10/01/viral-google-maps-images-shared-widely-this-week-show-gaza-ruins-we-obtained-more-recent-satellite-imagery/",
+      "date": "2026-10-01T13:46:03+00:00",
+      "source": "Bellingcat",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "FinCEN investigates cybersecurity incident, takes systems offline",
+      "desc": "The Treasury financial intelligence unit said the filing portal remains operational, and deadlines for affected filers have been extended. The post FinCEN investigates cybersecurity incident, takes systems offline appeared first on CyberScoop .",
+      "link": "https://cyberscoop.com/fincen-investigates-cybersecurity-incident-systems-offline/",
+      "date": "2026-11-25T13:03:24+00:00",
+      "source": "CyberScoop",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Virginia, Oregon hit SpaceX with fresh lawsuits over Grok-created CSAM",
+      "desc": "The lawsuit alleges that weak safeguards around nudification were a primary selling point for Musk’s business strategy to differentiate Grok and other competing AI models. The post Virginia, Oregon hit SpaceX with fresh lawsuits over Grok-created CSAM appeared first on CyberScoop",
+      "link": "https://cyberscoop.com/virginia-oregon-sue-spacex-grok-deepfakes/",
+      "date": "2026-11-23T21:32:33+00:00",
+      "source": "CyberScoop",
+      "cat": "AI Policy",
+      "sev": "info"
+    },
+    {
+      "title": "Indicted Kosovo credit card theft suspect extradited to US",
+      "desc": "Authorities say a hard drive in the possession of Hektor Avdyli contained millions of payment card numbers. The post Indicted Kosovo credit card theft suspect extradited to US appeared first on CyberScoop .",
+      "link": "https://cyberscoop.com/hektor-avdyli-kosovo-credit-card-fraud-extradition/",
+      "date": "2026-11-23T18:37:00+00:00",
+      "source": "CyberScoop",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Kirsten Davies to become national cyber director nominee, Jay Clayton takes acting director job",
+      "desc": "After a brief stint as acting director, Davies will become the pick to succeed Sean Cairncross and National Cyber Director Clayton will do double duty. The post Kirsten Davies to become national cyber director nominee, Jay Clayton takes acting director job appeared first on Cyber",
+      "link": "https://cyberscoop.com/kirsten-davies-jay-clayton-national-cyber-director/",
+      "date": "2026-11-23T16:59:03+00:00",
+      "source": "CyberScoop",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "CrowdStrike agrees to buy Zscaler for $43.9 billion in network security expansion",
+      "desc": "The deal would bring device protection and network access controls under one roof as CrowdStrike seeks a larger role in how companies secure AI agents. The post CrowdStrike agrees to buy Zscaler for $43.9 billion in network security expansion appeared first on CyberScoop .",
+      "link": "https://cyberscoop.com/crowdstrike-to-acquire-zscaler/",
+      "date": "2026-11-23T16:15:50+00:00",
+      "source": "CyberScoop",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Partnership on AI Welcomes Eight New Partners Advancing Mental Health and Well-being",
+      "desc": "The post Partnership on AI Welcomes Eight New Partners Advancing Mental Health and Well-being appeared first on Partnership on AI .",
+      "link": "https://partnershiponai.org/partnership-on-ai-welcomes-eight-new-partners-advancing-mental-health-and-well-being/",
+      "date": "2026-10-08T18:24:46+00:00",
+      "source": "Partnership on AI",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "PAI honors Verity Harding and James Manyika as 2026 ChangeMaker Awardees",
+      "desc": "The post PAI honors Verity Harding and James Manyika as 2026 ChangeMaker Awardees appeared first on Partnership on AI .",
+      "link": "https://partnershiponai.org/pai-honors-verity-harding-and-james-manyika-as-2026-changemaker-awardees/",
+      "date": "2026-10-08T14:34:28+00:00",
+      "source": "Partnership on AI",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Partnership on AI Launches New Area of Work Focused on AI and Psychological Well-Being",
+      "desc": "The post Partnership on AI Launches New Area of Work Focused on AI and Psychological Well-Being appeared first on Partnership on AI .",
+      "link": "https://partnershiponai.org/partnership-on-ai-launches-new-area-of-work-focused-on-ai-and-psychological-well-being/",
+      "date": "2026-10-08T14:16:00+00:00",
+      "source": "Partnership on AI",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Partnership on AI Welcomes Six New Partners from Academia, Industry, and Civil Society",
+      "desc": "The post Partnership on AI Welcomes Six New Partners from Academia, Industry, and Civil Society appeared first on Partnership on AI .",
+      "link": "https://partnershiponai.org/partnership-on-ai-welcomes-six-new-partners-from-academia-industry-and-civil-society/",
+      "date": "2026-09-10T13:00:33+00:00",
+      "source": "Partnership on AI",
+      "cat": "Industry",
+      "sev": "info"
+    }
+  ]
+}
