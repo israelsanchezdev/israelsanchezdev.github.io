@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T16:10:19.617188+00:00",
-  "count": 122,
+  "updated": "2026-11-29T22:59:37.942166+00:00",
+  "count": 119,
   "items": [
     {
       "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
@@ -111,30 +111,21 @@
       "sev": "crit"
     },
     {
-      "title": "Coding Agents Copy Your Secrets to a Hidden File. Thousands Are on GitHub",
-      "desc": "Update, November 8: Anthropic's Head of Claude Code responds. Boris Cherny responded on Hacker News on November 7 and took part in the discussion through the weekend. He said the team is \"looking into what we can do to prevent this,\" named ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
-      "date": "2026-11-23T00:00:00+00:00",
+      "title": "AI Inference Providers Failed to Detect Hacking and Prompt Theft, Says Dragos",
+      "desc": "Threat actors breached at least three AI inference providers and stole customer prompts, but none detected the intrusions until they were notified, according to cybersecurity firm Dragos. AI inference providers host AI models and sell acce ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.securityweek.com/ai-inference-providers-failed-to-detect-hacking-and-prompt-theft-says-dragos/",
+      "date": "2026-11-28T00:00:00+00:00",
       "source": "AI Incident DB",
       "cat": "AI Security",
       "sev": "crit"
     },
     {
-      "title": "NSA statement on network issues",
-      "desc": "The National Security Agency experienced temporary degradation during scheduled routine maintenance. While some internal systems were affected, mission-critical capabilities remain fully operational and our ability to defend national securi ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4650245/nsa-statement-on-network-issues/",
-      "date": "2026-11-21T00:00:00+00:00",
+      "title": "Three breaches, endless leaks: Your AI supply chain needs canaries",
+      "desc": "We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
+      "date": "2026-11-28T00:00:00+00:00",
       "source": "AI Incident DB",
-      "cat": "Industry",
-      "sev": "crit"
-    },
-    {
-      "title": "NSA outage hits key facility for Middle East intel operations as agency resorts to workarounds, sources say",
-      "desc": "(CNN) — The sweeping IT disruptions that have kept large swaths of the National Security Agency’s workforce at home for three days has also impacted operations at a critical Georgia facility that supports signals intelligence and cybersecur ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://abc17news.com/politics/national-politics/cnn-us-politics/2026/11/18/nsa-outage-disrupts-key-intel-hub-that-supports-middle-east-intelligence-and-operations-sources-say/",
-      "date": "2026-11-21T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "cat": "Industry",
+      "cat": "AI Security",
       "sev": "crit"
     },
     {
@@ -162,24 +153,6 @@
       "date": "2026-11-25T14:06:06+00:00",
       "source": "Dark Reading",
       "cat": "Industry",
-      "sev": "high"
-    },
-    {
-      "title": "I’ve never hunted for a software vulnerability before. AI helped me find one in six hours.",
-      "desc": "With help from two free AI models, I found and reported a real flaw in a WordPress plugin used by more than 40,000 sites. The unnerving part wasn’t just that it worked — it was how little experience I needed to get there. The post I’ve never hunted for a software vulnerability be",
-      "link": "https://cyberscoop.com/finding-software-vulnerability-with-ai-wordpress-patchstack/",
-      "date": "2026-11-23T11:00:00+00:00",
-      "source": "CyberScoop",
-      "cat": "AI Security",
-      "sev": "high"
-    },
-    {
-      "title": "National Security Agency network outage linked to software vulnerability",
-      "desc": "The National Security Agency's network outage Tuesday has been linked to an urgent patching of vulnerabilities in PHP, the programming language that powers the majority of all websites, multiple sources told CBS News. The NSA's internal ne ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.cbsnews.com/news/national-security-agency-network-outage-software-vulnerability/",
-      "date": "2026-11-21T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "cat": "AI Security",
       "sev": "high"
     },
     {
@@ -273,12 +246,39 @@
       "sev": "med"
     },
     {
-      "title": "Waymo resumes service as more storms loom over Bay Area",
-      "desc": "Waymo resumed service in the Bay Area on Thursday morning after a temporary stoppage Wednesday as robotaxis struggled to navigate battering storms. The restoration at 9 a.m. came as rain abated and wan sunlight pressed through cloud banks ... (https://incidentdatabase.ai/cite/183",
-      "link": "https://www.sfchronicle.com/sf/article/waymo-resumes-service-22539972.php",
-      "date": "2026-11-21T00:00:00+00:00",
+      "title": "Signal restricts screenshots to block AI agents from reading messages",
+      "desc": "NEW YORK, Nov 20 (Reuters) - Encrypted messaging service Signal said on Friday it would restrict screenshots to stop AI agents ​from reading private chats on phones, warning that the tech industry's push to embed AI in consumer devices was ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.reuters.com/legal/litigation/signal-restricts-screenshots-block-ai-agents-reading-messages-2026-11-20/",
+      "date": "2026-11-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "cat": "AI Safety",
+      "sev": "med"
+    },
+    {
+      "title": "Amazon drone crashes in Huntington Woods; NTSB weighs probe",
+      "desc": "The National Transportation Safety Board is gathering more information about a Nov. 20 Amazon delivery drone crash in Huntington Woods to determine whether to launch an investigation, the agency confirmed Sunday. The more than 80-pound Pri ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.freep.com/story/news/local/michigan/2026/11/22/ntsb-weighs-probe-of-amazon-drone-crash-in-huntington-woods/92915982007/",
+      "date": "2026-11-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "cat": "AI Safety",
+      "sev": "med"
+    },
+    {
+      "title": "Push for local control of driverless vehicles continues",
+      "desc": "Concerns are being raised over whether autonomous vehicles can drive safely on California's freeways, after the California Department of Motor Vehicles banned Waymo vehicles from all freeways last week. In San Diego, Waymo’s robotaxis aren ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.kpbs.org/news/public-safety/2026/11/18/push-for-local-control-of-driverless-vehicles-continues",
+      "date": "2026-11-28T00:00:00+00:00",
       "source": "AI Incident DB",
       "cat": "AI Policy",
+      "sev": "med"
+    },
+    {
+      "title": "Waymo driverless vehicle gets stuck on San Diego trolley tracks",
+      "desc": "SAN DIEGO — A Waymo driverless vehicle got stuck on trolley tracks and crashed through crossing gates Monday night at the County Center/Little Italy trolley station in San Diego. The incident prompted an investigation by the Metropolitan T ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.cbs8.com/article/news/local/waymo-driverless-vehicle-gets-stuck-san-diego-trolley-tracks/509-b5564091-5174-4152-a27a-888d135f4bfc",
+      "date": "2026-11-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "cat": "Industry",
       "sev": "med"
     },
     {
@@ -345,39 +345,21 @@
       "sev": "low"
     },
     {
-      "title": "Jay Clayton addresses concerns amid widespread tech outages",
-      "desc": "Director of National Intelligence Jay Clayton said Tuesday that officials see no signs of a coordinated cyberattack or state-sponsored activity behind a wave of technology outages, pointing instead to institutions installing security patche ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.foxbusiness.com/technology/jay-clayton-addresses-concerns-amid-widespread-tech-outages",
-      "date": "2026-11-21T00:00:00+00:00",
+      "title": "As Meta bets big on Muse AI agent, early safety mishaps surface",
+      "desc": "Meta’s AI agent Muse, embodied by a smiley, fuzzy mascot named Jolly, has burrowed into encrypted personal messages, supplied made-up information about purchases and sent users chats seemingly meant for other people, a fraught start for a b ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/",
+      "date": "2026-11-28T00:00:00+00:00",
       "source": "AI Incident DB",
-      "cat": "AI Security",
+      "cat": "AI Safety",
       "sev": "low"
     },
     {
-      "title": "123 Reg discloses 'AI cyberattack' on customer data, suspects China nexus",
-      "desc": "UK domain registrar 123 Reg (no relation – Ed) says it was the victim of an “AI-driven cyberattack” that exposed customer data. Customers began receiving their notification emails this week, informing them that their contact information, \" ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.theregister.com/cyber-crime/2026/10/28/123-reg-discloses-ai-cyberattack-on-customer-data-suspects-china-nexus/5305936",
-      "date": "2026-11-18T00:00:00+00:00",
+      "title": "Amazon delivery drone crashes into Huntington Woods garage after completing a shampoo delivery",
+      "desc": "An Amazon delivery drone crashed into a garage in Huntington Woods after completing a delivery, damaging the structure and raising new questions about the technology designed to navigate around obstacles. No one was hurt. Jim Brennan watc ... (https://incidentdatabase.ai/cite/185",
+      "link": "https://www.wxyz.com/news/amazon-delivery-drone-crashes-into-huntington-woods-garage-after-completing-a-shampoo-delivery",
+      "date": "2026-11-28T00:00:00+00:00",
       "source": "AI Incident DB",
-      "cat": "AI Security",
-      "sev": "low"
-    },
-    {
-      "title": "GoDaddy Says Its Been Penetrated by its First AI-Driven Cyber Attack",
-      "desc": "TEMPE, Ariz.–GoDaddy, which serves as a web host and provides other services to credit unions, is reporting that on Sept. 18 it experienced an AI-driven cyberattack that resulted in exposure of information about users’ Websites + Marketing ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://thecudaily.com/godaddy-says-its-been-penetrated-by-its-first-ai-driven-cyber-attack/",
-      "date": "2026-11-18T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "cat": "AI Security",
-      "sev": "low"
-    },
-    {
-      "title": "GoDaddy AI cyberattack 2026, what was exposed and what website owners should do now",
-      "desc": "The GoDaddy AI cyberattack of 18 September 2026 did not take passwords, but it did hand an attacker a structured list of GoDaddy website builder customers and the contact details those customers publish. That combination is what matters. Ac ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.tomsher.com/godaddy-ai-cyberattack-2026",
-      "date": "2026-11-18T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "cat": "AI Security",
+      "cat": "AI Safety",
       "sev": "low"
     },
     {
@@ -498,6 +480,15 @@
       "sev": "info"
     },
     {
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "desc": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "date": "2026-11-29T21:29:31+00:00",
+      "source": "TechCrunch",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
       "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
       "desc": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
       "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
@@ -592,24 +583,6 @@
       "desc": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company.",
       "link": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
       "date": "2026-11-24T21:48:27+00:00",
-      "source": "TechCrunch",
-      "cat": "Industry",
-      "sev": "info"
-    },
-    {
-      "title": "Even the best AI agents struggle with everyday life",
-      "desc": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems.",
-      "link": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-      "date": "2026-11-24T21:33:29+00:00",
-      "source": "TechCrunch",
-      "cat": "Industry",
-      "sev": "info"
-    },
-    {
-      "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-      "desc": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent.",
-      "link": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-      "date": "2026-11-24T21:32:38+00:00",
       "source": "TechCrunch",
       "cat": "Industry",
       "sev": "info"
@@ -795,15 +768,6 @@
       "sev": "info"
     },
     {
-      "title": "ISC Stormcast For Thursday, November 19th, 2026 https://isc.sans.edu/podcastdetail/10186, (Thu, Nov 19th)",
-      "desc": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "link": "https://isc.sans.edu/diary/rss/33536",
-      "date": "2026-11-19T02:00:03+00:00",
-      "source": "SANS ISC",
-      "cat": "Industry",
-      "sev": "info"
-    },
-    {
       "title": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
       "desc": "This article is the result of a collaboration with The Sunday Times. You can find their corresponding piece here. A pilot who died when his plane crashed during a failed drug run in South America last year previously flew a multimillion dollar cocaine shipment to Australia in the",
       "link": "https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/",
@@ -818,6 +782,15 @@
       "link": "https://www.bellingcat.com/news/middle-east/2026/10/01/viral-google-maps-images-shared-widely-this-week-show-gaza-ruins-we-obtained-more-recent-satellite-imagery/",
       "date": "2026-10-01T13:46:03+00:00",
       "source": "Bellingcat",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Cryptographers form review group in the midst of rumors over encryption discoveries",
+      "desc": "Cryptography Incident Review Group’s launch follows online speculation about possible AI advances in encryption, though no public evidence has confirmed a practical break. The post Cryptographers form review group in the midst of rumors over encryption discoveries appeared first ",
+      "link": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+      "date": "2026-11-29T18:49:02+00:00",
+      "source": "CyberScoop",
       "cat": "Industry",
       "sev": "info"
     },
@@ -898,6 +871,33 @@
       "desc": "The post Partnership on AI Welcomes Six New Partners from Academia, Industry, and Civil Society appeared first on Partnership on AI .",
       "link": "https://partnershiponai.org/partnership-on-ai-welcomes-six-new-partners-from-academia-industry-and-civil-society/",
       "date": "2026-09-10T13:00:33+00:00",
+      "source": "Partnership on AI",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Planning for More Than One Future",
+      "desc": "The post Planning for More Than One Future appeared first on Partnership on AI .",
+      "link": "https://partnershiponai.org/planning-for-more-than-one-future/",
+      "date": "2026-09-01T19:12:27+00:00",
+      "source": "Partnership on AI",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "UN Global Dialogue Co-Leads Issue Call to Action on Safe, Secure, and Trustworthy AI",
+      "desc": "The post UN Global Dialogue Co-Leads Issue Call to Action on Safe, Secure, and Trustworthy AI appeared first on Partnership on AI .",
+      "link": "https://partnershiponai.org/pai-and-costa-rica-submit-recommendations-to-un-global-dialogue-co-chairs/",
+      "date": "2026-08-31T17:53:40+00:00",
+      "source": "Partnership on AI",
+      "cat": "Industry",
+      "sev": "info"
+    },
+    {
+      "title": "Investors Need Better Information About How Companies are Using AI",
+      "desc": "The post Investors Need Better Information About How Companies are Using AI appeared first on Partnership on AI .",
+      "link": "https://partnershiponai.org/investors-need-better-information-about-how-companies-are-using-ai/",
+      "date": "2026-07-29T03:16:00+00:00",
       "source": "Partnership on AI",
       "cat": "Industry",
       "sev": "info"
