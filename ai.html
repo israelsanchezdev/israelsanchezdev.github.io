@@ -319,40 +319,56 @@ function parseXML(text, source) {
 }
 
 async function fetchFeed(feedUrl, source) {
-  const cb = Date.now(); // cache-buster
-  const opts = { cache: 'no-store', signal: AbortSignal.timeout(9000) };
+  const sig = () => AbortSignal.timeout(11000);
+  const o   = { cache: 'no-store' };
 
-  // 1. allorigins raw pass-through (no server-side caching)
+  async function viaAllorigins() {
+    const r = await fetch(`https://api.allorigins.win/get?url=${encodeURIComponent(feedUrl)}`, { ...o, signal: sig() });
+    if (!r.ok) throw 0;
+    const { contents } = await r.json();
+    if (!contents) throw 0;
+    const items = parseXML(contents, source);
+    if (!items.length) throw 0;
+    return items;
+  }
+
+  async function viaCorsproxy() {
+    const r = await fetch(`https://corsproxy.io/?${encodeURIComponent(feedUrl)}`, { ...o, signal: sig() });
+    if (!r.ok) throw 0;
+    const items = parseXML(await r.text(), source);
+    if (!items.length) throw 0;
+    return items;
+  }
+
+  async function viaCodetabs() {
+    const r = await fetch(`https://api.codetabs.com/v1/proxy?quest=${encodeURIComponent(feedUrl)}`, { ...o, signal: sig() });
+    if (!r.ok) throw 0;
+    const items = parseXML(await r.text(), source);
+    if (!items.length) throw 0;
+    return items;
+  }
+
+  async function viaRss2json() {
+    const r = await fetch(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(feedUrl)}&count=25`, { ...o, signal: sig() });
+    if (!r.ok) throw 0;
+    const d = await r.json();
+    if (d.status !== 'ok' || !d.items?.length) throw 0;
+    return d.items.map(it => ({
+      title: (it.title || '').trim(),
+      desc:  (it.description || it.content || '').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim().slice(0,280),
+      link:  it.link || '',
+      date:  it.pubDate || '',
+      source,
+    })).filter(i => i.title);
+  }
+
+  // Race the three fresh proxies simultaneously — first to respond wins
   try {
-    const r = await fetch(`https://api.allorigins.win/raw?url=${encodeURIComponent(feedUrl)}&_cb=${cb}`, opts);
-    if (r.ok) { const items = parseXML(await r.text(), source); if (items.length) return items; }
+    return await Promise.any([viaAllorigins(), viaCorsproxy(), viaCodetabs()]);
   } catch(e) {}
 
-  // 2. corsproxy.io pass-through
-  try {
-    const r = await fetch(`https://corsproxy.io/?${encodeURIComponent(feedUrl)}`, opts);
-    if (r.ok) { const items = parseXML(await r.text(), source); if (items.length) return items; }
-  } catch(e) {}
-
-  // 3. rss2json fallback (cached, but better than nothing)
-  try {
-    const r = await fetch(
-      `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(feedUrl)}&count=20`,
-      opts
-    );
-    if (r.ok) {
-      const d = await r.json();
-      if (d.status === 'ok' && d.items?.length) {
-        return d.items.map(it => ({
-          title: (it.title || '').trim(),
-          desc:  (it.description || it.content || '').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim().slice(0,280),
-          link:  it.link || '',
-          date:  it.pubDate || '',
-          source,
-        })).filter(i => i.title);
-      }
-    }
-  } catch(e) {}
+  // All three failed — fall back to rss2json (cached but reliable)
+  try { return await viaRss2json(); } catch(e) {}
 
   return [];
 }
