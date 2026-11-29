@@ -241,61 +241,8 @@ body { padding: 0 max(16px, env(safe-area-inset-left,0px)); }
 </div>
 
 <script>
-const RSS_FEEDS = [
-  // Tech news
-  { url: 'https://www.theverge.com/ai-artificial-intelligence/rss/index.xml',  source: 'The Verge' },
-  { url: 'https://venturebeat.com/category/ai/feed/',                           source: 'VentureBeat' },
-  { url: 'https://www.wired.com/feed/tag/ai/latest/rss',                        source: 'Wired' },
-  { url: 'https://www.technologyreview.com/topic/artificial-intelligence/feed/', source: 'MIT Tech Review' },
-  { url: 'https://techcrunch.com/category/artificial-intelligence/feed/',        source: 'TechCrunch' },
-  { url: 'https://feeds.arstechnica.com/arstechnica/technology-lab',             source: 'Ars Technica' },
-  // OSINT / Threat Intel
-  { url: 'https://www.cisa.gov/news-events/cybersecurity-advisories/feed',       source: 'CISA' },
-  { url: 'https://krebsonsecurity.com/feed/',                                    source: 'Krebs on Security' },
-  { url: 'https://www.darkreading.com/rss.xml',                                  source: 'Dark Reading' },
-  { url: 'https://isc.sans.edu/rssfeed_full.xml',                                source: 'SANS ISC' },
-  { url: 'https://www.bellingcat.com/feed/',                                     source: 'Bellingcat' },
-  { url: 'https://cyberscoop.com/feed/',                                         source: 'CyberScoop' },
-  { url: 'https://partnershiponai.org/feed/',                                    source: 'Partnership on AI' },
-  { url: 'https://incidentdatabase.ai/rss.xml',                                  source: 'AI Incident DB' },
-];
-
-const AI_TERMS = ['ai','artificial intelligence','machine learning','llm','large language model',
-  'chatgpt','openai','anthropic','deepmind','gemini','claude','gpt','llama','mistral',
-  'generative ai','neural network','rlhf','transformer','diffusion model',
-  'deepfake','deep fake','synthetic media','disinformation','autonomous weapon','autonomous system',
-  'facial recognition','surveillance tech','algorithmic','ai-generated','ai powered',
-  'ai incident','ai advisory','ai vulnerability'];
-
-const CRIT_KW  = ['critical','breach','exploit','cve','zero-day','jailbreak','attack campaign','data leak','hack'];
-const HIGH_KW  = ['vulnerability','dangerous','harmful','deceptive','injection','bypass','threat','misuse','safety concern'];
-const MED_KW   = ['regulation','policy','legislation','ban','investigation','warning','compliance','executive order'];
-const MODEL_KW = ['release','launched','unveiled','announced','new model','gpt-','claude-','gemini ','llama ','mistral '];
-const SEC_KW   = ['jailbreak','exploit','vulnerability','cve','attack','injection','bypass','hack','breach','malware','adversarial'];
-const SAF_KW   = ['alignment','safety','harmful','misuse','dangerous','deceptive','emergent','agi','guardrail','red team','hallucination'];
-const POL_KW   = ['regulation','law','policy','government','eu ai','ftc','congress','executive order','compliance','legislation','ban'];
-
-function classify(title, desc) {
-  const t = (title + ' ' + desc).toLowerCase();
-  let cat = 'Industry';
-  if (SEC_KW.some(k => t.includes(k)))  cat = 'AI Security';
-  else if (SAF_KW.some(k => t.includes(k))) cat = 'AI Safety';
-  else if (POL_KW.some(k => t.includes(k))) cat = 'AI Policy';
-  else if (MODEL_KW.some(k => t.includes(k))) cat = 'Model Releases';
-
-  let sev = 'info';
-  if (CRIT_KW.some(k => t.includes(k)))  sev = 'crit';
-  else if (HIGH_KW.some(k => t.includes(k))) sev = 'high';
-  else if (MED_KW.some(k => t.includes(k)))  sev = 'med';
-  else if (cat === 'AI Security' || cat === 'AI Safety') sev = 'low';
-
-  return { cat, sev };
-}
-
-function isAI(title, desc) {
-  const t = (title + ' ' + desc).toLowerCase();
-  return AI_TERMS.some(k => t.includes(k));
-}
+// Data is fetched server-side by GitHub Actions every hour → data/ai-news.json
+// No CORS proxies needed.
 
 function timeAgo(dateStr) {
   if (!dateStr) return ['Recently', 999];
@@ -305,97 +252,6 @@ function timeAgo(dateStr) {
   if (h < 1) { const m = Math.max(1, Math.floor((Date.now()-d)/60000)); return [`${m}m ago`, 0]; }
   if (h < 24) return [`${h}h ago`, h];
   const days = Math.floor(h/24); return [`${days}d ago`, h];
-}
-
-function parseXML(text, source) {
-  const xml = new DOMParser().parseFromString(text, 'text/xml');
-  return [...xml.querySelectorAll('item,entry')].map(it => ({
-    title:  it.querySelector('title')?.textContent?.trim() || '',
-    desc:   (it.querySelector('description,summary,content')?.textContent || '').replace(/<[^>]+>/g,' ').trim().slice(0,280),
-    link:   it.querySelector('link')?.textContent?.trim() || it.querySelector('link')?.getAttribute('href') || '',
-    date:   it.querySelector('pubDate,published,updated,dc\\:date')?.textContent?.trim() || '',
-    source,
-  })).filter(i => i.title);
-}
-
-async function fetchFeed(feedUrl, source) {
-  const sig = () => AbortSignal.timeout(11000);
-  const o   = { cache: 'no-store' };
-
-  async function viaAllorigins() {
-    const r = await fetch(`https://api.allorigins.win/get?url=${encodeURIComponent(feedUrl)}`, { ...o, signal: sig() });
-    if (!r.ok) throw 0;
-    const { contents } = await r.json();
-    if (!contents) throw 0;
-    const items = parseXML(contents, source);
-    if (!items.length) throw 0;
-    return items;
-  }
-
-  async function viaCorsproxy() {
-    const r = await fetch(`https://corsproxy.io/?${encodeURIComponent(feedUrl)}`, { ...o, signal: sig() });
-    if (!r.ok) throw 0;
-    const items = parseXML(await r.text(), source);
-    if (!items.length) throw 0;
-    return items;
-  }
-
-  async function viaCodetabs() {
-    const r = await fetch(`https://api.codetabs.com/v1/proxy?quest=${encodeURIComponent(feedUrl)}`, { ...o, signal: sig() });
-    if (!r.ok) throw 0;
-    const items = parseXML(await r.text(), source);
-    if (!items.length) throw 0;
-    return items;
-  }
-
-  async function viaRss2json() {
-    const r = await fetch(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(feedUrl)}&count=25`, { ...o, signal: sig() });
-    if (!r.ok) throw 0;
-    const d = await r.json();
-    if (d.status !== 'ok' || !d.items?.length) throw 0;
-    return d.items.map(it => ({
-      title: (it.title || '').trim(),
-      desc:  (it.description || it.content || '').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim().slice(0,280),
-      link:  it.link || '',
-      date:  it.pubDate || '',
-      source,
-    })).filter(i => i.title);
-  }
-
-  // Race the three fresh proxies simultaneously — first to respond wins
-  try {
-    return await Promise.any([viaAllorigins(), viaCorsproxy(), viaCodetabs()]);
-  } catch(e) {}
-
-  // All three failed — fall back to rss2json (cached but reliable)
-  try { return await viaRss2json(); } catch(e) {}
-
-  return [];
-}
-
-async function fetchReddit() {
-  const subs = 'artificial+MachineLearning+AIethics+OpenAI+singularity+ChatGPT+StableDiffusion';
-  const url   = `https://www.reddit.com/r/${subs}.json?limit=50&sort=new&raw_json=1&_cb=${Date.now()}`;
-  for (const src of [
-    () => fetch(url, { headers: { Accept: 'application/json' }, cache: 'no-store', signal: AbortSignal.timeout(9000) }),
-    () => fetch(`https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`, { cache: 'no-store', signal: AbortSignal.timeout(9000) }),
-  ]) {
-    try {
-      const r = await src();
-      if (!r.ok) continue;
-      const d = await r.json();
-      const posts = d?.data?.children;
-      if (!posts?.length) continue;
-      return posts.map(({ data: p }) => ({
-        title:  p.title || '',
-        desc:   (p.selftext || '').slice(0, 240),
-        link:   p.url || '',
-        date:   new Date(p.created_utc * 1000).toISOString(),
-        source: 'Reddit r/' + p.subreddit,
-      })).filter(i => i.title);
-    } catch(e) {}
-  }
-  return [];
 }
 
 let ALL = [];
@@ -464,39 +320,28 @@ async function loadAll() {
   const btn = document.getElementById('rbtn');
   btn.disabled = true; btn.textContent = '↻ Loading…';
 
-  const [rssResults, redditItems] = await Promise.all([
-    Promise.all(RSS_FEEDS.map(f => fetchFeed(f.url, f.source))),
-    fetchReddit(),
-  ]);
+  try {
+    const r = await fetch(`./data/ai-news.json?_t=${Date.now()}`, { cache: 'no-store' });
+    if (!r.ok) throw new Error('fetch failed');
+    const data = await r.json();
 
-  const raw = [...rssResults.flat(), ...redditItems];
-  const seen = new Set();
-  const items = [];
+    ALL = (data.items || []).map(item => {
+      const [timeStr, hours] = timeAgo(item.date);
+      return { ...item, time: timeStr, isNew: hours < 6, tags: [] };
+    });
 
-  const sevOrder = {crit:0,high:1,med:2,low:3,info:4};
+    const updatedAt = data.updated ? new Date(data.updated) : new Date();
+    document.getElementById('last-updated').textContent =
+      updatedAt.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
 
-  raw.forEach(item => {
-    if (!item.title || seen.has(item.title.toLowerCase())) return;
-    if (!isAI(item.title, item.desc)) return;
-    seen.add(item.title.toLowerCase());
-    const { cat, sev } = classify(item.title, item.desc);
-    const [timeStr, hours] = timeAgo(item.date);
-    // Extract simple tags from title keywords
-    const allKw = [...SEC_KW, ...SAF_KW, ...POL_KW];
-    const titleLow = item.title.toLowerCase();
-    const tags = allKw.filter(k => titleLow.includes(k)).slice(0, 3);
-    items.push({ ...item, cat, sev, time: timeStr, isNew: hours < 6, tags });
-  });
+    renderSidebar();
+    renderFeed();
+  } catch(e) {
+    document.getElementById('skels')?.remove();
+    document.getElementById('empty').style.display = 'block';
+    document.getElementById('empty').textContent = 'Could not load feed data. Try again shortly.';
+  }
 
-  items.sort((a,b) => sevOrder[a.sev] - sevOrder[b.sev]);
-  ALL = items.slice(0, 50);
-
-  const now = new Date();
-  document.getElementById('last-updated').textContent =
-    now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
-
-  renderSidebar();
-  renderFeed();
   btn.disabled = false; btn.textContent = '↻ Refresh';
 }
 
