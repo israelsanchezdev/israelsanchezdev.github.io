@@ -2,7 +2,7 @@ name: Fetch AI News
 
 on:
   schedule:
-    - cron: '0 * * * *'   # every hour
+    - cron: '17,47 * * * *'   # twice an hour, off-peak minutes
   workflow_dispatch:        # manual trigger from GitHub Actions tab
   push:
     branches: [master]
