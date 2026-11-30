@@ -1,150 +1,57 @@
 {
-  "updated": "2026-11-30T15:47:44.335304+00:00",
-  "count": 42,
+  "updated": "2026-11-30T15:52:23.669586+00:00",
+  "count": 36,
   "items": [
-    {
-      "title": "AI Inference Providers Failed to Detect Hacking and Prompt Theft, Says Dragos",
-      "desc": "Threat actors breached at least three AI inference providers and stole customer prompts, but none detected the intrusions until they were notified, according to cybersecurity firm Dragos. AI inference providers host AI models and sell acce ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.securityweek.com/ai-inference-providers-failed-to-detect-hacking-and-prompt-theft-says-dragos/",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "cat": "AI Security",
-      "sev": "crit"
-    },
     {
       "title": "Three breaches, endless leaks: Your AI supply chain needs canaries",
       "desc": "We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. ... (https://incidentdatabase.ai/cite/1",
       "link": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
       "date": "2026-11-28T00:00:00+00:00",
       "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"
+        }
+      ],
       "cat": "AI Security",
-      "sev": "crit"
+      "sev": "crit",
+      "score": 55.4,
+      "companies": []
     },
     {
-      "title": "Signal restricts screenshots to block AI agents from reading messages",
-      "desc": "NEW YORK, Nov 20 (Reuters) - Encrypted messaging service Signal said on Friday it would restrict screenshots to stop AI agents ​from reading private chats on phones, warning that the tech industry's push to embed AI in consumer devices was ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.reuters.com/legal/litigation/signal-restricts-screenshots-block-ai-agents-reading-messages-2026-11-20/",
+      "title": "AI Inference Providers Failed to Detect Hacking and Prompt Theft, Says Dragos",
+      "desc": "Threat actors breached at least three AI inference providers and stole customer prompts, but none detected the intrusions until they were notified, according to cybersecurity firm Dragos. AI inference providers host AI models and sell acce ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.securityweek.com/ai-inference-providers-failed-to-detect-hacking-and-prompt-theft-says-dragos/",
       "date": "2026-11-28T00:00:00+00:00",
       "source": "AI Incident DB",
-      "cat": "AI Safety",
-      "sev": "med"
-    },
-    {
-      "title": "Amazon drone crashes in Huntington Woods; NTSB weighs probe",
-      "desc": "The National Transportation Safety Board is gathering more information about a Nov. 20 Amazon delivery drone crash in Huntington Woods to determine whether to launch an investigation, the agency confirmed Sunday. The more than 80-pound Pri ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.freep.com/story/news/local/michigan/2026/11/22/ntsb-weighs-probe-of-amazon-drone-crash-in-huntington-woods/92915982007/",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "cat": "AI Safety",
-      "sev": "med"
-    },
-    {
-      "title": "Push for local control of driverless vehicles continues",
-      "desc": "Concerns are being raised over whether autonomous vehicles can drive safely on California's freeways, after the California Department of Motor Vehicles banned Waymo vehicles from all freeways last week. In San Diego, Waymo’s robotaxis aren ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.kpbs.org/news/public-safety/2026/11/18/push-for-local-control-of-driverless-vehicles-continues",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "cat": "AI Policy",
-      "sev": "med"
-    },
-    {
-      "title": "Waymo driverless vehicle gets stuck on San Diego trolley tracks",
-      "desc": "SAN DIEGO — A Waymo driverless vehicle got stuck on trolley tracks and crashed through crossing gates Monday night at the County Center/Little Italy trolley station in San Diego. The incident prompted an investigation by the Metropolitan T ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.cbs8.com/article/news/local/waymo-driverless-vehicle-gets-stuck-san-diego-trolley-tracks/509-b5564091-5174-4152-a27a-888d135f4bfc",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "cat": "Industry",
-      "sev": "med"
-    },
-    {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "desc": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "date": "2026-11-28T20:45:00+00:00",
-      "source": "TechCrunch",
-      "cat": "AI Safety",
-      "sev": "low"
-    },
-    {
-      "title": "College Board limits services as it investigates security incident",
-      "desc": "The College Board is investigating a suspected cyberattack that may have involved ARTEX, while new account creation and its financial aid application remain temporarily unavailable. The post College Board limits services as it investigates security incident appeared first on Cybe",
-      "link": "https://cyberscoop.com/college-board-data-breach-ai-tool-artex/",
-      "date": "2026-11-30T15:30:08+00:00",
-      "source": "CyberScoop",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.securityweek.com/ai-inference-providers-failed-to-detect-hacking-and-prompt-theft-says-dragos/"
+        }
+      ],
       "cat": "AI Security",
-      "sev": "low"
+      "sev": "high",
+      "score": 45.4,
+      "companies": []
     },
     {
-      "title": "Train as you fight: Why government cyber readiness must be practiced, not assumed",
-      "desc": "Checklists and response plans alone aren’t enough—agencies need realistic, military-style exercises to expose operational blind spots before an actual cyberattack strikes. The post Train as you fight: Why government cyber readiness must be practiced, not assumed appeared first on",
-      "link": "https://cyberscoop.com/government-cyber-readiness-realistic-exercises/",
-      "date": "2026-11-30T11:00:00+00:00",
-      "source": "CyberScoop",
-      "cat": "AI Security",
-      "sev": "low"
-    },
-    {
-      "title": "As Meta bets big on Muse AI agent, early safety mishaps surface",
-      "desc": "Meta’s AI agent Muse, embodied by a smiley, fuzzy mascot named Jolly, has burrowed into encrypted personal messages, supplied made-up information about purchases and sent users chats seemingly meant for other people, a fraught start for a b ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/",
+      "title": "Port St. Lucie Man Sentenced to 47 Months in Prison for Using AI to Impersonate Popular Streamer in $260,000 in Cryptocurrency Fraud Scheme",
+      "desc": "MIAMI – A Port St. Lucie man has been sentenced to 47 months in federal prison for impersonating a popular online streamer, including using artificial intelligence to mimic his voice, as part of a scheme to defraud investors of approximatel ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.justice.gov/usao-sdfl/pr/port-st-lucie-man-sentenced-47-months-prison-using-ai-impersonate-popular-streamer",
       "date": "2026-11-28T00:00:00+00:00",
       "source": "AI Incident DB",
-      "cat": "AI Safety",
-      "sev": "low"
-    },
-    {
-      "title": "Amazon delivery drone crashes into Huntington Woods garage after completing a shampoo delivery",
-      "desc": "An Amazon delivery drone crashed into a garage in Huntington Woods after completing a delivery, damaging the structure and raising new questions about the technology designed to navigate around obstacles. No one was hurt. Jim Brennan watc ... (https://incidentdatabase.ai/cite/185",
-      "link": "https://www.wxyz.com/news/amazon-delivery-drone-crashes-into-huntington-woods-garage-after-completing-a-shampoo-delivery",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "cat": "AI Safety",
-      "sev": "low"
-    },
-    {
-      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-      "desc": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
-      "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
-      "date": "2026-11-30T08:00:00+00:00",
-      "source": "Wired",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.justice.gov/usao-sdfl/pr/port-st-lucie-man-sentenced-47-months-prison-using-ai-impersonate-popular-streamer"
+        }
+      ],
       "cat": "Industry",
-      "sev": "info"
-    },
-    {
-      "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
-      "desc": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
-      "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-      "date": "2026-11-30T07:00:00+00:00",
-      "source": "Wired",
-      "cat": "Industry",
-      "sev": "info"
-    },
-    {
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "desc": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split",
-      "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "date": "2026-11-30T13:00:00+00:00",
-      "source": "MIT Tech Review",
-      "cat": "Model Releases",
-      "sev": "info"
-    },
-    {
-      "title": "AI learns from us. How can we learn from AI?",
-      "desc": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on Dec",
-      "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "date": "2026-11-30T10:00:00+00:00",
-      "source": "MIT Tech Review",
-      "cat": "Industry",
-      "sev": "info"
-    },
-    {
-      "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
-      "desc": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.",
-      "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-      "date": "2026-11-30T15:45:19+00:00",
-      "source": "TechCrunch",
-      "cat": "Industry",
-      "sev": "info"
+      "sev": "high",
+      "score": 45.4,
+      "companies": []
     },
     {
       "title": "Apple strikes deals with news publishers to make Siri AI more useful",
@@ -152,107 +59,18 @@
       "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
       "date": "2026-11-30T15:05:53+00:00",
       "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+        }
+      ],
       "cat": "AI Policy",
-      "sev": "info"
-    },
-    {
-      "title": "This startup uses AI to predict building and bridge collapses from space",
-      "desc": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
-      "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-      "date": "2026-11-30T14:23:06+00:00",
-      "source": "TechCrunch",
-      "cat": "Industry",
-      "sev": "info"
-    },
-    {
-      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "desc": "The eight-months-old startup raised a $200 million Series A led by Coatue.",
-      "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "date": "2026-11-30T14:11:43+00:00",
-      "source": "TechCrunch",
-      "cat": "Industry",
-      "sev": "info"
-    },
-    {
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "desc": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quic",
-      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "date": "2026-11-30T13:47:50+00:00",
-      "source": "TechCrunch",
-      "cat": "Model Releases",
-      "sev": "info"
-    },
-    {
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "desc": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "date": "2026-11-29T21:29:31+00:00",
-      "source": "TechCrunch",
-      "cat": "Industry",
-      "sev": "info"
-    },
-    {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "desc": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "date": "2026-11-28T17:46:47+00:00",
-      "source": "TechCrunch",
-      "cat": "AI Policy",
-      "sev": "info"
-    },
-    {
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "desc": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "date": "2026-11-28T14:00:00+00:00",
-      "source": "TechCrunch",
-      "cat": "Industry",
-      "sev": "info"
-    },
-    {
-      "title": "ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)",
-      "desc": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "link": "https://isc.sans.edu/diary/rss/33558",
-      "date": "2026-11-30T02:00:03+00:00",
-      "source": "SANS ISC",
-      "cat": "Industry",
-      "sev": "info"
-    },
-    {
-      "title": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
-      "desc": "This article is the result of a collaboration with The Sunday Times. You can find their corresponding piece here. A pilot who died when his plane crashed during a failed drug run in South America last year previously flew a multimillion dollar cocaine shipment to Australia in the",
-      "link": "https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/",
-      "date": "2026-11-28T15:04:21+00:00",
-      "source": "Bellingcat",
-      "cat": "Industry",
-      "sev": "info"
-    },
-    {
-      "title": "Cryptographers form review group in the midst of rumors over encryption discoveries",
-      "desc": "Cryptography Incident Review Group’s launch follows online speculation about possible AI advances in encryption, though no public evidence has confirmed a practical break. The post Cryptographers form review group in the midst of rumors over encryption discoveries appeared first ",
-      "link": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
-      "date": "2026-11-29T18:49:02+00:00",
-      "source": "CyberScoop",
-      "cat": "Industry",
-      "sev": "info"
-    },
-    {
-      "title": "Dayton Children’s now uses AI; Here’s how it works",
-      "desc": "DAYTON — Dayton Children’s Hospital is now using artificial intelligence. As reported on News Center 7 at 5:30, every day, nurses spend lots of time working to understand what a patient is going through. “Then you’re trying to document th ... (https://incidentdatabase.ai/cite/184",
-      "link": "https://www.whio.com/news/local/dayton-childrens-now-uses-ai-how-it-works/7PKVQUPPPBFLHDQBHMYRZNPG4U/",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "cat": "Industry",
-      "sev": "info"
-    },
-    {
-      "title": "Dayton Children’s partners with Abridge to enhance care conversations",
-      "desc": "Dayton Children’s Hospital is teaming up with Abridge to bring advanced AI technology into the exam room—helping doctors and nurses spend less time on paperwork and more time focused on patients and families. As one of the first pediatric h ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://childrensdayton.org/news/dayton-childrens-partners-abridge-enhance-care-conversations/",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "cat": "Industry",
-      "sev": "info"
+      "sev": "med",
+      "score": 41.9,
+      "companies": [
+        "Apple"
+      ]
     },
     {
       "title": "Dayton Children’s Hospital Sued Over AI Scribe Recordings of Child Patients",
@@ -260,71 +78,125 @@
       "link": "https://openclassactions.com/lawsuits/privacy/dayton-childrens-hospital-ai-recording-privacy-class-action-lawsuit.php",
       "date": "2026-11-28T00:00:00+00:00",
       "source": "AI Incident DB",
-      "cat": "Industry",
-      "sev": "info"
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://openclassactions.com/lawsuits/privacy/dayton-childrens-hospital-ai-recording-privacy-class-action-lawsuit.php"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "med",
+      "score": 35.4,
+      "companies": []
     },
     {
-      "title": "Alleged cookie thief sues Ford, Aramark for defamation",
-      "desc": "A UAW member who worked 11 years at the Ford factory that builds the bestselling Super Duty pickup trucks in Louisville, Kentucky — fired from his job by Ford Motor Co. over allegedly not paying for a $1.95 Grandma’s Chocolate Chip Cookie — ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://phoebewallhoward.substack.com/p/alleged-cookie-thief-sues-ford-aramark",
+      "title": "Signal restricts screenshots to block AI agents from reading messages",
+      "desc": "NEW YORK, Nov 20 (Reuters) - Encrypted messaging service Signal said on Friday it would restrict screenshots to stop AI agents ​from reading private chats on phones, warning that the tech industry's push to embed AI in consumer devices was ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.reuters.com/legal/litigation/signal-restricts-screenshots-block-ai-agents-reading-messages-2026-11-20/",
       "date": "2026-11-28T00:00:00+00:00",
       "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.reuters.com/legal/litigation/signal-restricts-screenshots-block-ai-agents-reading-messages-2026-11-20/"
+        }
+      ],
       "cat": "Industry",
-      "sev": "info"
+      "sev": "med",
+      "score": 35.4,
+      "companies": []
     },
     {
-      "title": "Ford worker fired over alleged cookie theft",
-      "desc": "A UAW member who worked 11 years at the Ford factory that builds the bestselling Super Duty pickup trucks in Louisville, Kentucky, was fired from his job by Ford Motor Co. over alleged non-payment for a $1.95 Grandma’s Chocolate Chip Cookie ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://phoebewallhoward.substack.com/p/ford-worker-fired-over-alleged-cookie",
+      "title": "Amazon drone crashes in Huntington Woods; NTSB weighs probe",
+      "desc": "The National Transportation Safety Board is gathering more information about a Nov. 20 Amazon delivery drone crash in Huntington Woods to determine whether to launch an investigation, the agency confirmed Sunday. The more than 80-pound Pri ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.freep.com/story/news/local/michigan/2026/11/22/ntsb-weighs-probe-of-amazon-drone-crash-in-huntington-woods/92915982007/",
       "date": "2026-11-28T00:00:00+00:00",
       "source": "AI Incident DB",
-      "cat": "Industry",
-      "sev": "info"
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.freep.com/story/news/local/michigan/2026/11/22/ntsb-weighs-probe-of-amazon-drone-crash-in-huntington-woods/92915982007/"
+        }
+      ],
+      "cat": "AI Safety",
+      "sev": "med",
+      "score": 35.4,
+      "companies": [
+        "Amazon"
+      ]
     },
     {
-      "title": "Fired Ford worker hires legal counsel, Aramark kiosks under scrutiny after cookie incident",
-      "desc": "The worker fired by Ford Motor Co. over alleged theft of a $1.95 Grandma’s Chocolate Chip Cookie — based on surveillance video provided by Aramark later proven to be misleading — has retained legal counsel known for success with defamation ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://phoebewallhoward.substack.com/p/ford-worker-hires-legal-counsel-aramark",
+      "title": "Push for local control of driverless vehicles continues",
+      "desc": "Concerns are being raised over whether autonomous vehicles can drive safely on California's freeways, after the California Department of Motor Vehicles banned Waymo vehicles from all freeways last week. In San Diego, Waymo’s robotaxis aren ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.kpbs.org/news/public-safety/2026/11/18/push-for-local-control-of-driverless-vehicles-continues",
       "date": "2026-11-28T00:00:00+00:00",
       "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.kpbs.org/news/public-safety/2026/11/18/push-for-local-control-of-driverless-vehicles-continues"
+        }
+      ],
       "cat": "Industry",
-      "sev": "info"
+      "sev": "med",
+      "score": 35.4,
+      "companies": []
     },
     {
-      "title": "Signal is Serious About Protecting Your Privacy",
-      "desc": "Privacy is our mission; it’s why we exist, and we do everything we can to protect it. This means that we are restricting the latest AI agents built into mobile operating systems from potentially capturing and storing your Signal data. We’ ... (https://incidentdatabase.ai/cite/185",
-      "link": "https://signal.org/blog/protecting-your-privacy/",
+      "title": "Waymo driverless vehicle gets stuck on San Diego trolley tracks",
+      "desc": "SAN DIEGO — A Waymo driverless vehicle got stuck on trolley tracks and crashed through crossing gates Monday night at the County Center/Little Italy trolley station in San Diego. The incident prompted an investigation by the Metropolitan T ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.cbs8.com/article/news/local/waymo-driverless-vehicle-gets-stuck-san-diego-trolley-tracks/509-b5564091-5174-4152-a27a-888d135f4bfc",
       "date": "2026-11-28T00:00:00+00:00",
       "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.cbs8.com/article/news/local/waymo-driverless-vehicle-gets-stuck-san-diego-trolley-tracks/509-b5564091-5174-4152-a27a-888d135f4bfc"
+        }
+      ],
       "cat": "Industry",
-      "sev": "info"
+      "sev": "med",
+      "score": 35.4,
+      "companies": []
     },
     {
-      "title": "Muse privacy invasions are freaking out Meta staffers, internal chats show",
-      "desc": "After some early adopters of Meta’s Muse AI agent complained that it was spying on private messages and behaving unpredictably earlier this fall, Reuters exposed internal chats showing that Meta staff had raised the same alarms. When testi ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://arstechnica.com/tech-policy/2026/11/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show/",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "cat": "Industry",
-      "sev": "info"
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "desc": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "date": "2026-11-28T17:46:47+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "med",
+      "score": 34.3,
+      "companies": [
+        "Apple",
+        "OpenAI"
+      ]
     },
     {
-      "title": "Watch new video of Amazon delivery drone crash in Huntington Woods",
-      "desc": "A Huntington Woods resident out for an afternoon walk filmed the crash of an Amazon delivery drone into a neighbor’s garage on Nov. 20. The more than 80-pound Prime Air drone had just dropped off a shampoo delivery to a nearby home when it ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.freep.com/story/news/local/michigan/oakland/2026/11/23/see-video-amazon-delivery-drone-crash-huntington-woods-garage/92925961007/",
+      "title": "As Meta bets big on Muse AI agent, early safety mishaps surface",
+      "desc": "Meta’s AI agent Muse, embodied by a smiley, fuzzy mascot named Jolly, has burrowed into encrypted personal messages, supplied made-up information about purchases and sent users chats seemingly meant for other people, a fraught start for a b ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/",
       "date": "2026-11-28T00:00:00+00:00",
       "source": "AI Incident DB",
-      "cat": "Industry",
-      "sev": "info"
-    },
-    {
-      "title": "Amazon delivery drone crashes into shed near Huntington Woods home",
-      "desc": "An Amazon delivery drone crashed into the roof of a shed in Huntington Woods after getting tangled in an electric line, DTE says. DTE said that it had to briefly de-energize the home while the drone was removed from the service drop line. ... (https://incidentdatabase.ai/cite/185",
-      "link": "https://www.cbsnews.com/detroit/news/amazon-drone-crashes-into-huntington-woods-home/",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "cat": "Industry",
-      "sev": "info"
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/"
+        }
+      ],
+      "cat": "AI Safety",
+      "sev": "low",
+      "score": 25.4,
+      "companies": [
+        "Meta"
+      ]
     },
     {
       "title": "Security event: Prompt leakage for requests in June and July of 2026",
@@ -332,8 +204,16 @@
       "link": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026",
       "date": "2026-11-28T00:00:00+00:00",
       "source": "AI Incident DB",
-      "cat": "Industry",
-      "sev": "info"
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 25.4,
+      "companies": []
     },
     {
       "title": "Together AI Discloses Prompt Leakage After a Dragos Study",
@@ -341,17 +221,335 @@
       "link": "https://tsnmedia.org/inference-prompt-leakage/",
       "date": "2026-11-28T00:00:00+00:00",
       "source": "AI Incident DB",
-      "cat": "Industry",
-      "sev": "info"
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://tsnmedia.org/inference-prompt-leakage/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 25.4,
+      "companies": []
     },
     {
-      "title": "Waymo drives on San Diego trolley tracks, reverses through crossing guard rail",
-      "desc": "SAN DIEGO (FOX 5/KUSI) -- This is the chaotic scene in Downtown San Diego as a driverless Waymo taxi rolled onto the train tracks, blocking a trolley before reversing through the crossing guard rails and forcing human drivers onto the sidew ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://fox5sandiego.com/news/local-news/san-diego/waymo-san-diego-trolley-incident/",
+      "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
+      "desc": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.",
+      "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "date": "2026-11-30T15:45:19+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.0,
+      "companies": [
+        "Nvidia"
+      ]
+    },
+    {
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "desc": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
+      "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "date": "2026-11-30T14:23:06+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.8,
+      "companies": []
+    },
+    {
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "desc": "The eight-months-old startup raised a $200 million Series A led by Coatue.",
+      "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "date": "2026-11-30T14:11:43+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.7,
+      "companies": []
+    },
+    {
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "desc": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quic",
+      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "date": "2026-11-30T13:47:50+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 21.7,
+      "companies": [
+        "Amazon",
+        "Google",
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "desc": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split",
+      "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "date": "2026-11-30T13:00:00+00:00",
+      "source": "MIT Tech Review",
+      "sources": [
+        {
+          "source": "MIT Tech Review",
+          "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.5,
+      "companies": [
+        "Mistral"
+      ]
+    },
+    {
+      "title": "AI learns from us. How can we learn from AI?",
+      "desc": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on Dec",
+      "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "date": "2026-11-30T10:00:00+00:00",
+      "source": "MIT Tech Review",
+      "sources": [
+        {
+          "source": "MIT Tech Review",
+          "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.0,
+      "companies": []
+    },
+    {
+      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+      "desc": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+      "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+      "date": "2026-11-30T08:00:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 20.7,
+      "companies": []
+    },
+    {
+      "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+      "desc": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+      "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+      "date": "2026-11-30T07:00:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 20.5,
+      "companies": [
+        "Anthropic",
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "desc": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "date": "2026-11-29T21:54:57+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 19.0,
+      "companies": []
+    },
+    {
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "desc": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "date": "2026-11-29T21:29:31+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.9,
+      "companies": []
+    },
+    {
+      "title": "Cryptographers form review group in the midst of rumors over encryption discoveries",
+      "desc": "Cryptography Incident Review Group’s launch follows online speculation about possible AI advances in encryption, though no public evidence has confirmed a practical break. The post Cryptographers form review group in the midst of rumors over encryption discoveries appeared first ",
+      "link": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+      "date": "2026-11-29T18:49:02+00:00",
+      "source": "CyberScoop",
+      "sources": [
+        {
+          "source": "CyberScoop",
+          "link": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 18.5,
+      "companies": []
+    },
+    {
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "desc": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "date": "2026-11-29T15:36:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.0,
+      "companies": []
+    },
+    {
+      "title": "Dayton Children’s now uses AI; Here’s how it works",
+      "desc": "DAYTON — Dayton Children’s Hospital is now using artificial intelligence. As reported on News Center 7 at 5:30, every day, nurses spend lots of time working to understand what a patient is going through. “Then you’re trying to document th ... (https://incidentdatabase.ai/cite/184",
+      "link": "https://www.whio.com/news/local/dayton-childrens-now-uses-ai-how-it-works/7PKVQUPPPBFLHDQBHMYRZNPG4U/",
       "date": "2026-11-28T00:00:00+00:00",
       "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.whio.com/news/local/dayton-childrens-now-uses-ai-how-it-works/7PKVQUPPPBFLHDQBHMYRZNPG4U/"
+        }
+      ],
       "cat": "Industry",
-      "sev": "info"
+      "sev": "info",
+      "score": 15.4,
+      "companies": []
+    },
+    {
+      "title": "Dayton Children’s partners with Abridge to enhance care conversations",
+      "desc": "Dayton Children’s Hospital is teaming up with Abridge to bring advanced AI technology into the exam room—helping doctors and nurses spend less time on paperwork and more time focused on patients and families. As one of the first pediatric h ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://childrensdayton.org/news/dayton-childrens-partners-abridge-enhance-care-conversations/",
+      "date": "2026-11-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://childrensdayton.org/news/dayton-childrens-partners-abridge-enhance-care-conversations/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 15.4,
+      "companies": []
+    },
+    {
+      "title": "Alleged cookie thief sues Ford, Aramark for defamation",
+      "desc": "A UAW member who worked 11 years at the Ford factory that builds the bestselling Super Duty pickup trucks in Louisville, Kentucky — fired from his job by Ford Motor Co. over allegedly not paying for a $1.95 Grandma’s Chocolate Chip Cookie — ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://phoebewallhoward.substack.com/p/alleged-cookie-thief-sues-ford-aramark",
+      "date": "2026-11-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://phoebewallhoward.substack.com/p/alleged-cookie-thief-sues-ford-aramark"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 15.4,
+      "companies": []
+    },
+    {
+      "title": "Fired Ford worker hires legal counsel, Aramark kiosks under scrutiny after cookie incident",
+      "desc": "The worker fired by Ford Motor Co. over alleged theft of a $1.95 Grandma’s Chocolate Chip Cookie — based on surveillance video provided by Aramark later proven to be misleading — has retained legal counsel known for success with defamation ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://phoebewallhoward.substack.com/p/ford-worker-hires-legal-counsel-aramark",
+      "date": "2026-11-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://phoebewallhoward.substack.com/p/ford-worker-hires-legal-counsel-aramark"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 15.4,
+      "companies": []
+    },
+    {
+      "title": "Signal is Serious About Protecting Your Privacy",
+      "desc": "Privacy is our mission; it’s why we exist, and we do everything we can to protect it. This means that we are restricting the latest AI agents built into mobile operating systems from potentially capturing and storing your Signal data. We’ ... (https://incidentdatabase.ai/cite/185",
+      "link": "https://signal.org/blog/protecting-your-privacy/",
+      "date": "2026-11-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://signal.org/blog/protecting-your-privacy/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 15.4,
+      "companies": []
+    },
+    {
+      "title": "Muse privacy invasions are freaking out Meta staffers, internal chats show",
+      "desc": "After some early adopters of Meta’s Muse AI agent complained that it was spying on private messages and behaving unpredictably earlier this fall, Reuters exposed internal chats showing that Meta staff had raised the same alarms. When testi ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://arstechnica.com/tech-policy/2026/11/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show/",
+      "date": "2026-11-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://arstechnica.com/tech-policy/2026/11/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 15.4,
+      "companies": [
+        "Meta"
+      ]
     },
     {
       "title": "Waymo Smashes Through Barrier to Reverse Off Streetcar Tracks",
@@ -359,17 +557,16 @@
       "link": "https://video.storyful.com/record/41791",
       "date": "2026-11-28T00:00:00+00:00",
       "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://video.storyful.com/record/41791"
+        }
+      ],
       "cat": "Industry",
-      "sev": "info"
-    },
-    {
-      "title": "Robotaxi Plows Through Crossing Gate After Getting Stuck on Train Tracks",
-      "desc": "A Waymo robotaxi plowed through a barrier at a rail crossing in San Diego after it got stuck on the tracks as a train was approaching, footage shows. Holly Hudson got out of her car to film the moment. She said no one was in the Waymo duri ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://video.storyful.com/record/41763",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "cat": "Industry",
-      "sev": "info"
+      "sev": "info",
+      "score": 15.4,
+      "companies": []
     },
     {
       "title": "Romanian Lawyer Barred for Two Years from Representing Applicants before the European Court of Human Rights over Unverified AI-Generated Citations",
@@ -377,8 +574,69 @@
       "link": "https://hudoc.echr.coe.int/app/conversion/pdf/?id=003-8699897-12417749&library=ECHR",
       "date": "2026-11-28T00:00:00+00:00",
       "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://hudoc.echr.coe.int/app/conversion/pdf/?id=003-8699897-12417749&library=ECHR"
+        }
+      ],
       "cat": "AI Policy",
-      "sev": "info"
+      "sev": "info",
+      "score": 15.4,
+      "companies": []
+    },
+    {
+      "title": "CEDO a interzis pentru doi ani un avocat român care a folosit citări neverificate generate de IA",
+      "desc": "Un avocat român care a folosit citări neverificate generate de inteligența artificială a primit interdicție de reprezentare sau asistare a justițiabililor în fața Curții Europene a Drepturilor Omului (CEDO) pentru o perioadă de doi ani, inf ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://agerpres.ro/2026/11/18/cedo-a-interzis-pentru-doi-ani-un-avocat-roman-care-a-folosit-citari-neverificate-generate-de-ia--1614702",
+      "date": "2026-11-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://agerpres.ro/2026/11/18/cedo-a-interzis-pentru-doi-ani-un-avocat-roman-care-a-folosit-citari-neverificate-generate-de-ia--1614702"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 15.4,
+      "companies": []
+    },
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "desc": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "date": "2026-11-28T20:45:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 14.8,
+      "companies": [
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "desc": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "date": "2026-11-28T14:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 13.7,
+      "companies": []
     }
   ]
 }
