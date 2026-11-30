@@ -325,10 +325,14 @@ async function loadAll() {
     if (!r.ok) throw new Error('fetch failed');
     const data = await r.json();
 
-    ALL = (data.items || []).map(item => {
-      const [timeStr, hours] = timeAgo(item.date);
-      return { ...item, time: timeStr, isNew: hours < 6, tags: [] };
-    });
+    const MAX_AGE_MS = 3 * 24 * 3600 * 1000;
+    ALL = (data.items || [])
+      .filter(item => !item.date || Date.now() - new Date(item.date) <= MAX_AGE_MS)
+      .sort((a, b) => new Date(b.date || 0) - new Date(a.date || 0))
+      .map(item => {
+        const [timeStr, hours] = timeAgo(item.date);
+        return { ...item, time: timeStr, isNew: hours < 6, tags: [] };
+      });
 
     const updatedAt = data.updated ? new Date(data.updated) : new Date();
     document.getElementById('last-updated').textContent =
