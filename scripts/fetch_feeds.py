@@ -68,10 +68,13 @@ def parse_date(entry):
         val = getattr(entry, attr, None)
         if val:
             try:
-                return parsedate_to_datetime(val).isoformat()
+                return parsedate_to_datetime(val)
             except Exception:
-                return val
-    return ""
+                pass
+    return None
+
+MAX_AGE_DAYS = 3  # only keep articles from the last 3 days
+NOW = datetime.now(timezone.utc)
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; AI-Monitor/1.0; +https://israelsanchezdev.github.io/ai.html)"}
 
@@ -85,7 +88,17 @@ for feed_cfg in FEEDS:
             title = clean(entry.get("title", ""))
             desc  = clean(entry.get("summary", entry.get("description", "")))[:280]
             link  = entry.get("link", "")
-            date  = parse_date(entry)
+            pub   = parse_date(entry)
+
+            # Skip articles older than MAX_AGE_DAYS
+            if pub is not None:
+                age_days = (NOW - pub).total_seconds() / 86400
+                if age_days > MAX_AGE_DAYS:
+                    continue
+                date = pub.isoformat()
+            else:
+                date = ""  # no date — include it, assume recent
+
             if not title or title.lower() in seen:
                 continue
             if not is_ai(title, desc):
@@ -115,8 +128,11 @@ try:
     if r.status_code == 200:
         for post in r.json().get("data", {}).get("children", []):
             p = post["data"]
-            title = p.get("title", "")
-            desc  = (p.get("selftext", ""))[:280]
+            title   = p.get("title", "")
+            desc    = (p.get("selftext", ""))[:280]
+            post_dt = datetime.fromtimestamp(p["created_utc"], tz=timezone.utc)
+            if (NOW - post_dt).total_seconds() / 86400 > MAX_AGE_DAYS:
+                continue
             if not title or title.lower() in seen:
                 continue
             if not is_ai(title, desc):
