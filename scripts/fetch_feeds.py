@@ -8,11 +8,11 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
 FEEDS = [
-    {"url": "https://www.theverge.com/ai-artificial-intelligence/rss/index.xml", "source": "The Verge"},
-    {"url": "https://venturebeat.com/category/ai/feed/",                          "source": "VentureBeat"},
-    {"url": "https://www.wired.com/feed/tag/ai/latest/rss",                       "source": "Wired"},
-    {"url": "https://www.technologyreview.com/topic/artificial-intelligence/feed/","source": "MIT Tech Review"},
-    {"url": "https://techcrunch.com/category/artificial-intelligence/feed/",       "source": "TechCrunch"},
+    {"url": "https://www.theverge.com/ai-artificial-intelligence/rss/index.xml", "source": "The Verge", "ai_only": True},
+    {"url": "https://venturebeat.com/category/ai/feed/",                          "source": "VentureBeat", "ai_only": True},
+    {"url": "https://www.wired.com/feed/tag/ai/latest/rss",                       "source": "Wired", "ai_only": True},
+    {"url": "https://www.technologyreview.com/topic/artificial-intelligence/feed/","source": "MIT Tech Review", "ai_only": True},
+    {"url": "https://techcrunch.com/category/artificial-intelligence/feed/",       "source": "TechCrunch", "ai_only": True},
     {"url": "https://feeds.arstechnica.com/arstechnica/technology-lab",            "source": "Ars Technica"},
     {"url": "https://www.cisa.gov/news-events/cybersecurity-advisories/feed",      "source": "CISA"},
     {"url": "https://krebsonsecurity.com/feed/",                                   "source": "Krebs on Security"},
@@ -20,8 +20,8 @@ FEEDS = [
     {"url": "https://isc.sans.edu/rssfeed_full.xml",                               "source": "SANS ISC"},
     {"url": "https://www.bellingcat.com/feed/",                                    "source": "Bellingcat"},
     {"url": "https://cyberscoop.com/feed/",                                        "source": "CyberScoop"},
-    {"url": "https://partnershiponai.org/feed/",                                   "source": "Partnership on AI"},
-    {"url": "https://incidentdatabase.ai/rss.xml",                                 "source": "AI Incident DB"},
+    {"url": "https://partnershiponai.org/feed/",                                   "source": "Partnership on AI", "ai_only": True},
+    {"url": "https://incidentdatabase.ai/rss.xml",                                 "source": "AI Incident DB", "ai_only": True},
 ]
 
 # A trailing * means "this word and anything that continues it" (hack* -> hacker, hacking).
@@ -67,6 +67,8 @@ COMPANIES = {
     "DeepSeek":  ["deepseek"],
 }
 
+AI_ONLY_SOURCES = {f["source"] for f in FEEDS if f.get("ai_only")}
+
 # Official/primary-source outlets weigh more than social posts when ranking.
 SOURCE_WEIGHT = {"CISA": 6, "AI Incident DB": 4, "SANS ISC": 3, "Krebs on Security": 3, "Bellingcat": 3}
 SEV_ORDER  = ["crit", "high", "med", "low", "info"]
@@ -78,7 +80,7 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; AI-Monitor/1.0; +https://isra
 STOPWORDS = set("""a an and are as at be by for from has have how in into is it its of on or that the
 their this to was were what when which who why will with after about over new says said say could
 would can may more than just not now out up you your our we they them his her he she been being
-amid via vs ai""".split())
+amid via vs ai post appeared first one also first""".split())
 
 
 def term_regex(terms):
@@ -137,7 +139,8 @@ def same_story(a, b):
         return True
     ta, tb = a["_tok"], b["_tok"]
     shared = len(ta & tb)
-    return shared >= 4 and shared / min(len(ta), len(tb)) >= 0.5
+    ratio = shared / max(1, min(len(ta), len(tb)))
+    return (shared >= 6 and ratio >= 0.35) or (shared >= 4 and ratio >= 0.6)
 
 
 def parse_date(entry):
@@ -196,7 +199,10 @@ def fetch_raw():
 def process(raw, now):
     items = []
     for it in raw:
-        if not it["title"] or not is_ai(it["title"], it["desc"]):
+        if not it["title"]:
+            continue
+        trusted = it["source"] in AI_ONLY_SOURCES or it["source"].startswith("Reddit")
+        if not trusted and not is_ai(it["title"], it["desc"]):
             continue
         if it["date"]:
             age_h = (now - datetime.fromisoformat(it["date"])).total_seconds() / 3600
@@ -255,26 +261,12 @@ def process(raw, now):
     return out
 
 
-def company_summary(items):
-    summary = []
-    for name in COMPANIES:
-        hits = [i for i in items if name in i["companies"]]
-        if not hits:
-            continue
-        worst = min(hits, key=lambda i: SEV_ORDER.index(i["sev"]))["sev"]
-        summary.append({"name": name, "count": len(hits), "worst": worst,
-                        "top": max(hits, key=lambda i: i["score"])["title"]})
-    summary.sort(key=lambda s: (SEV_ORDER.index(s["worst"]), -s["count"]))
-    return summary
-
-
 def main():
     now = datetime.now(timezone.utc)
     items = process(fetch_raw(), now)[:120]
     os.makedirs("data", exist_ok=True)
     with open("data/ai-news.json", "w", encoding="utf-8") as f:
-        json.dump({"updated": now.isoformat(), "count": len(items),
-                   "companies": company_summary(items), "items": items},
+        json.dump({"updated": now.isoformat(), "count": len(items), "items": items},
                   f, ensure_ascii=False, indent=2)
     print(f"Done: {len(items)} stories written to data/ai-news.json")
 
