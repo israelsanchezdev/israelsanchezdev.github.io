@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T15:52:23.669586+00:00",
-  "count": 36,
+  "updated": "2026-11-30T21:52:17.892206+00:00",
+  "count": 50,
   "items": [
     {
       "title": "Three breaches, endless leaks: Your AI supply chain needs canaries",
@@ -16,7 +16,60 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 55.4,
+      "score": 54.4,
+      "companies": []
+    },
+    {
+      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+      "desc": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
+      "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+      "date": "2026-11-30T18:02:03+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "high",
+      "score": 51.4,
+      "companies": [
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "desc": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factori",
+      "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "date": "2026-11-30T16:40:30+00:00",
+      "source": "MIT Tech Review",
+      "sources": [
+        {
+          "source": "MIT Tech Review",
+          "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "high",
+      "score": 51.1,
+      "companies": []
+    },
+    {
+      "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+      "desc": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
+      "link": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+      "date": "2026-11-30T15:48:50+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 51.0,
       "companies": []
     },
     {
@@ -33,7 +86,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.4,
+      "score": 44.4,
       "companies": []
     },
     {
@@ -50,8 +103,63 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 45.4,
+      "score": 44.4,
       "companies": []
+    },
+    {
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "desc": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "date": "2026-11-30T20:09:28+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "med",
+      "score": 41.7,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+      "desc": "An attacker automated the exploitation of the critical 'React2Shell' Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
+      "link": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+      "date": "2026-11-30T19:36:32+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 41.6,
+      "companies": []
+    },
+    {
+      "title": "Google backtracks on controversial AI training policy",
+      "desc": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "date": "2026-11-30T16:44:41+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "med",
+      "score": 41.1,
+      "companies": [
+        "Google"
+      ]
     },
     {
       "title": "Apple strikes deals with news publishers to make Siri AI more useful",
@@ -67,7 +175,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 41.9,
+      "score": 40.9,
       "companies": [
         "Apple"
       ]
@@ -86,7 +194,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 35.4,
+      "score": 34.4,
       "companies": []
     },
     {
@@ -103,7 +211,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 35.4,
+      "score": 34.4,
       "companies": []
     },
     {
@@ -120,7 +228,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 35.4,
+      "score": 34.4,
       "companies": [
         "Amazon"
       ]
@@ -139,7 +247,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 35.4,
+      "score": 34.4,
       "companies": []
     },
     {
@@ -156,7 +264,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 35.4,
+      "score": 34.4,
       "companies": []
     },
     {
@@ -173,10 +281,29 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 34.3,
+      "score": 33.3,
       "companies": [
         "Apple",
         "OpenAI"
+      ]
+    },
+    {
+      "title": "Anthropic announces six-week delay for latest frontier model to address security",
+      "desc": "The delay gives researchers time to develop new protections, with CEO Dario Amodei said he could delay it further “if we are not satisfied with our safety and security progress by January.” The post Anthropic announces six-week delay for latest frontier model to address security ",
+      "link": "https://cyberscoop.com/anthropic-delays-frontier-ai-model-safety-safeguards/",
+      "date": "2026-11-30T18:35:27+00:00",
+      "source": "CyberScoop",
+      "sources": [
+        {
+          "source": "CyberScoop",
+          "link": "https://cyberscoop.com/anthropic-delays-frontier-ai-model-safety-safeguards/"
+        }
+      ],
+      "cat": "AI Safety",
+      "sev": "low",
+      "score": 31.5,
+      "companies": [
+        "Anthropic"
       ]
     },
     {
@@ -193,7 +320,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 25.4,
+      "score": 24.4,
       "companies": [
         "Meta"
       ]
@@ -212,7 +339,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 25.4,
+      "score": 24.4,
       "companies": []
     },
     {
@@ -229,12 +356,142 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 25.4,
+      "score": 24.4,
       "companies": []
     },
     {
-      "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
-      "desc": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "desc": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "date": "2026-11-30T21:17:40+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 21.9,
+      "companies": [
+        "Anthropic",
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "desc": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "date": "2026-11-30T20:13:36+00:00",
+      "source": "Ars Technica",
+      "sources": [
+        {
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.7,
+      "companies": [
+        "Amazon"
+      ]
+    },
+    {
+      "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
+      "desc": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.",
+      "link": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+      "date": "2026-11-30T19:15:23+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 21.6,
+      "companies": []
+    },
+    {
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "desc": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields ",
+      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "date": "2026-11-30T18:19:07+00:00",
+      "source": "MIT Tech Review",
+      "sources": [
+        {
+          "source": "MIT Tech Review",
+          "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "desc": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "date": "2026-11-30T17:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.2,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "desc": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "date": "2026-11-30T16:15:45+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 21.1,
+      "companies": [
+        "Nvidia"
+      ]
+    },
+    {
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "desc": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "date": "2026-11-30T15:59:45+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 21.0,
+      "companies": [
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "desc": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
       "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
       "date": "2026-11-30T15:45:19+00:00",
       "source": "TechCrunch",
@@ -246,14 +503,14 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.0,
       "companies": [
         "Nvidia"
       ]
     },
     {
       "title": "This startup uses AI to predict building and bridge collapses from space",
-      "desc": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
+      "desc": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
       "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
       "date": "2026-11-30T14:23:06+00:00",
       "source": "TechCrunch",
@@ -265,12 +522,12 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 20.8,
       "companies": []
     },
     {
       "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "desc": "The eight-months-old startup raised a $200 million Series A led by Coatue.",
+      "desc": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
       "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
       "date": "2026-11-30T14:11:43+00:00",
       "source": "TechCrunch",
@@ -282,12 +539,12 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 20.7,
       "companies": []
     },
     {
       "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "desc": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quic",
+      "desc": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
       "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
       "date": "2026-11-30T13:47:50+00:00",
       "source": "TechCrunch",
@@ -299,7 +556,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.7,
+      "score": 20.7,
       "companies": [
         "Amazon",
         "Google",
@@ -320,7 +577,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 20.5,
       "companies": [
         "Mistral"
       ]
@@ -339,7 +596,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.0,
       "companies": []
     },
     {
@@ -356,7 +613,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 19.7,
       "companies": []
     },
     {
@@ -373,7 +630,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 19.5,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -393,7 +650,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -410,7 +667,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -427,7 +684,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.5,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -444,7 +701,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.0,
       "companies": []
     },
     {
@@ -461,7 +718,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -478,7 +735,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -495,7 +752,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -512,7 +769,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -529,7 +786,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -546,7 +803,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 14.4,
       "companies": [
         "Meta"
       ]
@@ -565,7 +822,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -582,7 +839,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 15.4,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -599,7 +856,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -616,7 +873,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 13.8,
       "companies": [
         "Anthropic"
       ]
@@ -635,7 +892,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.7,
+      "score": 12.7,
       "companies": []
     }
   ]
