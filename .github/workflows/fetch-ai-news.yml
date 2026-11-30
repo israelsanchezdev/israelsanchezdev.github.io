@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '0 * * * *'   # every hour
   workflow_dispatch:        # manual trigger from GitHub Actions tab
+  push:
+    branches: [master]
+    paths:
+      - 'scripts/fetch_feeds.py'
+      - '.github/workflows/fetch-ai-news.yml'
 
 permissions:
   contents: write
@@ -35,7 +40,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else
-            git commit -m "chore: update AI news data [skip ci]"
+            git commit -m "chore: update AI news data"
             git pull --rebase origin master
             git push origin master
           fi
