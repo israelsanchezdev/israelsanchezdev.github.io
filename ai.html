@@ -93,7 +93,7 @@ body { padding: 0 max(16px, env(safe-area-inset-left,0px)); }
   display: grid; grid-template-columns: 210px 1fr;
   gap: 18px; padding-block: 18px; align-items: start;
 }
-@media (max-width: 680px) { .layout { grid-template-columns: 1fr; } .sidebar { display: none; } }
+
 
 /* sidebar */
 .sidebar { position: sticky; top: 108px; display: flex; flex-direction: column; gap: 14px; }
@@ -107,6 +107,8 @@ body { padding: 0 max(16px, env(safe-area-inset-left,0px)); }
 .citem { display: flex; align-items: center; justify-content: space-between; padding: 4px 0; font-size: 11px; color: var(--muted); }
 .citem + .citem { border-top: 1px solid var(--border); }
 .cnum  { font-family: 'JetBrains Mono', monospace; font-size: 10px; background: var(--surface2); border-radius: 4px; padding: 1px 5px; }
+
+@media (max-width: 680px) { .layout { grid-template-columns: 1fr; } .sidebar { order: 2; position: static; } }
 
 /* feed */
 .feed { display: flex; flex-direction: column; gap: 9px; }
@@ -161,8 +163,34 @@ body { padding: 0 max(16px, env(safe-area-inset-left,0px)); }
 .cfoot  { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 1px; }
 .csrc   { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--accent); }
 .ctime  { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--muted); }
-.tags   { display: flex; gap: 4px; flex-wrap: wrap; }
-.tag    { font-size: 10px; padding: 1px 6px; border-radius: 20px; background: var(--surface2); color: var(--muted); border: 1px solid var(--border); }
+.ctitle a { color: inherit; text-decoration: none; }
+.ctitle a:hover { color: var(--accent); }
+.csrc a { color: var(--accent); text-decoration: none; }
+.csrc a:hover { text-decoration: underline; }
+.corro {
+  font-family: 'JetBrains Mono', monospace; font-size: 9px; font-weight: 500; letter-spacing: .06em;
+  padding: 2px 6px; border-radius: 3px; background: var(--adim); color: var(--accent); border: 1px solid var(--accent);
+}
+
+/* top signals */
+.signals { background: var(--surface); border: 1px solid var(--border); border-radius: 9px; padding: 12px 15px; margin-bottom: 14px; display: none; }
+.signals h3 { font-size: 10px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+.sig { display: flex; align-items: baseline; gap: 9px; padding: 7px 0; text-decoration: none; color: var(--fg); }
+.sig + .sig { border-top: 1px solid var(--border); }
+.sig .sdot { transform: translateY(-1px); }
+.sigt { flex: 1; font-size: 13px; font-weight: 600; line-height: 1.35; }
+.sig:hover .sigt { color: var(--accent); }
+.sigm { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--muted); white-space: nowrap; }
+
+/* company watch */
+.co {
+  display: flex; align-items: center; justify-content: space-between; gap: 6px; width: calc(100% + 12px);
+  margin: 0 -6px; padding: 5px 6px; border: none; border-radius: 5px; background: none;
+  color: var(--fg); font-family: inherit; font-size: 12px; text-align: left; cursor: pointer;
+}
+.co:hover { background: var(--surface2); }
+.co.active { background: var(--adim); color: var(--accent); }
+.co-hint { font-size: 10px; color: var(--muted); margin-top: 8px; }
 </style>
 </head>
 <body>
@@ -219,6 +247,11 @@ body { padding: 0 max(16px, env(safe-area-inset-left,0px)); }
       <h3>By Category</h3>
       <div id="cat-stats"></div>
     </div>
+    <div class="sblock" id="co-block" style="display:none">
+      <h3>Company Watch</h3>
+      <div id="co-list"></div>
+      <div class="co-hint">Click a company to filter. Dot = most severe story.</div>
+    </div>
     <div class="sblock">
       <h3>Sources</h3>
       <div style="font-size:11px;color:var(--muted);line-height:1.8">
@@ -228,6 +261,10 @@ body { padding: 0 max(16px, env(safe-area-inset-left,0px)); }
   </aside>
 
   <main>
+    <div class="signals" id="signals">
+      <h3>Top Signals</h3>
+      <div id="sig-list"></div>
+    </div>
     <div class="feed" id="feed">
       <div class="skel-wrap" id="skels">
         <div class="skel-card"><div class="skel-line" style="width:30%"></div><div class="skel-line" style="width:85%"></div><div class="skel-line" style="width:65%"></div></div>
@@ -255,41 +292,84 @@ function timeAgo(dateStr) {
 }
 
 let ALL = [];
-let activeSev = 'all', activeCat = 'all', searchQ = '';
+let activeSev = 'all', activeCat = 'all', activeCompany = '', searchQ = '';
+const SEV_RANK = { crit: 0, high: 1, med: 2, low: 3, info: 4 };
+const SEV_PTS  = { crit: 50, high: 40, med: 30, low: 20, info: 10 };
 
 function esc(s) {
   return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 }
 
+function safeUrl(u) {
+  return /^https?:\/\//i.test(u || '') ? u : '';
+}
+
+function link(url, text) {
+  const u = safeUrl(url);
+  return u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(text)}</a>` : esc(text);
+}
+
 function renderCard(a) {
-  const tags = (a.tags||[]).map(t => `<span class="tag">#${esc(t)}</span>`).join('');
-  const href = a.link ? ` href="${esc(a.link)}" target="_blank" rel="noopener"` : '';
-  return `<a class="card"${href}>
+  const n = a.sources.length;
+  return `<article class="card">
     <div class="cstripe ${a.sev}"></div>
     <div class="cbody">
       <div class="ctop">
         <span class="sbadge ${a.sev}">${a.sev.toUpperCase()}</span>
         <span class="catbadge">${esc(a.cat)}</span>
+        ${n > 1 ? `<span class="corro">${n} SOURCES</span>` : ''}
         ${a.isNew ? '<span class="newbadge">NEW</span>' : ''}
       </div>
-      <div class="ctitle">${esc(a.title)}</div>
+      <div class="ctitle">${link(a.link, a.title)}</div>
       ${a.desc ? `<div class="cdesc">${esc(a.desc)}</div>` : ''}
       <div class="cfoot">
-        <span class="csrc">${esc(a.source)}</span>
+        <span class="csrc">${a.sources.map(s => link(s.link, s.source)).join(' · ')}</span>
         <span class="ctime">${esc(a.time)}</span>
-        ${tags ? `<div class="tags">${tags}</div>` : ''}
       </div>
     </div>
-  </a>`;
+  </article>`;
+}
+
+function renderSignals() {
+  const top = [...ALL].sort((a, b) => b.score - a.score).slice(0, 5);
+  document.getElementById('signals').style.display = top.length ? 'block' : 'none';
+  document.getElementById('sig-list').innerHTML = top.map(a => {
+    const u = safeUrl(a.link);
+    const n = a.sources.length;
+    return `<a class="sig"${u ? ` href="${esc(u)}" target="_blank" rel="noopener"` : ''}>
+      <span class="sdot" style="background:var(--${a.sev})"></span>
+      <span class="sigt">${esc(a.title)}</span>
+      <span class="sigm">${n > 1 ? n + ' sources · ' : ''}${esc(a.time)}</span>
+    </a>`;
+  }).join('');
+}
+
+function renderCompanies() {
+  const stats = {};
+  ALL.forEach(a => a.companies.forEach(c => {
+    const s = stats[c] || (stats[c] = { count: 0, worst: 'info' });
+    s.count++;
+    if (SEV_RANK[a.sev] < SEV_RANK[s.worst]) s.worst = a.sev;
+  }));
+  const rows = Object.entries(stats)
+    .sort((a, b) => SEV_RANK[a[1].worst] - SEV_RANK[b[1].worst] || b[1].count - a[1].count);
+  document.getElementById('co-block').style.display = rows.length ? 'block' : 'none';
+  document.getElementById('co-list').innerHTML = rows.map(([name, s]) =>
+    `<button class="co${name === activeCompany ? ' active' : ''}" data-co="${esc(name)}">
+      <span class="sname"><span class="sdot" style="background:var(--${s.worst})"></span>${esc(name)}</span>
+      <span class="cnum">${s.count}</span>
+    </button>`).join('');
 }
 
 function getFiltered() {
   return ALL.filter(a => {
     if (activeSev !== 'all' && a.sev !== activeSev) return false;
     if (activeCat !== 'all' && a.cat !== activeCat) return false;
+    if (activeCompany && !a.companies.includes(activeCompany)) return false;
     if (searchQ) {
       const q = searchQ.toLowerCase();
-      if (![a.title, a.desc, a.source, ...(a.tags||[])].some(s => s.toLowerCase().includes(q))) return false;
+      const hay = [a.title, a.desc, ...a.sources.map(s => s.source), ...a.companies];
+      if (!hay.some(s => (s || '').toLowerCase().includes(q))) return false;
     }
     return true;
   });
@@ -331,7 +411,15 @@ async function loadAll() {
       .sort((a, b) => new Date(b.date || 0) - new Date(a.date || 0))
       .map(item => {
         const [timeStr, hours] = timeAgo(item.date);
-        return { ...item, time: timeStr, isNew: hours < 6, tags: [] };
+        const sev = SEV_RANK[item.sev] !== undefined ? item.sev : 'info';
+        return {
+          ...item, sev,
+          time: timeStr,
+          isNew: hours < 6,
+          sources: item.sources?.length ? item.sources : [{ source: item.source, link: item.link }],
+          companies: item.companies || [],
+          score: typeof item.score === 'number' ? item.score : SEV_PTS[sev] + Math.max(0, 12 - hours / 6),
+        };
       });
 
     const updatedAt = data.updated ? new Date(data.updated) : new Date();
@@ -339,6 +427,8 @@ async function loadAll() {
       updatedAt.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
 
     renderSidebar();
+    renderCompanies();
+    renderSignals();
     renderFeed();
   } catch(e) {
     document.getElementById('skels')?.remove();
@@ -363,6 +453,11 @@ document.getElementById('cat-chips').addEventListener('click', e => {
   const b = e.target.closest('[data-cat]'); if (!b) return;
   document.querySelectorAll('#cat-chips .chip').forEach(c => c.classList.remove('active'));
   b.classList.add('active'); activeCat = b.dataset.cat; renderFeed();
+});
+document.getElementById('co-list').addEventListener('click', e => {
+  const b = e.target.closest('[data-co]'); if (!b) return;
+  activeCompany = activeCompany === b.dataset.co ? '' : b.dataset.co;
+  renderCompanies(); renderFeed();
 });
 document.getElementById('search').addEventListener('input', e => {
   searchQ = e.target.value.trim(); renderFeed();
