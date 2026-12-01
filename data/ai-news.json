@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T08:00:23.678596+00:00",
-  "count": 33,
+  "updated": "2026-12-01T08:30:17.512997+00:00",
+  "count": 34,
   "items": [
     {
       "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.4,
+      "score": 50.3,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 49.7,
+      "score": 49.6,
       "companies": [
         "Anthropic"
       ]
@@ -69,7 +69,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.3,
+      "score": 49.2,
       "companies": []
     },
     {
@@ -86,7 +86,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.0,
+      "score": 39.9,
       "companies": [
         "OpenAI"
       ]
@@ -122,7 +122,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.5,
+      "score": 39.4,
       "companies": [
         "Google"
       ]
@@ -141,7 +141,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.2,
+      "score": 39.1,
       "companies": [
         "Apple"
       ]
@@ -160,7 +160,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 31.6,
+      "score": 31.5,
       "companies": [
         "Apple",
         "OpenAI"
@@ -180,10 +180,27 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.8,
+      "score": 29.7,
       "companies": [
         "Anthropic"
       ]
+    },
+    {
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "desc": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "date": "2026-12-01T08:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": []
     },
     {
       "title": "Anthropic’s quantum research is a reason to pay attention, not a reason to worry",
@@ -199,7 +216,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": [
         "Anthropic"
       ]
@@ -218,7 +235,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": []
     },
     {
@@ -235,7 +252,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -274,7 +291,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -291,7 +308,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -308,7 +325,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": [
         "Google"
       ]
@@ -327,7 +344,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": [
         "Nvidia"
       ]
@@ -346,7 +363,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": [
         "Anthropic"
       ]
@@ -365,7 +382,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": [
         "Nvidia"
       ]
@@ -384,7 +401,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -401,7 +418,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": []
     },
     {
@@ -418,7 +435,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": [
         "Amazon",
         "Google",
@@ -439,7 +456,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": [
         "Mistral"
       ]
@@ -458,7 +475,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
@@ -475,7 +492,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -492,7 +509,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -512,7 +529,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -546,7 +563,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": []
     },
     {
@@ -563,7 +580,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.3,
+      "score": 15.2,
       "companies": []
     },
     {
@@ -580,7 +597,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.1,
+      "score": 12.0,
       "companies": [
         "Anthropic"
       ]
@@ -599,7 +616,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.0,
+      "score": 10.9,
       "companies": []
     }
   ]
