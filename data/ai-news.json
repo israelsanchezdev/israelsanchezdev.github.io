@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T13:00:23.207245+00:00",
-  "count": 40,
+  "updated": "2026-12-01T13:30:17.151387+00:00",
+  "count": 41,
   "items": [
     {
       "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.5,
+      "score": 49.4,
       "companies": []
     },
     {
@@ -52,7 +52,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 48.6,
+      "score": 48.5,
       "companies": []
     },
     {
@@ -69,7 +69,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.5,
+      "score": 48.4,
       "companies": []
     },
     {
@@ -86,12 +86,12 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 44.3,
+      "score": 44.2,
       "companies": []
     },
     {
       "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "desc": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of speculation among AI and security researchers about a “bombshell” brea",
+      "desc": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshel",
       "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
       "date": "2026-12-01T10:25:16+00:00",
       "source": "MIT Tech Review",
@@ -103,7 +103,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.6,
+      "score": 41.5,
       "companies": [
         "Anthropic"
       ]
@@ -122,7 +122,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.2,
+      "score": 39.1,
       "companies": [
         "OpenAI"
       ]
@@ -141,7 +141,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.1,
+      "score": 39.0,
       "companies": []
     },
     {
@@ -158,7 +158,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 38.6,
+      "score": 38.5,
       "companies": [
         "Google"
       ]
@@ -196,7 +196,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 30.8,
+      "score": 30.7,
       "companies": [
         "Apple",
         "OpenAI"
@@ -216,10 +216,27 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.9,
+      "score": 28.8,
       "companies": [
         "Anthropic"
       ]
+    },
+    {
+      "title": "Securing the enterprise with AI detection and response",
+      "desc": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which f",
+      "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "date": "2026-12-01T13:00:00+00:00",
+      "source": "MIT Tech Review",
+      "sources": [
+        {
+          "source": "MIT Tech Review",
+          "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": []
     },
     {
       "title": "Raising the stakes for enterprise networks with AI modernization",
@@ -235,7 +252,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": []
     },
     {
@@ -252,7 +269,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -269,7 +286,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -303,7 +320,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -320,7 +337,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": [
         "Anthropic"
       ]
@@ -339,7 +356,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -356,7 +373,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -376,7 +393,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": [
         "Amazon"
       ]
@@ -412,7 +429,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": []
     },
     {
@@ -429,7 +446,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": [
         "Google"
       ]
@@ -467,7 +484,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": [
         "Anthropic"
       ]
@@ -486,7 +503,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": [
         "Nvidia"
       ]
@@ -505,7 +522,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": []
     },
     {
@@ -522,7 +539,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": []
     },
     {
@@ -539,7 +556,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": [
         "Amazon",
         "Google",
@@ -560,7 +577,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": [
         "Mistral"
       ]
@@ -579,7 +596,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": []
     },
     {
@@ -596,7 +613,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.2,
+      "score": 17.1,
       "companies": []
     },
     {
@@ -613,7 +630,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -633,7 +650,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.5,
+      "score": 15.4,
       "companies": []
     },
     {
@@ -650,7 +667,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -667,7 +684,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": []
     },
     {
@@ -684,7 +701,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": []
     },
     {
@@ -701,7 +718,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.3,
+      "score": 11.2,
       "companies": [
         "Anthropic"
       ]
@@ -720,7 +737,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.2,
+      "score": 10.1,
       "companies": []
     }
   ]
