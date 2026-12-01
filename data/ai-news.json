@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T20:00:20.726366+00:00",
+  "updated": "2026-12-01T20:30:22.244026+00:00",
   "count": 48,
   "items": [
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.4,
+      "score": 48.3,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 47.7,
+      "score": 47.6,
       "companies": [
         "Anthropic"
       ]
@@ -86,7 +86,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.3,
+      "score": 47.2,
       "companies": []
     },
     {
@@ -103,7 +103,24 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 43.1,
+      "score": 43.0,
+      "companies": []
+    },
+    {
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "desc": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "date": "2026-12-01T20:16:23+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "med",
+      "score": 42.0,
       "companies": []
     },
     {
@@ -120,7 +137,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.4,
+      "score": 40.3,
       "companies": [
         "Anthropic"
       ]
@@ -139,7 +156,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.0,
+      "score": 37.9,
       "companies": [
         "OpenAI"
       ]
@@ -175,7 +192,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 37.5,
+      "score": 37.4,
       "companies": [
         "Google"
       ]
@@ -194,7 +211,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 37.2,
+      "score": 37.1,
       "companies": [
         "Apple"
       ]
@@ -213,7 +230,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 31.8,
+      "score": 31.7,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -233,9 +250,28 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.8,
+      "score": 27.7,
       "companies": [
         "Anthropic"
+      ]
+    },
+    {
+      "title": "Meta’s Muse Charm is officially on sale",
+      "desc": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+      "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "date": "2026-12-01T20:11:18+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": [
+        "Meta"
       ]
     },
     {
@@ -252,7 +288,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": [
         "Anthropic"
       ]
@@ -271,7 +307,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": [
         "Amazon"
       ]
@@ -290,7 +326,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": [
         "Amazon"
       ]
@@ -326,7 +362,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -362,7 +398,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -379,7 +415,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": [
         "Nvidia"
       ]
@@ -398,7 +434,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": []
     },
     {
@@ -415,7 +451,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": []
     },
     {
@@ -432,7 +468,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -449,7 +485,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -466,7 +502,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": []
     },
     {
@@ -483,7 +519,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": []
     },
     {
@@ -500,7 +536,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": []
     },
     {
@@ -517,7 +553,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": []
     },
     {
@@ -534,7 +570,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": [
         "Anthropic"
       ]
@@ -553,7 +589,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -570,7 +606,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -609,7 +645,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -626,7 +662,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": []
     },
     {
@@ -643,7 +679,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": [
         "Google"
       ]
@@ -662,7 +698,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": [
         "Nvidia"
       ]
@@ -681,7 +717,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": [
         "Anthropic"
       ]
@@ -700,7 +736,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": [
         "Nvidia"
       ]
@@ -719,7 +755,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": []
     },
     {
@@ -736,29 +772,8 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
-    },
-    {
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "desc": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
-      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "date": "2026-11-30T13:47:50+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 17.0,
-      "companies": [
-        "Amazon",
-        "Google",
-        "Microsoft"
-      ]
     },
     {
       "title": "Greater Zurich: A frontier lab for physical AI",
@@ -774,7 +789,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": [
         "Mistral"
       ]
@@ -793,7 +808,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -810,7 +825,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": []
     },
     {
@@ -827,28 +842,11 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": [
         "Anthropic",
         "OpenAI"
       ]
-    },
-    {
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "desc": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "date": "2026-11-29T21:54:57+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.3,
-      "companies": []
     },
     {
       "title": "Cryptographers form review group in the midst of rumors over encryption discoveries",
@@ -864,7 +862,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": []
     }
   ]
