@@ -1,24 +1,7 @@
 {
-  "updated": "2026-11-30T23:30:23.943070+00:00",
-  "count": 51,
+  "updated": "2026-12-01T00:00:24.739054+00:00",
+  "count": 31,
   "items": [
-    {
-      "title": "Three breaches, endless leaks: Your AI supply chain needs canaries",
-      "desc": "We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "crit",
-      "score": 54.1,
-      "companies": []
-    },
     {
       "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
       "desc": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
@@ -33,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.8,
+      "score": 51.7,
       "companies": []
     },
     {
@@ -50,7 +33,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 51.1,
+      "score": 51.0,
       "companies": [
         "Anthropic"
       ]
@@ -69,7 +52,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 50.9,
+      "score": 50.8,
       "companies": []
     },
     {
@@ -86,41 +69,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.7,
-      "companies": []
-    },
-    {
-      "title": "AI Inference Providers Failed to Detect Hacking and Prompt Theft, Says Dragos",
-      "desc": "Threat actors breached at least three AI inference providers and stole customer prompts, but none detected the intrusions until they were notified, according to cybersecurity firm Dragos. AI inference providers host AI models and sell acce ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.securityweek.com/ai-inference-providers-failed-to-detect-hacking-and-prompt-theft-says-dragos/",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.securityweek.com/ai-inference-providers-failed-to-detect-hacking-and-prompt-theft-says-dragos/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 44.1,
-      "companies": []
-    },
-    {
-      "title": "Port St. Lucie Man Sentenced to 47 Months in Prison for Using AI to Impersonate Popular Streamer in $260,000 in Cryptocurrency Fraud Scheme",
-      "desc": "MIAMI – A Port St. Lucie man has been sentenced to 47 months in federal prison for impersonating a popular online streamer, including using artificial intelligence to mimic his voice, as part of a scheme to defraud investors of approximatel ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.justice.gov/usao-sdfl/pr/port-st-lucie-man-sentenced-47-months-prison-using-ai-impersonate-popular-streamer",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.justice.gov/usao-sdfl/pr/port-st-lucie-man-sentenced-47-months-prison-using-ai-impersonate-popular-streamer"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "high",
-      "score": 44.1,
+      "score": 50.6,
       "companies": []
     },
     {
@@ -156,7 +105,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.4,
+      "score": 41.3,
       "companies": []
     },
     {
@@ -173,7 +122,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 40.9,
+      "score": 40.8,
       "companies": [
         "Google"
       ]
@@ -192,97 +141,10 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 40.6,
+      "score": 40.5,
       "companies": [
         "Apple"
       ]
-    },
-    {
-      "title": "Dayton Children’s Hospital Sued Over AI Scribe Recordings of Child Patients",
-      "desc": "Child patients of Dayton Children’s Hospital and their parents may be covered by a proposed class action alleging the hospital used an Abridge AI transcription tool to record doctor visits with minors and that the recordings were used to tr ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://openclassactions.com/lawsuits/privacy/dayton-childrens-hospital-ai-recording-privacy-class-action-lawsuit.php",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://openclassactions.com/lawsuits/privacy/dayton-childrens-hospital-ai-recording-privacy-class-action-lawsuit.php"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "med",
-      "score": 34.1,
-      "companies": []
-    },
-    {
-      "title": "Signal restricts screenshots to block AI agents from reading messages",
-      "desc": "NEW YORK, Nov 20 (Reuters) - Encrypted messaging service Signal said on Friday it would restrict screenshots to stop AI agents ​from reading private chats on phones, warning that the tech industry's push to embed AI in consumer devices was ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.reuters.com/legal/litigation/signal-restricts-screenshots-block-ai-agents-reading-messages-2026-11-20/",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.reuters.com/legal/litigation/signal-restricts-screenshots-block-ai-agents-reading-messages-2026-11-20/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "med",
-      "score": 34.1,
-      "companies": []
-    },
-    {
-      "title": "Amazon drone crashes in Huntington Woods; NTSB weighs probe",
-      "desc": "The National Transportation Safety Board is gathering more information about a Nov. 20 Amazon delivery drone crash in Huntington Woods to determine whether to launch an investigation, the agency confirmed Sunday. The more than 80-pound Pri ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.freep.com/story/news/local/michigan/2026/11/22/ntsb-weighs-probe-of-amazon-drone-crash-in-huntington-woods/92915982007/",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.freep.com/story/news/local/michigan/2026/11/22/ntsb-weighs-probe-of-amazon-drone-crash-in-huntington-woods/92915982007/"
-        }
-      ],
-      "cat": "AI Safety",
-      "sev": "med",
-      "score": 34.1,
-      "companies": [
-        "Amazon"
-      ]
-    },
-    {
-      "title": "Push for local control of driverless vehicles continues",
-      "desc": "Concerns are being raised over whether autonomous vehicles can drive safely on California's freeways, after the California Department of Motor Vehicles banned Waymo vehicles from all freeways last week. In San Diego, Waymo’s robotaxis aren ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.kpbs.org/news/public-safety/2026/11/18/push-for-local-control-of-driverless-vehicles-continues",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.kpbs.org/news/public-safety/2026/11/18/push-for-local-control-of-driverless-vehicles-continues"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "med",
-      "score": 34.1,
-      "companies": []
-    },
-    {
-      "title": "Waymo driverless vehicle gets stuck on San Diego trolley tracks",
-      "desc": "SAN DIEGO — A Waymo driverless vehicle got stuck on trolley tracks and crashed through crossing gates Monday night at the County Center/Little Italy trolley station in San Diego. The incident prompted an investigation by the Metropolitan T ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.cbs8.com/article/news/local/waymo-driverless-vehicle-gets-stuck-san-diego-trolley-tracks/509-b5564091-5174-4152-a27a-888d135f4bfc",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.cbs8.com/article/news/local/waymo-driverless-vehicle-gets-stuck-san-diego-trolley-tracks/509-b5564091-5174-4152-a27a-888d135f4bfc"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "med",
-      "score": 34.1,
-      "companies": []
     },
     {
       "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
@@ -318,63 +180,10 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 31.2,
+      "score": 31.1,
       "companies": [
         "Anthropic"
       ]
-    },
-    {
-      "title": "As Meta bets big on Muse AI agent, early safety mishaps surface",
-      "desc": "Meta’s AI agent Muse, embodied by a smiley, fuzzy mascot named Jolly, has burrowed into encrypted personal messages, supplied made-up information about purchases and sent users chats seemingly meant for other people, a fraught start for a b ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/"
-        }
-      ],
-      "cat": "AI Safety",
-      "sev": "low",
-      "score": 24.1,
-      "companies": [
-        "Meta"
-      ]
-    },
-    {
-      "title": "Security event: Prompt leakage for requests in June and July of 2026",
-      "desc": "We are notifying customers about a security incident involving a subset of prompts submitted to Together AI’s serverless inference service in June and July 2026. An unauthorized party downloaded stored prompt samples after a credential for ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 24.1,
-      "companies": []
-    },
-    {
-      "title": "Together AI Discloses Prompt Leakage After a Dragos Study",
-      "desc": "Together AI has disclosed prompt leakage from stored samples of customer requests after a credential for a private repository appeared in a public GitHub project, in a blog post published on 21 November 2026 and signed by chief executive Vi ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://tsnmedia.org/inference-prompt-leakage/",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://tsnmedia.org/inference-prompt-leakage/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 24.1,
-      "companies": []
     },
     {
       "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
@@ -390,7 +199,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -410,7 +219,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "Amazon"
       ]
@@ -429,7 +238,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -463,7 +272,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": [
         "Google"
       ]
@@ -482,7 +291,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": [
         "Nvidia"
       ]
@@ -520,7 +329,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": [
         "Nvidia"
       ]
@@ -539,7 +348,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": []
     },
     {
@@ -573,7 +382,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": [
         "Amazon",
         "Google",
@@ -630,7 +439,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -684,7 +493,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": []
     },
     {
@@ -701,7 +510,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.2,
+      "score": 17.1,
       "companies": []
     },
     {
@@ -718,162 +527,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.7,
-      "companies": []
-    },
-    {
-      "title": "Dayton Children’s now uses AI; Here’s how it works",
-      "desc": "DAYTON — Dayton Children’s Hospital is now using artificial intelligence. As reported on News Center 7 at 5:30, every day, nurses spend lots of time working to understand what a patient is going through. “Then you’re trying to document th ... (https://incidentdatabase.ai/cite/184",
-      "link": "https://www.whio.com/news/local/dayton-childrens-now-uses-ai-how-it-works/7PKVQUPPPBFLHDQBHMYRZNPG4U/",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.whio.com/news/local/dayton-childrens-now-uses-ai-how-it-works/7PKVQUPPPBFLHDQBHMYRZNPG4U/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Dayton Children’s partners with Abridge to enhance care conversations",
-      "desc": "Dayton Children’s Hospital is teaming up with Abridge to bring advanced AI technology into the exam room—helping doctors and nurses spend less time on paperwork and more time focused on patients and families. As one of the first pediatric h ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://childrensdayton.org/news/dayton-childrens-partners-abridge-enhance-care-conversations/",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://childrensdayton.org/news/dayton-childrens-partners-abridge-enhance-care-conversations/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Alleged cookie thief sues Ford, Aramark for defamation",
-      "desc": "A UAW member who worked 11 years at the Ford factory that builds the bestselling Super Duty pickup trucks in Louisville, Kentucky — fired from his job by Ford Motor Co. over allegedly not paying for a $1.95 Grandma’s Chocolate Chip Cookie — ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://phoebewallhoward.substack.com/p/alleged-cookie-thief-sues-ford-aramark",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://phoebewallhoward.substack.com/p/alleged-cookie-thief-sues-ford-aramark"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Fired Ford worker hires legal counsel, Aramark kiosks under scrutiny after cookie incident",
-      "desc": "The worker fired by Ford Motor Co. over alleged theft of a $1.95 Grandma’s Chocolate Chip Cookie — based on surveillance video provided by Aramark later proven to be misleading — has retained legal counsel known for success with defamation ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://phoebewallhoward.substack.com/p/ford-worker-hires-legal-counsel-aramark",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://phoebewallhoward.substack.com/p/ford-worker-hires-legal-counsel-aramark"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Signal is Serious About Protecting Your Privacy",
-      "desc": "Privacy is our mission; it’s why we exist, and we do everything we can to protect it. This means that we are restricting the latest AI agents built into mobile operating systems from potentially capturing and storing your Signal data. We’ ... (https://incidentdatabase.ai/cite/185",
-      "link": "https://signal.org/blog/protecting-your-privacy/",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://signal.org/blog/protecting-your-privacy/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Muse privacy invasions are freaking out Meta staffers, internal chats show",
-      "desc": "After some early adopters of Meta’s Muse AI agent complained that it was spying on private messages and behaving unpredictably earlier this fall, Reuters exposed internal chats showing that Meta staff had raised the same alarms. When testi ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://arstechnica.com/tech-policy/2026/11/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show/",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://arstechnica.com/tech-policy/2026/11/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": [
-        "Meta"
-      ]
-    },
-    {
-      "title": "Waymo Smashes Through Barrier to Reverse Off Streetcar Tracks",
-      "desc": "A self-driving Waymo taxi was filmed smashing through a lowered barrier as it reversed off light rail tracks in San Diego, California, on Monday, November 16. Video from Samia Charani shows the self-driving vehicle on the tracks on West Ce ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://video.storyful.com/record/41791",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://video.storyful.com/record/41791"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Romanian Lawyer Barred for Two Years from Representing Applicants before the European Court of Human Rights over Unverified AI-Generated Citations",
-      "desc": "On 13 November 2026, following a reasoned proposal by a Chamber, the President of the Court decided, under Rule 44D §§ 1 and 2 of the Rules of Court, to exclude a Romanian lawyer from representing or otherwise assisting litigants before the ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://hudoc.echr.coe.int/app/conversion/pdf/?id=003-8699897-12417749&library=ECHR",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://hudoc.echr.coe.int/app/conversion/pdf/?id=003-8699897-12417749&library=ECHR"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "CEDO a interzis pentru doi ani un avocat român care a folosit citări neverificate generate de IA",
-      "desc": "Un avocat român care a folosit citări neverificate generate de inteligența artificială a primit interdicție de reprezentare sau asistare a justițiabililor în fața Curții Europene a Drepturilor Omului (CEDO) pentru o perioadă de doi ani, inf ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://agerpres.ro/2026/11/18/cedo-a-interzis-pentru-doi-ani-un-avocat-roman-care-a-folosit-citari-neverificate-generate-de-ia--1614702",
-      "date": "2026-11-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://agerpres.ro/2026/11/18/cedo-a-interzis-pentru-doi-ani-un-avocat-roman-care-a-folosit-citari-neverificate-generate-de-ia--1614702"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
+      "score": 16.6,
       "companies": []
     },
     {
@@ -909,7 +563,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.4,
+      "score": 12.3,
       "companies": []
     }
   ]
