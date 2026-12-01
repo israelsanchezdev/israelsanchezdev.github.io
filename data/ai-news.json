@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-01T14:30:21.727342+00:00",
-  "count": 43,
+  "updated": "2026-12-01T15:00:32.829078+00:00",
+  "count": 44,
   "items": [
+    {
+      "title": "FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools",
+      "desc": "A new 90-day FBI campaign addresses how quickly attackers can take control of computer networks with tools like ARTEX. The post FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools appeared first on CyberScoop .",
+      "link": "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/",
+      "date": "2026-12-01T14:53:36+00:00",
+      "source": "CyberScoop",
+      "sources": [
+        {
+          "source": "CyberScoop",
+          "link": "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 52.0,
+      "companies": []
+    },
     {
       "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
       "desc": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
@@ -16,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.3,
+      "score": 49.2,
       "companies": []
     },
     {
@@ -33,7 +50,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 48.6,
+      "score": 48.5,
       "companies": [
         "Anthropic"
       ]
@@ -52,7 +69,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 48.4,
+      "score": 48.3,
       "companies": []
     },
     {
@@ -69,7 +86,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.2,
+      "score": 48.1,
       "companies": []
     },
     {
@@ -103,7 +120,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.3,
+      "score": 41.2,
       "companies": [
         "Anthropic"
       ]
@@ -141,7 +158,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.9,
+      "score": 38.8,
       "companies": []
     },
     {
@@ -158,7 +175,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 38.4,
+      "score": 38.3,
       "companies": [
         "Google"
       ]
@@ -177,7 +194,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 38.1,
+      "score": 38.0,
       "companies": [
         "Apple"
       ]
@@ -216,7 +233,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.7,
+      "score": 28.6,
       "companies": [
         "Anthropic"
       ]
@@ -235,24 +252,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
-      "companies": []
-    },
-    {
-      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-      "desc": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
-      "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-      "date": "2026-12-01T14:00:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": []
     },
     {
@@ -269,11 +269,28 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": [
         "Amazon",
         "Anthropic"
       ]
+    },
+    {
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "desc": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+      "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "date": "2026-12-01T14:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.8,
+      "companies": []
     },
     {
       "title": "Securing the enterprise with AI detection and response",
@@ -306,7 +323,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": []
     },
     {
@@ -323,7 +340,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -340,7 +357,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -357,7 +374,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": []
     },
     {
@@ -374,7 +391,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -391,7 +408,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": [
         "Anthropic"
       ]
@@ -410,7 +427,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -427,7 +444,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -447,7 +464,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": [
         "Amazon"
       ]
@@ -466,7 +483,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -500,7 +517,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": [
         "Google"
       ]
@@ -519,7 +536,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": [
         "Nvidia"
       ]
@@ -557,7 +574,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": [
         "Nvidia"
       ]
@@ -576,7 +593,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -610,7 +627,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Amazon",
         "Google",
@@ -667,7 +684,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -721,7 +738,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -738,7 +755,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -755,7 +772,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": []
     },
     {
