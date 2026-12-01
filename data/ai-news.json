@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T19:00:19.944305+00:00",
-  "count": 47,
+  "updated": "2026-12-01T19:30:19.164605+00:00",
+  "count": 48,
   "items": [
     {
       "title": "FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.3,
+      "score": 51.2,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.5,
+      "score": 48.4,
       "companies": []
     },
     {
@@ -69,7 +69,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 47.6,
+      "score": 47.5,
       "companies": []
     },
     {
@@ -86,7 +86,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.5,
+      "score": 47.4,
       "companies": []
     },
     {
@@ -103,7 +103,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 43.3,
+      "score": 43.2,
       "companies": []
     },
     {
@@ -120,7 +120,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.6,
+      "score": 40.5,
       "companies": [
         "Anthropic"
       ]
@@ -139,7 +139,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.2,
+      "score": 38.1,
       "companies": [
         "OpenAI"
       ]
@@ -158,7 +158,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.1,
+      "score": 38.0,
       "companies": []
     },
     {
@@ -175,7 +175,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 37.6,
+      "score": 37.5,
       "companies": [
         "Google"
       ]
@@ -213,7 +213,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 32.0,
+      "score": 31.9,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -233,7 +233,26 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.9,
+      "score": 27.8,
+      "companies": [
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "desc": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "date": "2026-12-01T19:17:08+00:00",
+      "source": "Ars Technica",
+      "sources": [
+        {
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.0,
       "companies": [
         "Anthropic"
       ]
@@ -252,7 +271,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": [
         "Amazon"
       ]
@@ -271,7 +290,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": [
         "Amazon"
       ]
@@ -290,7 +309,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -307,7 +326,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": []
     },
     {
@@ -324,7 +343,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "Google"
       ]
@@ -343,7 +362,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": [
         "Nvidia"
       ]
@@ -362,7 +381,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -379,7 +398,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -396,7 +415,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -413,7 +432,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": []
     },
     {
@@ -430,7 +449,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -447,7 +466,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -464,7 +483,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -498,7 +517,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -515,7 +534,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": [
         "Anthropic"
       ]
@@ -534,7 +553,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -551,7 +570,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -571,7 +590,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": [
         "Amazon"
       ]
@@ -607,7 +626,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -624,7 +643,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": [
         "Google"
       ]
@@ -662,7 +681,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": [
         "Anthropic"
       ]
@@ -681,7 +700,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": [
         "Nvidia"
       ]
@@ -700,7 +719,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.2,
+      "score": 17.1,
       "companies": []
     },
     {
@@ -717,7 +736,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.2,
+      "score": 17.1,
       "companies": []
     },
     {
@@ -734,7 +753,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": [
         "Amazon",
         "Google",
@@ -755,7 +774,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": [
         "Mistral"
       ]
@@ -774,7 +793,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.5,
+      "score": 16.4,
       "companies": []
     },
     {
@@ -791,7 +810,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": []
     },
     {
@@ -808,7 +827,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -828,7 +847,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -845,7 +864,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": []
     }
   ]
