@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T16:00:21.522218+00:00",
-  "count": 45,
+  "updated": "2026-12-01T16:30:19.681547+00:00",
+  "count": 46,
   "items": [
     {
       "title": "FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.8,
+      "score": 51.7,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.0,
+      "score": 48.9,
       "companies": []
     },
     {
@@ -69,7 +69,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 48.1,
+      "score": 48.0,
       "companies": []
     },
     {
@@ -86,7 +86,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.0,
+      "score": 47.9,
       "companies": []
     },
     {
@@ -103,7 +103,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 43.8,
+      "score": 43.7,
       "companies": []
     },
     {
@@ -120,7 +120,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.1,
+      "score": 41.0,
       "companies": [
         "Anthropic"
       ]
@@ -139,7 +139,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.7,
+      "score": 38.6,
       "companies": [
         "OpenAI"
       ]
@@ -158,7 +158,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.6,
+      "score": 38.5,
       "companies": []
     },
     {
@@ -175,7 +175,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 38.1,
+      "score": 38.0,
       "companies": [
         "Google"
       ]
@@ -200,26 +200,6 @@
       ]
     },
     {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "desc": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "date": "2026-11-28T17:46:47+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "med",
-      "score": 30.3,
-      "companies": [
-        "Apple",
-        "OpenAI"
-      ]
-    },
-    {
       "title": "Anthropic announces six-week delay for latest frontier model to address security",
       "desc": "The delay gives researchers time to develop new protections, with CEO Dario Amodei said he could delay it further “if we are not satisfied with our safety and security progress by January.” The post Anthropic announces six-week delay for latest frontier model to address security ",
       "link": "https://cyberscoop.com/anthropic-delays-frontier-ai-model-safety-safeguards/",
@@ -233,9 +213,45 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.4,
+      "score": 28.3,
       "companies": [
         "Anthropic"
+      ]
+    },
+    {
+      "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+      "desc": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
+      "link": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+      "date": "2026-12-01T16:08:37+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": []
+    },
+    {
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "desc": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+      "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "date": "2026-12-01T16:01:24+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": [
+        "Google"
       ]
     },
     {
@@ -252,7 +268,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": [
         "Nvidia"
       ]
@@ -271,7 +287,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": []
     },
     {
@@ -288,7 +304,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -305,7 +321,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -322,7 +338,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": []
     },
     {
@@ -339,7 +355,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -356,7 +372,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -373,7 +389,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -407,7 +423,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -424,7 +440,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": [
         "Anthropic"
       ]
@@ -443,7 +459,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -460,7 +476,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -480,7 +496,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": [
         "Amazon"
       ]
@@ -516,7 +532,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -533,7 +549,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": [
         "Google"
       ]
@@ -571,7 +587,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": [
         "Anthropic"
       ]
@@ -590,7 +606,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": [
         "Nvidia"
       ]
@@ -609,7 +625,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": []
     },
     {
@@ -626,7 +642,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": []
     },
     {
@@ -643,7 +659,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": [
         "Amazon",
         "Google",
@@ -664,7 +680,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": [
         "Mistral"
       ]
@@ -683,7 +699,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -700,7 +716,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": []
     },
     {
@@ -717,7 +733,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.5,
+      "score": 16.4,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -737,7 +753,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": []
     },
     {
@@ -754,7 +770,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -771,7 +787,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -788,7 +804,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": []
     },
     {
@@ -805,7 +821,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.8,
+      "score": 10.7,
       "companies": [
         "Anthropic"
       ]
