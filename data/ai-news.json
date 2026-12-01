@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T20:30:22.244026+00:00",
-  "count": 48,
+  "updated": "2026-12-01T21:00:22.825010+00:00",
+  "count": 49,
   "items": [
     {
       "title": "FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.1,
+      "score": 51.0,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.3,
+      "score": 48.2,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 47.6,
+      "score": 47.5,
       "companies": [
         "Anthropic"
       ]
@@ -69,7 +69,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 47.4,
+      "score": 47.3,
       "companies": []
     },
     {
@@ -86,7 +86,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.2,
+      "score": 47.1,
       "companies": []
     },
     {
@@ -120,7 +120,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 42.0,
+      "score": 41.9,
       "companies": []
     },
     {
@@ -137,7 +137,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.3,
+      "score": 40.2,
       "companies": [
         "Anthropic"
       ]
@@ -175,7 +175,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.9,
+      "score": 37.8,
       "companies": []
     },
     {
@@ -192,7 +192,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 37.4,
+      "score": 37.3,
       "companies": [
         "Google"
       ]
@@ -211,7 +211,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 37.1,
+      "score": 37.0,
       "companies": [
         "Apple"
       ]
@@ -250,10 +250,46 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.7,
+      "score": 27.6,
       "companies": [
         "Anthropic"
       ]
+    },
+    {
+      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+      "desc": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+      "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "date": "2026-12-01T20:42:45+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 22.0,
+      "companies": [
+        "xAI"
+      ]
+    },
+    {
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "desc": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "date": "2026-12-01T20:50:04+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 22.0,
+      "companies": []
     },
     {
       "title": "Meta’s Muse Charm is officially on sale",
@@ -288,28 +324,9 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": [
         "Anthropic"
-      ]
-    },
-    {
-      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
-      "desc": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
-      "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-      "date": "2026-12-01T17:35:16+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 21.5,
-      "companies": [
-        "Amazon"
       ]
     },
     {
@@ -332,6 +349,25 @@
       ]
     },
     {
+      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+      "desc": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
+      "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+      "date": "2026-12-01T17:35:16+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 21.4,
+      "companies": [
+        "Amazon"
+      ]
+    },
+    {
       "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
       "desc": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
       "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
@@ -345,7 +381,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": []
     },
     {
@@ -362,7 +398,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -379,7 +415,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": [
         "Google"
       ]
@@ -398,7 +434,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": []
     },
     {
@@ -415,7 +451,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": [
         "Nvidia"
       ]
@@ -434,7 +470,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -451,7 +487,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -485,7 +521,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.6,
+      "score": 20.5,
       "companies": []
     },
     {
@@ -502,7 +538,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": []
     },
     {
@@ -519,7 +555,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": []
     },
     {
@@ -536,7 +572,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": []
     },
     {
@@ -553,7 +589,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -570,7 +606,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": [
         "Anthropic"
       ]
@@ -589,7 +625,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -606,7 +642,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -626,7 +662,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": [
         "Amazon"
       ]
@@ -645,7 +681,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -679,7 +715,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": [
         "Google"
       ]
@@ -698,7 +734,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": [
         "Nvidia"
       ]
@@ -736,7 +772,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.2,
+      "score": 17.1,
       "companies": [
         "Nvidia"
       ]
@@ -751,23 +787,6 @@
         {
           "source": "TechCrunch",
           "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 17.0,
-      "companies": []
-    },
-    {
-      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "desc": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
-      "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "date": "2026-11-30T14:11:43+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
         }
       ],
       "cat": "Industry",
@@ -825,7 +844,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -862,7 +881,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.7,
+      "score": 13.6,
       "companies": []
     }
   ]
