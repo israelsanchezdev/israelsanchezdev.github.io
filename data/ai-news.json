@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T07:30:17.768340+00:00",
-  "count": 32,
+  "updated": "2026-12-01T08:00:23.678596+00:00",
+  "count": 33,
   "items": [
     {
       "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
@@ -33,7 +33,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 49.8,
+      "score": 49.7,
       "companies": [
         "Anthropic"
       ]
@@ -52,7 +52,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 49.5,
+      "score": 49.4,
       "companies": []
     },
     {
@@ -69,7 +69,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.4,
+      "score": 49.3,
       "companies": []
     },
     {
@@ -86,7 +86,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.1,
+      "score": 40.0,
       "companies": [
         "OpenAI"
       ]
@@ -105,7 +105,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.0,
+      "score": 39.9,
       "companies": []
     },
     {
@@ -141,7 +141,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.3,
+      "score": 39.2,
       "companies": [
         "Apple"
       ]
@@ -160,7 +160,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 31.7,
+      "score": 31.6,
       "companies": [
         "Apple",
         "OpenAI"
@@ -199,10 +199,27 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": [
         "Anthropic"
       ]
+    },
+    {
+      "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+      "desc": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test.",
+      "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+      "date": "2026-11-30T23:02:20+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 20.5,
+      "companies": []
     },
     {
       "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
@@ -218,7 +235,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -238,7 +255,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": [
         "Amazon"
       ]
@@ -257,7 +274,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": []
     },
     {
@@ -274,7 +291,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": []
     },
     {
@@ -291,7 +308,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": [
         "Google"
       ]
@@ -310,7 +327,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": [
         "Nvidia"
       ]
@@ -329,7 +346,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": [
         "Anthropic"
       ]
@@ -348,7 +365,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": [
         "Nvidia"
       ]
@@ -384,7 +401,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -422,7 +439,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": [
         "Mistral"
       ]
@@ -441,7 +458,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -458,7 +475,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -475,7 +492,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -495,7 +512,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -512,7 +529,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -529,7 +546,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -563,7 +580,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.2,
+      "score": 12.1,
       "companies": [
         "Anthropic"
       ]
@@ -582,7 +599,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.1,
+      "score": 11.0,
       "companies": []
     }
   ]
