@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T02:00:23.938664+00:00",
+  "updated": "2026-12-01T02:30:22.275084+00:00",
   "count": 32,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.4,
+      "score": 51.3,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 50.7,
+      "score": 50.6,
       "companies": [
         "Anthropic"
       ]
@@ -69,7 +69,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.3,
+      "score": 50.2,
       "companies": []
     },
     {
@@ -86,7 +86,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 41.0,
+      "score": 40.9,
       "companies": [
         "OpenAI"
       ]
@@ -122,7 +122,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 40.5,
+      "score": 40.4,
       "companies": [
         "Google"
       ]
@@ -141,7 +141,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 40.2,
+      "score": 40.1,
       "companies": [
         "Apple"
       ]
@@ -160,7 +160,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 32.6,
+      "score": 32.5,
       "companies": [
         "Apple",
         "OpenAI"
@@ -180,7 +180,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 30.8,
+      "score": 30.7,
       "companies": [
         "Anthropic"
       ]
@@ -199,7 +199,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": [
         "Anthropic"
       ]
@@ -218,7 +218,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -257,7 +257,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -274,7 +274,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -291,7 +291,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": [
         "Google"
       ]
@@ -310,7 +310,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": [
         "Nvidia"
       ]
@@ -329,7 +329,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": [
         "Anthropic"
       ]
@@ -348,7 +348,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": [
         "Nvidia"
       ]
@@ -367,7 +367,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": []
     },
     {
@@ -384,7 +384,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": []
     },
     {
@@ -401,7 +401,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": [
         "Amazon",
         "Google",
@@ -422,7 +422,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": [
         "Mistral"
       ]
@@ -441,7 +441,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": []
     },
     {
@@ -458,7 +458,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": []
     },
     {
@@ -475,7 +475,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -495,7 +495,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": []
     },
     {
@@ -529,7 +529,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -546,7 +546,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -563,7 +563,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": [
         "Anthropic"
       ]
@@ -582,7 +582,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.0,
+      "score": 11.9,
       "companies": []
     }
   ]
