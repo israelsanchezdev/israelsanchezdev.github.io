@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-01T21:00:22.825010+00:00",
-  "count": 49,
+  "updated": "2026-12-01T21:30:19.277328+00:00",
+  "count": 51,
   "items": [
+    {
+      "title": "AI hacking frameworks are speeding up cyberattacks in every corner of the world",
+      "desc": "CISA's guide lands alongside similar alerts from Switzerland, Italy and Germany, each describing familiar attacks that now move faster and reach further. The post AI hacking frameworks are speeding up cyberattacks in every corner of the world appeared first on CyberScoop .",
+      "link": "https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/",
+      "date": "2026-12-01T21:13:17+00:00",
+      "source": "CyberScoop",
+      "sources": [
+        {
+          "source": "CyberScoop",
+          "link": "https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 52.0,
+      "companies": []
+    },
     {
       "title": "FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools",
       "desc": "A new 90-day FBI campaign addresses how quickly attackers can take control of computer networks with tools like ARTEX. The post FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools appeared first on CyberScoop .",
@@ -16,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.0,
+      "score": 50.9,
       "companies": []
     },
     {
@@ -33,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.2,
+      "score": 48.1,
       "companies": []
     },
     {
@@ -50,7 +67,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 47.5,
+      "score": 47.4,
       "companies": [
         "Anthropic"
       ]
@@ -69,7 +86,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 47.3,
+      "score": 47.2,
       "companies": []
     },
     {
@@ -103,7 +120,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 43.0,
+      "score": 42.9,
       "companies": []
     },
     {
@@ -120,7 +137,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 41.9,
+      "score": 41.8,
       "companies": []
     },
     {
@@ -156,7 +173,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 37.9,
+      "score": 37.8,
       "companies": [
         "OpenAI"
       ]
@@ -175,7 +192,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.8,
+      "score": 37.7,
       "companies": []
     },
     {
@@ -192,7 +209,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 37.3,
+      "score": 37.2,
       "companies": [
         "Google"
       ]
@@ -211,7 +228,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 37.0,
+      "score": 36.9,
       "companies": [
         "Apple"
       ]
@@ -230,7 +247,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 31.7,
+      "score": 31.6,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -250,10 +267,27 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.6,
+      "score": 27.5,
       "companies": [
         "Anthropic"
       ]
+    },
+    {
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "desc": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "date": "2026-12-01T21:21:29+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 22.0,
+      "companies": []
     },
     {
       "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
@@ -269,7 +303,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
       "companies": [
         "xAI"
       ]
@@ -288,7 +322,24 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
+      "companies": []
+    },
+    {
+      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+      "desc": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+      "date": "2026-12-01T21:09:18+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
       "companies": []
     },
     {
@@ -305,7 +356,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": [
         "Meta"
       ]
@@ -324,7 +375,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": [
         "Anthropic"
       ]
@@ -343,7 +394,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "Amazon"
       ]
@@ -362,7 +413,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": [
         "Amazon"
       ]
@@ -381,7 +432,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -398,7 +449,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -415,7 +466,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": [
         "Google"
       ]
@@ -434,7 +485,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": []
     },
     {
@@ -451,7 +502,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": [
         "Nvidia"
       ]
@@ -470,7 +521,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -487,7 +538,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -504,7 +555,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -521,7 +572,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": []
     },
     {
@@ -538,7 +589,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": []
     },
     {
@@ -555,7 +606,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": []
     },
     {
@@ -572,7 +623,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -589,7 +640,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": []
     },
     {
@@ -662,7 +713,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Amazon"
       ]
@@ -681,7 +732,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": []
     },
     {
@@ -698,7 +749,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -715,7 +766,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": [
         "Google"
       ]
@@ -734,7 +785,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.2,
+      "score": 17.1,
       "companies": [
         "Nvidia"
       ]
@@ -753,7 +804,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.2,
+      "score": 17.1,
       "companies": [
         "Anthropic"
       ]
@@ -772,27 +823,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": [
         "Nvidia"
       ]
-    },
-    {
-      "title": "This startup uses AI to predict building and bridge collapses from space",
-      "desc": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
-      "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-      "date": "2026-11-30T14:23:06+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 16.9,
-      "companies": []
     },
     {
       "title": "Greater Zurich: A frontier lab for physical AI",
@@ -808,7 +842,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": [
         "Mistral"
       ]
@@ -827,7 +861,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": []
     },
     {
@@ -844,7 +878,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": []
     },
     {
@@ -861,7 +895,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": [
         "Anthropic",
         "OpenAI"
