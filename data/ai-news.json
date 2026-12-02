@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T12:30:20.010869+00:00",
-  "count": 53,
+  "updated": "2026-12-02T13:00:23.446511+00:00",
+  "count": 52,
   "items": [
     {
       "title": "Canada Spots AI Threats to Government Networks",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.5,
+      "score": 49.4,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.5,
+      "score": 49.4,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.4,
+      "score": 48.3,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.6,
+      "score": 45.5,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 44.9,
+      "score": 44.8,
       "companies": [
         "Anthropic"
       ]
@@ -103,7 +103,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 44.7,
+      "score": 44.6,
       "companies": []
     },
     {
@@ -120,7 +120,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.6,
+      "score": 44.5,
       "companies": []
     },
     {
@@ -141,23 +141,6 @@
       "companies": []
     },
     {
-      "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
-      "desc": "Over the past couple of months, we've seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers â€“ whether in the form of identification of vulnerabilities in the Linux kernel[ 1 ], discovery of new exploitation vectors for",
-      "link": "https://isc.sans.edu/diary/rss/33562",
-      "date": "2026-12-01T08:46:04+00:00",
-      "source": "SANS ISC",
-      "sources": [
-        {
-          "source": "SANS ISC",
-          "link": "https://isc.sans.edu/diary/rss/33562"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "med",
-      "score": 40.4,
-      "companies": []
-    },
-    {
       "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
       "desc": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
       "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
@@ -171,7 +154,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.3,
+      "score": 39.2,
       "companies": []
     },
     {
@@ -188,7 +171,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.7,
+      "score": 37.6,
       "companies": [
         "Anthropic"
       ]
@@ -207,7 +190,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 35.3,
+      "score": 35.2,
       "companies": [
         "OpenAI"
       ]
@@ -226,7 +209,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.2,
+      "score": 35.1,
       "companies": []
     },
     {
@@ -243,7 +226,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 34.7,
+      "score": 34.6,
       "companies": [
         "Google"
       ]
@@ -262,7 +245,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.1,
+      "score": 29.0,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -282,7 +265,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 25.0,
+      "score": 24.9,
       "companies": [
         "Anthropic"
       ]
@@ -301,7 +284,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": [
         "Nvidia"
       ]
@@ -320,7 +303,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": [
         "Anthropic",
         "Apple"
@@ -340,7 +323,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": [
         "Nvidia",
         "xAI"
@@ -359,42 +342,6 @@
         }
       ],
       "cat": "AI Policy",
-      "sev": "info",
-      "score": 19.5,
-      "companies": []
-    },
-    {
-      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-      "desc": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
-      "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
-      "date": "2026-12-01T20:42:45+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 19.4,
-      "companies": [
-        "xAI"
-      ]
-    },
-    {
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "desc": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-      "date": "2026-12-01T20:50:04+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
-        }
-      ],
-      "cat": "Model Releases",
       "sev": "info",
       "score": 19.4,
       "companies": []
@@ -417,6 +364,42 @@
       "companies": []
     },
     {
+      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+      "desc": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+      "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "date": "2026-12-01T20:42:45+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 19.3,
+      "companies": [
+        "xAI"
+      ]
+    },
+    {
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "desc": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "date": "2026-12-01T20:50:04+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 19.3,
+      "companies": []
+    },
+    {
       "title": "Meta’s Muse Charm is officially on sale",
       "desc": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
       "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
@@ -430,7 +413,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": [
         "Meta"
       ]
@@ -449,28 +432,9 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": [
         "Anthropic"
-      ]
-    },
-    {
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "desc": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "date": "2026-12-01T17:45:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 18.9,
-      "companies": [
-        "Amazon"
       ]
     },
     {
@@ -483,6 +447,25 @@
         {
           "source": "Wired",
           "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 18.8,
+      "companies": [
+        "Amazon"
+      ]
+    },
+    {
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "desc": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "date": "2026-12-01T17:45:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
         }
       ],
       "cat": "Model Releases",
@@ -506,7 +489,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -523,7 +506,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -540,27 +523,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": [
         "Google"
       ]
-    },
-    {
-      "title": "Building the next cognitive network",
-      "desc": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambigu",
-      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "date": "2026-12-01T15:00:00+00:00",
-      "source": "MIT Tech Review",
-      "sources": [
-        {
-          "source": "MIT Tech Review",
-          "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 18.4,
-      "companies": []
     },
     {
       "title": "Huang defends China chip strategy, denies national security violations",
@@ -580,6 +546,23 @@
       "companies": [
         "Nvidia"
       ]
+    },
+    {
+      "title": "Building the next cognitive network",
+      "desc": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambigu",
+      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "date": "2026-12-01T15:00:00+00:00",
+      "source": "MIT Tech Review",
+      "sources": [
+        {
+          "source": "MIT Tech Review",
+          "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.3,
+      "companies": []
     },
     {
       "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
@@ -629,7 +612,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -646,7 +629,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -697,7 +680,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": []
     },
     {
@@ -731,7 +714,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": [
         "Anthropic"
       ]
@@ -750,7 +733,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": []
     },
     {
@@ -767,7 +750,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 15.5,
+      "score": 15.4,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -787,7 +770,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.3,
+      "score": 15.2,
       "companies": [
         "Amazon"
       ]
@@ -806,7 +789,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -823,7 +806,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": []
     },
     {
@@ -859,7 +842,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": [
         "Nvidia"
       ]
@@ -878,7 +861,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": [
         "Mistral"
       ]
@@ -897,7 +880,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.6,
+      "score": 13.5,
       "companies": []
     },
     {
@@ -931,7 +914,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -951,7 +934,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 11.1,
+      "score": 11.0,
       "companies": []
     }
   ]
