@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T04:23:40.787378+00:00",
+  "updated": "2026-12-02T04:30:16.861338+00:00",
   "count": 52,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.9,
+      "score": 50.8,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.0,
+      "score": 46.9,
       "companies": []
     },
     {
@@ -226,7 +226,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 36.1,
+      "score": 36.0,
       "companies": [
         "Google"
       ]
@@ -265,7 +265,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 26.4,
+      "score": 26.3,
       "companies": [
         "Anthropic"
       ]
@@ -323,7 +323,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": [
         "Nvidia",
         "xAI"
@@ -506,7 +506,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": []
     },
     {
@@ -529,23 +529,6 @@
       ]
     },
     {
-      "title": "Building the next cognitive network",
-      "desc": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambigu",
-      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "date": "2026-12-01T15:00:00+00:00",
-      "source": "MIT Tech Review",
-      "sources": [
-        {
-          "source": "MIT Tech Review",
-          "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 19.8,
-      "companies": []
-    },
-    {
       "title": "Huang defends China chip strategy, denies national security violations",
       "desc": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
       "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
@@ -563,6 +546,23 @@
       "companies": [
         "Nvidia"
       ]
+    },
+    {
+      "title": "Building the next cognitive network",
+      "desc": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambigu",
+      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "date": "2026-12-01T15:00:00+00:00",
+      "source": "MIT Tech Review",
+      "sources": [
+        {
+          "source": "MIT Tech Review",
+          "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 19.7,
+      "companies": []
     },
     {
       "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
@@ -629,7 +629,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": []
     },
     {
