@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T14:00:25.168605+00:00",
+  "updated": "2026-12-02T14:30:19.529820+00:00",
   "count": 53,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.3,
+      "score": 49.2,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.2,
+      "score": 49.1,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.4,
+      "score": 45.3,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 44.7,
+      "score": 44.6,
       "companies": [
         "Anthropic"
       ]
@@ -120,7 +120,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.3,
+      "score": 44.2,
       "companies": []
     },
     {
@@ -137,7 +137,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.5,
+      "score": 41.4,
       "companies": []
     },
     {
@@ -154,7 +154,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.1,
+      "score": 40.0,
       "companies": []
     },
     {
@@ -188,7 +188,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.4,
+      "score": 37.3,
       "companies": [
         "Anthropic"
       ]
@@ -207,7 +207,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 35.0,
+      "score": 34.9,
       "companies": [
         "OpenAI"
       ]
@@ -243,7 +243,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.8,
+      "score": 28.7,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -263,7 +263,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 24.8,
+      "score": 24.7,
       "companies": [
         "Anthropic"
       ]
@@ -299,7 +299,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": []
     },
     {
@@ -316,7 +316,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": [
         "Anthropic",
         "Google",
@@ -337,7 +337,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": [
         "Nvidia"
       ]
@@ -356,7 +356,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": [
         "Anthropic",
         "Apple"
@@ -376,7 +376,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": [
         "Nvidia",
         "xAI"
@@ -396,44 +396,8 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.2,
-      "companies": []
-    },
-    {
-      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
-      "desc": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
-      "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-      "date": "2026-12-01T21:09:18+00:00",
-      "source": "Dark Reading",
-      "sources": [
-        {
-          "source": "Dark Reading",
-          "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 19.2,
-      "companies": []
-    },
-    {
-      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-      "desc": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
-      "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
-      "date": "2026-12-01T20:42:45+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
       "score": 19.1,
-      "companies": [
-        "xAI"
-      ]
+      "companies": []
     },
     {
       "title": "There’s a lot of open-source robotics data all of a sudden",
@@ -453,6 +417,42 @@
       "companies": []
     },
     {
+      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+      "desc": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+      "date": "2026-12-01T21:09:18+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 19.1,
+      "companies": []
+    },
+    {
+      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+      "desc": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+      "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "date": "2026-12-01T20:42:45+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 19.0,
+      "companies": [
+        "xAI"
+      ]
+    },
+    {
       "title": "Meta’s Muse Charm is officially on sale",
       "desc": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
       "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
@@ -466,7 +466,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": [
         "Meta"
       ]
@@ -485,7 +485,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": [
         "Anthropic"
       ]
@@ -504,7 +504,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": [
         "Amazon"
       ]
@@ -523,7 +523,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": [
         "Amazon"
       ]
@@ -559,7 +559,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -595,7 +595,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": []
     },
     {
@@ -612,7 +612,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": [
         "Nvidia"
       ]
@@ -631,7 +631,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -648,7 +648,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -665,7 +665,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -682,7 +682,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": []
     },
     {
@@ -699,7 +699,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": []
     },
     {
@@ -716,7 +716,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": []
     },
     {
@@ -733,7 +733,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": []
     },
     {
@@ -750,7 +750,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -767,7 +767,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": [
         "Anthropic"
       ]
@@ -786,7 +786,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.5,
+      "score": 15.4,
       "companies": []
     },
     {
@@ -803,7 +803,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -842,7 +842,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -859,7 +859,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -876,7 +876,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": [
         "Mistral"
       ]
@@ -895,7 +895,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.3,
+      "score": 13.2,
       "companies": []
     },
     {
@@ -912,7 +912,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.0,
+      "score": 12.9,
       "companies": []
     },
     {
@@ -929,7 +929,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.8,
+      "score": 12.7,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -949,7 +949,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.8,
+      "score": 10.7,
       "companies": []
     }
   ]
