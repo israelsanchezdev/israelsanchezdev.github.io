@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T23:30:23.771398+00:00",
-  "count": 52,
+  "updated": "2026-12-02T00:00:24.766115+00:00",
+  "count": 51,
   "items": [
     {
       "title": "Canada Spots AI Threats to Government Networks",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.7,
+      "score": 51.6,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.6,
+      "score": 51.5,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.6,
+      "score": 50.5,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.8,
+      "score": 47.7,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 47.1,
+      "score": 47.0,
       "companies": [
         "Anthropic"
       ]
@@ -103,7 +103,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 46.9,
+      "score": 46.8,
       "companies": []
     },
     {
@@ -120,7 +120,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.7,
+      "score": 46.6,
       "companies": []
     },
     {
@@ -154,7 +154,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 41.5,
+      "score": 41.4,
       "companies": []
     },
     {
@@ -171,7 +171,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.8,
+      "score": 39.7,
       "companies": [
         "Anthropic"
       ]
@@ -209,7 +209,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.4,
+      "score": 37.3,
       "companies": []
     },
     {
@@ -226,7 +226,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 36.9,
+      "score": 36.8,
       "companies": [
         "Google"
       ]
@@ -265,9 +265,28 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.2,
+      "score": 27.1,
       "companies": [
         "Anthropic"
+      ]
+    },
+    {
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "desc": "Jensen Huang has resigned from Nvidia following an affair, which could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure.",
+      "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "date": "2026-12-01T23:45:58+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.0,
+      "companies": [
+        "Nvidia"
       ]
     },
     {
@@ -284,7 +303,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
       "companies": [
         "Anthropic",
         "Apple"
@@ -304,7 +323,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": [
         "Nvidia",
         "xAI"
@@ -328,40 +347,6 @@
       "companies": []
     },
     {
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "desc": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-      "date": "2026-12-01T20:50:04+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 21.6,
-      "companies": []
-    },
-    {
-      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
-      "desc": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
-      "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-      "date": "2026-12-01T21:09:18+00:00",
-      "source": "Dark Reading",
-      "sources": [
-        {
-          "source": "Dark Reading",
-          "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.6,
-      "companies": []
-    },
-    {
       "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
       "desc": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
       "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
@@ -379,6 +364,40 @@
       "companies": [
         "xAI"
       ]
+    },
+    {
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "desc": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "date": "2026-12-01T20:50:04+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 21.5,
+      "companies": []
+    },
+    {
+      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+      "desc": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+      "date": "2026-12-01T21:09:18+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.5,
+      "companies": []
     },
     {
       "title": "Meta’s Muse Charm is officially on sale",
@@ -413,28 +432,9 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": [
         "Anthropic"
-      ]
-    },
-    {
-      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
-      "desc": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
-      "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-      "date": "2026-12-01T17:35:16+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 21.0,
-      "companies": [
-        "Amazon"
       ]
     },
     {
@@ -457,6 +457,25 @@
       ]
     },
     {
+      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+      "desc": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
+      "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+      "date": "2026-12-01T17:35:16+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 20.9,
+      "companies": [
+        "Amazon"
+      ]
+    },
+    {
       "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
       "desc": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
       "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
@@ -470,7 +489,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": []
     },
     {
@@ -487,7 +506,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -504,7 +523,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": [
         "Google"
       ]
@@ -523,27 +542,8 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.6,
+      "score": 20.5,
       "companies": []
-    },
-    {
-      "title": "Huang defends China chip strategy, denies national security violations",
-      "desc": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
-      "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-      "date": "2026-12-01T15:10:22+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 20.6,
-      "companies": [
-        "Nvidia"
-      ]
     },
     {
       "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
@@ -559,7 +559,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": []
     },
     {
@@ -576,7 +576,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": []
     },
     {
@@ -610,7 +610,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": []
     },
     {
@@ -627,7 +627,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -644,7 +644,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -661,7 +661,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": []
     },
     {
@@ -678,7 +678,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -695,7 +695,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": [
         "Anthropic"
       ]
@@ -714,7 +714,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -731,7 +731,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -751,7 +751,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": [
         "Amazon"
       ]
@@ -770,7 +770,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": []
     },
     {
@@ -804,7 +804,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": [
         "Google"
       ]
@@ -823,28 +823,9 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 16.8,
-      "companies": [
-        "Nvidia"
-      ]
-    },
-    {
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "desc": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "date": "2026-11-30T15:59:45+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
       "score": 16.7,
       "companies": [
-        "Anthropic"
+        "Nvidia"
       ]
     },
     {
@@ -897,7 +878,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -934,7 +915,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": []
     }
   ]
