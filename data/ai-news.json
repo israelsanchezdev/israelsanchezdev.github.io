@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T00:30:20.032777+00:00",
-  "count": 51,
+  "updated": "2026-12-02T01:00:22.735666+00:00",
+  "count": 52,
   "items": [
     {
       "title": "Canada Spots AI Threats to Government Networks",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.5,
+      "score": 51.4,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.5,
+      "score": 51.4,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.4,
+      "score": 50.3,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.6,
+      "score": 47.5,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 46.9,
+      "score": 46.8,
       "companies": [
         "Anthropic"
       ]
@@ -103,7 +103,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 46.7,
+      "score": 46.6,
       "companies": []
     },
     {
@@ -120,7 +120,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.6,
+      "score": 46.5,
       "companies": []
     },
     {
@@ -137,7 +137,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 42.4,
+      "score": 42.3,
       "companies": []
     },
     {
@@ -154,7 +154,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 41.3,
+      "score": 41.2,
       "companies": []
     },
     {
@@ -171,7 +171,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.7,
+      "score": 39.6,
       "companies": [
         "Anthropic"
       ]
@@ -190,7 +190,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 37.3,
+      "score": 37.2,
       "companies": [
         "OpenAI"
       ]
@@ -209,7 +209,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.2,
+      "score": 37.1,
       "companies": []
     },
     {
@@ -226,7 +226,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 36.7,
+      "score": 36.6,
       "companies": [
         "Google"
       ]
@@ -245,7 +245,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 31.1,
+      "score": 31.0,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -265,14 +265,14 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.0,
+      "score": 26.9,
       "companies": [
         "Anthropic"
       ]
     },
     {
       "title": "The unfolding Jensen Huang scandal: a timeline",
-      "desc": "Jensen Huang has resigned from Nvidia following an affair, which could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure.",
+      "desc": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
       "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
       "date": "2026-12-01T23:45:58+00:00",
       "source": "TechCrunch",
@@ -284,7 +284,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": [
         "Nvidia"
       ]
@@ -303,7 +303,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": [
         "Anthropic",
         "Apple"
@@ -323,7 +323,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "Nvidia",
         "xAI"
@@ -342,42 +342,6 @@
         }
       ],
       "cat": "AI Policy",
-      "sev": "info",
-      "score": 21.5,
-      "companies": []
-    },
-    {
-      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-      "desc": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
-      "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
-      "date": "2026-12-01T20:42:45+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 21.4,
-      "companies": [
-        "xAI"
-      ]
-    },
-    {
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "desc": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-      "date": "2026-12-01T20:50:04+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
-        }
-      ],
-      "cat": "Model Releases",
       "sev": "info",
       "score": 21.4,
       "companies": []
@@ -400,6 +364,42 @@
       "companies": []
     },
     {
+      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+      "desc": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+      "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "date": "2026-12-01T20:42:45+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 21.3,
+      "companies": [
+        "xAI"
+      ]
+    },
+    {
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "desc": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "date": "2026-12-01T20:50:04+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 21.3,
+      "companies": []
+    },
+    {
       "title": "Meta’s Muse Charm is officially on sale",
       "desc": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
       "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
@@ -413,7 +413,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": [
         "Meta"
       ]
@@ -432,28 +432,9 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": [
         "Anthropic"
-      ]
-    },
-    {
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "desc": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "date": "2026-12-01T17:45:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 20.9,
-      "companies": [
-        "Amazon"
       ]
     },
     {
@@ -466,6 +447,25 @@
         {
           "source": "Wired",
           "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 20.8,
+      "companies": [
+        "Amazon"
+      ]
+    },
+    {
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "desc": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "date": "2026-12-01T17:45:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
         }
       ],
       "cat": "Model Releases",
@@ -489,7 +489,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -506,7 +506,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.6,
+      "score": 20.5,
       "companies": []
     },
     {
@@ -523,9 +523,28 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.6,
+      "score": 20.5,
       "companies": [
         "Google"
+      ]
+    },
+    {
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "desc": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+      "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "date": "2026-12-01T15:10:22+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 20.4,
+      "companies": [
+        "Nvidia"
       ]
     },
     {
@@ -542,7 +561,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": []
     },
     {
@@ -593,7 +612,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": []
     },
     {
@@ -610,7 +629,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -661,7 +680,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": []
     },
     {
@@ -695,7 +714,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": [
         "Anthropic"
       ]
@@ -714,7 +733,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -731,7 +750,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -751,7 +770,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": [
         "Amazon"
       ]
@@ -770,7 +789,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": []
     },
     {
@@ -787,7 +806,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -823,7 +842,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": [
         "Nvidia"
       ]
@@ -842,7 +861,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": [
         "Mistral"
       ]
@@ -861,7 +880,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.6,
+      "score": 15.5,
       "companies": []
     },
     {
@@ -895,7 +914,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -915,7 +934,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": []
     }
   ]
