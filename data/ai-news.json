@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T09:00:26.464504+00:00",
-  "count": 51,
+  "updated": "2026-12-02T09:30:20.434980+00:00",
+  "count": 52,
   "items": [
     {
       "title": "Canada Spots AI Threats to Government Networks",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.1,
+      "score": 50.0,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.0,
+      "score": 48.9,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.2,
+      "score": 46.1,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 45.5,
+      "score": 45.4,
       "companies": [
         "Anthropic"
       ]
@@ -103,7 +103,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 45.3,
+      "score": 45.2,
       "companies": []
     },
     {
@@ -124,6 +124,23 @@
       "companies": []
     },
     {
+      "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
+      "desc": "Over the past couple of months, we've seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers â€“ whether in the form of identification of vulnerabilities in the Linux kernel[ 1 ], discovery of new exploitation vectors for",
+      "link": "https://isc.sans.edu/diary/rss/33562",
+      "date": "2026-12-01T08:46:04+00:00",
+      "source": "SANS ISC",
+      "sources": [
+        {
+          "source": "SANS ISC",
+          "link": "https://isc.sans.edu/diary/rss/33562"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 40.9,
+      "companies": []
+    },
+    {
       "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
       "desc": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
       "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
@@ -137,7 +154,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.9,
+      "score": 39.8,
       "companies": []
     },
     {
@@ -173,7 +190,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 35.9,
+      "score": 35.8,
       "companies": [
         "OpenAI"
       ]
@@ -192,7 +209,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.8,
+      "score": 35.7,
       "companies": []
     },
     {
@@ -209,7 +226,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 35.3,
+      "score": 35.2,
       "companies": [
         "Google"
       ]
@@ -228,7 +245,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.7,
+      "score": 29.6,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -248,7 +265,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 25.6,
+      "score": 25.5,
       "companies": [
         "Anthropic"
       ]
@@ -267,7 +284,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": [
         "Nvidia"
       ]
@@ -286,7 +303,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": [
         "Anthropic",
         "Apple"
@@ -306,7 +323,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": [
         "Nvidia",
         "xAI"
@@ -326,7 +343,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": []
     },
     {
@@ -343,7 +360,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": [
         "xAI"
       ]
@@ -362,7 +379,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": []
     },
     {
@@ -379,7 +396,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": []
     },
     {
@@ -396,7 +413,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": [
         "Meta"
       ]
@@ -415,7 +432,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": [
         "Anthropic"
       ]
@@ -434,7 +451,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": [
         "Amazon"
       ]
@@ -453,7 +470,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": [
         "Amazon"
       ]
@@ -472,7 +489,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -489,7 +506,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -506,7 +523,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": [
         "Google"
       ]
@@ -525,7 +542,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": []
     },
     {
@@ -542,7 +559,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": [
         "Nvidia"
       ]
@@ -561,7 +578,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -578,7 +595,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -595,7 +612,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -612,7 +629,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -629,7 +646,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
@@ -646,7 +663,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
@@ -663,7 +680,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -680,7 +697,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -753,7 +770,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": [
         "Amazon"
       ]
@@ -772,7 +789,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": []
     },
     {
@@ -789,7 +806,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.6,
+      "score": 15.5,
       "companies": []
     },
     {
@@ -806,7 +823,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.3,
+      "score": 15.2,
       "companies": [
         "Google"
       ]
@@ -825,7 +842,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": [
         "Nvidia"
       ]
@@ -844,7 +861,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": [
         "Mistral"
       ]
@@ -863,7 +880,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": []
     },
     {
@@ -880,7 +897,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": []
     },
     {
@@ -897,7 +914,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.7,
+      "score": 13.6,
       "companies": [
         "Anthropic",
         "OpenAI"
