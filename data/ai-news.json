@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T01:30:18.450979+00:00",
+  "updated": "2026-12-02T02:00:21.828289+00:00",
   "count": 52,
   "items": [
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.3,
+      "score": 51.2,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.2,
+      "score": 50.1,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 46.8,
+      "score": 46.7,
       "companies": [
         "Anthropic"
       ]
@@ -103,7 +103,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 46.5,
+      "score": 46.4,
       "companies": []
     },
     {
@@ -120,7 +120,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.4,
+      "score": 46.3,
       "companies": []
     },
     {
@@ -137,7 +137,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 42.2,
+      "score": 42.1,
       "companies": []
     },
     {
@@ -154,7 +154,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 41.1,
+      "score": 41.0,
       "companies": []
     },
     {
@@ -171,7 +171,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.5,
+      "score": 39.4,
       "companies": [
         "Anthropic"
       ]
@@ -190,7 +190,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 37.1,
+      "score": 37.0,
       "companies": [
         "OpenAI"
       ]
@@ -209,7 +209,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.0,
+      "score": 36.9,
       "companies": []
     },
     {
@@ -245,7 +245,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 30.9,
+      "score": 30.8,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -284,7 +284,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": [
         "Nvidia"
       ]
@@ -303,7 +303,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": [
         "Anthropic",
         "Apple"
@@ -343,7 +343,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -360,7 +360,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -377,7 +377,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": [
         "xAI"
       ]
@@ -396,7 +396,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -413,7 +413,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": [
         "Meta"
       ]
@@ -432,7 +432,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": [
         "Anthropic"
       ]
@@ -451,7 +451,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": [
         "Amazon"
       ]
@@ -470,7 +470,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": [
         "Amazon"
       ]
@@ -489,7 +489,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 20.6,
+      "score": 20.5,
       "companies": []
     },
     {
@@ -523,28 +523,9 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.4,
-      "companies": [
-        "Google"
-      ]
-    },
-    {
-      "title": "Huang defends China chip strategy, denies national security violations",
-      "desc": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
-      "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-      "date": "2026-12-01T15:10:22+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
       "score": 20.3,
       "companies": [
-        "Nvidia"
+        "Google"
       ]
     },
     {
@@ -565,6 +546,25 @@
       "companies": []
     },
     {
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "desc": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+      "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "date": "2026-12-01T15:10:22+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 20.2,
+      "companies": [
+        "Nvidia"
+      ]
+    },
+    {
       "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
       "desc": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.",
       "link": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
@@ -578,7 +578,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": []
     },
     {
@@ -595,7 +595,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": []
     },
     {
@@ -612,7 +612,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -646,7 +646,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -663,7 +663,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -680,7 +680,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -697,7 +697,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -714,7 +714,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": [
         "Anthropic"
       ]
@@ -733,7 +733,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -750,7 +750,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -770,7 +770,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": [
         "Amazon"
       ]
@@ -789,7 +789,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -806,7 +806,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -823,7 +823,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": [
         "Google"
       ]
@@ -842,7 +842,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 16.5,
+      "score": 16.4,
       "companies": [
         "Nvidia"
       ]
@@ -861,7 +861,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": [
         "Mistral"
       ]
@@ -880,7 +880,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -897,7 +897,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -914,7 +914,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -934,7 +934,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": []
     }
   ]
