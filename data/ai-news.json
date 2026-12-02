@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T14:30:19.529820+00:00",
+  "updated": "2026-12-02T15:00:22.548583+00:00",
   "count": 53,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.2,
+      "score": 49.1,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.1,
+      "score": 49.0,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.1,
+      "score": 48.0,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.3,
+      "score": 45.2,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 44.6,
+      "score": 44.5,
       "companies": [
         "Anthropic"
       ]
@@ -103,7 +103,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 44.4,
+      "score": 44.3,
       "companies": []
     },
     {
@@ -120,7 +120,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.2,
+      "score": 44.1,
       "companies": []
     },
     {
@@ -137,7 +137,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.4,
+      "score": 41.3,
       "companies": []
     },
     {
@@ -171,7 +171,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.0,
+      "score": 38.9,
       "companies": []
     },
     {
@@ -188,28 +188,9 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.3,
+      "score": 37.2,
       "companies": [
         "Anthropic"
-      ]
-    },
-    {
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "desc": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "date": "2026-11-30T20:09:28+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "med",
-      "score": 34.9,
-      "companies": [
-        "OpenAI"
       ]
     },
     {
@@ -226,7 +207,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.9,
+      "score": 34.8,
       "companies": []
     },
     {
@@ -263,8 +244,47 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 24.7,
+      "score": 24.6,
       "companies": [
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "desc": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "date": "2026-12-02T14:35:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 21.9,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "desc": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "date": "2026-12-02T14:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.8,
+      "companies": [
+        "Amazon",
         "Anthropic"
       ]
     },
@@ -282,7 +302,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": []
     },
     {
@@ -356,7 +376,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": [
         "Anthropic",
         "Apple"
@@ -376,7 +396,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": [
         "Nvidia",
         "xAI"
@@ -400,40 +420,6 @@
       "companies": []
     },
     {
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "desc": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-      "date": "2026-12-01T20:50:04+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 19.1,
-      "companies": []
-    },
-    {
-      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
-      "desc": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
-      "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-      "date": "2026-12-01T21:09:18+00:00",
-      "source": "Dark Reading",
-      "sources": [
-        {
-          "source": "Dark Reading",
-          "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 19.1,
-      "companies": []
-    },
-    {
       "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
       "desc": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
       "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
@@ -451,6 +437,40 @@
       "companies": [
         "xAI"
       ]
+    },
+    {
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "desc": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "date": "2026-12-01T20:50:04+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 19.0,
+      "companies": []
+    },
+    {
+      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+      "desc": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+      "date": "2026-12-01T21:09:18+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 19.0,
+      "companies": []
     },
     {
       "title": "Meta’s Muse Charm is officially on sale",
@@ -485,28 +505,9 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": [
         "Anthropic"
-      ]
-    },
-    {
-      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
-      "desc": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
-      "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-      "date": "2026-12-01T17:35:16+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 18.5,
-      "companies": [
-        "Amazon"
       ]
     },
     {
@@ -529,6 +530,25 @@
       ]
     },
     {
+      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+      "desc": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
+      "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+      "date": "2026-12-01T17:35:16+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 18.4,
+      "companies": [
+        "Amazon"
+      ]
+    },
+    {
       "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
       "desc": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
       "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
@@ -542,7 +562,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -559,7 +579,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
@@ -576,7 +596,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": [
         "Google"
       ]
@@ -595,7 +615,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -612,7 +632,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": [
         "Nvidia"
       ]
@@ -631,7 +651,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -648,7 +668,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -682,7 +702,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -699,7 +719,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": []
     },
     {
@@ -716,7 +736,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": []
     },
     {
@@ -733,7 +753,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -750,7 +770,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -767,7 +787,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": [
         "Anthropic"
       ]
@@ -786,28 +806,8 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
-    },
-    {
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "desc": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "date": "2026-11-30T21:17:40+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 15.1,
-      "companies": [
-        "Anthropic",
-        "OpenAI"
-      ]
     },
     {
       "title": "Amazon takes another shot at productivity software, this time with AI agents",
@@ -823,7 +823,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": [
         "Amazon"
       ]
@@ -842,7 +842,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -912,7 +912,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": []
     },
     {
@@ -949,7 +949,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.7,
+      "score": 10.6,
       "companies": []
     }
   ]
