@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T20:30:17.452965+00:00",
+  "updated": "2026-12-03T21:00:22.341497+00:00",
   "count": 61,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Safety",
       "sev": "high",
-      "score": 48.6,
+      "score": 48.5,
       "companies": []
     },
     {
@@ -56,7 +56,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.1,
+      "score": 48.0,
       "companies": []
     },
     {
@@ -73,7 +73,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.8,
+      "score": 47.7,
       "companies": []
     },
     {
@@ -107,7 +107,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.2,
+      "score": 44.1,
       "companies": []
     },
     {
@@ -124,7 +124,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.1,
+      "score": 44.0,
       "companies": []
     },
     {
@@ -141,7 +141,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.1,
+      "score": 43.0,
       "companies": []
     },
     {
@@ -158,7 +158,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 41.4,
+      "score": 41.3,
       "companies": [
         "Nvidia"
       ]
@@ -177,7 +177,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.8,
+      "score": 40.7,
       "companies": []
     },
     {
@@ -194,7 +194,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.3,
+      "score": 40.2,
       "companies": []
     },
     {
@@ -211,7 +211,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.1,
+      "score": 40.0,
       "companies": []
     },
     {
@@ -228,7 +228,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 38.6,
+      "score": 38.5,
       "companies": [
         "OpenAI"
       ]
@@ -247,7 +247,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 38.6,
+      "score": 38.5,
       "companies": []
     },
     {
@@ -264,7 +264,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 38.6,
+      "score": 38.5,
       "companies": []
     },
     {
@@ -281,7 +281,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.6,
+      "score": 38.5,
       "companies": []
     },
     {
@@ -298,7 +298,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.6,
+      "score": 38.5,
       "companies": []
     },
     {
@@ -315,7 +315,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.6,
+      "score": 38.5,
       "companies": []
     },
     {
@@ -332,7 +332,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.2,
+      "score": 38.1,
       "companies": []
     },
     {
@@ -349,7 +349,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 37.4,
+      "score": 37.3,
       "companies": []
     },
     {
@@ -366,7 +366,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.4,
+      "score": 36.3,
       "companies": []
     },
     {
@@ -383,7 +383,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 32.3,
+      "score": 32.2,
       "companies": [
         "Anthropic"
       ]
@@ -402,7 +402,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.3,
+      "score": 31.2,
       "companies": []
     },
     {
@@ -419,7 +419,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": [
         "Nvidia"
       ]
@@ -438,7 +438,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": [
         "Nvidia"
       ]
@@ -457,7 +457,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "Nvidia"
       ]
@@ -476,7 +476,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": [
         "Nvidia"
       ]
@@ -495,7 +495,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": []
     },
     {
@@ -512,7 +512,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": [
         "Anthropic"
       ]
@@ -531,7 +531,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": []
     },
     {
@@ -548,7 +548,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -565,7 +565,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -582,7 +582,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -618,7 +618,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -635,7 +635,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -652,7 +652,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -669,7 +669,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -686,7 +686,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": [
         "OpenAI"
       ]
@@ -705,7 +705,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -722,7 +722,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": [
         "OpenAI"
       ]
@@ -741,7 +741,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -758,7 +758,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": []
     },
     {
@@ -792,7 +792,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": [
         "OpenAI"
       ]
@@ -811,7 +811,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": [
         "Amazon",
         "Anthropic"
@@ -831,7 +831,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -892,23 +892,6 @@
       ]
     },
     {
-      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
-      "desc": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
-      "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-      "date": "2026-12-01T21:09:18+00:00",
-      "source": "Dark Reading",
-      "sources": [
-        {
-          "source": "Dark Reading",
-          "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
       "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
       "desc": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
       "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
@@ -928,6 +911,23 @@
       ]
     },
     {
+      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+      "desc": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+      "date": "2026-12-01T21:09:18+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 14.0,
+      "companies": []
+    },
+    {
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
       "desc": "New algorithm is wildly impractical. Here's why it matters anyway.",
       "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
@@ -941,7 +941,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": [
         "Anthropic"
       ]
@@ -960,7 +960,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": [
         "Amazon"
       ]
@@ -979,7 +979,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.3,
+      "score": 13.2,
       "companies": []
     },
     {
@@ -996,7 +996,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": []
     },
     {
@@ -1013,7 +1013,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": []
     },
     {
@@ -1047,7 +1047,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.6,
+      "score": 12.5,
       "companies": []
     },
     {
@@ -1064,7 +1064,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.8,
+      "score": 10.7,
       "companies": [
         "Anthropic"
       ]
@@ -1083,7 +1083,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.4,
+      "score": 10.3,
       "companies": []
     }
   ]
