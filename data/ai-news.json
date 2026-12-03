@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T14:30:20.154456+00:00",
+  "updated": "2026-12-03T15:00:25.092061+00:00",
   "count": 69,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Safety",
       "sev": "high",
-      "score": 49.6,
+      "score": 49.5,
       "companies": []
     },
     {
@@ -56,7 +56,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.1,
+      "score": 49.0,
       "companies": []
     },
     {
@@ -73,7 +73,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.8,
+      "score": 48.7,
       "companies": []
     },
     {
@@ -107,7 +107,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.2,
+      "score": 45.1,
       "companies": []
     },
     {
@@ -124,7 +124,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.1,
+      "score": 45.0,
       "companies": []
     },
     {
@@ -141,7 +141,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.1,
+      "score": 44.0,
       "companies": []
     },
     {
@@ -158,7 +158,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.8,
+      "score": 41.7,
       "companies": []
     },
     {
@@ -175,7 +175,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 41.3,
+      "score": 41.2,
       "companies": []
     },
     {
@@ -192,7 +192,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.1,
+      "score": 41.0,
       "companies": []
     },
     {
@@ -209,7 +209,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 40.4,
+      "score": 40.3,
       "companies": []
     },
     {
@@ -226,7 +226,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.2,
+      "score": 40.1,
       "companies": []
     },
     {
@@ -243,7 +243,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.6,
+      "score": 39.5,
       "companies": [
         "OpenAI"
       ]
@@ -262,7 +262,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.6,
+      "score": 39.5,
       "companies": []
     },
     {
@@ -279,7 +279,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.6,
+      "score": 39.5,
       "companies": []
     },
     {
@@ -296,7 +296,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.6,
+      "score": 39.5,
       "companies": []
     },
     {
@@ -313,7 +313,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.6,
+      "score": 39.5,
       "companies": []
     },
     {
@@ -330,7 +330,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.6,
+      "score": 39.5,
       "companies": []
     },
     {
@@ -347,7 +347,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.2,
+      "score": 39.1,
       "companies": []
     },
     {
@@ -364,7 +364,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 38.4,
+      "score": 38.3,
       "companies": []
     },
     {
@@ -381,7 +381,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.4,
+      "score": 37.3,
       "companies": []
     },
     {
@@ -398,7 +398,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 35.0,
+      "score": 34.9,
       "companies": []
     },
     {
@@ -415,7 +415,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.3,
+      "score": 33.2,
       "companies": [
         "Anthropic"
       ]
@@ -434,7 +434,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 30.9,
+      "score": 30.8,
       "companies": []
     },
     {
@@ -471,7 +471,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
       "companies": [
         "Anthropic"
       ]
@@ -490,7 +490,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
       "companies": []
     },
     {
@@ -507,7 +507,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": []
     },
     {
@@ -524,7 +524,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": []
     },
     {
@@ -541,7 +541,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": []
     },
     {
@@ -558,7 +558,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 20.7,
+      "score": 20.6,
       "companies": [
         "Anthropic"
       ]
@@ -596,7 +596,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -613,7 +613,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -630,7 +630,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -647,7 +647,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -664,7 +664,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": [
         "OpenAI"
       ]
@@ -683,7 +683,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -700,7 +700,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": [
         "OpenAI"
       ]
@@ -719,7 +719,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": []
     },
     {
@@ -736,7 +736,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -753,7 +753,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": [
         "Nvidia"
       ]
@@ -789,7 +789,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": [
         "OpenAI"
       ]
@@ -808,7 +808,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Amazon",
         "Anthropic"
@@ -828,7 +828,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -902,7 +902,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.5,
+      "score": 15.4,
       "companies": [
         "Anthropic",
         "Apple"
@@ -922,7 +922,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": [
         "Nvidia",
         "xAI"
@@ -946,40 +946,6 @@
       "companies": []
     },
     {
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "desc": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-      "date": "2026-12-01T20:50:04+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 15.1,
-      "companies": []
-    },
-    {
-      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
-      "desc": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
-      "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-      "date": "2026-12-01T21:09:18+00:00",
-      "source": "Dark Reading",
-      "sources": [
-        {
-          "source": "Dark Reading",
-          "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 15.1,
-      "companies": []
-    },
-    {
       "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
       "desc": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
       "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
@@ -997,6 +963,40 @@
       "companies": [
         "xAI"
       ]
+    },
+    {
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "desc": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "date": "2026-12-01T20:50:04+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 15.0,
+      "companies": []
+    },
+    {
+      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+      "desc": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+      "date": "2026-12-01T21:09:18+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 15.0,
+      "companies": []
     },
     {
       "title": "Meta’s Muse Charm is officially on sale",
@@ -1031,7 +1031,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": [
         "Anthropic"
       ]
@@ -1050,7 +1050,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": [
         "Amazon"
       ]
@@ -1069,7 +1069,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -1086,7 +1086,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": []
     },
     {
@@ -1103,7 +1103,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": []
     },
     {
@@ -1137,7 +1137,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.6,
+      "score": 13.5,
       "companies": []
     },
     {
@@ -1154,7 +1154,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.8,
+      "score": 11.7,
       "companies": [
         "Anthropic"
       ]
@@ -1173,7 +1173,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.4,
+      "score": 11.3,
       "companies": []
     },
     {
@@ -1190,7 +1190,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.0,
+      "score": 10.9,
       "companies": [
         "Amazon"
       ]
@@ -1209,7 +1209,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.8,
+      "score": 10.7,
       "companies": []
     },
     {
