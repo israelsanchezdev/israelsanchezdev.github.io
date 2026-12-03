@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T00:00:25.156625+00:00",
+  "updated": "2026-12-03T00:30:20.304479+00:00",
   "count": 56,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.5,
+      "score": 51.4,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.5,
+      "score": 50.4,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.6,
+      "score": 47.5,
       "companies": []
     },
     {
@@ -101,7 +101,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.5,
+      "score": 46.4,
       "companies": []
     },
     {
@@ -118,7 +118,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 44.2,
+      "score": 44.1,
       "companies": []
     },
     {
@@ -135,27 +135,8 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.7,
+      "score": 43.6,
       "companies": []
-    },
-    {
-      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-      "desc": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
-      "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-      "date": "2026-11-30T18:02:03+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "high",
-      "score": 43.0,
-      "companies": [
-        "Anthropic"
-      ]
     },
     {
       "title": "Here’s what you need to know about AI’s potential threat to encryption",
@@ -171,7 +152,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 42.8,
+      "score": 42.7,
       "companies": []
     },
     {
@@ -205,12 +186,12 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.6,
+      "score": 41.5,
       "companies": []
     },
     {
       "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "desc": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "desc": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
       "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
       "date": "2026-12-02T20:46:53+00:00",
       "source": "TechCrunch",
@@ -222,7 +203,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 41.5,
+      "score": 41.4,
       "companies": [
         "Nvidia"
       ]
@@ -241,7 +222,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 40.8,
+      "score": 40.7,
       "companies": []
     },
     {
@@ -258,7 +239,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.8,
+      "score": 39.7,
       "companies": []
     },
     {
@@ -275,7 +256,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 37.4,
+      "score": 37.3,
       "companies": []
     },
     {
@@ -311,7 +292,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.3,
+      "score": 33.2,
       "companies": []
     },
     {
@@ -328,7 +309,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.2,
+      "score": 27.1,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -348,7 +329,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 24.4,
+      "score": 24.3,
       "companies": [
         "Anthropic"
       ]
@@ -367,9 +348,28 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 23.1,
+      "score": 23.0,
       "companies": [
         "Anthropic"
+      ]
+    },
+    {
+      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+      "desc": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
+      "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+      "date": "2026-12-03T00:00:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": [
+        "OpenAI"
       ]
     },
     {
@@ -386,7 +386,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -420,7 +420,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": [
         "Nvidia"
       ]
@@ -439,7 +439,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -456,7 +456,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": [
         "OpenAI"
       ]
@@ -475,7 +475,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": [
         "Amazon",
         "Anthropic"
@@ -495,7 +495,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -512,7 +512,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -529,7 +529,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": [
         "Anthropic",
         "Google",
@@ -550,7 +550,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": [
         "Nvidia"
       ]
@@ -569,7 +569,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Anthropic",
         "Apple"
@@ -589,7 +589,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": [
         "Nvidia",
         "xAI"
@@ -609,7 +609,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -626,7 +626,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": [
         "xAI"
       ]
@@ -645,7 +645,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": []
     },
     {
@@ -662,7 +662,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": []
     },
     {
@@ -679,7 +679,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": [
         "Meta"
       ]
@@ -698,7 +698,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.2,
+      "score": 17.1,
       "companies": [
         "Anthropic"
       ]
@@ -717,7 +717,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": [
         "Amazon"
       ]
@@ -736,7 +736,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": [
         "Amazon"
       ]
@@ -755,7 +755,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -772,7 +772,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": []
     },
     {
@@ -789,7 +789,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.5,
+      "score": 16.4,
       "companies": []
     },
     {
@@ -806,7 +806,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -823,7 +823,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": []
     },
     {
@@ -840,7 +840,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": []
     },
     {
@@ -857,7 +857,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": []
     },
     {
@@ -874,7 +874,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": []
     },
     {
@@ -927,7 +927,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.4,
+      "score": 13.3,
       "companies": [
         "Amazon"
       ]
@@ -946,7 +946,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": []
     },
     {
@@ -963,7 +963,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": []
     },
     {
@@ -980,7 +980,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.2,
+      "score": 12.1,
       "companies": [
         "Mistral"
       ]
@@ -999,7 +999,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.7,
+      "score": 11.6,
       "companies": []
     }
   ]
