@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-03T02:00:31.824382+00:00",
-  "count": 56,
+  "updated": "2026-12-03T02:30:18.980904+00:00",
+  "count": 69,
   "items": [
+    {
+      "title": "FDA warning letter surrounding herpes products underscores potential misuse of AI",
+      "desc": "In April, the FDA sent the letter to Michigan-based Purolea Cosmetics Lab, who makes homeopathic drugs, which have been under scrutiny as a regulatory category by the agency for more than a decade. The FDA inspected the company and found Go ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.nutraingredients.com/Article/2026/06/15/fda-warning-letter-surrounding-herpes-products-shows-potential-misuse-of-ai/",
+      "date": "2026-12-02T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.nutraingredients.com/Article/2026/06/15/fda-warning-letter-surrounding-herpes-products-shows-potential-misuse-of-ai/"
+        }
+      ],
+      "cat": "AI Safety",
+      "sev": "high",
+      "score": 51.6,
+      "companies": []
+    },
     {
       "title": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
       "desc": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
@@ -33,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.9,
+      "score": 50.8,
       "companies": []
     },
     {
@@ -50,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.1,
+      "score": 50.0,
       "companies": []
     },
     {
@@ -67,7 +84,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.3,
+      "score": 47.2,
       "companies": []
     },
     {
@@ -84,7 +101,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.2,
+      "score": 47.1,
       "companies": []
     },
     {
@@ -135,7 +152,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.4,
+      "score": 43.3,
       "companies": []
     },
     {
@@ -169,7 +186,111 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 42.3,
+      "score": 42.2,
+      "companies": []
+    },
+    {
+      "title": "Adelphi University facing lawsuit after AI-assisted plagiarism accusation against student",
+      "desc": "A sophomore at Adelphi University on Long Island, accused of artificial intelligence-assisted plagiarism, is now suing the school. Orion Newby is denying that he used ChatGPT to write an essay. The accusation against Orion Newby A profes ... (https://incidentdatabase.ai/cite/1859",
+      "link": "https://www.cbsnews.com/newyork/news/adelphi-university-artificial-intelligence-plagiarism-lawsuit/",
+      "date": "2026-12-02T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.cbsnews.com/newyork/news/adelphi-university-artificial-intelligence-plagiarism-lawsuit/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "med",
+      "score": 41.6,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "Adelphi Sued Over Ai-plagiarism Claim Involving Student",
+      "desc": "In a complaint filed in Nassau County Supreme Court in July, freshman Orion Newby alleges that his professor discriminated against him because he is on the autism spectrum, and failed to follow the school’s own policies in handling the case ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://dailyvoice.com/article/adelphi-sued-over-ai-plagiarism-claim-involving-student/",
+      "date": "2026-12-02T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://dailyvoice.com/article/adelphi-sued-over-ai-plagiarism-claim-involving-student/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "med",
+      "score": 41.6,
+      "companies": []
+    },
+    {
+      "title": "‘My college accused me of using AI to cheat. So I sued — and won’",
+      "desc": "When Orion Newby received a zero for his college essay on Christian and Islamic civilisations, he assumed it was a mistake. The 20-year-old student, who was in his freshman year at Long Island’s Adelphi University, asked his history profes ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.thetimes.com/us/news-today/article/college-cheating-ai-plagiarism-legal-us-hts98p02r",
+      "date": "2026-12-02T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.thetimes.com/us/news-today/article/college-cheating-ai-plagiarism-legal-us-hts98p02r"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "med",
+      "score": 41.6,
+      "companies": []
+    },
+    {
+      "title": "FDA warns firm for inappropriate use of AI in drug manufacturing",
+      "desc": "The US Food and Drug Administration (FDA) has issued a warning letter to Purolea Cosmetics Lab for several violations of Good Manufacturing Practices (GMP). Notably, the warning letter calls the company out for excessive reliance on artific ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.raps.org/resource/fda-warns-firm-for-inappropriate-use-of-ai-in-drug-manufacturing.html",
+      "date": "2026-12-02T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.raps.org/resource/fda-warns-firm-for-inappropriate-use-of-ai-in-drug-manufacturing.html"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "med",
+      "score": 41.6,
+      "companies": []
+    },
+    {
+      "title": "FDA’s first AI-focused cGMP warning letter signals new scrutiny for manufacturers",
+      "desc": "In April, the FDA issued what appears to be its first warning letter explicitly addressing the use of artificial intelligence in pharmaceutical manufacturing, signaling that AI-generated work remains subject to existing current good manufac ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.biospace.com/policy/fdas-first-ai-focused-cgmp-warning-letter-signals-new-scrutiny-for-manufacturers",
+      "date": "2026-12-02T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.biospace.com/policy/fdas-first-ai-focused-cgmp-warning-letter-signals-new-scrutiny-for-manufacturers"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "med",
+      "score": 41.6,
+      "companies": []
+    },
+    {
+      "title": "Purolea's Warning Letter Is a Preview of Every Quality System's AI Problem",
+      "desc": "In late October 2025, FDA investigators spent three days at Purolea Cosmetics Lab, a small maker of homeopathic remedies in Livonia, Michigan, and found that products had shipped without process validation. The firm's explanation ended up i ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.mddionline.com/artificial-intelligence/purolea-s-warning-letter-is-a-preview-of-every-quality-system-s-ai-problem",
+      "date": "2026-12-02T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.mddionline.com/artificial-intelligence/purolea-s-warning-letter-is-a-preview-of-every-quality-system-s-ai-problem"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "med",
+      "score": 41.6,
       "companies": []
     },
     {
@@ -186,7 +307,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.3,
+      "score": 41.2,
       "companies": []
     },
     {
@@ -203,7 +324,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 41.1,
+      "score": 41.0,
       "companies": [
         "Nvidia"
       ]
@@ -222,7 +343,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 40.5,
+      "score": 40.4,
       "companies": []
     },
     {
@@ -239,7 +360,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.5,
+      "score": 39.4,
       "companies": []
     },
     {
@@ -273,7 +394,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.4,
+      "score": 35.3,
       "companies": [
         "Anthropic"
       ]
@@ -309,7 +430,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 26.8,
+      "score": 26.7,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -348,10 +469,133 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 22.8,
+      "score": 22.7,
       "companies": [
         "Anthropic"
       ]
+    },
+    {
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "desc": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "date": "2026-12-03T02:10:36+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "AI-Generated Videos Circulate in an Attempt to Discredit Tornike Razmadze",
+      "desc": "On November 21, an anonymous Facebook page called Politikani (archive), which regularly publishes content discrediting the opposition, shared a video in Tornike Razmadze’s name. In the video, he allegedly addresses a drug dealer, saying he ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://mythdetector.com/en/discredit-tornike-razmadze/",
+      "date": "2026-12-02T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://mythdetector.com/en/discredit-tornike-razmadze/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.6,
+      "companies": []
+    },
+    {
+      "title": "„დისკრედიტაციის კამპანიაა“. ანონიმური გვერდები და პროსახელისუფლებო მედია თორნიკე რაზმაძის წინააღმდეგ",
+      "desc": "ამავე პერიოდში პროსახელისუფლებო მედიასაშუალებებმა რაზმაძეს დაუკავშირეს ფეისბუკგვერდი, რომელმაც ბათუმში საცხოვრებელი კორპუსის ჩამონგრევის ძველი კადრები ახალ ამბად წარმოაჩინა და მსხვერპლის შესახებ ცრუ ინფორმაცია გაავრცელა. თორნიკე რაზმაძე ოპ ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.radiotavisupleba.ge/a/diskreditacia-tornike-razmadze/33904136.html",
+      "date": "2026-12-02T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.radiotavisupleba.ge/a/diskreditacia-tornike-razmadze/33904136.html"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.6,
+      "companies": []
+    },
+    {
+      "title": "Government-Critical Blogger Tornike Razmadze Says He Is Target of Discreditation Campaign",
+      "desc": "Blogger and anti-government activist Tornike Razmadze said he has become the target of a discreditation campaign involving AI-generated videos portraying him as a drug dealer, fabricated social media posts advertising his phone number for m ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://civil.ge/archives/761725",
+      "date": "2026-12-02T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://civil.ge/archives/761725"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 21.6,
+      "companies": []
+    },
+    {
+      "title": "Фейковые видео и слив личных данных: грузинский журналист Торнике Размадзе подвергся цифровой травле",
+      "desc": "Торнике Размадзе, журналист и критик «Грузинской мечты», стал объектом кампании по дискредитации. В период с 21 по 23 ноября на анонимных страницах в социальных сетях распространялись видеоролики, созданные с помощью искусственного интеллек ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://jam-news.net/ru/%D0%BF%D0%B5%D1%80%D0%B2%D0%B0%D1%8F-%D0%B8%D0%B8-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2-%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B8%D1%81%D1%82%D0%B0-%D0%B2/",
+      "date": "2026-12-02T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://jam-news.net/ru/%D0%BF%D0%B5%D1%80%D0%B2%D0%B0%D1%8F-%D0%B8%D0%B8-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2-%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B8%D1%81%D1%82%D0%B0-%D0%B2/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.6,
+      "companies": []
+    },
+    {
+      "title": "How Does Turnitin Detect AI? What the Score Actually Measures (2026)",
+      "desc": "Turnitin doesn’t compare your essay against a database of ChatGPT answers. It runs a classification model over the prose you submitted and estimates how much of that text looks machine-written. That percentage is a share of qualifying sente ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://toolhow.org/blog/how-does-turnitin-detect-ai/",
+      "date": "2026-12-02T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://toolhow.org/blog/how-does-turnitin-detect-ai/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.6,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "La FDA emite la primera carta de advertencia sobre las Buenas Prácticas de Fabricación (BPF) por el uso indebido de la IA en la fabricación de productos farmacéuticos.",
+      "desc": "La Administración de Alimentos y Medicamentos de los Estados Unidos (FDA) ha emitido una carta de advertencia a Purolea Cosmetics Lab, un fabricante de medicamentos con sede en Michigan, lo que se considera la primera medida coercitiva que ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.redmedicamentos-alames.com/noticias/la-fda-emite-la-primera-carta-de-advertencia-sobre-las-buenas-practicas-de-fabricacion-bpf-por-el-uso-indebido-de-la-ia-en-la-fabricacion-de-productos-farmaceuticos/",
+      "date": "2026-12-02T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.redmedicamentos-alames.com/noticias/la-fda-emite-la-primera-carta-de-advertencia-sobre-las-buenas-practicas-de-fabricacion-bpf-por-el-uso-indebido-de-la-ia-en-la-fabricacion-de-productos-farmaceuticos/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.6,
+      "companies": []
     },
     {
       "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
@@ -367,7 +611,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": [
         "OpenAI"
       ]
@@ -403,7 +647,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": []
     },
     {
@@ -420,7 +664,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": [
         "Nvidia"
       ]
@@ -439,7 +683,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": []
     },
     {
@@ -456,7 +700,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": [
         "OpenAI"
       ]
@@ -475,7 +719,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": [
         "Amazon",
         "Anthropic"
@@ -512,7 +756,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": []
     },
     {
@@ -529,7 +773,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": [
         "Anthropic",
         "Google",
@@ -550,7 +794,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": [
         "Nvidia"
       ]
@@ -569,7 +813,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": [
         "Anthropic",
         "Apple"
@@ -589,7 +833,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": [
         "Nvidia",
         "xAI"
@@ -609,44 +853,8 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.2,
-      "companies": []
-    },
-    {
-      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
-      "desc": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
-      "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-      "date": "2026-12-01T21:09:18+00:00",
-      "source": "Dark Reading",
-      "sources": [
-        {
-          "source": "Dark Reading",
-          "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 17.2,
-      "companies": []
-    },
-    {
-      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-      "desc": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
-      "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
-      "date": "2026-12-01T20:42:45+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
       "score": 17.1,
-      "companies": [
-        "xAI"
-      ]
+      "companies": []
     },
     {
       "title": "There’s a lot of open-source robotics data all of a sudden",
@@ -666,6 +874,42 @@
       "companies": []
     },
     {
+      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+      "desc": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+      "date": "2026-12-01T21:09:18+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 17.1,
+      "companies": []
+    },
+    {
+      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+      "desc": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+      "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "date": "2026-12-01T20:42:45+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 17.0,
+      "companies": [
+        "xAI"
+      ]
+    },
+    {
       "title": "Meta’s Muse Charm is officially on sale",
       "desc": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
       "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
@@ -679,7 +923,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": [
         "Meta"
       ]
@@ -698,7 +942,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": [
         "Anthropic"
       ]
@@ -717,7 +961,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": [
         "Amazon"
       ]
@@ -736,27 +980,10 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": [
         "Amazon"
       ]
-    },
-    {
-      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-      "desc": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
-      "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-      "date": "2026-12-01T17:15:52+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 16.5,
-      "companies": []
     },
     {
       "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
@@ -772,7 +999,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -789,7 +1016,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": []
     },
     {
@@ -806,7 +1033,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": []
     },
     {
@@ -823,7 +1050,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": []
     },
     {
@@ -840,7 +1067,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": []
     },
     {
@@ -857,7 +1084,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.5,
+      "score": 15.4,
       "companies": []
     },
     {
@@ -874,7 +1101,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.5,
+      "score": 15.4,
       "companies": []
     },
     {
@@ -891,7 +1118,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": [
         "Anthropic"
       ]
@@ -910,7 +1137,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": []
     },
     {
@@ -946,7 +1173,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": []
     },
     {
@@ -963,7 +1190,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.7,
+      "score": 12.6,
       "companies": []
     },
     {
@@ -980,7 +1207,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.8,
+      "score": 11.7,
       "companies": [
         "Mistral"
       ]
@@ -999,7 +1226,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.3,
+      "score": 11.2,
       "companies": []
     }
   ]
