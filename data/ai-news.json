@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T17:30:23.741241+00:00",
-  "count": 67,
+  "updated": "2026-12-03T18:00:34.613066+00:00",
+  "count": 64,
   "items": [
     {
       "title": "FDA warning letter surrounding herpes products underscores potential misuse of AI",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Safety",
       "sev": "high",
-      "score": 49.1,
+      "score": 49.0,
       "companies": []
     },
     {
@@ -43,7 +43,7 @@
       ]
     },
     {
-      "title": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+      "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
       "desc": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
       "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
       "date": "2026-12-02T20:53:15+00:00",
@@ -56,7 +56,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.6,
+      "score": 48.5,
       "companies": []
     },
     {
@@ -73,11 +73,11 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.3,
+      "score": 48.2,
       "companies": []
     },
     {
-      "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+      "title": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
       "desc": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
       "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
       "date": "2026-12-02T14:46:10+00:00",
@@ -107,7 +107,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.7,
+      "score": 44.6,
       "companies": []
     },
     {
@@ -124,7 +124,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.6,
+      "score": 44.5,
       "companies": []
     },
     {
@@ -141,7 +141,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.6,
+      "score": 43.5,
       "companies": []
     },
     {
@@ -158,27 +158,10 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 41.9,
+      "score": 41.8,
       "companies": [
         "Nvidia"
       ]
-    },
-    {
-      "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
-      "desc": "Over the past couple of months, we've seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers â€“ whether in the form of identification of vulnerabilities in the Linux kernel[ 1 ], discovery of new exploitation vectors for",
-      "link": "https://isc.sans.edu/diary/rss/33562",
-      "date": "2026-12-02T19:03:55+00:00",
-      "source": "SANS ISC",
-      "sources": [
-        {
-          "source": "SANS ISC",
-          "link": "https://isc.sans.edu/diary/rss/33562"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "med",
-      "score": 41.3,
-      "companies": []
     },
     {
       "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
@@ -194,7 +177,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.8,
+      "score": 40.7,
       "companies": []
     },
     {
@@ -211,7 +194,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.6,
+      "score": 40.5,
       "companies": []
     },
     {
@@ -228,7 +211,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.1,
+      "score": 39.0,
       "companies": [
         "OpenAI"
       ]
@@ -247,7 +230,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.1,
+      "score": 39.0,
       "companies": []
     },
     {
@@ -264,7 +247,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.1,
+      "score": 39.0,
       "companies": []
     },
     {
@@ -281,7 +264,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.1,
+      "score": 39.0,
       "companies": []
     },
     {
@@ -298,7 +281,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.1,
+      "score": 39.0,
       "companies": []
     },
     {
@@ -315,7 +298,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.1,
+      "score": 39.0,
       "companies": []
     },
     {
@@ -332,7 +315,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.7,
+      "score": 38.6,
       "companies": []
     },
     {
@@ -349,7 +332,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 37.9,
+      "score": 37.8,
       "companies": []
     },
     {
@@ -366,7 +349,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.9,
+      "score": 36.8,
       "companies": []
     },
     {
@@ -383,7 +366,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 32.8,
+      "score": 32.7,
       "companies": [
         "Anthropic"
       ]
@@ -402,7 +385,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.8,
+      "score": 31.7,
       "companies": []
     },
     {
@@ -419,8 +402,27 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 30.4,
+      "score": 30.3,
       "companies": []
+    },
+    {
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "desc": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "date": "2026-12-03T17:36:34+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": [
+        "Nvidia"
+      ]
     },
     {
       "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
@@ -436,7 +438,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": [
         "Nvidia"
       ]
@@ -455,27 +457,8 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
-      "companies": []
-    },
-    {
-      "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
-      "desc": "People who&#;x26;#;39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and openclaw , far more often than",
-      "link": "https://isc.sans.edu/diary/rss/33570",
-      "date": "2026-12-02T20:15:39+00:00",
-      "source": "SANS ISC",
-      "sources": [
-        {
-          "source": "SANS ISC",
-          "link": "https://isc.sans.edu/diary/rss/33570"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
       "score": 21.5,
-      "companies": [
-        "Anthropic"
-      ]
+      "companies": []
     },
     {
       "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
@@ -491,7 +474,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": []
     },
     {
@@ -508,7 +491,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -525,7 +508,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -542,7 +525,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -559,7 +542,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 20.2,
+      "score": 20.1,
       "companies": [
         "Anthropic"
       ]
@@ -597,7 +580,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -614,7 +597,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -631,7 +614,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -648,7 +631,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -665,7 +648,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": [
         "OpenAI"
       ]
@@ -684,7 +667,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -701,7 +684,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": [
         "OpenAI"
       ]
@@ -720,7 +703,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -737,27 +720,8 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "desc": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "date": "2026-12-02T16:55:23+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 17.9,
-      "companies": [
-        "Nvidia"
-      ]
     },
     {
       "title": "Instagram cracks down on undisclosed realistic AI-generated content",
@@ -790,7 +754,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": [
         "OpenAI"
       ]
@@ -809,7 +773,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": [
         "Amazon",
         "Anthropic"
@@ -829,7 +793,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": []
     },
     {
@@ -903,7 +867,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": [
         "Anthropic",
         "Apple"
@@ -923,45 +887,11 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": [
         "Nvidia",
         "xAI"
       ]
-    },
-    {
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "desc": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-      "date": "2026-12-01T21:21:29+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 14.6,
-      "companies": []
-    },
-    {
-      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
-      "desc": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
-      "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-      "date": "2026-12-01T21:09:18+00:00",
-      "source": "Dark Reading",
-      "sources": [
-        {
-          "source": "Dark Reading",
-          "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.6,
-      "companies": []
     },
     {
       "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
@@ -983,6 +913,23 @@
       ]
     },
     {
+      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+      "desc": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+      "date": "2026-12-01T21:09:18+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 14.5,
+      "companies": []
+    },
+    {
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
       "desc": "New algorithm is wildly impractical. Here's why it matters anyway.",
       "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
@@ -996,7 +943,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": [
         "Anthropic"
       ]
@@ -1015,7 +962,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": [
         "Amazon"
       ]
@@ -1034,7 +981,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": []
     },
     {
@@ -1051,7 +998,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.6,
+      "score": 13.5,
       "companies": []
     },
     {
@@ -1068,7 +1015,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.4,
+      "score": 13.3,
       "companies": []
     },
     {
@@ -1102,7 +1049,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": []
     },
     {
@@ -1119,7 +1066,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.3,
+      "score": 11.2,
       "companies": [
         "Anthropic"
       ]
@@ -1138,7 +1085,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.9,
+      "score": 10.8,
       "companies": []
     },
     {
@@ -1155,7 +1102,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.5,
+      "score": 10.4,
       "companies": [
         "Amazon"
       ]
@@ -1174,7 +1121,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.3,
+      "score": 10.2,
       "companies": []
     },
     {
