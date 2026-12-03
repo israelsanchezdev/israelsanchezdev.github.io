@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T10:00:21.582591+00:00",
-  "count": 69,
+  "updated": "2026-12-03T10:30:22.209608+00:00",
+  "count": 68,
   "items": [
     {
       "title": "FDA warning letter surrounding herpes products underscores potential misuse of AI",
@@ -16,8 +16,31 @@
       ],
       "cat": "AI Safety",
       "sev": "high",
-      "score": 50.3,
+      "score": 50.2,
       "companies": []
+    },
+    {
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "desc": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "date": "2026-12-03T10:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+        },
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "med",
+      "score": 49.9,
+      "companies": [
+        "Nvidia"
+      ]
     },
     {
       "title": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
@@ -33,7 +56,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.8,
+      "score": 49.7,
       "companies": []
     },
     {
@@ -50,7 +73,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.6,
+      "score": 49.5,
       "companies": []
     },
     {
@@ -67,7 +90,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.8,
+      "score": 48.7,
       "companies": []
     },
     {
@@ -84,7 +107,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.9,
+      "score": 45.8,
       "companies": []
     },
     {
@@ -101,7 +124,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.9,
+      "score": 45.8,
       "companies": []
     },
     {
@@ -118,7 +141,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.8,
+      "score": 44.7,
       "companies": []
     },
     {
@@ -135,7 +158,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 42.5,
+      "score": 42.4,
       "companies": []
     },
     {
@@ -152,7 +175,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 42.0,
+      "score": 41.9,
       "companies": []
     },
     {
@@ -169,7 +192,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.8,
+      "score": 41.7,
       "companies": []
     },
     {
@@ -186,7 +209,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 41.1,
+      "score": 41.0,
       "companies": []
     },
     {
@@ -203,7 +226,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 41.0,
+      "score": 40.9,
       "companies": []
     },
     {
@@ -220,7 +243,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 40.3,
+      "score": 40.2,
       "companies": [
         "OpenAI"
       ]
@@ -239,7 +262,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 40.3,
+      "score": 40.2,
       "companies": []
     },
     {
@@ -256,7 +279,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 40.3,
+      "score": 40.2,
       "companies": []
     },
     {
@@ -273,7 +296,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.3,
+      "score": 40.2,
       "companies": []
     },
     {
@@ -290,7 +313,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.3,
+      "score": 40.2,
       "companies": []
     },
     {
@@ -307,7 +330,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.3,
+      "score": 40.2,
       "companies": []
     },
     {
@@ -324,27 +347,8 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.9,
-      "companies": []
-    },
-    {
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "desc": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "date": "2026-12-02T20:46:53+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "med",
       "score": 39.8,
-      "companies": [
-        "Nvidia"
-      ]
+      "companies": []
     },
     {
       "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
@@ -377,7 +381,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.2,
+      "score": 38.1,
       "companies": []
     },
     {
@@ -394,7 +398,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 35.7,
+      "score": 35.6,
       "companies": []
     },
     {
@@ -411,7 +415,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.1,
+      "score": 34.0,
       "companies": [
         "Anthropic"
       ]
@@ -430,7 +434,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 31.6,
+      "score": 31.5,
       "companies": []
     },
     {
@@ -447,7 +451,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 25.5,
+      "score": 25.4,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -467,7 +471,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.7,
+      "score": 22.6,
       "companies": [
         "Anthropic"
       ]
@@ -486,7 +490,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 21.4,
+      "score": 21.3,
       "companies": [
         "Anthropic"
       ]
@@ -505,7 +509,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": [
         "OpenAI"
       ]
@@ -524,7 +528,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": []
     },
     {
@@ -541,7 +545,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": []
     },
     {
@@ -558,7 +562,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": []
     },
     {
@@ -575,7 +579,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": []
     },
     {
@@ -592,7 +596,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": [
         "OpenAI"
       ]
@@ -611,7 +615,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": []
     },
     {
@@ -628,7 +632,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": [
         "OpenAI"
       ]
@@ -647,7 +651,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -664,7 +668,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -681,7 +685,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": [
         "Nvidia"
       ]
@@ -700,7 +704,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": []
     },
     {
@@ -717,7 +721,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": [
         "OpenAI"
       ]
@@ -736,7 +740,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": [
         "Amazon",
         "Anthropic"
@@ -756,7 +760,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -773,7 +777,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -790,7 +794,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": [
         "Anthropic",
         "Google",
@@ -811,7 +815,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": [
         "Nvidia"
       ]
@@ -850,7 +854,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": [
         "Nvidia",
         "xAI"
@@ -870,7 +874,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -887,7 +891,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -904,7 +908,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": [
         "xAI"
       ]
@@ -923,7 +927,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": []
     },
     {
@@ -940,7 +944,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": [
         "Meta"
       ]
@@ -978,7 +982,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.3,
+      "score": 15.2,
       "companies": [
         "Amazon"
       ]
@@ -997,7 +1001,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.3,
+      "score": 15.2,
       "companies": [
         "Amazon"
       ]
@@ -1016,7 +1020,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": []
     },
     {
@@ -1033,7 +1037,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -1050,7 +1054,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -1067,7 +1071,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -1084,7 +1088,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -1101,24 +1105,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
-      "companies": []
-    },
-    {
-      "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
-      "desc": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.",
-      "link": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
-      "date": "2026-12-01T11:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": []
     },
     {
@@ -1135,7 +1122,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.6,
+      "score": 12.5,
       "companies": [
         "Anthropic"
       ]
@@ -1154,7 +1141,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.2,
+      "score": 12.1,
       "companies": []
     },
     {
@@ -1171,7 +1158,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.7,
+      "score": 11.6,
       "companies": [
         "Amazon"
       ]
@@ -1207,7 +1194,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.4,
+      "score": 11.3,
       "companies": []
     },
     {
@@ -1224,7 +1211,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.5,
+      "score": 10.4,
       "companies": [
         "Mistral"
       ]
