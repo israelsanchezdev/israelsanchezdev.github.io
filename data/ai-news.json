@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T02:00:25.544737+00:00",
+  "updated": "2026-12-04T02:30:16.208400+00:00",
   "count": 69,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.7,
+      "score": 51.6,
       "companies": []
     },
     {
@@ -37,7 +37,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 47.3,
+      "score": 47.2,
       "companies": [
         "Nvidia"
       ]
@@ -73,7 +73,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.9,
+      "score": 46.8,
       "companies": []
     },
     {
@@ -90,7 +90,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.1,
+      "score": 46.0,
       "companies": []
     },
     {
@@ -107,7 +107,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.3,
+      "score": 43.2,
       "companies": []
     },
     {
@@ -124,7 +124,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.2,
+      "score": 43.1,
       "companies": []
     },
     {
@@ -158,7 +158,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.7,
+      "score": 41.6,
       "companies": []
     },
     {
@@ -175,7 +175,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 41.7,
+      "score": 41.6,
       "companies": []
     },
     {
@@ -192,7 +192,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 41.7,
+      "score": 41.6,
       "companies": []
     },
     {
@@ -245,7 +245,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.2,
+      "score": 39.1,
       "companies": []
     },
     {
@@ -262,7 +262,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.3,
+      "score": 37.2,
       "companies": []
     },
     {
@@ -279,7 +279,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 36.5,
+      "score": 36.4,
       "companies": []
     },
     {
@@ -296,7 +296,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.5,
+      "score": 35.4,
       "companies": []
     },
     {
@@ -313,7 +313,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 31.7,
+      "score": 31.6,
       "companies": []
     },
     {
@@ -330,7 +330,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 31.4,
+      "score": 31.3,
       "companies": [
         "Anthropic"
       ]
@@ -349,7 +349,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 30.4,
+      "score": 30.3,
       "companies": []
     },
     {
@@ -366,7 +366,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": [
         "Nvidia"
       ]
@@ -385,7 +385,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -402,7 +402,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -419,7 +419,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -436,7 +436,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -453,7 +453,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -470,7 +470,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -487,7 +487,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -504,7 +504,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -521,7 +521,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -538,7 +538,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -555,7 +555,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -572,7 +572,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -589,7 +589,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -606,7 +606,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -623,7 +623,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -640,7 +640,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -657,7 +657,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -674,7 +674,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -691,7 +691,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -708,7 +708,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -725,7 +725,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -742,7 +742,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -759,7 +759,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": [
         "Nvidia"
       ]
@@ -778,7 +778,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": [
         "Google"
       ]
@@ -797,7 +797,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": [
         "Nvidia"
       ]
@@ -816,7 +816,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.6,
+      "score": 20.5,
       "companies": [
         "Nvidia"
       ]
@@ -831,23 +831,6 @@
         {
           "source": "TechCrunch",
           "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 20.2,
-      "companies": []
-    },
-    {
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "desc": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
-      "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-      "date": "2026-12-03T14:20:33+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
         }
       ],
       "cat": "Industry",
@@ -875,6 +858,23 @@
       ]
     },
     {
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "desc": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+      "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "date": "2026-12-03T14:20:33+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 20.0,
+      "companies": []
+    },
+    {
       "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
       "desc": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
       "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
@@ -888,7 +888,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": []
     },
     {
@@ -905,7 +905,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": []
     },
     {
@@ -922,7 +922,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": []
     },
     {
@@ -939,7 +939,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": [
         "OpenAI"
       ]
@@ -958,7 +958,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": [
         "OpenAI"
       ]
@@ -994,7 +994,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.5,
+      "score": 16.4,
       "companies": []
     },
     {
@@ -1011,7 +1011,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -1028,7 +1028,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": [
         "OpenAI"
       ]
@@ -1047,7 +1047,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": [
         "Amazon",
         "Anthropic"
@@ -1084,7 +1084,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": []
     },
     {
@@ -1101,7 +1101,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": [
         "xAI"
       ]
@@ -1120,7 +1120,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": [
         "Anthropic"
       ]
@@ -1139,7 +1139,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 12.6,
+      "score": 12.5,
       "companies": [
         "Amazon"
       ]
@@ -1158,7 +1158,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.4,
+      "score": 12.3,
       "companies": []
     },
     {
@@ -1175,7 +1175,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.2,
+      "score": 12.1,
       "companies": []
     },
     {
@@ -1192,7 +1192,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.8,
+      "score": 11.7,
       "companies": []
     },
     {
@@ -1209,7 +1209,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.7,
+      "score": 11.6,
       "companies": []
     }
   ]
