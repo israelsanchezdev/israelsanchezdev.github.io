@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T14:30:19.890523+00:00",
-  "count": 68,
+  "updated": "2026-12-04T15:00:37.681049+00:00",
+  "count": 65,
   "items": [
     {
       "title": "Georgetown University Information Services Campus Email on AI-Driven Phishing Attacks",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.6,
+      "score": 49.5,
       "companies": []
     },
     {
@@ -56,7 +56,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.1,
+      "score": 45.0,
       "companies": []
     },
     {
@@ -73,7 +73,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.8,
+      "score": 44.7,
       "companies": []
     },
     {
@@ -107,7 +107,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 41.4,
+      "score": 41.3,
       "companies": [
         "Amazon"
       ]
@@ -126,7 +126,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 41.2,
+      "score": 41.1,
       "companies": []
     },
     {
@@ -143,24 +143,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 41.1,
-      "companies": []
-    },
-    {
-      "title": "FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools",
-      "desc": "A new 90-day FBI campaign addresses how quickly attackers can take control of computer networks with tools like ARTEX. The post FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools appeared first on CyberScoop .",
-      "link": "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/",
-      "date": "2026-12-01T14:53:36+00:00",
-      "source": "CyberScoop",
-      "sources": [
-        {
-          "source": "CyberScoop",
-          "link": "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 40.1,
+      "score": 41.0,
       "companies": []
     },
     {
@@ -177,7 +160,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.6,
+      "score": 39.5,
       "companies": []
     },
     {
@@ -194,7 +177,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.6,
+      "score": 39.5,
       "companies": []
     },
     {
@@ -211,7 +194,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.6,
+      "score": 39.5,
       "companies": []
     },
     {
@@ -228,27 +211,10 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 38.4,
+      "score": 38.3,
       "companies": [
         "Nvidia"
       ]
-    },
-    {
-      "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
-      "desc": "Over the past couple of months, we've seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers â€“ whether in the form of identification of vulnerabilities in the Linux kernel[ 1 ], discovery of new exploitation vectors for",
-      "link": "https://isc.sans.edu/diary/rss/33562",
-      "date": "2026-12-02T19:03:55+00:00",
-      "source": "SANS ISC",
-      "sources": [
-        {
-          "source": "SANS ISC",
-          "link": "https://isc.sans.edu/diary/rss/33562"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "med",
-      "score": 37.8,
-      "companies": []
     },
     {
       "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
@@ -264,7 +230,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.1,
+      "score": 37.0,
       "companies": []
     },
     {
@@ -281,7 +247,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.2,
+      "score": 35.1,
       "companies": []
     },
     {
@@ -298,7 +264,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 34.4,
+      "score": 34.3,
       "companies": []
     },
     {
@@ -315,7 +281,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.4,
+      "score": 33.3,
       "companies": []
     },
     {
@@ -332,7 +298,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.6,
+      "score": 29.5,
       "companies": []
     },
     {
@@ -349,7 +315,24 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.3,
+      "score": 28.2,
+      "companies": []
+    },
+    {
+      "title": "Who's Responsible for the AI Agents Running in Your Network?",
+      "desc": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+      "date": "2026-12-04T15:00:00+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.0,
       "companies": []
     },
     {
@@ -366,7 +349,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
       "companies": []
     },
     {
@@ -400,7 +383,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -417,7 +400,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": [
         "Nvidia"
       ]
@@ -436,7 +419,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -453,7 +436,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -470,7 +453,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -487,7 +470,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -504,7 +487,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -521,7 +504,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -538,7 +521,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -555,7 +538,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -572,7 +555,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -589,7 +572,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -606,7 +589,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -623,7 +606,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -640,7 +623,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -657,7 +640,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -674,7 +657,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -691,7 +674,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -708,7 +691,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -725,7 +708,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -742,7 +725,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -759,7 +742,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -776,7 +759,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -793,7 +776,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -810,7 +793,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": [
         "Nvidia"
       ]
@@ -829,7 +812,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": [
         "Google"
       ]
@@ -848,7 +831,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": [
         "Amazon"
       ]
@@ -867,7 +850,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": [
         "Nvidia"
       ]
@@ -886,7 +869,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": [
         "Nvidia"
       ]
@@ -905,27 +888,8 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
-      "companies": []
-    },
-    {
-      "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
-      "desc": "People who&#;x26;#;39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and openclaw , far more often than",
-      "link": "https://isc.sans.edu/diary/rss/33570",
-      "date": "2026-12-02T20:15:39+00:00",
-      "source": "SANS ISC",
-      "sources": [
-        {
-          "source": "SANS ISC",
-          "link": "https://isc.sans.edu/diary/rss/33570"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
       "score": 18.0,
-      "companies": [
-        "Anthropic"
-      ]
+      "companies": []
     },
     {
       "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
@@ -941,7 +905,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -958,7 +922,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -975,7 +939,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -992,7 +956,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -1028,7 +992,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.6,
+      "score": 15.5,
       "companies": [
         "OpenAI"
       ]
@@ -1047,7 +1011,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -1064,7 +1028,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": []
     },
     {
@@ -1098,7 +1062,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": [
         "OpenAI"
       ]
@@ -1117,28 +1081,11 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": [
         "Amazon",
         "Anthropic"
       ]
-    },
-    {
-      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
-      "desc": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
-      "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-      "date": "2026-12-01T21:09:18+00:00",
-      "source": "Dark Reading",
-      "sources": [
-        {
-          "source": "Dark Reading",
-          "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 11.1,
-      "companies": []
     },
     {
       "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
@@ -1160,6 +1107,23 @@
       ]
     },
     {
+      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+      "desc": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+      "date": "2026-12-01T21:09:18+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 11.0,
+      "companies": []
+    },
+    {
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
       "desc": "New algorithm is wildly impractical. Here's why it matters anyway.",
       "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
@@ -1173,27 +1137,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.8,
+      "score": 10.7,
       "companies": [
         "Anthropic"
       ]
-    },
-    {
-      "title": "Building the next cognitive network",
-      "desc": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambigu",
-      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "date": "2026-12-01T15:00:00+00:00",
-      "source": "MIT Tech Review",
-      "sources": [
-        {
-          "source": "MIT Tech Review",
-          "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.1,
-      "companies": []
     }
   ]
 }
