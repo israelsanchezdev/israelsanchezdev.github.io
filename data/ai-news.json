@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T05:30:19.421122+00:00",
+  "updated": "2026-12-04T05:34:44.665190+00:00",
   "count": 69,
   "items": [
     {
@@ -209,7 +209,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.9,
+      "score": 39.8,
       "companies": [
         "Nvidia"
       ]
@@ -228,7 +228,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.3,
+      "score": 39.2,
       "companies": []
     },
     {
@@ -839,25 +839,6 @@
       "companies": []
     },
     {
-      "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
-      "desc": "People who&#;x26;#;39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and openclaw , far more often than",
-      "link": "https://isc.sans.edu/diary/rss/33570",
-      "date": "2026-12-02T20:15:39+00:00",
-      "source": "SANS ISC",
-      "sources": [
-        {
-          "source": "SANS ISC",
-          "link": "https://isc.sans.edu/diary/rss/33570"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 19.5,
-      "companies": [
-        "Anthropic"
-      ]
-    },
-    {
       "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
       "desc": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
       "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
@@ -873,6 +854,25 @@
       "sev": "info",
       "score": 19.5,
       "companies": []
+    },
+    {
+      "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
+      "desc": "People who&#;x26;#;39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and openclaw , far more often than",
+      "link": "https://isc.sans.edu/diary/rss/33570",
+      "date": "2026-12-02T20:15:39+00:00",
+      "source": "SANS ISC",
+      "sources": [
+        {
+          "source": "SANS ISC",
+          "link": "https://isc.sans.edu/diary/rss/33570"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 19.4,
+      "companies": [
+        "Anthropic"
+      ]
     },
     {
       "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
@@ -977,7 +977,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -1067,7 +1067,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.3,
+      "score": 15.2,
       "companies": []
     },
     {
