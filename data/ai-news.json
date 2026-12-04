@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T15:30:30.189339+00:00",
-  "count": 67,
+  "updated": "2026-12-04T16:00:36.659705+00:00",
+  "count": 68,
   "items": [
     {
       "title": "Georgetown University Information Services Campus Email on AI-Driven Phishing Attacks",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.4,
+      "score": 49.3,
       "companies": []
     },
     {
@@ -37,7 +37,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 45.1,
+      "score": 45.0,
       "companies": [
         "Nvidia"
       ]
@@ -56,7 +56,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.9,
+      "score": 44.8,
       "companies": []
     },
     {
@@ -73,7 +73,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.7,
+      "score": 44.6,
       "companies": []
     },
     {
@@ -90,7 +90,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.9,
+      "score": 43.8,
       "companies": []
     },
     {
@@ -126,7 +126,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 41.0,
+      "score": 40.9,
       "companies": []
     },
     {
@@ -143,7 +143,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 41.0,
+      "score": 40.9,
       "companies": []
     },
     {
@@ -160,7 +160,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.4,
+      "score": 39.3,
       "companies": []
     },
     {
@@ -177,7 +177,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.4,
+      "score": 39.3,
       "companies": []
     },
     {
@@ -194,7 +194,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.4,
+      "score": 39.3,
       "companies": []
     },
     {
@@ -211,7 +211,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 38.2,
+      "score": 38.1,
       "companies": [
         "Nvidia"
       ]
@@ -230,7 +230,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.6,
+      "score": 37.5,
       "companies": []
     },
     {
@@ -247,7 +247,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.9,
+      "score": 36.8,
       "companies": []
     },
     {
@@ -264,7 +264,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.0,
+      "score": 34.9,
       "companies": []
     },
     {
@@ -281,7 +281,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 34.2,
+      "score": 34.1,
       "companies": []
     },
     {
@@ -315,7 +315,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.4,
+      "score": 29.3,
       "companies": []
     },
     {
@@ -332,7 +332,24 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.2,
+      "score": 28.1,
+      "companies": []
+    },
+    {
+      "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+      "desc": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+      "date": "2026-12-03T14:14:58+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 27.7,
       "companies": []
     },
     {
@@ -349,7 +366,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": []
     },
     {
@@ -366,7 +383,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": []
     },
     {
@@ -383,7 +400,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": []
     },
     {
@@ -400,7 +417,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -417,7 +434,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": [
         "Nvidia"
       ]
@@ -436,7 +453,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": []
     },
     {
@@ -453,7 +470,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -470,7 +487,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -487,7 +504,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -504,7 +521,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -521,7 +538,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -538,7 +555,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -555,7 +572,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -572,7 +589,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -589,7 +606,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -606,7 +623,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -623,7 +640,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -640,7 +657,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -657,7 +674,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -674,7 +691,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -691,7 +708,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -708,7 +725,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -725,7 +742,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -742,7 +759,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -759,7 +776,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -776,7 +793,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -793,27 +810,8 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
-    },
-    {
-      "title": "Jensen Huang’s Story Keeps Changing",
-      "desc": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
-      "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-      "date": "2026-12-03T22:13:08+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 19.1,
-      "companies": [
-        "Nvidia"
-      ]
     },
     {
       "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
@@ -832,6 +830,25 @@
       "score": 19.1,
       "companies": [
         "Google"
+      ]
+    },
+    {
+      "title": "Jensen Huang’s Story Keeps Changing",
+      "desc": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+      "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+      "date": "2026-12-03T22:13:08+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 19.0,
+      "companies": [
+        "Nvidia"
       ]
     },
     {
@@ -886,7 +903,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": [
         "Nvidia"
       ]
@@ -905,7 +922,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -922,27 +939,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": [
         "Anthropic"
       ]
-    },
-    {
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "desc": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
-      "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-      "date": "2026-12-03T14:20:33+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 17.8,
-      "companies": []
     },
     {
       "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
@@ -996,6 +996,23 @@
       "companies": []
     },
     {
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "desc": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+      "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "date": "2026-12-03T14:20:33+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 17.7,
+      "companies": []
+    },
+    {
       "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
       "desc": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
       "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
@@ -1009,7 +1026,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": [
         "OpenAI"
       ]
@@ -1028,7 +1045,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": [
         "OpenAI"
       ]
@@ -1047,7 +1064,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -1064,7 +1081,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -1081,7 +1098,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": []
     },
     {
@@ -1124,25 +1141,6 @@
       ]
     },
     {
-      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-      "desc": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
-      "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
-      "date": "2026-12-01T20:42:45+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 10.9,
-      "companies": [
-        "xAI"
-      ]
-    },
-    {
       "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
       "desc": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
       "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
@@ -1160,6 +1158,25 @@
       "companies": []
     },
     {
+      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+      "desc": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+      "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "date": "2026-12-01T20:42:45+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 10.8,
+      "companies": [
+        "xAI"
+      ]
+    },
+    {
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
       "desc": "New algorithm is wildly impractical. Here's why it matters anyway.",
       "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
@@ -1173,7 +1190,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.6,
+      "score": 10.5,
       "companies": [
         "Anthropic"
       ]
