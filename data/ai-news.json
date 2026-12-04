@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T03:00:22.933523+00:00",
+  "updated": "2026-12-04T03:30:30.372545+00:00",
   "count": 69,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.5,
+      "score": 51.4,
       "companies": []
     },
     {
@@ -37,7 +37,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 47.2,
+      "score": 47.1,
       "companies": [
         "Nvidia"
       ]
@@ -56,7 +56,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.0,
+      "score": 46.9,
       "companies": []
     },
     {
@@ -90,7 +90,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.0,
+      "score": 45.9,
       "companies": []
     },
     {
@@ -107,7 +107,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.1,
+      "score": 43.0,
       "companies": []
     },
     {
@@ -141,7 +141,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 42.0,
+      "score": 41.9,
       "companies": []
     },
     {
@@ -158,7 +158,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.5,
+      "score": 41.4,
       "companies": []
     },
     {
@@ -175,7 +175,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 41.5,
+      "score": 41.4,
       "companies": []
     },
     {
@@ -192,7 +192,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 41.5,
+      "score": 41.4,
       "companies": []
     },
     {
@@ -209,7 +209,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 40.3,
+      "score": 40.2,
       "companies": [
         "Nvidia"
       ]
@@ -228,7 +228,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.7,
+      "score": 39.6,
       "companies": []
     },
     {
@@ -245,7 +245,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.0,
+      "score": 38.9,
       "companies": []
     },
     {
@@ -262,7 +262,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.1,
+      "score": 37.0,
       "companies": []
     },
     {
@@ -279,7 +279,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 36.3,
+      "score": 36.2,
       "companies": []
     },
     {
@@ -296,7 +296,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.3,
+      "score": 35.2,
       "companies": []
     },
     {
@@ -313,7 +313,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 31.5,
+      "score": 31.4,
       "companies": []
     },
     {
@@ -366,367 +366,10 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": [
         "Nvidia"
       ]
-    },
-    {
-      "title": "Betrüger brachten mit Promivideo Flachgauer Pensionistin um 60.000 Euro",
-      "desc": "60.000 Euro verlor eine 76-jährige Flachgauerin im Laufe des Sommers an unbekannte Betrüger. Sie war im Juli online auf ein Video gestoßen, in dem eine prominente Person für eine Anlagemöglichkeit warb. Daraufhin nahm sie mit der vermeintli ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.sn.at/salzburg/chronik/betrueger-brachten-mit-promi-video-flachgauer-pensionistin-um-60000-euro-art-687276",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.sn.at/salzburg/chronik/betrueger-brachten-mit-promi-video-flachgauer-pensionistin-um-60000-euro-art-687276"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.5,
-      "companies": []
-    },
-    {
-      "title": "«Повалили на асфальт»: московские полицейские задержали режиссера и угрожали ему, перепутав с вором приставок",
-      "desc": "В подмосковном Одинцово полиция задержала режиссера Федора Ермошина с применением силы и доставила в ОВД района Строгино в Москве, перепутав его с преступником. Об этом «Новой газете» рассказал сам Ермошин. Когда режиссер выходил из своего ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://novayagazeta.ru/articles/2021/10/19/povalili-na-asfalt-moskovskie-politseiskie-zaderzhali-rezhissera-i-ugrozhali-emu-pereputav-s-vorom-pristavok-news",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://novayagazeta.ru/articles/2021/10/19/povalili-na-asfalt-moskovskie-politseiskie-zaderzhali-rezhissera-i-ugrozhali-emu-pereputav-s-vorom-pristavok-news"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.5,
-      "companies": []
-    },
-    {
-      "title": "Перепутали с вором. В Одинцово полицейские жёстко задержали режиссёра Фёдора ЕРМОШИНА",
-      "desc": "Нападение возле подъезда Ермошин написал в Facebook (Facebook запрещен в РФ), что около 10:25 18 октября трое неизвестных в гражданской одежде напали на него возле дома, применив грубую физическую силу, после чего надели наручники и затащи ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://oinfo.ru/news/?id=75424",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://oinfo.ru/news/?id=75424"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.5,
-      "companies": []
-    },
-    {
-      "title": "\"Они были похожи на бандитов\". Полицейское насилие средь бела дня",
-      "desc": "\"У меня голос сел, потому что вчера, когда меня задерживали, я кричал\", – рассказывает режиссер и сценарист Федор Ермошин, которого по ошибке задержали в подмосковном Одинцове, так как система распознавания лиц идентифицировала его как нахо ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.svoboda.org/a/oni-byli-pohozhi-na-banditov-politseyskoe-nasilie-sredj-bela-dnya/31521021.html",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.svoboda.org/a/oni-byli-pohozhi-na-banditov-politseyskoe-nasilie-sredj-bela-dnya/31521021.html"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.5,
-      "companies": []
-    },
-    {
-      "title": "Официальная информация",
-      "desc": "18 октября сотрудниками полиции ОМВД России по району Строгино был задержан гражданин 1984 года рождения, схожий по приметам с лицом, подозреваемым в хищении чужого имущества. Для дальнейшего разбирательства мужчина был доставлен в террито ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://mvdmedia.ru/news/official/ofitsialnaya-informatsiya4/",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://mvdmedia.ru/news/official/ofitsialnaya-informatsiya4/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.5,
-      "companies": []
-    },
-    {
-      "title": "Peritos alertam para prisões injustas geradas por 'comparações faciais'",
-      "desc": "Por volta das 6h30 de 7 de outubro de 2020, o pedreiro José Domingos Leitão, 52, levou um susto quando uma equipe da Polícia Civil do Distrito Federal apareceu em sua casa na cidade de Ilha Grande, no interior do Piauí. Conforme declarou de ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://noticias.uol.com.br/colunas/rubens-valente/2022/01/01/preso-por-engano-reconhecimento-facial.htm",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://noticias.uol.com.br/colunas/rubens-valente/2022/01/01/preso-por-engano-reconhecimento-facial.htm"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.5,
-      "companies": []
-    },
-    {
-      "title": "Programa da Polícia Civil identifica homem errado e inocente é preso",
-      "desc": "O pedreiro José Domingos Leitão, de 52 anos, foi preso por policiais civis do DF após um programa eletrônico de reconhecimento facial errar ao apontá-lo como autor de um crime. Na madrugada do dia 7 de outubro de 2020, ele foi acordado em c ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://noticias.r7.com/brasilia/programa-da-policia-civil-identifica-homem-errado-e-inocente-e-preso-17122021/",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://noticias.r7.com/brasilia/programa-da-policia-civil-identifica-homem-errado-e-inocente-e-preso-17122021/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.5,
-      "companies": []
-    },
-    {
-      "title": "Rostos suspeitos",
-      "desc": "No dia 13 de abril, o personal trainer José Antônio Lima, de 23 anos, foi retirado por cinco policiais militares das arquibancadas do estádio Arena Batistão, em Aracaju. José acompanhava a final do campeonato sergipano, disputado entre Conf ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://estudio.r7.com/rostos-suspeitos-02052024",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://estudio.r7.com/rostos-suspeitos-02052024"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.5,
-      "companies": []
-    },
-    {
-      "title": "'Meu rosto, minhas regras': por que cresce o apelo para banir tecnologias de reconhecimento facial?",
-      "desc": "O metrô de São Paulo pode ser visto como o centro nervoso da capital paulista, conectando áreas distantes de uma região metropolitana com 20 milhões de habitantes. Estima-se que nas linhas metroviárias da maior cidade do Brasil circulem dia ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://noticiabrasil.net.br/20220426/meu-rosto-minhas-regras-por-que-cresce-o-apelo-para-banir-tecnologias-de-reconhecimento-facial-22404601.html",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://noticiabrasil.net.br/20220426/meu-rosto-minhas-regras-por-que-cresce-o-apelo-para-banir-tecnologias-de-reconhecimento-facial-22404601.html"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.5,
-      "companies": []
-    },
-    {
-      "title": "Facial Recognition in Brazil: a gender and race-based perspective",
-      "desc": "The year 2021 witnessed heated debates on facial recognition in Brazil, especially within the context of public security. The technology was implemented by twenty states in the five regions of the country, and has been the subject of many p ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://adapt.internews.org/2022/02/04/facial-recognition-in-brazil-a-gender-and-race-based-perspective/",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://adapt.internews.org/2022/02/04/facial-recognition-in-brazil-a-gender-and-race-based-perspective/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.5,
-      "companies": []
-    },
-    {
-      "title": "投稿記事削除請求事件（令和７年（ワ）第７０６３５号）",
-      "desc": "令和８年９月３０日判決言渡 同日原本交付 裁判所書記官 令和７年（ワ）第７０６３５号 投稿記事削除請求事件 口頭弁論終結日 令和８年７月３日 判決 原告 津田健次郎 同訴訟代理人弁護士 田中雅敏 堀田明希 同復代理人弁護士 平野敬 被告 ＴｉｋＴｏｋ Ｐｔｅ．Ｌｔｄ． 同訴訟代理人弁護士 伊東啓 角田龍哉 新井一希 福王広貴 唐美佳 宮関貴臣 森愛美 山崎恭子 平田友悟 主文 １ 原告の請求をいずれも棄却する。 ２ 訴訟費用は原告の負担 ... (https://incidentdatabase.ai/cite/1865#8470)",
-      "link": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-97097.pdf",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-97097.pdf"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.5,
-      "companies": []
-    },
-    {
-      "title": "In Japan entscheidet ein Gericht über den Schutz der menschlichen Stimme vor KI",
-      "desc": "Ein japanisches Gericht hat zugunsten des Schutzes der menschlichen Stimme vor Künstlicher Intelligenz entschieden. Ein bekannter Synchronsprecher hatte die Plattform TikTok wegen Videos verklagt, die seiner Meinung nach seine Stimme mithil ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.deutschlandfunkkultur.de/in-japan-entscheidet-ein-gericht-ueber-den-schutz-der-menschlichen-stimme-vor-ki-102.html",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.deutschlandfunkkultur.de/in-japan-entscheidet-ein-gericht-ueber-den-schutz-der-menschlichen-stimme-vor-ki-102.html"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.5,
-      "companies": []
-    },
-    {
-      "title": "Japon: un tribunal juge que la voix humaine est protégée face à l'IA",
-      "desc": "Un tribunal de Tokyo a jugé mercredi que la voix humaine était juridiquement protégée au Japon, après qu’un célèbre comédien de doublage a poursuivi TikTok pour des vidéos imitant selon lui son timbre de voix à l’aide de l’intelligence arti ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.tvanouvelles.ca/2026/09/30/japon-un-tribunal-juge-que-la-voix-humaine-est-protegee-face-a-lia",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.tvanouvelles.ca/2026/09/30/japon-un-tribunal-juge-que-la-voix-humaine-est-protegee-face-a-lia"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.5,
-      "companies": []
-    },
-    {
-      "title": "AI가 베낀 유명인 목소리…日 법원 \"법적 보호 대상\"",
-      "desc": "일본 법원이 유명인의 목소리도 이름이나 얼굴처럼 경제적 가치를 보호받는다는 첫 판단을 내렸다. 생성형 인공지능(AI)으로 유명인의 목소리를 흉내 내 시청자를 끌어모으는 행위도 '퍼블리시티권' 침해에 해당할 수 있다는 것이다. AI 음성 복제가 확산되는 가운데 목소리의 법적 보호 범위를 제시했다는 점에서 주목된다. 30일 NHK와 니혼게이자이신문(닛케이) 등에 따르면 도쿄지방재판소는 이날 인기 성우 츠다 켄지로(55)가 틱톡 ... (https://incidentdatabase.ai/cite/186",
-      "link": "https://www.fnnews.com/news/202609301613552047",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.fnnews.com/news/202609301613552047"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.5,
-      "companies": []
-    },
-    {
-      "title": "Un tribunal nipón dice que la voz está protegida pero desestima un caso contra TikTok por IA",
-      "desc": "Tokio, 30 sep (EFE).- Un tribunal japonés dictaminó este miércoles que la voz está protegida bajo el derecho a la imagen, después de que el conocido actor de doblaje Kenjiro Tsuda acusara a la red social TikTok en una denuncia de clonar su ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.infobae.com/america/agencias/2026/09/30/un-tribunal-nipon-dice-que-la-voz-esta-protegida-pero-desestima-un-caso-contra-tiktok-por-ia/",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.infobae.com/america/agencias/2026/09/30/un-tribunal-nipon-dice-que-la-voz-esta-protegida-pero-desestima-un-caso-contra-tiktok-por-ia/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.5,
-      "companies": []
-    },
-    {
-      "title": "聲優津田健次郎控AI仿聲影片 日本首認定聲音受公開權保障",
-      "desc": "（中央社東京30日綜合外電報導）日本知名聲優津田健次郎先前控告TikTok營運公司，要求刪除未經同意、以AI模仿其聲音製作的影片。東京地方法院今天判決，聲音與肖像一樣受「公開權」保障。 日本共同社報導，津田主張，網路上有不少影片利用生成式人工智慧（AI）未經同意模仿其聲音，因此要求TikTok營運公司刪除相關影片。 東京地院判決指出，「人的聲音與肖像一樣，是個人人格的象徵」，強調聲音也受「公開權（Publicity Right）」保障。這是日本司法首度就聲音的權利保護作出 ... (https://incidentdatabase.ai/cite/186",
-      "link": "https://www.cna.com.tw/news/aopl/202609300258.aspx",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.cna.com.tw/news/aopl/202609300258.aspx"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.5,
-      "companies": []
-    },
-    {
-      "title": "While calling voice a protected right, court dismisses voice actor’s AI case",
-      "desc": "The Tokyo District Court on Wednesday dismissed a demand from a high-profile anime voice actor that TikTok remove videos he says feature an artificial intelligence clone of his voice but recognized voice as a protected right. While presidi ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.japantimes.co.jp/news/2026/09/30/japan/crime-legal/voice-actor-lawsuit-ai-tiktok/",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.japantimes.co.jp/news/2026/09/30/japan/crime-legal/voice-actor-lawsuit-ai-tiktok/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 21.5,
-      "companies": []
-    },
-    {
-      "title": "「声」もパブリシティー権の保護対象に 津田健次郎さんのAI声模倣訴訟で東京地裁が判断──削除請求自体は棄却",
-      "desc": "生成AIで自身の声を模倣したとみられる動画の無断投稿を巡り、声優の津田健次郎さんが動画投稿アプリ「TikTok」の運営会社に動画の削除を求めていた訴訟で、東京地裁は9月30日の判決で、人の声も肖像と同様にパブリシティー権の保護対象になり得るとの判断を示した。 これまで日本の法律に「声の権利」の明記はなく、司法判断の例もほとんどなかった。削除請求自体は、動画が既に消えているとして棄却した。 判決は、人の声は肖像と同様に「個人の人格の象徴」だと位置付けた。その上で、実演家の声 ... (https://incidentdatabase.ai/cite/186",
-      "link": "https://www.itmedia.co.jp/news/article/2609/30/2000001892/",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.itmedia.co.jp/news/article/2609/30/2000001892/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.5,
-      "companies": []
-    },
-    {
-      "title": "津田健次郎さんがTikTok提訴 生成AIで声を模倣した動画の削除求める",
-      "desc": "生成AIを使って自分の声を模倣した動画が投稿されているとして、声優の津田健次郎さんが「TikTok」の運営会社に対して動画の削除を求める訴えを起こしていたことが分かりました。 津田さんの代理人弁護士によりますと、動画共有アプリのTikTokで匿名のアカウントが生成AIで津田さんの声を無断で模倣し、その声でナレーションを付けた動画が180本以上、公開されました。 津田さん側は「独特の声質と類似し、本物と誤認したコメントも寄せられている」などと主張したうえで、著名人の「パブリ ... (https://incidentdatabase.ai/cite/186",
-      "link": "https://news.tv-asahi.co.jp/news_society/articles/000507600.html",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://news.tv-asahi.co.jp/news_society/articles/000507600.html"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.5,
-      "companies": []
-    },
-    {
-      "title": "「AIで声模倣」と提訴 人気声優、動画削除を請求",
-      "desc": "生成人工知能（AI）により自身の声を無断で模倣した動画が公開されているとして、人気声優の津田健次郎さんがTikTok（ティックトック）の運営会社に動画の削除を求めて東京地裁に提訴していたことが23日分かった。津田さんの代理人弁護士が取材に明らかにした。 訴状によると、2024年7月～25年9月に氏名不詳者が特定のアカウントで、津田さんの声質を模したナレーションを付けて、都市伝説や雑学などを内容とした動画を188本投稿。ティックトックには再生回数に応じて金銭が支払われる仕組み ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://news.jp/i/1430756879596912760",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://news.jp/i/1430756879596912760"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.5,
-      "companies": []
-    },
-    {
-      "title": "HP probing the alleged race bias of its webcams",
-      "desc": "'It doesn't matter if you are Black or White' crooned the King of pop, but a hit video on Youtube says colour does matter, if you are on a webcam manufactured by Hewlett Packard. The two minute, 16 seconds long video has become a rage on t ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.mid-day.com/news/india-news/article/hp-probing-the-alleged-race-bias-of-its-webcams-67416",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.mid-day.com/news/india-news/article/hp-probing-the-alleged-race-bias-of-its-webcams-67416"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.5,
-      "companies": []
     },
     {
       "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
@@ -746,6 +389,363 @@
       "companies": []
     },
     {
+      "title": "Betrüger brachten mit Promivideo Flachgauer Pensionistin um 60.000 Euro",
+      "desc": "60.000 Euro verlor eine 76-jährige Flachgauerin im Laufe des Sommers an unbekannte Betrüger. Sie war im Juli online auf ein Video gestoßen, in dem eine prominente Person für eine Anlagemöglichkeit warb. Daraufhin nahm sie mit der vermeintli ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.sn.at/salzburg/chronik/betrueger-brachten-mit-promi-video-flachgauer-pensionistin-um-60000-euro-art-687276",
+      "date": "2026-12-03T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.sn.at/salzburg/chronik/betrueger-brachten-mit-promi-video-flachgauer-pensionistin-um-60000-euro-art-687276"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "«Повалили на асфальт»: московские полицейские задержали режиссера и угрожали ему, перепутав с вором приставок",
+      "desc": "В подмосковном Одинцово полиция задержала режиссера Федора Ермошина с применением силы и доставила в ОВД района Строгино в Москве, перепутав его с преступником. Об этом «Новой газете» рассказал сам Ермошин. Когда режиссер выходил из своего ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://novayagazeta.ru/articles/2021/10/19/povalili-na-asfalt-moskovskie-politseiskie-zaderzhali-rezhissera-i-ugrozhali-emu-pereputav-s-vorom-pristavok-news",
+      "date": "2026-12-03T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://novayagazeta.ru/articles/2021/10/19/povalili-na-asfalt-moskovskie-politseiskie-zaderzhali-rezhissera-i-ugrozhali-emu-pereputav-s-vorom-pristavok-news"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "Перепутали с вором. В Одинцово полицейские жёстко задержали режиссёра Фёдора ЕРМОШИНА",
+      "desc": "Нападение возле подъезда Ермошин написал в Facebook (Facebook запрещен в РФ), что около 10:25 18 октября трое неизвестных в гражданской одежде напали на него возле дома, применив грубую физическую силу, после чего надели наручники и затащи ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://oinfo.ru/news/?id=75424",
+      "date": "2026-12-03T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://oinfo.ru/news/?id=75424"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "\"Они были похожи на бандитов\". Полицейское насилие средь бела дня",
+      "desc": "\"У меня голос сел, потому что вчера, когда меня задерживали, я кричал\", – рассказывает режиссер и сценарист Федор Ермошин, которого по ошибке задержали в подмосковном Одинцове, так как система распознавания лиц идентифицировала его как нахо ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.svoboda.org/a/oni-byli-pohozhi-na-banditov-politseyskoe-nasilie-sredj-bela-dnya/31521021.html",
+      "date": "2026-12-03T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.svoboda.org/a/oni-byli-pohozhi-na-banditov-politseyskoe-nasilie-sredj-bela-dnya/31521021.html"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "Официальная информация",
+      "desc": "18 октября сотрудниками полиции ОМВД России по району Строгино был задержан гражданин 1984 года рождения, схожий по приметам с лицом, подозреваемым в хищении чужого имущества. Для дальнейшего разбирательства мужчина был доставлен в террито ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://mvdmedia.ru/news/official/ofitsialnaya-informatsiya4/",
+      "date": "2026-12-03T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://mvdmedia.ru/news/official/ofitsialnaya-informatsiya4/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "Peritos alertam para prisões injustas geradas por 'comparações faciais'",
+      "desc": "Por volta das 6h30 de 7 de outubro de 2020, o pedreiro José Domingos Leitão, 52, levou um susto quando uma equipe da Polícia Civil do Distrito Federal apareceu em sua casa na cidade de Ilha Grande, no interior do Piauí. Conforme declarou de ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://noticias.uol.com.br/colunas/rubens-valente/2022/01/01/preso-por-engano-reconhecimento-facial.htm",
+      "date": "2026-12-03T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://noticias.uol.com.br/colunas/rubens-valente/2022/01/01/preso-por-engano-reconhecimento-facial.htm"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "Programa da Polícia Civil identifica homem errado e inocente é preso",
+      "desc": "O pedreiro José Domingos Leitão, de 52 anos, foi preso por policiais civis do DF após um programa eletrônico de reconhecimento facial errar ao apontá-lo como autor de um crime. Na madrugada do dia 7 de outubro de 2020, ele foi acordado em c ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://noticias.r7.com/brasilia/programa-da-policia-civil-identifica-homem-errado-e-inocente-e-preso-17122021/",
+      "date": "2026-12-03T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://noticias.r7.com/brasilia/programa-da-policia-civil-identifica-homem-errado-e-inocente-e-preso-17122021/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "Rostos suspeitos",
+      "desc": "No dia 13 de abril, o personal trainer José Antônio Lima, de 23 anos, foi retirado por cinco policiais militares das arquibancadas do estádio Arena Batistão, em Aracaju. José acompanhava a final do campeonato sergipano, disputado entre Conf ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://estudio.r7.com/rostos-suspeitos-02052024",
+      "date": "2026-12-03T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://estudio.r7.com/rostos-suspeitos-02052024"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "'Meu rosto, minhas regras': por que cresce o apelo para banir tecnologias de reconhecimento facial?",
+      "desc": "O metrô de São Paulo pode ser visto como o centro nervoso da capital paulista, conectando áreas distantes de uma região metropolitana com 20 milhões de habitantes. Estima-se que nas linhas metroviárias da maior cidade do Brasil circulem dia ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://noticiabrasil.net.br/20220426/meu-rosto-minhas-regras-por-que-cresce-o-apelo-para-banir-tecnologias-de-reconhecimento-facial-22404601.html",
+      "date": "2026-12-03T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://noticiabrasil.net.br/20220426/meu-rosto-minhas-regras-por-que-cresce-o-apelo-para-banir-tecnologias-de-reconhecimento-facial-22404601.html"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "Facial Recognition in Brazil: a gender and race-based perspective",
+      "desc": "The year 2021 witnessed heated debates on facial recognition in Brazil, especially within the context of public security. The technology was implemented by twenty states in the five regions of the country, and has been the subject of many p ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://adapt.internews.org/2022/02/04/facial-recognition-in-brazil-a-gender-and-race-based-perspective/",
+      "date": "2026-12-03T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://adapt.internews.org/2022/02/04/facial-recognition-in-brazil-a-gender-and-race-based-perspective/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "投稿記事削除請求事件（令和７年（ワ）第７０６３５号）",
+      "desc": "令和８年９月３０日判決言渡 同日原本交付 裁判所書記官 令和７年（ワ）第７０６３５号 投稿記事削除請求事件 口頭弁論終結日 令和８年７月３日 判決 原告 津田健次郎 同訴訟代理人弁護士 田中雅敏 堀田明希 同復代理人弁護士 平野敬 被告 ＴｉｋＴｏｋ Ｐｔｅ．Ｌｔｄ． 同訴訟代理人弁護士 伊東啓 角田龍哉 新井一希 福王広貴 唐美佳 宮関貴臣 森愛美 山崎恭子 平田友悟 主文 １ 原告の請求をいずれも棄却する。 ２ 訴訟費用は原告の負担 ... (https://incidentdatabase.ai/cite/1865#8470)",
+      "link": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-97097.pdf",
+      "date": "2026-12-03T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-97097.pdf"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "In Japan entscheidet ein Gericht über den Schutz der menschlichen Stimme vor KI",
+      "desc": "Ein japanisches Gericht hat zugunsten des Schutzes der menschlichen Stimme vor Künstlicher Intelligenz entschieden. Ein bekannter Synchronsprecher hatte die Plattform TikTok wegen Videos verklagt, die seiner Meinung nach seine Stimme mithil ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.deutschlandfunkkultur.de/in-japan-entscheidet-ein-gericht-ueber-den-schutz-der-menschlichen-stimme-vor-ki-102.html",
+      "date": "2026-12-03T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.deutschlandfunkkultur.de/in-japan-entscheidet-ein-gericht-ueber-den-schutz-der-menschlichen-stimme-vor-ki-102.html"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "Japon: un tribunal juge que la voix humaine est protégée face à l'IA",
+      "desc": "Un tribunal de Tokyo a jugé mercredi que la voix humaine était juridiquement protégée au Japon, après qu’un célèbre comédien de doublage a poursuivi TikTok pour des vidéos imitant selon lui son timbre de voix à l’aide de l’intelligence arti ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.tvanouvelles.ca/2026/09/30/japon-un-tribunal-juge-que-la-voix-humaine-est-protegee-face-a-lia",
+      "date": "2026-12-03T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.tvanouvelles.ca/2026/09/30/japon-un-tribunal-juge-que-la-voix-humaine-est-protegee-face-a-lia"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "AI가 베낀 유명인 목소리…日 법원 \"법적 보호 대상\"",
+      "desc": "일본 법원이 유명인의 목소리도 이름이나 얼굴처럼 경제적 가치를 보호받는다는 첫 판단을 내렸다. 생성형 인공지능(AI)으로 유명인의 목소리를 흉내 내 시청자를 끌어모으는 행위도 '퍼블리시티권' 침해에 해당할 수 있다는 것이다. AI 음성 복제가 확산되는 가운데 목소리의 법적 보호 범위를 제시했다는 점에서 주목된다. 30일 NHK와 니혼게이자이신문(닛케이) 등에 따르면 도쿄지방재판소는 이날 인기 성우 츠다 켄지로(55)가 틱톡 ... (https://incidentdatabase.ai/cite/186",
+      "link": "https://www.fnnews.com/news/202609301613552047",
+      "date": "2026-12-03T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.fnnews.com/news/202609301613552047"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "Un tribunal nipón dice que la voz está protegida pero desestima un caso contra TikTok por IA",
+      "desc": "Tokio, 30 sep (EFE).- Un tribunal japonés dictaminó este miércoles que la voz está protegida bajo el derecho a la imagen, después de que el conocido actor de doblaje Kenjiro Tsuda acusara a la red social TikTok en una denuncia de clonar su ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.infobae.com/america/agencias/2026/09/30/un-tribunal-nipon-dice-que-la-voz-esta-protegida-pero-desestima-un-caso-contra-tiktok-por-ia/",
+      "date": "2026-12-03T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.infobae.com/america/agencias/2026/09/30/un-tribunal-nipon-dice-que-la-voz-esta-protegida-pero-desestima-un-caso-contra-tiktok-por-ia/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "聲優津田健次郎控AI仿聲影片 日本首認定聲音受公開權保障",
+      "desc": "（中央社東京30日綜合外電報導）日本知名聲優津田健次郎先前控告TikTok營運公司，要求刪除未經同意、以AI模仿其聲音製作的影片。東京地方法院今天判決，聲音與肖像一樣受「公開權」保障。 日本共同社報導，津田主張，網路上有不少影片利用生成式人工智慧（AI）未經同意模仿其聲音，因此要求TikTok營運公司刪除相關影片。 東京地院判決指出，「人的聲音與肖像一樣，是個人人格的象徵」，強調聲音也受「公開權（Publicity Right）」保障。這是日本司法首度就聲音的權利保護作出 ... (https://incidentdatabase.ai/cite/186",
+      "link": "https://www.cna.com.tw/news/aopl/202609300258.aspx",
+      "date": "2026-12-03T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.cna.com.tw/news/aopl/202609300258.aspx"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "While calling voice a protected right, court dismisses voice actor’s AI case",
+      "desc": "The Tokyo District Court on Wednesday dismissed a demand from a high-profile anime voice actor that TikTok remove videos he says feature an artificial intelligence clone of his voice but recognized voice as a protected right. While presidi ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.japantimes.co.jp/news/2026/09/30/japan/crime-legal/voice-actor-lawsuit-ai-tiktok/",
+      "date": "2026-12-03T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.japantimes.co.jp/news/2026/09/30/japan/crime-legal/voice-actor-lawsuit-ai-tiktok/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "「声」もパブリシティー権の保護対象に 津田健次郎さんのAI声模倣訴訟で東京地裁が判断──削除請求自体は棄却",
+      "desc": "生成AIで自身の声を模倣したとみられる動画の無断投稿を巡り、声優の津田健次郎さんが動画投稿アプリ「TikTok」の運営会社に動画の削除を求めていた訴訟で、東京地裁は9月30日の判決で、人の声も肖像と同様にパブリシティー権の保護対象になり得るとの判断を示した。 これまで日本の法律に「声の権利」の明記はなく、司法判断の例もほとんどなかった。削除請求自体は、動画が既に消えているとして棄却した。 判決は、人の声は肖像と同様に「個人の人格の象徴」だと位置付けた。その上で、実演家の声 ... (https://incidentdatabase.ai/cite/186",
+      "link": "https://www.itmedia.co.jp/news/article/2609/30/2000001892/",
+      "date": "2026-12-03T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.itmedia.co.jp/news/article/2609/30/2000001892/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "津田健次郎さんがTikTok提訴 生成AIで声を模倣した動画の削除求める",
+      "desc": "生成AIを使って自分の声を模倣した動画が投稿されているとして、声優の津田健次郎さんが「TikTok」の運営会社に対して動画の削除を求める訴えを起こしていたことが分かりました。 津田さんの代理人弁護士によりますと、動画共有アプリのTikTokで匿名のアカウントが生成AIで津田さんの声を無断で模倣し、その声でナレーションを付けた動画が180本以上、公開されました。 津田さん側は「独特の声質と類似し、本物と誤認したコメントも寄せられている」などと主張したうえで、著名人の「パブリ ... (https://incidentdatabase.ai/cite/186",
+      "link": "https://news.tv-asahi.co.jp/news_society/articles/000507600.html",
+      "date": "2026-12-03T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://news.tv-asahi.co.jp/news_society/articles/000507600.html"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "「AIで声模倣」と提訴 人気声優、動画削除を請求",
+      "desc": "生成人工知能（AI）により自身の声を無断で模倣した動画が公開されているとして、人気声優の津田健次郎さんがTikTok（ティックトック）の運営会社に動画の削除を求めて東京地裁に提訴していたことが23日分かった。津田さんの代理人弁護士が取材に明らかにした。 訴状によると、2024年7月～25年9月に氏名不詳者が特定のアカウントで、津田さんの声質を模したナレーションを付けて、都市伝説や雑学などを内容とした動画を188本投稿。ティックトックには再生回数に応じて金銭が支払われる仕組み ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://news.jp/i/1430756879596912760",
+      "date": "2026-12-03T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://news.jp/i/1430756879596912760"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "HP probing the alleged race bias of its webcams",
+      "desc": "'It doesn't matter if you are Black or White' crooned the King of pop, but a hit video on Youtube says colour does matter, if you are on a webcam manufactured by Hewlett Packard. The two minute, 16 seconds long video has become a rage on t ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.mid-day.com/news/india-news/article/hp-probing-the-alleged-race-bias-of-its-webcams-67416",
+      "date": "2026-12-03T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.mid-day.com/news/india-news/article/hp-probing-the-alleged-race-bias-of-its-webcams-67416"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
       "title": "Jensen Huang’s Story Keeps Changing",
       "desc": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
       "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
@@ -759,7 +759,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": [
         "Nvidia"
       ]
@@ -778,7 +778,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": [
         "Google"
       ]
@@ -797,7 +797,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": [
         "Nvidia"
       ]
@@ -852,7 +852,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": [
         "Anthropic"
       ]
@@ -871,7 +871,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -888,7 +888,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": []
     },
     {
@@ -905,7 +905,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": []
     },
     {
@@ -922,7 +922,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": []
     },
     {
@@ -939,7 +939,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "OpenAI"
       ]
@@ -958,7 +958,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": [
         "OpenAI"
       ]
@@ -977,7 +977,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -1011,7 +1011,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": []
     },
     {
@@ -1028,7 +1028,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": [
         "OpenAI"
       ]
@@ -1047,7 +1047,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": [
         "Amazon",
         "Anthropic"
@@ -1067,7 +1067,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": []
     },
     {
@@ -1084,7 +1084,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.0,
+      "score": 12.9,
       "companies": [
         "xAI"
       ]
@@ -1103,7 +1103,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.0,
+      "score": 12.9,
       "companies": []
     },
     {
@@ -1120,7 +1120,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.7,
+      "score": 12.6,
       "companies": [
         "Anthropic"
       ]
@@ -1139,7 +1139,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 12.4,
+      "score": 12.3,
       "companies": [
         "Amazon"
       ]
@@ -1158,7 +1158,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.2,
+      "score": 12.1,
       "companies": []
     },
     {
@@ -1175,7 +1175,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.0,
+      "score": 11.9,
       "companies": []
     },
     {
@@ -1192,7 +1192,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.7,
+      "score": 11.6,
       "companies": []
     },
     {
@@ -1209,7 +1209,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.5,
+      "score": 11.4,
       "companies": []
     }
   ]
