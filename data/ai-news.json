@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:30:19.264187+00:00",
+  "updated": "2026-12-04T08:00:23.626650+00:00",
   "count": 69,
   "items": [
     {
@@ -37,7 +37,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 46.4,
+      "score": 46.3,
       "companies": [
         "Nvidia"
       ]
@@ -56,7 +56,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.2,
+      "score": 46.1,
       "companies": []
     },
     {
@@ -73,7 +73,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.0,
+      "score": 45.9,
       "companies": []
     },
     {
@@ -90,7 +90,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.2,
+      "score": 45.1,
       "companies": []
     },
     {
@@ -124,7 +124,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 42.3,
+      "score": 42.2,
       "companies": []
     },
     {
@@ -141,7 +141,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 41.2,
+      "score": 41.1,
       "companies": []
     },
     {
@@ -209,7 +209,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.5,
+      "score": 39.4,
       "companies": [
         "Nvidia"
       ]
@@ -228,7 +228,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.9,
+      "score": 38.8,
       "companies": []
     },
     {
@@ -279,7 +279,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 35.6,
+      "score": 35.5,
       "companies": []
     },
     {
@@ -296,7 +296,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.6,
+      "score": 34.5,
       "companies": []
     },
     {
@@ -330,7 +330,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 30.5,
+      "score": 30.4,
       "companies": [
         "Anthropic"
       ]
@@ -349,7 +349,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.5,
+      "score": 29.4,
       "companies": []
     },
     {
@@ -370,23 +370,6 @@
       "companies": [
         "Nvidia"
       ]
-    },
-    {
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "desc": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "date": "2026-12-04T00:14:12+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 20.8,
-      "companies": []
     },
     {
       "title": "Betrüger brachten mit Promivideo Flachgauer Pensionistin um 60.000 Euro",
@@ -746,6 +729,23 @@
       "companies": []
     },
     {
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "desc": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "date": "2026-12-04T00:14:12+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 20.7,
+      "companies": []
+    },
+    {
       "title": "Jensen Huang’s Story Keeps Changing",
       "desc": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
       "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
@@ -759,7 +759,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": [
         "Nvidia"
       ]
@@ -778,7 +778,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": [
         "Google"
       ]
@@ -797,7 +797,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": [
         "Nvidia"
       ]
@@ -816,7 +816,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": [
         "Nvidia"
       ]
@@ -835,77 +835,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
-      "companies": []
-    },
-    {
-      "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
-      "desc": "People who&#;x26;#;39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and openclaw , far more often than",
-      "link": "https://isc.sans.edu/diary/rss/33570",
-      "date": "2026-12-02T20:15:39+00:00",
-      "source": "SANS ISC",
-      "sources": [
-        {
-          "source": "SANS ISC",
-          "link": "https://isc.sans.edu/diary/rss/33570"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 19.1,
-      "companies": [
-        "Anthropic"
-      ]
-    },
-    {
-      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-      "desc": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
-      "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
-      "date": "2026-12-03T14:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 19.1,
-      "companies": []
-    },
-    {
-      "title": "Rethinking governance for AI at scale",
-      "desc": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users in",
-      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "date": "2026-12-03T14:00:00+00:00",
-      "source": "MIT Tech Review",
-      "sources": [
-        {
-          "source": "MIT Tech Review",
-          "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 19.1,
-      "companies": []
-    },
-    {
-      "title": "Building for two complementary modes of AI work",
-      "desc": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line betw",
-      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "date": "2026-12-03T14:00:00+00:00",
-      "source": "MIT Tech Review",
-      "sources": [
-        {
-          "source": "MIT Tech Review",
-          "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 19.1,
+      "score": 19.2,
       "companies": []
     },
     {
@@ -926,6 +856,76 @@
       "companies": []
     },
     {
+      "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
+      "desc": "People who&#;x26;#;39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and openclaw , far more often than",
+      "link": "https://isc.sans.edu/diary/rss/33570",
+      "date": "2026-12-02T20:15:39+00:00",
+      "source": "SANS ISC",
+      "sources": [
+        {
+          "source": "SANS ISC",
+          "link": "https://isc.sans.edu/diary/rss/33570"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 19.0,
+      "companies": [
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+      "desc": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
+      "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+      "date": "2026-12-03T14:00:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 19.0,
+      "companies": []
+    },
+    {
+      "title": "Rethinking governance for AI at scale",
+      "desc": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users in",
+      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "date": "2026-12-03T14:00:00+00:00",
+      "source": "MIT Tech Review",
+      "sources": [
+        {
+          "source": "MIT Tech Review",
+          "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 19.0,
+      "companies": []
+    },
+    {
+      "title": "Building for two complementary modes of AI work",
+      "desc": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line betw",
+      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "date": "2026-12-03T14:00:00+00:00",
+      "source": "MIT Tech Review",
+      "sources": [
+        {
+          "source": "MIT Tech Review",
+          "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 19.0,
+      "companies": []
+    },
+    {
       "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
       "desc": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
       "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
@@ -939,7 +939,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": [
         "OpenAI"
       ]
@@ -977,7 +977,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": []
     },
     {
@@ -994,7 +994,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.6,
+      "score": 15.5,
       "companies": []
     },
     {
@@ -1011,7 +1011,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -1028,7 +1028,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": [
         "OpenAI"
       ]
@@ -1047,7 +1047,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": [
         "Amazon",
         "Anthropic"
@@ -1067,7 +1067,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -1084,7 +1084,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.3,
+      "score": 12.2,
       "companies": []
     },
     {
@@ -1101,7 +1101,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 12.2,
+      "score": 12.1,
       "companies": [
         "xAI"
       ]
@@ -1120,7 +1120,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.0,
+      "score": 11.9,
       "companies": [
         "Anthropic"
       ]
@@ -1139,7 +1139,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 11.7,
+      "score": 11.6,
       "companies": [
         "Amazon"
       ]
@@ -1192,7 +1192,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.9,
+      "score": 10.8,
       "companies": []
     },
     {
