@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T18:30:15.030090+00:00",
-  "count": 62,
+  "updated": "2026-12-05T19:00:23.009256+00:00",
+  "count": 64,
   "items": [
     {
       "title": "Georgetown University Information Services Campus Email on AI-Driven Phishing Attacks",
@@ -16,31 +16,8 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.9,
+      "score": 44.8,
       "companies": []
-    },
-    {
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "desc": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "date": "2026-12-03T10:00:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
-        },
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "med",
-      "score": 40.6,
-      "companies": [
-        "Nvidia"
-      ]
     },
     {
       "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
@@ -56,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.4,
+      "score": 40.3,
       "companies": []
     },
     {
@@ -73,7 +50,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.2,
+      "score": 39.1,
       "companies": [
         "Nvidia"
       ]
@@ -111,7 +88,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.9,
+      "score": 34.8,
       "companies": []
     },
     {
@@ -128,7 +105,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 34.9,
+      "score": 34.8,
       "companies": []
     },
     {
@@ -145,7 +122,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 34.9,
+      "score": 34.8,
       "companies": []
     },
     {
@@ -162,7 +139,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 33.7,
+      "score": 33.6,
       "companies": [
         "Nvidia"
       ]
@@ -181,7 +158,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.1,
+      "score": 33.0,
       "companies": []
     },
     {
@@ -198,7 +175,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 32.4,
+      "score": 32.3,
       "companies": []
     },
     {
@@ -215,7 +192,24 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 30.5,
+      "score": 30.4,
+      "companies": []
+    },
+    {
+      "title": "A Security Skeptic's Guide to Frontier Model Speculation",
+      "desc": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
+      "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+      "date": "2026-12-04T18:15:04+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 27.9,
       "companies": []
     },
     {
@@ -232,7 +226,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.3,
+      "score": 27.2,
       "companies": []
     },
     {
@@ -249,7 +243,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 24.9,
+      "score": 24.8,
       "companies": []
     },
     {
@@ -266,7 +260,24 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.7,
+      "score": 23.6,
+      "companies": []
+    },
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "desc": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "date": "2026-12-05T18:51:03+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.0,
       "companies": []
     },
     {
@@ -283,7 +294,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": [
         "Nvidia"
       ]
@@ -302,7 +313,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": []
     },
     {
@@ -319,7 +330,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": [
         "OpenAI"
       ]
@@ -338,7 +349,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -355,7 +366,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": [
         "OpenAI"
       ]
@@ -374,7 +385,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": [
         "Nvidia"
       ]
@@ -393,7 +404,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": []
     },
     {
@@ -410,7 +421,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": []
     },
     {
@@ -427,7 +438,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": []
     },
     {
@@ -444,7 +455,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": []
     },
     {
@@ -461,7 +472,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": [
         "Nvidia"
       ]
@@ -480,7 +491,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": []
     },
     {
@@ -497,7 +508,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -514,7 +525,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -531,7 +542,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -548,7 +559,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -565,7 +576,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -582,7 +593,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -599,7 +610,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -616,7 +627,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -633,7 +644,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -650,7 +661,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -667,7 +678,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -684,7 +695,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -701,7 +712,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -718,7 +729,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -735,7 +746,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -752,7 +763,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -769,7 +780,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -786,7 +797,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -803,7 +814,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -820,7 +831,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -837,27 +848,8 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
-    },
-    {
-      "title": "Jensen Huang’s Story Keeps Changing",
-      "desc": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
-      "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-      "date": "2026-12-03T22:13:08+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.6,
-      "companies": [
-        "Nvidia"
-      ]
     },
     {
       "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
@@ -876,6 +868,25 @@
       "score": 14.6,
       "companies": [
         "Google"
+      ]
+    },
+    {
+      "title": "Jensen Huang’s Story Keeps Changing",
+      "desc": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+      "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+      "date": "2026-12-03T22:13:08+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 14.5,
+      "companies": [
+        "Nvidia"
       ]
     },
     {
@@ -930,7 +941,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": [
         "Nvidia"
       ]
@@ -949,7 +960,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": []
     },
     {
@@ -966,27 +977,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.3,
+      "score": 13.2,
       "companies": [
         "Anthropic"
       ]
-    },
-    {
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "desc": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
-      "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-      "date": "2026-12-03T14:20:33+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 13.3,
-      "companies": []
     },
     {
       "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
@@ -1040,6 +1034,42 @@
       "companies": []
     },
     {
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "desc": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+      "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "date": "2026-12-03T14:20:33+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 13.2,
+      "companies": []
+    },
+    {
+      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
+      "desc": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
+      "link": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+      "date": "2026-12-03T10:00:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 12.5,
+      "companies": [
+        "Nvidia"
+      ]
+    },
+    {
       "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
       "desc": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
       "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
@@ -1053,7 +1083,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.3,
+      "score": 11.2,
       "companies": [
         "OpenAI"
       ]
@@ -1072,7 +1102,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.9,
+      "score": 10.8,
       "companies": [
         "OpenAI"
       ]
@@ -1091,7 +1121,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.2,
+      "score": 10.1,
       "companies": []
     }
   ]
