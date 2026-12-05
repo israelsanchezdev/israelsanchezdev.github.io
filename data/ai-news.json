@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T03:30:22.037449+00:00",
+  "updated": "2026-12-05T03:38:18.484792+00:00",
   "count": 64,
   "items": [
     {
@@ -73,7 +73,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 42.7,
+      "score": 42.6,
       "companies": []
     },
     {
@@ -107,7 +107,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 41.7,
+      "score": 41.6,
       "companies": [
         "Nvidia"
       ]
@@ -334,7 +334,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 26.2,
+      "score": 26.1,
       "companies": []
     },
     {
@@ -351,7 +351,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "OpenAI"
       ]
@@ -406,7 +406,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.6,
+      "score": 20.5,
       "companies": [
         "Nvidia"
       ]
@@ -476,7 +476,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -497,23 +497,6 @@
       "companies": [
         "Nvidia"
       ]
-    },
-    {
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "desc": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "date": "2026-12-04T00:14:12+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 17.5,
-      "companies": []
     },
     {
       "title": "Betrüger brachten mit Promivideo Flachgauer Pensionistin um 60.000 Euro",
@@ -873,6 +856,23 @@
       "companies": []
     },
     {
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "desc": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "date": "2026-12-04T00:14:12+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 17.4,
+      "companies": []
+    },
+    {
       "title": "Jensen Huang’s Story Keeps Changing",
       "desc": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
       "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
@@ -962,7 +962,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": [
         "Nvidia"
       ]
@@ -981,7 +981,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": []
     },
     {
