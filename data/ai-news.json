@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T19:00:23.009256+00:00",
-  "count": 64,
+  "updated": "2026-12-05T19:30:18.526679+00:00",
+  "count": 61,
   "items": [
     {
       "title": "Georgetown University Information Services Campus Email on AI-Driven Phishing Attacks",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.8,
+      "score": 44.7,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.3,
+      "score": 40.2,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.1,
+      "score": 39.0,
       "companies": [
         "Nvidia"
       ]
@@ -69,7 +69,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 36.7,
+      "score": 36.6,
       "companies": [
         "Amazon"
       ]
@@ -88,7 +88,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.8,
+      "score": 34.7,
       "companies": []
     },
     {
@@ -105,24 +105,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 34.8,
-      "companies": []
-    },
-    {
-      "title": "HP Investigates Claims of 'Racist' Computers",
-      "desc": "Meet \"Black Desi.\" He and his friend \"White Wanda\" made a video titled \"HP computers are racist,\" which has been a viral hit in recent weeks. (See above.) In an attempt to prove their claim, Desi demonstrated that an HP MediaSmart computer' ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.wired.com/2009/12/hp-notebooks-racist/",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.wired.com/2009/12/hp-notebooks-racist/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "med",
-      "score": 34.8,
+      "score": 34.7,
       "companies": []
     },
     {
@@ -139,27 +122,10 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 33.6,
+      "score": 33.5,
       "companies": [
         "Nvidia"
       ]
-    },
-    {
-      "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
-      "desc": "Over the past couple of months, we've seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers â€“ whether in the form of identification of vulnerabilities in the Linux kernel[ 1 ], discovery of new exploitation vectors for",
-      "link": "https://isc.sans.edu/diary/rss/33562",
-      "date": "2026-12-02T19:03:55+00:00",
-      "source": "SANS ISC",
-      "sources": [
-        {
-          "source": "SANS ISC",
-          "link": "https://isc.sans.edu/diary/rss/33562"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "med",
-      "score": 33.0,
-      "companies": []
     },
     {
       "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
@@ -175,7 +141,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 32.3,
+      "score": 32.2,
       "companies": []
     },
     {
@@ -192,7 +158,24 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 30.4,
+      "score": 30.3,
+      "companies": []
+    },
+    {
+      "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
+      "desc": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
+      "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+      "date": "2026-12-04T18:59:17+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 27.9,
       "companies": []
     },
     {
@@ -209,7 +192,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.9,
+      "score": 27.8,
       "companies": []
     },
     {
@@ -226,7 +209,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.2,
+      "score": 27.1,
       "companies": []
     },
     {
@@ -243,7 +226,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 24.8,
+      "score": 24.7,
       "companies": []
     },
     {
@@ -260,7 +243,41 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.6,
+      "score": 23.5,
+      "companies": []
+    },
+    {
+      "title": "Utilizan imagen de Persio Maldonado en video creado con IA para promocionar plataforma piramidal",
+      "desc": "EL NUEVO DIARIO, SANTO DOMINGO. – La imagen del director del periódico El Nuevo Diario, Persio Maldonado Sánchez, está siendo utilizada sin su autorización en un video creado mediante Inteligencia Artificial (IA), que circula en redes socia ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://elnuevodiario.com.do/utilizan-imagen-de-persio-maldonado-en-video-creado-con-ia-para-promocionar-plataforma-piramidal/",
+      "date": "2026-12-05T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://elnuevodiario.com.do/utilizan-imagen-de-persio-maldonado-en-video-creado-con-ia-para-promocionar-plataforma-piramidal/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
+      "companies": []
+    },
+    {
+      "title": "Usan imagen de periodista Persio Maldonado para estafar incautos",
+      "desc": "SANTO DOMINGO. – Maldonado Sánchez aclaró este miércoles que nunca ha promocionado ni respaldado ese tipo de plataformas, por lo que calificó categóricamente como falso el audiovisual en el que aparece su imagen vinculada a una supuesta her ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://elgranerodelsur.com/2026/12/02/usan-imagen-de-periodista-persio-maldonado-estafar-incautos/",
+      "date": "2026-12-05T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://elgranerodelsur.com/2026/12/02/usan-imagen-de-periodista-persio-maldonado-estafar-incautos/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
       "companies": []
     },
     {
@@ -277,7 +294,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
       "companies": []
     },
     {
@@ -294,7 +311,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": [
         "Nvidia"
       ]
@@ -313,7 +330,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": []
     },
     {
@@ -330,7 +347,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": [
         "OpenAI"
       ]
@@ -349,7 +366,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -385,7 +402,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": [
         "Nvidia"
       ]
@@ -404,7 +421,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": []
     },
     {
@@ -421,7 +438,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.2,
+      "score": 17.1,
       "companies": []
     },
     {
@@ -438,7 +455,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -455,7 +472,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": []
     },
     {
@@ -472,7 +489,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": [
         "Nvidia"
       ]
@@ -491,7 +508,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -508,7 +525,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -525,7 +542,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -542,7 +559,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -559,7 +576,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -576,7 +593,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -593,7 +610,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -610,7 +627,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -627,7 +644,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -644,7 +661,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -661,7 +678,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -678,7 +695,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -695,7 +712,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -712,7 +729,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -729,7 +746,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -746,7 +763,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -763,7 +780,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -780,95 +797,8 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
-    },
-    {
-      "title": "「声」もパブリシティー権の保護対象に 津田健次郎さんのAI声模倣訴訟で東京地裁が判断──削除請求自体は棄却",
-      "desc": "生成AIで自身の声を模倣したとみられる動画の無断投稿を巡り、声優の津田健次郎さんが動画投稿アプリ「TikTok」の運営会社に動画の削除を求めていた訴訟で、東京地裁は9月30日の判決で、人の声も肖像と同様にパブリシティー権の保護対象になり得るとの判断を示した。 これまで日本の法律に「声の権利」の明記はなく、司法判断の例もほとんどなかった。削除請求自体は、動画が既に消えているとして棄却した。 判決は、人の声は肖像と同様に「個人の人格の象徴」だと位置付けた。その上で、実演家の声 ... (https://incidentdatabase.ai/cite/186",
-      "link": "https://www.itmedia.co.jp/news/article/2609/30/2000001892/",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.itmedia.co.jp/news/article/2609/30/2000001892/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.8,
-      "companies": []
-    },
-    {
-      "title": "津田健次郎さんがTikTok提訴 生成AIで声を模倣した動画の削除求める",
-      "desc": "生成AIを使って自分の声を模倣した動画が投稿されているとして、声優の津田健次郎さんが「TikTok」の運営会社に対して動画の削除を求める訴えを起こしていたことが分かりました。 津田さんの代理人弁護士によりますと、動画共有アプリのTikTokで匿名のアカウントが生成AIで津田さんの声を無断で模倣し、その声でナレーションを付けた動画が180本以上、公開されました。 津田さん側は「独特の声質と類似し、本物と誤認したコメントも寄せられている」などと主張したうえで、著名人の「パブリ ... (https://incidentdatabase.ai/cite/186",
-      "link": "https://news.tv-asahi.co.jp/news_society/articles/000507600.html",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://news.tv-asahi.co.jp/news_society/articles/000507600.html"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.8,
-      "companies": []
-    },
-    {
-      "title": "「AIで声模倣」と提訴 人気声優、動画削除を請求",
-      "desc": "生成人工知能（AI）により自身の声を無断で模倣した動画が公開されているとして、人気声優の津田健次郎さんがTikTok（ティックトック）の運営会社に動画の削除を求めて東京地裁に提訴していたことが23日分かった。津田さんの代理人弁護士が取材に明らかにした。 訴状によると、2024年7月～25年9月に氏名不詳者が特定のアカウントで、津田さんの声質を模したナレーションを付けて、都市伝説や雑学などを内容とした動画を188本投稿。ティックトックには再生回数に応じて金銭が支払われる仕組み ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://news.jp/i/1430756879596912760",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://news.jp/i/1430756879596912760"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.8,
-      "companies": []
-    },
-    {
-      "title": "HP probing the alleged race bias of its webcams",
-      "desc": "'It doesn't matter if you are Black or White' crooned the King of pop, but a hit video on Youtube says colour does matter, if you are on a webcam manufactured by Hewlett Packard. The two minute, 16 seconds long video has become a rage on t ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.mid-day.com/news/india-news/article/hp-probing-the-alleged-race-bias-of-its-webcams-67416",
-      "date": "2026-12-03T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.mid-day.com/news/india-news/article/hp-probing-the-alleged-race-bias-of-its-webcams-67416"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.8,
-      "companies": []
-    },
-    {
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "desc": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "date": "2026-12-03T22:22:38+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.6,
-      "companies": [
-        "Google"
-      ]
     },
     {
       "title": "Jensen Huang’s Story Keeps Changing",
@@ -890,6 +820,25 @@
       ]
     },
     {
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "desc": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "date": "2026-12-03T22:22:38+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 14.5,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
       "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
       "desc": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
       "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
@@ -903,7 +852,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": [
         "Amazon"
       ]
@@ -922,7 +871,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": [
         "Nvidia"
       ]
@@ -941,7 +890,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": [
         "Nvidia"
       ]
@@ -960,7 +909,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.4,
+      "score": 13.3,
       "companies": []
     },
     {
@@ -977,7 +926,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": [
         "Anthropic"
       ]
@@ -996,7 +945,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": []
     },
     {
@@ -1013,7 +962,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": []
     },
     {
@@ -1030,7 +979,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": []
     },
     {
@@ -1047,7 +996,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": []
     },
     {
@@ -1064,7 +1013,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 12.5,
+      "score": 12.4,
       "companies": [
         "Nvidia"
       ]
@@ -1083,7 +1032,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.2,
+      "score": 11.1,
       "companies": [
         "OpenAI"
       ]
@@ -1102,7 +1051,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.8,
+      "score": 10.7,
       "companies": [
         "OpenAI"
       ]
@@ -1121,7 +1070,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.1,
+      "score": 10.0,
       "companies": []
     }
   ]
