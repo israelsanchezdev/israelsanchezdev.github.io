@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T21:00:17.982203+00:00",
-  "count": 27,
+  "updated": "2026-12-06T21:30:16.843486+00:00",
+  "count": 28,
   "items": [
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -20,7 +20,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 59.1,
+      "score": 59.0,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -40,7 +40,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 40.5,
+      "score": 40.4,
       "companies": []
     },
     {
@@ -76,7 +76,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 32.3,
+      "score": 32.2,
       "companies": [
         "Amazon"
       ]
@@ -95,7 +95,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.7,
+      "score": 23.6,
       "companies": []
     },
     {
@@ -129,7 +129,24 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 22.9,
+      "score": 22.8,
+      "companies": []
+    },
+    {
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "desc": "This was probably inevitable.",
+      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "date": "2026-12-06T21:03:40+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 21.9,
       "companies": []
     },
     {
@@ -146,7 +163,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": [
         "Nvidia"
       ]
@@ -165,7 +182,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -182,7 +199,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -199,7 +216,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -233,7 +250,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": [
         "Nvidia"
       ]
@@ -252,7 +269,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": []
     },
     {
@@ -288,7 +305,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": []
     },
     {
@@ -305,7 +322,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": [
         "OpenAI"
       ]
@@ -343,7 +360,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.0,
+      "score": 12.9,
       "companies": []
     },
     {
@@ -360,7 +377,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": []
     },
     {
@@ -377,7 +394,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.7,
+      "score": 12.6,
       "companies": []
     },
     {
@@ -411,7 +428,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 10.6,
+      "score": 10.5,
       "companies": [
         "Nvidia"
       ]
@@ -447,7 +464,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.2,
+      "score": 10.1,
       "companies": [
         "Nvidia"
       ]
@@ -466,7 +483,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.2,
+      "score": 10.1,
       "companies": [
         "Google"
       ]
@@ -485,7 +502,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.1,
+      "score": 10.0,
       "companies": [
         "Amazon"
       ]
