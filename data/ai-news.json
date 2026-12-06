@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T10:53:12.128903+00:00",
+  "updated": "2026-12-06T11:00:22.012083+00:00",
   "count": 33,
   "items": [
     {
@@ -74,7 +74,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 31.0,
+      "score": 30.9,
       "companies": [
         "Nvidia"
       ]
@@ -93,7 +93,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 25.4,
+      "score": 25.3,
       "companies": []
     },
     {
@@ -127,7 +127,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.6,
+      "score": 24.5,
       "companies": []
     },
     {
@@ -231,7 +231,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -356,7 +356,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": []
     },
     {
