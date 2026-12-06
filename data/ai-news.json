@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T20:00:21.983692+00:00",
-  "count": 26,
+  "updated": "2026-12-06T20:30:27.690361+00:00",
+  "count": 27,
   "items": [
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -40,7 +40,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 40.7,
+      "score": 40.6,
       "companies": []
     },
     {
@@ -57,7 +57,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 34.9,
+      "score": 34.8,
       "companies": [
         "Nvidia"
       ]
@@ -76,7 +76,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 32.5,
+      "score": 32.4,
       "companies": [
         "Amazon"
       ]
@@ -95,7 +95,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.8,
+      "score": 23.7,
       "companies": []
     },
     {
@@ -112,7 +112,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.7,
+      "score": 23.6,
       "companies": []
     },
     {
@@ -133,6 +133,25 @@
       "companies": []
     },
     {
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "desc": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "date": "2026-12-06T20:29:22+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.0,
+      "companies": [
+        "Nvidia"
+      ]
+    },
+    {
       "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
       "desc": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
       "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
@@ -146,7 +165,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -163,7 +182,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -180,7 +199,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -197,7 +216,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -214,7 +233,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": [
         "Nvidia"
       ]
@@ -233,7 +252,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -250,7 +269,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": [
         "OpenAI"
       ]
@@ -269,7 +288,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": []
     },
     {
@@ -286,7 +305,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": [
         "OpenAI"
       ]
@@ -305,7 +324,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": [
         "Nvidia"
       ]
@@ -324,7 +343,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": []
     },
     {
@@ -341,7 +360,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": []
     },
     {
@@ -358,7 +377,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.8,
+      "score": 12.7,
       "companies": []
     },
     {
@@ -375,7 +394,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.4,
+      "score": 12.3,
       "companies": []
     },
     {
@@ -392,7 +411,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 10.8,
+      "score": 10.7,
       "companies": [
         "Nvidia"
       ]
@@ -411,7 +430,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 10.7,
+      "score": 10.6,
       "companies": []
     },
     {
@@ -428,7 +447,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.4,
+      "score": 10.3,
       "companies": [
         "Nvidia"
       ]
@@ -447,7 +466,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.4,
+      "score": 10.3,
       "companies": [
         "Google"
       ]
@@ -466,7 +485,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.3,
+      "score": 10.2,
       "companies": [
         "Amazon"
       ]
