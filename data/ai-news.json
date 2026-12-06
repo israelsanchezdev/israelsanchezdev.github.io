@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T21:30:16.843486+00:00",
+  "updated": "2026-12-06T22:00:21.426697+00:00",
   "count": 28,
   "items": [
     {
@@ -20,7 +20,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 59.0,
+      "score": 58.9,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -40,7 +40,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 40.4,
+      "score": 40.3,
       "companies": []
     },
     {
@@ -57,7 +57,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 34.7,
+      "score": 34.6,
       "companies": [
         "Nvidia"
       ]
@@ -95,7 +95,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.6,
+      "score": 23.5,
       "companies": []
     },
     {
@@ -112,7 +112,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.5,
+      "score": 23.4,
       "companies": []
     },
     {
@@ -129,7 +129,24 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 22.8,
+      "score": 22.7,
+      "companies": []
+    },
+    {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "desc": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "date": "2026-12-06T21:42:49+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.0,
       "companies": []
     },
     {
@@ -146,7 +163,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": []
     },
     {
@@ -163,7 +180,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": [
         "Nvidia"
       ]
@@ -182,7 +199,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -199,7 +216,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -216,7 +233,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -233,7 +250,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -250,7 +267,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.2,
+      "score": 17.1,
       "companies": [
         "Nvidia"
       ]
@@ -269,7 +286,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": []
     },
     {
@@ -286,7 +303,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": [
         "OpenAI"
       ]
@@ -305,7 +322,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": []
     },
     {
@@ -322,7 +339,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": [
         "OpenAI"
       ]
@@ -341,7 +358,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.6,
+      "score": 13.5,
       "companies": [
         "Nvidia"
       ]
@@ -360,7 +377,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": []
     },
     {
@@ -377,7 +394,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.8,
+      "score": 12.7,
       "companies": []
     },
     {
@@ -394,7 +411,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.6,
+      "score": 12.5,
       "companies": []
     },
     {
@@ -411,7 +428,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.2,
+      "score": 12.1,
       "companies": []
     },
     {
@@ -428,7 +445,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 10.5,
+      "score": 10.4,
       "companies": [
         "Nvidia"
       ]
@@ -447,27 +464,8 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 10.5,
+      "score": 10.4,
       "companies": []
-    },
-    {
-      "title": "Jensen Huang’s Story Keeps Changing",
-      "desc": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
-      "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-      "date": "2026-12-03T22:13:08+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.1,
-      "companies": [
-        "Nvidia"
-      ]
     },
     {
       "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
@@ -489,22 +487,22 @@
       ]
     },
     {
-      "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
-      "desc": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
-      "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-      "date": "2026-12-03T21:47:22+00:00",
-      "source": "Dark Reading",
+      "title": "Jensen Huang’s Story Keeps Changing",
+      "desc": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+      "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+      "date": "2026-12-03T22:13:08+00:00",
+      "source": "Wired",
       "sources": [
         {
-          "source": "Dark Reading",
-          "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent"
+          "source": "Wired",
+          "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/"
         }
       ],
-      "cat": "Model Releases",
+      "cat": "Industry",
       "sev": "info",
       "score": 10.0,
       "companies": [
-        "Amazon"
+        "Nvidia"
       ]
     }
   ]
