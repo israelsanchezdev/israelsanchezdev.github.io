@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T19:30:23.792600+00:00",
-  "count": 27,
+  "updated": "2026-12-06T20:00:21.983692+00:00",
+  "count": 26,
   "items": [
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -20,7 +20,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 59.3,
+      "score": 59.2,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -57,7 +57,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 35.0,
+      "score": 34.9,
       "companies": [
         "Nvidia"
       ]
@@ -76,7 +76,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 32.6,
+      "score": 32.5,
       "companies": [
         "Amazon"
       ]
@@ -95,7 +95,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.9,
+      "score": 23.8,
       "companies": []
     },
     {
@@ -112,7 +112,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.8,
+      "score": 23.7,
       "companies": []
     },
     {
@@ -129,7 +129,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.1,
+      "score": 23.0,
       "companies": []
     },
     {
@@ -146,7 +146,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": []
     },
     {
@@ -197,7 +197,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -233,7 +233,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -250,7 +250,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": [
         "OpenAI"
       ]
@@ -286,7 +286,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": [
         "OpenAI"
       ]
@@ -305,7 +305,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": [
         "Nvidia"
       ]
@@ -358,7 +358,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": []
     },
     {
@@ -375,7 +375,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.5,
+      "score": 12.4,
       "companies": []
     },
     {
@@ -411,7 +411,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 10.8,
+      "score": 10.7,
       "companies": []
     },
     {
@@ -428,7 +428,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.5,
+      "score": 10.4,
       "companies": [
         "Nvidia"
       ]
@@ -447,7 +447,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.5,
+      "score": 10.4,
       "companies": [
         "Google"
       ]
@@ -466,28 +466,9 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.4,
+      "score": 10.3,
       "companies": [
         "Amazon"
-      ]
-    },
-    {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "desc": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "date": "2026-12-03T19:59:55+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.1,
-      "companies": [
-        "Nvidia"
       ]
     }
   ]
