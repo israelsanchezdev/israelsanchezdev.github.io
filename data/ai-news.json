@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T17:30:19.490361+00:00",
-  "count": 28,
+  "updated": "2026-12-06T18:00:20.765007+00:00",
+  "count": 27,
   "items": [
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -20,7 +20,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 59.7,
+      "score": 59.6,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -40,7 +40,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 41.1,
+      "score": 41.0,
       "companies": []
     },
     {
@@ -57,7 +57,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 35.3,
+      "score": 35.2,
       "companies": [
         "Nvidia"
       ]
@@ -76,7 +76,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 32.9,
+      "score": 32.8,
       "companies": [
         "Amazon"
       ]
@@ -112,7 +112,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.1,
+      "score": 24.0,
       "companies": []
     },
     {
@@ -129,7 +129,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.5,
+      "score": 23.4,
       "companies": []
     },
     {
@@ -163,7 +163,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -180,7 +180,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -197,7 +197,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": []
     },
     {
@@ -214,7 +214,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Nvidia"
       ]
@@ -250,7 +250,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": [
         "OpenAI"
       ]
@@ -269,7 +269,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -286,7 +286,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": [
         "OpenAI"
       ]
@@ -305,7 +305,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": [
         "Nvidia"
       ]
@@ -324,7 +324,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.6,
+      "score": 13.5,
       "companies": []
     },
     {
@@ -341,7 +341,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": []
     },
     {
@@ -375,7 +375,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.8,
+      "score": 12.7,
       "companies": []
     },
     {
@@ -392,7 +392,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 11.2,
+      "score": 11.1,
       "companies": [
         "Nvidia"
       ]
@@ -411,7 +411,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 11.1,
+      "score": 11.0,
       "companies": []
     },
     {
@@ -428,7 +428,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.8,
+      "score": 10.7,
       "companies": [
         "Nvidia"
       ]
@@ -447,7 +447,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.8,
+      "score": 10.7,
       "companies": [
         "Google"
       ]
@@ -466,7 +466,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.7,
+      "score": 10.6,
       "companies": [
         "Amazon"
       ]
@@ -485,26 +485,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.4,
-      "companies": [
-        "Nvidia"
-      ]
-    },
-    {
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "desc": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-      "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-      "date": "2026-12-03T17:36:34+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.0,
+      "score": 10.3,
       "companies": [
         "Nvidia"
       ]
