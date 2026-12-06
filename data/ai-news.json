@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T16:30:15.990481+00:00",
+  "updated": "2026-12-06T17:00:29.095966+00:00",
   "count": 28,
   "items": [
     {
@@ -20,7 +20,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 59.8,
+      "score": 59.7,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -57,7 +57,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 35.5,
+      "score": 35.4,
       "companies": [
         "Nvidia"
       ]
@@ -76,28 +76,9 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 33.1,
+      "score": 33.0,
       "companies": [
         "Amazon"
-      ]
-    },
-    {
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "desc": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-      "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "date": "2026-12-03T16:40:08+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "med",
-      "score": 30.0,
-      "companies": [
-        "Nvidia"
       ]
     },
     {
@@ -114,7 +95,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.4,
+      "score": 24.3,
       "companies": []
     },
     {
@@ -131,7 +112,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.3,
+      "score": 24.2,
       "companies": []
     },
     {
@@ -148,7 +129,24 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.6,
+      "score": 23.5,
+      "companies": []
+    },
+    {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "desc": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "date": "2026-12-06T16:32:36+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
       "companies": []
     },
     {
@@ -199,7 +197,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -235,7 +233,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": []
     },
     {
@@ -252,7 +250,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.3,
+      "score": 15.2,
       "companies": [
         "OpenAI"
       ]
@@ -288,7 +286,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": [
         "OpenAI"
       ]
@@ -307,7 +305,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": [
         "Nvidia"
       ]
@@ -360,7 +358,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.4,
+      "score": 13.3,
       "companies": []
     },
     {
@@ -377,7 +375,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.0,
+      "score": 12.9,
       "companies": []
     },
     {
@@ -413,7 +411,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 11.3,
+      "score": 11.2,
       "companies": []
     },
     {
@@ -430,7 +428,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.0,
+      "score": 10.9,
       "companies": [
         "Nvidia"
       ]
@@ -449,7 +447,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.0,
+      "score": 10.9,
       "companies": [
         "Google"
       ]
@@ -468,7 +466,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.9,
+      "score": 10.8,
       "companies": [
         "Amazon"
       ]
@@ -487,7 +485,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.6,
+      "score": 10.5,
       "companies": [
         "Nvidia"
       ]
@@ -506,7 +504,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.2,
+      "score": 10.1,
       "companies": [
         "Nvidia"
       ]
