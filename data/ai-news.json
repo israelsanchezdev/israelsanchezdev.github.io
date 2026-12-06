@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:00:18.885910+00:00",
+  "updated": "2026-12-06T19:15:19.395099+00:00",
   "count": 27,
   "items": [
     {
@@ -57,7 +57,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 35.1,
+      "score": 35.0,
       "companies": [
         "Nvidia"
       ]
@@ -76,7 +76,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 32.7,
+      "score": 32.6,
       "companies": [
         "Amazon"
       ]
@@ -112,7 +112,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.9,
+      "score": 23.8,
       "companies": []
     },
     {
@@ -146,7 +146,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": []
     },
     {
@@ -197,7 +197,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -250,7 +250,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": [
         "OpenAI"
       ]
@@ -305,7 +305,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": [
         "Nvidia"
       ]
@@ -375,7 +375,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.6,
+      "score": 12.5,
       "companies": []
     },
     {
@@ -411,27 +411,8 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 10.9,
+      "score": 10.8,
       "companies": []
-    },
-    {
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "desc": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "date": "2026-12-03T22:22:38+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.6,
-      "companies": [
-        "Google"
-      ]
     },
     {
       "title": "Jensen Huang’s Story Keeps Changing",
@@ -453,6 +434,25 @@
       ]
     },
     {
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "desc": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "date": "2026-12-03T22:22:38+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 10.5,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
       "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
       "desc": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
       "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
@@ -466,7 +466,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.5,
+      "score": 10.4,
       "companies": [
         "Amazon"
       ]
@@ -485,7 +485,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.2,
+      "score": 10.1,
       "companies": [
         "Nvidia"
       ]
