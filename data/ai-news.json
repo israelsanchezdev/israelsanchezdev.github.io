@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:30:17.308183+00:00",
+  "updated": "2026-12-06T08:00:21.830424+00:00",
   "count": 35,
   "items": [
     {
@@ -36,7 +36,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 37.0,
+      "score": 36.9,
       "companies": [
         "Nvidia"
       ]
@@ -55,7 +55,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 34.6,
+      "score": 34.5,
       "companies": [
         "Amazon"
       ]
@@ -74,7 +74,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 31.5,
+      "score": 31.4,
       "companies": [
         "Nvidia"
       ]
@@ -110,7 +110,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 25.9,
+      "score": 25.8,
       "companies": []
     },
     {
@@ -127,7 +127,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 25.8,
+      "score": 25.7,
       "companies": []
     },
     {
@@ -144,7 +144,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 25.1,
+      "score": 25.0,
       "companies": []
     },
     {
@@ -161,7 +161,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 21.5,
+      "score": 21.4,
       "companies": []
     },
     {
@@ -212,7 +212,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -248,7 +248,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": []
     },
     {
@@ -265,7 +265,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": [
         "OpenAI"
       ]
@@ -301,7 +301,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": [
         "OpenAI"
       ]
@@ -320,7 +320,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": [
         "Nvidia"
       ]
@@ -373,7 +373,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -390,7 +390,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -426,7 +426,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 12.8,
+      "score": 12.7,
       "companies": []
     },
     {
@@ -443,7 +443,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.5,
+      "score": 12.4,
       "companies": [
         "Nvidia"
       ]
@@ -462,7 +462,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.5,
+      "score": 12.4,
       "companies": [
         "Google"
       ]
@@ -481,7 +481,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 12.4,
+      "score": 12.3,
       "companies": [
         "Amazon"
       ]
@@ -500,7 +500,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.1,
+      "score": 12.0,
       "companies": [
         "Nvidia"
       ]
@@ -519,7 +519,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.7,
+      "score": 11.6,
       "companies": [
         "Nvidia"
       ]
@@ -538,58 +538,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.3,
-      "companies": []
-    },
-    {
-      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-      "desc": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
-      "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
-      "date": "2026-12-03T14:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 11.1,
-      "companies": []
-    },
-    {
-      "title": "Rethinking governance for AI at scale",
-      "desc": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users in",
-      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "date": "2026-12-03T14:00:00+00:00",
-      "source": "MIT Tech Review",
-      "sources": [
-        {
-          "source": "MIT Tech Review",
-          "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 11.1,
-      "companies": []
-    },
-    {
-      "title": "Building for two complementary modes of AI work",
-      "desc": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line betw",
-      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "date": "2026-12-03T14:00:00+00:00",
-      "source": "MIT Tech Review",
-      "sources": [
-        {
-          "source": "MIT Tech Review",
-          "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 11.1,
+      "score": 11.2,
       "companies": []
     },
     {
@@ -610,6 +559,57 @@
       "companies": []
     },
     {
+      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+      "desc": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
+      "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+      "date": "2026-12-03T14:00:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 11.0,
+      "companies": []
+    },
+    {
+      "title": "Rethinking governance for AI at scale",
+      "desc": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users in",
+      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "date": "2026-12-03T14:00:00+00:00",
+      "source": "MIT Tech Review",
+      "sources": [
+        {
+          "source": "MIT Tech Review",
+          "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 11.0,
+      "companies": []
+    },
+    {
+      "title": "Building for two complementary modes of AI work",
+      "desc": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line betw",
+      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "date": "2026-12-03T14:00:00+00:00",
+      "source": "MIT Tech Review",
+      "sources": [
+        {
+          "source": "MIT Tech Review",
+          "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 11.0,
+      "companies": []
+    },
+    {
       "title": "The Jensen Huang Scandal Has Only Gotten Worse",
       "desc": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
       "link": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
@@ -623,7 +623,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 10.4,
+      "score": 10.3,
       "companies": [
         "Nvidia"
       ]
