@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T11:00:23.527248+00:00",
-  "count": 43,
+  "updated": "2026-12-07T11:30:21.435972+00:00",
+  "count": 44,
   "items": [
     {
       "title": "The Confidentiality Breach Happened Before the AI Answered.",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 60.2,
+      "score": 60.1,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 60.2,
+      "score": 60.1,
       "companies": []
     },
     {
@@ -61,6 +61,23 @@
       ]
     },
     {
+      "title": "The FBI wants machine-speed defense. Can you trust the machine?",
+      "desc": "Countershift asks organizations to move faster against AI attacks, but speed without accuracy just breaks things faster. The post The FBI wants machine-speed defense. Can you trust the machine? appeared first on CyberScoop .",
+      "link": "https://cyberscoop.com/ai-cyber-defense-machine-speed-trust-fbi-countershift/",
+      "date": "2026-12-07T11:00:00+00:00",
+      "source": "CyberScoop",
+      "sources": [
+        {
+          "source": "CyberScoop",
+          "link": "https://cyberscoop.com/ai-cyber-defense-machine-speed-trust-fbi-countershift/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 41.9,
+      "companies": []
+    },
+    {
       "title": "Tidal Is Building a Safe Haven From AI Music Slop",
       "desc": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
       "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
@@ -74,7 +91,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 38.2,
+      "score": 38.1,
       "companies": []
     },
     {
@@ -91,7 +108,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 32.4,
+      "score": 32.3,
       "companies": [
         "Nvidia"
       ]
@@ -110,7 +127,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 30.2,
+      "score": 30.1,
       "companies": []
     },
     {
@@ -127,7 +144,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 30.2,
+      "score": 30.1,
       "companies": []
     },
     {
@@ -144,7 +161,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 30.2,
+      "score": 30.1,
       "companies": []
     },
     {
@@ -161,7 +178,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 30.2,
+      "score": 30.1,
       "companies": []
     },
     {
@@ -178,7 +195,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 30.2,
+      "score": 30.1,
       "companies": []
     },
     {
@@ -195,7 +212,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -212,7 +229,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -246,7 +263,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -263,7 +280,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -280,7 +297,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -297,7 +314,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -314,7 +331,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -331,7 +348,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -348,7 +365,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -365,7 +382,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": [
         "xAI"
       ]
@@ -384,7 +401,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": [
         "xAI"
       ]
@@ -403,7 +420,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -420,7 +437,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -437,7 +454,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -454,7 +471,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -471,7 +488,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -488,7 +505,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -505,7 +522,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": []
     },
     {
@@ -522,7 +539,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -539,7 +556,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": [
         "Nvidia"
       ]
@@ -558,7 +575,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": []
     },
     {
@@ -575,7 +592,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": []
     },
     {
@@ -592,7 +609,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.3,
+      "score": 15.2,
       "companies": []
     },
     {
@@ -609,7 +626,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": [
         "Nvidia"
       ]
@@ -628,7 +645,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -645,7 +662,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.2,
+      "score": 12.1,
       "companies": [
         "OpenAI"
       ]
@@ -664,7 +681,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.9,
+      "score": 11.8,
       "companies": []
     },
     {
@@ -681,7 +698,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.7,
+      "score": 11.6,
       "companies": [
         "OpenAI"
       ]
@@ -700,7 +717,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.3,
+      "score": 11.2,
       "companies": [
         "Nvidia"
       ]
@@ -719,7 +736,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.7,
+      "score": 10.6,
       "companies": []
     },
     {
@@ -736,7 +753,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.6,
+      "score": 10.5,
       "companies": []
     },
     {
@@ -753,7 +770,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.3,
+      "score": 10.2,
       "companies": []
     }
   ]
