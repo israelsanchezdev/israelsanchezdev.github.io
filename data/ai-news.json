@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T12:30:20.367460+00:00",
-  "count": 45,
+  "updated": "2026-12-07T13:00:22.503639+00:00",
+  "count": 44,
   "items": [
     {
       "title": "The Confidentiality Breach Happened Before the AI Answered.",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 59.9,
+      "score": 59.8,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 59.9,
+      "score": 59.8,
       "companies": []
     },
     {
@@ -54,7 +54,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 56.5,
+      "score": 56.4,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -91,7 +91,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 37.9,
+      "score": 37.8,
       "companies": []
     },
     {
@@ -108,7 +108,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 32.2,
+      "score": 32.1,
       "companies": [
         "Nvidia"
       ]
@@ -127,7 +127,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.9,
+      "score": 29.8,
       "companies": []
     },
     {
@@ -144,7 +144,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.9,
+      "score": 29.8,
       "companies": []
     },
     {
@@ -161,7 +161,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.9,
+      "score": 29.8,
       "companies": []
     },
     {
@@ -178,7 +178,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.9,
+      "score": 29.8,
       "companies": []
     },
     {
@@ -195,7 +195,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.9,
+      "score": 29.8,
       "companies": []
     },
     {
@@ -212,7 +212,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": [
         "OpenAI"
       ]
@@ -231,7 +231,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 21.1,
+      "score": 21.0,
       "companies": []
     },
     {
@@ -248,7 +248,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 21.0,
+      "score": 20.9,
       "companies": []
     },
     {
@@ -265,7 +265,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 20.3,
+      "score": 20.2,
       "companies": []
     },
     {
@@ -282,7 +282,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -299,7 +299,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -316,7 +316,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -333,7 +333,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -350,7 +350,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -367,7 +367,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -384,7 +384,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -401,7 +401,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": [
         "xAI"
       ]
@@ -420,7 +420,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": [
         "xAI"
       ]
@@ -439,7 +439,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -456,7 +456,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -473,7 +473,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -490,7 +490,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -507,7 +507,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -524,7 +524,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -558,7 +558,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -575,7 +575,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": [
         "Nvidia"
       ]
@@ -594,7 +594,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -611,7 +611,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -628,7 +628,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -645,7 +645,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": [
         "Nvidia"
       ]
@@ -664,7 +664,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": []
     },
     {
@@ -681,7 +681,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.0,
+      "score": 11.9,
       "companies": [
         "OpenAI"
       ]
@@ -700,7 +700,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.6,
+      "score": 11.5,
       "companies": []
     },
     {
@@ -717,7 +717,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.4,
+      "score": 11.3,
       "companies": [
         "OpenAI"
       ]
@@ -736,7 +736,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.1,
+      "score": 11.0,
       "companies": [
         "Nvidia"
       ]
@@ -755,7 +755,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.4,
+      "score": 10.3,
       "companies": []
     },
     {
@@ -772,24 +772,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.3,
-      "companies": []
-    },
-    {
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "desc": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "date": "2026-12-04T13:00:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.1,
+      "score": 10.2,
       "companies": []
     }
   ]
