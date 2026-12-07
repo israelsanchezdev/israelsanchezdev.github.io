@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T14:30:22.206924+00:00",
+  "updated": "2026-12-07T15:00:36.935868+00:00",
   "count": 45,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 59.6,
+      "score": 59.5,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 59.6,
+      "score": 59.5,
       "companies": []
     },
     {
@@ -54,7 +54,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 56.2,
+      "score": 56.1,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -74,7 +74,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.9,
+      "score": 51.8,
       "companies": []
     },
     {
@@ -91,7 +91,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.4,
+      "score": 41.3,
       "companies": []
     },
     {
@@ -108,7 +108,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 37.6,
+      "score": 37.5,
       "companies": []
     },
     {
@@ -125,7 +125,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 31.8,
+      "score": 31.7,
       "companies": [
         "Nvidia"
       ]
@@ -161,7 +161,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.6,
+      "score": 29.5,
       "companies": []
     },
     {
@@ -178,7 +178,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.6,
+      "score": 29.5,
       "companies": []
     },
     {
@@ -195,7 +195,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.6,
+      "score": 29.5,
       "companies": []
     },
     {
@@ -212,7 +212,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.6,
+      "score": 29.5,
       "companies": []
     },
     {
@@ -229,7 +229,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.6,
+      "score": 29.5,
       "companies": []
     },
     {
@@ -250,6 +250,23 @@
       "companies": []
     },
     {
+      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "desc": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "date": "2026-12-07T14:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 21.8,
+      "companies": []
+    },
+    {
       "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
       "desc": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development ",
       "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
@@ -263,7 +280,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "OpenAI"
       ]
@@ -299,7 +316,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 20.6,
+      "score": 20.5,
       "companies": []
     },
     {
@@ -316,7 +333,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -333,7 +350,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -350,7 +367,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -367,7 +384,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -384,7 +401,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -401,7 +418,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -418,7 +435,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -435,7 +452,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": [
         "xAI"
       ]
@@ -454,7 +471,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": [
         "xAI"
       ]
@@ -473,7 +490,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -490,7 +507,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -507,7 +524,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -524,7 +541,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -541,7 +558,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -558,7 +575,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -575,7 +592,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -592,7 +609,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -609,7 +626,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": [
         "Nvidia"
       ]
@@ -645,7 +662,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.6,
+      "score": 15.5,
       "companies": []
     },
     {
@@ -662,7 +679,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -679,7 +696,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": [
         "Nvidia"
       ]
@@ -715,7 +732,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.6,
+      "score": 11.5,
       "companies": [
         "OpenAI"
       ]
@@ -734,7 +751,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.3,
+      "score": 11.2,
       "companies": []
     },
     {
@@ -751,7 +768,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.1,
+      "score": 11.0,
       "companies": [
         "OpenAI"
       ]
@@ -770,27 +787,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.7,
+      "score": 10.6,
       "companies": [
         "Nvidia"
       ]
-    },
-    {
-      "title": "Who's Responsible for the AI Agents Running in Your Network?",
-      "desc": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
-      "date": "2026-12-04T15:00:00+00:00",
-      "source": "Dark Reading",
-      "sources": [
-        {
-          "source": "Dark Reading",
-          "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.1,
-      "companies": []
     }
   ]
 }
