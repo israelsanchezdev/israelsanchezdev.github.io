@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T10:30:18.388636+00:00",
-  "count": 44,
+  "updated": "2026-12-07T11:00:23.527248+00:00",
+  "count": 43,
   "items": [
     {
       "title": "The Confidentiality Breach Happened Before the AI Answered.",
@@ -54,7 +54,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 56.8,
+      "score": 56.7,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -91,7 +91,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 32.5,
+      "score": 32.4,
       "companies": [
         "Nvidia"
       ]
@@ -182,25 +182,6 @@
       "companies": []
     },
     {
-      "title": "AI Kids Toys Are Close to Extinction This Christmas",
-      "desc": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
-      "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-      "date": "2026-12-04T11:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "med",
-      "score": 30.1,
-      "companies": [
-        "Amazon"
-      ]
-    },
-    {
       "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
       "desc": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
       "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
@@ -214,7 +195,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -231,7 +212,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -248,7 +229,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 20.6,
+      "score": 20.5,
       "companies": []
     },
     {
@@ -524,7 +505,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -541,7 +522,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": []
     },
     {
@@ -558,7 +539,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": [
         "Nvidia"
       ]
@@ -577,7 +558,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": []
     },
     {
@@ -611,7 +592,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -647,7 +628,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": []
     },
     {
@@ -664,7 +645,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.3,
+      "score": 12.2,
       "companies": [
         "OpenAI"
       ]
@@ -700,7 +681,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.8,
+      "score": 11.7,
       "companies": [
         "OpenAI"
       ]
@@ -719,7 +700,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.4,
+      "score": 11.3,
       "companies": [
         "Nvidia"
       ]
@@ -772,7 +753,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.4,
+      "score": 10.3,
       "companies": []
     }
   ]
