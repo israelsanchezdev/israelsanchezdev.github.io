@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T01:12:49.895596+00:00",
+  "updated": "2026-12-07T01:30:18.779404+00:00",
   "count": 24,
   "items": [
     {
@@ -20,7 +20,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 58.4,
+      "score": 58.3,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -40,7 +40,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.8,
+      "score": 39.7,
       "companies": []
     },
     {
@@ -95,7 +95,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.0,
+      "score": 22.9,
       "companies": []
     },
     {
@@ -129,7 +129,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 22.2,
+      "score": 22.1,
       "companies": []
     },
     {
@@ -199,7 +199,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.6,
+      "score": 20.5,
       "companies": []
     },
     {
@@ -216,7 +216,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -233,7 +233,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -267,7 +267,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": [
         "Nvidia"
       ]
@@ -286,7 +286,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": []
     },
     {
@@ -322,7 +322,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": []
     },
     {
@@ -377,7 +377,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.3,
+      "score": 12.2,
       "companies": []
     },
     {
@@ -394,7 +394,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.2,
+      "score": 12.1,
       "companies": []
     },
     {
@@ -411,7 +411,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.0,
+      "score": 11.9,
       "companies": []
     },
     {
