@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T14:00:24.645470+00:00",
+  "updated": "2026-12-07T14:30:22.206924+00:00",
   "count": 45,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 59.7,
+      "score": 59.6,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 59.7,
+      "score": 59.6,
       "companies": []
     },
     {
@@ -61,6 +61,23 @@
       ]
     },
     {
+      "title": "Apereo hacks show how hard an experienced hacker can go with open-source AI tools",
+      "desc": "Exclusive research from CrowdStrike reveals how an AI-assisted campaign breached three organizations in five days - getting better every time via human feedback. The post Apereo hacks show how hard an experienced hacker can go with open-source AI tools appeared first on CyberScoo",
+      "link": "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/",
+      "date": "2026-12-07T14:00:00+00:00",
+      "source": "CyberScoop",
+      "sources": [
+        {
+          "source": "CyberScoop",
+          "link": "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 51.9,
+      "companies": []
+    },
+    {
       "title": "The FBI wants machine-speed defense. Can you trust the machine?",
       "desc": "Countershift asks organizations to move faster against AI attacks, but speed without accuracy just breaks things faster. The post The FBI wants machine-speed defense. Can you trust the machine? appeared first on CyberScoop .",
       "link": "https://cyberscoop.com/ai-cyber-defense-machine-speed-trust-fbi-countershift/",
@@ -74,7 +91,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.5,
+      "score": 41.4,
       "companies": []
     },
     {
@@ -91,7 +108,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 37.7,
+      "score": 37.6,
       "companies": []
     },
     {
@@ -108,7 +125,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 31.9,
+      "score": 31.8,
       "companies": [
         "Nvidia"
       ]
@@ -127,7 +144,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.8,
+      "score": 31.7,
       "companies": []
     },
     {
@@ -144,7 +161,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.7,
+      "score": 29.6,
       "companies": []
     },
     {
@@ -161,7 +178,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.7,
+      "score": 29.6,
       "companies": []
     },
     {
@@ -178,7 +195,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.7,
+      "score": 29.6,
       "companies": []
     },
     {
@@ -195,7 +212,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.7,
+      "score": 29.6,
       "companies": []
     },
     {
@@ -212,7 +229,24 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.7,
+      "score": 29.6,
+      "companies": []
+    },
+    {
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "desc": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "date": "2026-12-07T14:09:15+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
       "companies": []
     },
     {
@@ -229,7 +263,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": [
         "OpenAI"
       ]
@@ -248,7 +282,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -265,7 +299,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -282,7 +316,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -299,7 +333,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -316,7 +350,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -333,7 +367,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -350,7 +384,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -367,7 +401,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -384,7 +418,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -401,7 +435,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": [
         "xAI"
       ]
@@ -420,7 +454,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": [
         "xAI"
       ]
@@ -439,7 +473,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -456,7 +490,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -473,7 +507,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -490,7 +524,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -507,7 +541,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -524,7 +558,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -541,7 +575,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": []
     },
     {
@@ -558,7 +592,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -575,7 +609,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": [
         "Nvidia"
       ]
@@ -594,7 +628,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -611,7 +645,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": []
     },
     {
@@ -628,7 +662,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -645,7 +679,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": [
         "Nvidia"
       ]
@@ -664,7 +698,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": []
     },
     {
@@ -681,7 +715,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.7,
+      "score": 11.6,
       "companies": [
         "OpenAI"
       ]
@@ -700,7 +734,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.4,
+      "score": 11.3,
       "companies": []
     },
     {
@@ -717,7 +751,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.2,
+      "score": 11.1,
       "companies": [
         "OpenAI"
       ]
@@ -736,7 +770,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.8,
+      "score": 10.7,
       "companies": [
         "Nvidia"
       ]
@@ -755,41 +789,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.2,
-      "companies": []
-    },
-    {
-      "title": "F5 to buy AI agent security firm Zenity for about $700 million",
-      "desc": "F5 said Thursday it will acquire Zenity, a New York-based company specializing in AI agent security, for approximately $700 million, pairing two approaches to securing software that acts on its own. AI agents plan with a model, then call APIs, tools and other agents, often with a",
-      "link": "https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/",
-      "date": "2026-12-04T14:22:21+00:00",
-      "source": "CyberScoop",
-      "sources": [
-        {
-          "source": "CyberScoop",
-          "link": "https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
       "score": 10.1,
-      "companies": []
-    },
-    {
-      "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-      "desc": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards.",
-      "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
-      "date": "2026-12-04T14:14:58+00:00",
-      "source": "Dark Reading",
-      "sources": [
-        {
-          "source": "Dark Reading",
-          "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 10.0,
       "companies": []
     }
   ]
