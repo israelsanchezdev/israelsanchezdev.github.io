@@ -1,7 +1,41 @@
 {
-  "updated": "2026-12-07T19:00:22.876177+00:00",
+  "updated": "2026-12-07T19:33:45.306326+00:00",
   "count": 44,
   "items": [
+    {
+      "title": "Chainstack Hit by AI-Driven ARTEX Breach Exposing Customer Data and Password Hashes",
+      "desc": "Blockchain infrastructure provider Chainstack has confirmed that an outside attacker accessed parts of its systems between October 26 and October 31, 2026. The attacker reached a customer account database and systems that hold node credenti ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.cryptotimes.io/2026/11/12/chainstack-hit-by-ai-driven-artex-breach-exposing-customer-data-and-password-hashes/",
+      "date": "2026-12-07T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.cryptotimes.io/2026/11/12/chainstack-hit-by-ai-driven-artex-breach-exposing-customer-data-and-password-hashes/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "crit",
+      "score": 62.7,
+      "companies": []
+    },
+    {
+      "title": "Chainstack breach exposes account data; customers urged to rotate node credentials",
+      "desc": "On November 10, 2026, Chainstack added a technical account of its October intrusion to its incident report, tracing the attack from a test Grafana instance to production databases. The company is asking customers to change passwords, rotate ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://defiprime.com/chainstack-breach-node-credential-rotation",
+      "date": "2026-12-07T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://defiprime.com/chainstack-breach-node-credential-rotation"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "crit",
+      "score": 62.7,
+      "companies": []
+    },
     {
       "title": "The Confidentiality Breach Happened Before the AI Answered.",
       "desc": "The document carried a header saying it was covered by a tribunal's protective order. A Justice Department lawyer uploaded it to a public artificial intelligence platform anyway. A later review found another protected document and Departmen ... (https://incidentdatabase.ai/cite/1",
@@ -16,24 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 58.8,
-      "companies": []
-    },
-    {
-      "title": "U.S. Customs and Border Protection says photos of travelers were taken in a data breach",
-      "desc": "U.S. Customs and Border Protection officials said Monday that photos of travelers had been compromised as part of a “malicious cyberattack,” raising concerns over how federal officials’ expanding surveillance efforts could imperil Americans ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.washingtonpost.com/technology/2019/06/10/us-customs-border-protection-says-photos-travelers-into-out-country-were-recently-taken-data-breach/",
-      "date": "2026-12-06T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.washingtonpost.com/technology/2019/06/10/us-customs-border-protection-says-photos-travelers-into-out-country-were-recently-taken-data-breach/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "crit",
-      "score": 58.8,
+      "score": 58.7,
       "companies": []
     },
     {
@@ -54,7 +71,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 55.4,
+      "score": 55.3,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -74,7 +91,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.2,
+      "score": 51.1,
       "companies": []
     },
     {
@@ -91,7 +108,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 41.5,
+      "score": 41.4,
       "companies": [
         "OpenAI"
       ]
@@ -110,7 +127,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.7,
+      "score": 40.6,
       "companies": []
     },
     {
@@ -127,7 +144,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 36.8,
+      "score": 36.7,
       "companies": []
     },
     {
@@ -144,7 +161,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 31.1,
+      "score": 31.0,
       "companies": [
         "Nvidia"
       ]
@@ -163,7 +180,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.0,
+      "score": 30.9,
       "companies": []
     },
     {
@@ -180,7 +197,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.8,
+      "score": 28.7,
       "companies": []
     },
     {
@@ -197,7 +214,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.8,
+      "score": 28.7,
       "companies": []
     },
     {
@@ -214,7 +231,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.8,
+      "score": 28.7,
       "companies": []
     },
     {
@@ -231,24 +248,109 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.8,
+      "score": 28.7,
       "companies": []
     },
     {
-      "title": "Review of CBP’s Major Cybersecurity Incident during a 2019 Biometric Pilot",
-      "desc": "Background The Department of Homeland Security has primary responsibility for securing U.S. borders from illegal activity and promoting lawful travel and trade. Within DHS, U.S. Customs and Border Protection (CBP) is charged with keeping t ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.oig.dhs.gov/sites/default/files/assets/2020-09/OIG-20-71-Sep20.pdf",
-      "date": "2026-12-06T00:00:00+00:00",
+      "title": "AI生成照女網友博老翁同情 苗警銀聯手阻詐",
+      "desc": "苗栗頭屋一名彭姓男子（81歲）日前透過網路交友軟體認識一名女網友，倆人相談甚歡後，女網友聲稱親友往生急需喪葬費，彭民因深信女網友的話術，竟依照指示前往銀行匯款5000元，經行員關懷提問，發現男子匯款用途非比尋常，通報警方到場協助，才成功阻詐。 苗栗警分局頭屋分駐所日前接獲銀行行員通知，一名彭姓老翁欲臨櫃匯款，但經行員細問下得知，老翁竟是循網路交友模式，經素未謀面的女網友稱有親友往生缺現金辦理後事欲轉帳給對方，趕緊通報員警到場處理，員警明確向老翁表示照片為AI生成照，係落入假 ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1024310&sms=9462",
+      "date": "2026-12-07T00:00:00+00:00",
       "source": "AI Incident DB",
       "sources": [
         {
           "source": "AI Incident DB",
-          "link": "https://www.oig.dhs.gov/sites/default/files/assets/2020-09/OIG-20-71-Sep20.pdf"
+          "link": "https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1024310&sms=9462"
         }
       ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 28.8,
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
+      "companies": []
+    },
+    {
+      "title": "苗栗8旬翁為愛辦出院匯款 警揭AI美女照有詐",
+      "desc": "苗栗1名81歲老翁，禁不起女網友甜言蜜語，儘管自身住院準備手術，還辦出院衝銀行要匯款給對方，警方獲報到場，見老翁手機內女網友照片明顯是AI生成，向老翁解釋是詐騙常見的「假愛情交友」伎倆，老翁方大夢初醒，沒有被騙。 苗栗警分局今天表示，分局頭屋分駐所於2日接獲銀行行員通知，指老翁欲臨櫃匯款，但經行員細問下得知，老翁是循網路交友模式，認識1名素未謀面的女網友「潘潘」，對方稱其父親過世缺現金辦理後事，請老翁協助。 員警到場後，從老翁與對方的LINE對話內容發現，對方親暱地稱老翁 ... (https://incidentdatabase.ai/cite/188",
+      "link": "https://news.ltn.com.tw/news/society/breakingnews/5664456",
+      "date": "2026-12-07T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://news.ltn.com.tw/news/society/breakingnews/5664456"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
+      "companies": []
+    },
+    {
+      "title": "女網友傳AI生成「靈堂哭泣」照 8旬翁險匯喪葬費",
+      "desc": "苗栗縣81歲彭姓老翁日前透過網路認識1名女網友，對方傳送她在靈堂前哭泣的照片，聲稱親友往生急需喪葬費。彭翁立即到郵局匯款5千元。警方接獲通知到場，一眼就看穿照片根本就是AI生成，成功阻詐。 女網友傳「靈堂哭泣」照詐財 苗栗警分局頭屋分駐所日前接獲轄內郵局通知，1名81歲的彭姓老翁欲臨櫃匯款5千元，匯款金額雖然不大，但行員詢問後發現老翁竟是透過網路交友認識1名女網友，2人未曾謀面，對方傳照片給他，聲稱有親友往生缺現金辦理後事。 員警到場後詢問彭翁雙方聯絡細節，彭翁出示2人 ... (https://incidentdatabase.ai/cite/1881",
+      "link": "https://news.nextapple.com/local/20261206/C0C5289A73B45F5DE8AEFB8F87EDD644",
+      "date": "2026-12-07T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://news.nextapple.com/local/20261206/C0C5289A73B45F5DE8AEFB8F87EDD644"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
+      "companies": []
+    },
+    {
+      "title": "好假！AI生成女子在父親靈位前借錢 81歲老翁險遭詐騙",
+      "desc": "一名疑似AI生成女子在父親靈位前拍照，聲稱不夠錢辦理後事，及欠缺生活費，向網路交友軟體認識苗栗縣頭屋鄉81歲彭姓老翁借5000元，老翁誤信日前臨櫃匯款，經行員關懷提問發發現可疑，通報警方到場識破，打消老翁匯款念頭，聯手成功阻詐。 警方調查，彭姓老翁透過網路交友軟體認識一名女網友，相談甚歡後，女網友聲稱父親往生，不夠錢辦後事，彭因深信女網友的話術，依照指示臨櫃匯款5000元，經行員關懷提問，發現匯款用途非比尋常，苗栗警分局頭屋分駐所到場，員警明確向老翁表示照片為AI生成照，係 ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://udn.com/news/story/124490/9923101",
+      "date": "2026-12-07T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://udn.com/news/story/124490/9923101"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
+      "companies": []
+    },
+    {
+      "title": "Incident report: what happened and what customers need to do",
+      "desc": "Chainstack is committed to the security of our platform and the protection of our customers’ data. In keeping with that commitment to transparency, we are sharing the details of a recent security incident. Update, November 10, 2026: We add ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://chainstack.com/security-incident-nov-2026/",
+      "date": "2026-12-07T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://chainstack.com/security-incident-nov-2026/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
+      "companies": []
+    },
+    {
+      "title": "Chainstack 披露 10 月底遭遇 AI 驱动的网络攻击：导致客户账户信息暴露",
+      "desc": "ChainCatcher 消息，区块链基础设施服务商 Chainstack 披露其于 2026 年 10 月 26 日至 31 日遭遇一次由 AI 驱动的网络攻击，攻击者通过一个未修改默认管理员凭据且无单点登录保护的 Grafana 实例进入开发环境，随后利用未认证的 MCP 工具服务器获得集群管理员权限，并通过自动化平台窃取凭据，最终进入生产环境读取客户数据库。 此次事件导致客户账户信息暴露，包括组织名称、账户持有人姓名、成员邮箱地址及密码哈希。攻击者还可访问存有节点凭据 ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.chaincatcher.com/article/2304061",
+      "date": "2026-12-07T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.chaincatcher.com/article/2304061"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
       "companies": []
     },
     {
@@ -265,7 +367,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": []
     },
     {
@@ -282,7 +384,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -299,7 +401,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -316,7 +418,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": [
         "OpenAI"
       ]
@@ -335,7 +437,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -352,7 +454,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -369,7 +471,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -386,7 +488,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -403,7 +505,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -420,7 +522,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -437,7 +539,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -454,7 +556,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": [
         "xAI"
       ]
@@ -473,7 +575,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": [
         "xAI"
       ]
@@ -492,92 +594,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
-      "companies": []
-    },
-    {
-      "title": "The US Navy is building a drone fleet to take on China. It's not going well.",
-      "desc": "NEW YORK, Aug 20 (Reuters) - During a U.S. naval test off the California coast last month, which was designed to showcase the Pentagon’s top autonomous drone boats, one vessel stalled unexpectedly. As officials scrambled to fix a software ... (https://incidentdatabase.ai/cite/187",
-      "link": "https://www.reuters.com/business/aerospace-defense/us-navy-is-building-drone-fleet-take-china-its-not-going-well-2025-08-20/",
-      "date": "2026-12-06T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.reuters.com/business/aerospace-defense/us-navy-is-building-drone-fleet-take-china-its-not-going-well-2025-08-20/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 18.8,
-      "companies": []
-    },
-    {
-      "title": "U.S. Navy autonomous drone boat tests face collisions, software glitches",
-      "desc": "During recent U.S. Navy tests off California, autonomous drone boats faced collisions and software glitches, highlighting challenges in developing unmanned maritime fleets. One vessel stalled while another crashed into it, and in a separate ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://anewz.tv/world/world-news/12223/us-navy-develops-drone-fleet-to-counter-china/news",
-      "date": "2026-12-06T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://anewz.tv/world/world-news/12223/us-navy-develops-drone-fleet-to-counter-china/news"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 18.8,
-      "companies": []
-    },
-    {
-      "title": "New Video Shows Rare Drone-on-Drone Boat Collision off California",
-      "desc": "Reuters has released video footage of a collision between two cutting-edge drone boats off the coast of California last month. The incident appears to be the first high profile case of an accidental drone-on-drone vessel casualty. The brie ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://maritime-executive.com/article/new-video-shows-rare-drone-on-drone-boat-collision-off-california",
-      "date": "2026-12-06T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://maritime-executive.com/article/new-video-shows-rare-drone-on-drone-boat-collision-off-california"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 18.8,
-      "companies": []
-    },
-    {
-      "title": "La Policía Nacional esclarece una compleja trama de usurpación de identidad e identifica a una ciberdelincuente internacional",
-      "desc": "Agentes de la Unidad de Delincuencia Especializada y Violenta (UDEV) de la Brigada Provincial de Policía Judicial de la Jefatura Superior de Policía de Melilla, se hicieron cargo de la investigación de una denuncia presentada por una ciudad ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://elfarodemelilla.es/la-policia-nacional-esclarece-una-compleja-trama-de-usurpacion-de-identidad-e-identifica-a-una-ciberdelincuente-internacional/",
-      "date": "2026-12-06T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://elfarodemelilla.es/la-policia-nacional-esclarece-una-compleja-trama-de-usurpacion-de-identidad-e-identifica-a-una-ciberdelincuente-internacional/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 18.8,
-      "companies": []
-    },
-    {
-      "title": "Modifican su DNI con IA y terminan buscándola por estafa en Guadalajara",
-      "desc": "La Policía Nacional en Melilla ha logrado exonerar de responsabilidad penal a una ciudadana melillense que estaba siendo investigada por tres juzgados de Bilbao, Guadalajara y Navarra. Ella era sospechosa por su presunta participación en di ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.lacronica.net/modifican-su-dni-con-ia-y-terminan-buscandola-por-estafa-en-guadalajara/",
-      "date": "2026-12-06T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.lacronica.net/modifican-su-dni-con-ia-y-terminan-buscandola-por-estafa-en-guadalajara/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -594,7 +611,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -611,7 +628,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
@@ -647,24 +664,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
-      "companies": []
-    },
-    {
-      "title": "Utilizan imagen de Persio Maldonado en video creado con IA para promocionar plataforma piramidal",
-      "desc": "EL NUEVO DIARIO, SANTO DOMINGO. – La imagen del director del periódico El Nuevo Diario, Persio Maldonado Sánchez, está siendo utilizada sin su autorización en un video creado mediante Inteligencia Artificial (IA), que circula en redes socia ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://elnuevodiario.com.do/utilizan-imagen-de-persio-maldonado-en-video-creado-con-ia-para-promocionar-plataforma-piramidal/",
-      "date": "2026-12-05T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://elnuevodiario.com.do/utilizan-imagen-de-persio-maldonado-en-video-creado-con-ia-para-promocionar-plataforma-piramidal/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.8,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -681,7 +681,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": []
     },
     {
@@ -698,7 +698,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.6,
+      "score": 13.5,
       "companies": [
         "Nvidia"
       ]
@@ -717,7 +717,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.0,
+      "score": 12.9,
       "companies": []
     },
     {
@@ -734,7 +734,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.9,
+      "score": 10.8,
       "companies": [
         "OpenAI"
       ]
@@ -753,7 +753,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.5,
+      "score": 10.4,
       "companies": []
     },
     {
@@ -770,7 +770,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.3,
+      "score": 10.2,
       "companies": [
         "OpenAI"
       ]
