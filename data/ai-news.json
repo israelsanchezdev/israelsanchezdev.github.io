@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:33:45.306326+00:00",
+  "updated": "2026-12-07T20:00:24.703155+00:00",
   "count": 44,
   "items": [
     {
@@ -71,7 +71,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 55.3,
+      "score": 55.2,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -91,7 +91,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.1,
+      "score": 51.0,
       "companies": []
     },
     {
@@ -108,7 +108,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 41.4,
+      "score": 41.3,
       "companies": [
         "OpenAI"
       ]
@@ -127,7 +127,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.6,
+      "score": 40.5,
       "companies": []
     },
     {
@@ -161,7 +161,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 31.0,
+      "score": 30.9,
       "companies": [
         "Nvidia"
       ]
@@ -180,7 +180,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 30.9,
+      "score": 30.8,
       "companies": []
     },
     {
@@ -367,7 +367,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": []
     },
     {
@@ -384,7 +384,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": []
     },
     {
@@ -401,7 +401,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": []
     },
     {
@@ -611,7 +611,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -645,7 +645,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": [
         "Nvidia"
       ]
@@ -664,7 +664,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": []
     },
     {
@@ -681,7 +681,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": []
     },
     {
@@ -717,7 +717,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": []
     },
     {
@@ -734,7 +734,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.8,
+      "score": 10.7,
       "companies": [
         "OpenAI"
       ]
