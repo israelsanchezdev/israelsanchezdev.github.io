@@ -1,7 +1,41 @@
 {
-  "updated": "2026-12-07T03:00:21.056173+00:00",
-  "count": 24,
+  "updated": "2026-12-07T03:30:18.898151+00:00",
+  "count": 45,
   "items": [
+    {
+      "title": "The Confidentiality Breach Happened Before the AI Answered.",
+      "desc": "The document carried a header saying it was covered by a tribunal's protective order. A Justice Department lawyer uploaded it to a public artificial intelligence platform anyway. A later review found another protected document and Departmen ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://aiesquire.io/blog/lawyer-public-ai-protective-order-confidentiality",
+      "date": "2026-12-06T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://aiesquire.io/blog/lawyer-public-ai-protective-order-confidentiality"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "crit",
+      "score": 61.4,
+      "companies": []
+    },
+    {
+      "title": "U.S. Customs and Border Protection says photos of travelers were taken in a data breach",
+      "desc": "U.S. Customs and Border Protection officials said Monday that photos of travelers had been compromised as part of a “malicious cyberattack,” raising concerns over how federal officials’ expanding surveillance efforts could imperil Americans ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.washingtonpost.com/technology/2019/06/10/us-customs-border-protection-says-photos-travelers-into-out-country-were-recently-taken-data-breach/",
+      "date": "2026-12-06T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.washingtonpost.com/technology/2019/06/10/us-customs-border-protection-says-photos-travelers-into-out-country-were-recently-taken-data-breach/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "crit",
+      "score": 61.4,
+      "companies": []
+    },
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "desc": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
@@ -20,7 +54,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 58.1,
+      "score": 58.0,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -40,7 +74,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.5,
+      "score": 39.4,
       "companies": []
     },
     {
@@ -63,6 +97,91 @@
       ]
     },
     {
+      "title": "10 arrested for using AI deepfake ads of public figures to sell illegal drugs",
+      "desc": "Police have arrested 10 individuals accused of producing fake advertisements using the names and identities of prominent public figures, including Islamic speaker Mizanur Rahman Azhari, to promote and sell illegal aphrodisiac drugs. The ar ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.dhakatribune.com/bangladesh/crime/408651/10-arrested-for-using-ai-deepfake-ads-of-public",
+      "date": "2026-12-06T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.dhakatribune.com/bangladesh/crime/408651/10-arrested-for-using-ai-deepfake-ads-of-public"
+        }
+      ],
+      "cat": "AI Safety",
+      "sev": "low",
+      "score": 31.4,
+      "companies": []
+    },
+    {
+      "title": "How AI deepfakes of trusted figures are being used to promote unapproved medicines in Bangladesh",
+      "desc": "Dr. Jahangir Kabir, who drew nearly three million YouTube subscribers with his videos on health, diabetes, and lifestyle changes, felt compelled in April 2025 to set the record straight. “Dr. Jahangir Kabir does not sell any medicines,” he ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh/",
+      "date": "2026-12-06T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh/"
+        }
+      ],
+      "cat": "AI Safety",
+      "sev": "low",
+      "score": 31.4,
+      "companies": []
+    },
+    {
+      "title": "Social media algorithms boost L.A. protest misinformation in ‘combustible’ environment",
+      "desc": "Offline, in real-world Los Angeles, most Angelenos are having a perfectly normal day. But online, the fires and riots are still raging. The powerful algorithms that fuel social media platforms are feeding users days-old and sometimes compl ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.cnn.com/2025/06/10/media/los-angeles-protests-misinformation-x-tiktok",
+      "date": "2026-12-06T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.cnn.com/2025/06/10/media/los-angeles-protests-misinformation-x-tiktok"
+        }
+      ],
+      "cat": "AI Safety",
+      "sev": "low",
+      "score": 31.4,
+      "companies": []
+    },
+    {
+      "title": "Fake videos and AI chatbots drive disinformation about LA protests",
+      "desc": "A rioter admitting he was \"paid to be here\". A National Guard soldier filming himself being bombarded by \"balloons full of oil\". A young man declaring his intention to \"peacefully protest\", before throwing a Molotov cocktail. These are som ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.independent.co.uk/news/world/americas/us-politics/los-angeles-protests-fake-ai-videos-b2768507.html",
+      "date": "2026-12-06T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.independent.co.uk/news/world/americas/us-politics/los-angeles-protests-fake-ai-videos-b2768507.html"
+        }
+      ],
+      "cat": "AI Safety",
+      "sev": "low",
+      "score": 31.4,
+      "companies": []
+    },
+    {
+      "title": "Review of CBP’s Major Cybersecurity Incident during a 2019 Biometric Pilot",
+      "desc": "Background The Department of Homeland Security has primary responsibility for securing U.S. borders from illegal activity and promoting lawful travel and trade. Within DHS, U.S. Customs and Border Protection (CBP) is charged with keeping t ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.oig.dhs.gov/sites/default/files/assets/2020-09/OIG-20-71-Sep20.pdf",
+      "date": "2026-12-06T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.oig.dhs.gov/sites/default/files/assets/2020-09/OIG-20-71-Sep20.pdf"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 31.4,
+      "companies": []
+    },
+    {
       "title": "AI Kids Toys Are Close to Extinction This Christmas",
       "desc": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
       "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
@@ -76,7 +195,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 31.3,
+      "score": 31.2,
       "companies": [
         "Amazon"
       ]
@@ -95,7 +214,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 22.7,
+      "score": 22.6,
       "companies": []
     },
     {
@@ -129,7 +248,266 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 21.9,
+      "score": 21.8,
+      "companies": []
+    },
+    {
+      "title": "আজহারী, তাসনিম জারার নামে ডিপফেক ভিডিও বানিয়ে ভুয়া ওষুধ বিক্রি, গ্রেপ্তার ১০",
+      "desc": "কৃত্রিম বুদ্ধিমত্তা (এআই) প্রযুক্তি ব্যবহার করে ইসলামি বক্তা মিজানুর রহমান আজহারী, ডা. তাসনিম জারা ও ডা. জাহাঙ্গীর কবীরের ডিপফেক ভিডিও বানিয়ে ভুয়া বিজ্ঞাপন তৈরি করে যৌন উত্তেজক ওষুধ বিক্রির সঙ্গে জড়িত ১০ প্রতারককে গ্রেপ্তার করেছে পুলিশ। আজ ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.prothomalo.com/bangladesh/crime/r3i80y9irl",
+      "date": "2026-12-06T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.prothomalo.com/bangladesh/crime/r3i80y9irl"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "Settlement Agreement",
+      "desc": "THIS SETTLEMENT AGREEMENT (the “Agreement”), the terms of which are set forth in Parts II and III below, is made and entered into by and between Elegant Enterprise-Wide Solutions, Inc. (“Respondent”) and the United States Department of Just ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.justice.gov/crt/media/1432361/dl",
+      "date": "2026-12-06T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.justice.gov/crt/media/1432361/dl"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "AI-Generated Job Ads Discriminated Against US Workers, Says Civil Rights Unit",
+      "desc": "The Department of Justice (DOJ) reported it has secured a settlement agreement with a Virginia information technology services firm that is says discriminated against U.S. workers by advertising jobs with unauthorized citizenship status res ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.insurancejournal.com/news/east/2026/02/27/859822.htm",
+      "date": "2026-12-06T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.insurancejournal.com/news/east/2026/02/27/859822.htm"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "Video shows Waymo car cross police tape in Phoenix days after freeway pause",
+      "desc": "PHOENIX - New video shows a driverless Waymo car cross through police tape at an active crash scene in Phoenix, just days after the company pulled its robotaxis off Phoenix freeways. Residents are still going to be able to take Waymos arou ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.fox10phoenix.com/news/video-shows-waymo-car-cross-police-tape-phoenix-days-after-freeway-pause",
+      "date": "2026-12-06T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.fox10phoenix.com/news/video-shows-waymo-car-cross-police-tape-phoenix-days-after-freeway-pause"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "A Driverless Waymo Crossed Phoenix Police Tape at a Crash With 2 Seriously Hurt, and an Officer Had to Phone Waymo to Get It Out",
+      "desc": "A driverless Waymo with nobody inside crossed yellow police tape and rolled into a Phoenix, Arizona, intersection on Friday night, Nov. 20, where officers were working a crash that had left two people seriously injured. That was the same da ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://theautowire.com/2026/12/02/driverless-waymo-phoenix-police-tape-crash-scene/",
+      "date": "2026-12-06T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://theautowire.com/2026/12/02/driverless-waymo-phoenix-police-tape-crash-scene/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "Use of AI Leads Two DOJ Lawyers to Face Potential Bar Discipline",
+      "desc": "The Justice Department’s internal ethics watchdog has referred two of its attorneys for possible bar discipline over their use of artificial intelligence in conducting government work. One of the lawyers filed an AI-generated brief with fa ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://news.bloomberglaw.com/us-law-week/use-of-ai-leads-two-doj-lawyers-to-face-potential-bar-discipline",
+      "date": "2026-12-06T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://news.bloomberglaw.com/us-law-week/use-of-ai-leads-two-doj-lawyers-to-face-potential-bar-discipline"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "DOJ Refers Two of Its Own Lawyers Over AI Use",
+      "desc": "Most AI misconduct stories so far have involved private lawyers and fake citations. This week the Justice Department published findings against two of its own attorneys, and only one of them is about citations. The other is about where conf ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://legaltechcircle.com/insights/doj-opr-ai-misconduct-referrals/",
+      "date": "2026-12-06T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://legaltechcircle.com/insights/doj-opr-ai-misconduct-referrals/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "Moçambique. Governador de Gaza recebeu 3 mil motorizadas para auto-emprego jovem em Xai-Xai?",
+      "desc": "“Aos 08 de Novembro de 2026, sua excelência, governador Alfeu Constantino Cuna, recebeu 3 mil motorizadas de auto-emprego, uma acção enquadrada num programa Meu Kit Meu Emprego (INEP, IP), cujo objectivo é disponibilizar oportunidades de em ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://poligrafoafrica.com/fact-check/mocambique-governador-de-gaza-recebeu-3-mil-motorizadas-para-auto-emprego-jovem-em-xai-xai/",
+      "date": "2026-12-06T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://poligrafoafrica.com/fact-check/mocambique-governador-de-gaza-recebeu-3-mil-motorizadas-para-auto-emprego-jovem-em-xai-xai/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": [
+        "xAI"
+      ]
+    },
+    {
+      "title": "Moçambique: Gaza aposta no autoemprego juvenil com entrega de três mil motorizadas para táxi-mota em Xai-Xai",
+      "desc": "Três mil jovens da cidade de Xai-Xai poderão beneficiar de novas oportunidades de geração de rendimento através da iniciativa “Meu Kit, Meu Emprego”, promovida pelo Instituto Nacional de Emprego (INEP, IP), em parceria com o projecto AFEC/C ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://e-global.pt/noticias/lusofonia/mocambique/mocambique-gaza-aposta-no-autoemprego-juvenil-com-entrega-de-tres-mil-motorizadas-para-taxi-mota-em-xai-xai/",
+      "date": "2026-12-06T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://e-global.pt/noticias/lusofonia/mocambique/mocambique-gaza-aposta-no-autoemprego-juvenil-com-entrega-de-tres-mil-motorizadas-para-taxi-mota-em-xai-xai/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": [
+        "xAI"
+      ]
+    },
+    {
+      "title": "Guard Identifies AI-Generated Fake Videos",
+      "desc": "ARLINGTON, Va. -- Several videos from “Bob” have been making the rounds online. They are fake. Red flags indicating a fake: The uniform name tape reads “Bob,” his rank reads “E-6,” and there is gibberish where “U.S. Army” should appear. In ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.nationalguard.mil/News/Press-Releases/Article/4213989/guard-identifies-ai-generated-fake-videos/",
+      "date": "2026-12-06T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.nationalguard.mil/News/Press-Releases/Article/4213989/guard-identifies-ai-generated-fake-videos/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "The US Navy is building a drone fleet to take on China. It's not going well.",
+      "desc": "NEW YORK, Aug 20 (Reuters) - During a U.S. naval test off the California coast last month, which was designed to showcase the Pentagon’s top autonomous drone boats, one vessel stalled unexpectedly. As officials scrambled to fix a software ... (https://incidentdatabase.ai/cite/187",
+      "link": "https://www.reuters.com/business/aerospace-defense/us-navy-is-building-drone-fleet-take-china-its-not-going-well-2025-08-20/",
+      "date": "2026-12-06T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.reuters.com/business/aerospace-defense/us-navy-is-building-drone-fleet-take-china-its-not-going-well-2025-08-20/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "U.S. Navy autonomous drone boat tests face collisions, software glitches",
+      "desc": "During recent U.S. Navy tests off California, autonomous drone boats faced collisions and software glitches, highlighting challenges in developing unmanned maritime fleets. One vessel stalled while another crashed into it, and in a separate ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://anewz.tv/world/world-news/12223/us-navy-develops-drone-fleet-to-counter-china/news",
+      "date": "2026-12-06T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://anewz.tv/world/world-news/12223/us-navy-develops-drone-fleet-to-counter-china/news"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "New Video Shows Rare Drone-on-Drone Boat Collision off California",
+      "desc": "Reuters has released video footage of a collision between two cutting-edge drone boats off the coast of California last month. The incident appears to be the first high profile case of an accidental drone-on-drone vessel casualty. The brie ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://maritime-executive.com/article/new-video-shows-rare-drone-on-drone-boat-collision-off-california",
+      "date": "2026-12-06T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://maritime-executive.com/article/new-video-shows-rare-drone-on-drone-boat-collision-off-california"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "La Policía Nacional esclarece una compleja trama de usurpación de identidad e identifica a una ciberdelincuente internacional",
+      "desc": "Agentes de la Unidad de Delincuencia Especializada y Violenta (UDEV) de la Brigada Provincial de Policía Judicial de la Jefatura Superior de Policía de Melilla, se hicieron cargo de la investigación de una denuncia presentada por una ciudad ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://elfarodemelilla.es/la-policia-nacional-esclarece-una-compleja-trama-de-usurpacion-de-identidad-e-identifica-a-una-ciberdelincuente-internacional/",
+      "date": "2026-12-06T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://elfarodemelilla.es/la-policia-nacional-esclarece-una-compleja-trama-de-usurpacion-de-identidad-e-identifica-a-una-ciberdelincuente-internacional/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
+      "companies": []
+    },
+    {
+      "title": "Modifican su DNI con IA y terminan buscándola por estafa en Guadalajara",
+      "desc": "La Policía Nacional en Melilla ha logrado exonerar de responsabilidad penal a una ciudadana melillense que estaba siendo investigada por tres juzgados de Bilbao, Guadalajara y Navarra. Ella era sospechosa por su presunta participación en di ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.lacronica.net/modifican-su-dni-con-ia-y-terminan-buscandola-por-estafa-en-guadalajara/",
+      "date": "2026-12-06T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.lacronica.net/modifican-su-dni-con-ia-y-terminan-buscandola-por-estafa-en-guadalajara/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.4,
       "companies": []
     },
     {
@@ -146,7 +524,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": []
     },
     {
@@ -163,7 +541,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": []
     },
     {
@@ -180,7 +558,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": [
         "Nvidia"
       ]
@@ -199,7 +577,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": []
     },
     {
@@ -216,24 +594,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
-      "companies": []
-    },
-    {
-      "title": "Usan imagen de periodista Persio Maldonado para estafar incautos",
-      "desc": "SANTO DOMINGO. – Maldonado Sánchez aclaró este miércoles que nunca ha promocionado ni respaldado ese tipo de plataformas, por lo que calificó categóricamente como falso el audiovisual en el que aparece su imagen vinculada a una supuesta her ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://elgranerodelsur.com/2026/12/02/usan-imagen-de-periodista-persio-maldonado-estafar-incautos/",
-      "date": "2026-12-05T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://elgranerodelsur.com/2026/12/02/usan-imagen-de-periodista-persio-maldonado-estafar-incautos/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": []
     },
     {
@@ -267,7 +628,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": [
         "Nvidia"
       ]
@@ -286,7 +647,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": []
     },
     {
@@ -322,7 +683,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": []
     },
     {
@@ -339,7 +700,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.0,
+      "score": 12.9,
       "companies": [
         "OpenAI"
       ]
@@ -377,7 +738,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.0,
+      "score": 11.9,
       "companies": []
     },
     {
@@ -394,7 +755,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.9,
+      "score": 11.8,
       "companies": []
     },
     {
@@ -411,7 +772,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.7,
+      "score": 11.6,
       "companies": []
     },
     {
