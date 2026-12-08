@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T17:00:26.662862+00:00",
-  "count": 51,
+  "updated": "2026-12-08T17:30:18.302078+00:00",
+  "count": 54,
   "items": [
     {
       "title": "Chainstack Hit by AI-Driven ARTEX Breach Exposing Customer Data and Password Hashes",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 59.2,
+      "score": 59.1,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 59.2,
+      "score": 59.1,
       "companies": []
     },
     {
@@ -50,32 +50,8 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 55.2,
+      "score": 55.1,
       "companies": []
-    },
-    {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "desc": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "date": "2026-12-06T15:27:03+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
-        },
-        {
-          "source": "CyberScoop",
-          "link": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 51.7,
-      "companies": [
-        "Anthropic",
-        "OpenAI"
-      ]
     },
     {
       "title": "Meta debuts WhatsApp scam alerts, powered by machine learning",
@@ -91,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.0,
+      "score": 49.9,
       "companies": [
         "Meta"
       ]
@@ -110,8 +86,28 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.5,
+      "score": 47.4,
       "companies": []
+    },
+    {
+      "title": "OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’",
+      "desc": "The joint statement strongly suggests that a cryptography apocalypse is not imminent, but the companies still recommended faster post-quantum migration. The post OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’ appeared firs",
+      "link": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/",
+      "date": "2026-12-06T15:27:03+00:00",
+      "source": "CyberScoop",
+      "sources": [
+        {
+          "source": "CyberScoop",
+          "link": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "high",
+      "score": 43.7,
+      "companies": [
+        "Anthropic",
+        "OpenAI"
+      ]
     },
     {
       "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
@@ -127,7 +123,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 41.7,
+      "score": 41.6,
       "companies": [
         "Microsoft",
         "OpenAI",
@@ -148,7 +144,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.5,
+      "score": 41.4,
       "companies": []
     },
     {
@@ -165,7 +161,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.1,
+      "score": 39.0,
       "companies": []
     },
     {
@@ -182,7 +178,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 38.7,
+      "score": 38.6,
       "companies": [
         "DeepSeek",
         "Nvidia"
@@ -202,7 +198,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 37.8,
+      "score": 37.7,
       "companies": [
         "OpenAI"
       ]
@@ -221,7 +217,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.0,
+      "score": 36.9,
       "companies": []
     },
     {
@@ -238,7 +234,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 33.2,
+      "score": 33.1,
       "companies": []
     },
     {
@@ -274,7 +270,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.3,
+      "score": 27.2,
       "companies": []
     },
     {
@@ -291,7 +287,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 25.2,
+      "score": 25.1,
       "companies": []
     },
     {
@@ -308,7 +304,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 25.2,
+      "score": 25.1,
       "companies": []
     },
     {
@@ -325,7 +321,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 25.2,
+      "score": 25.1,
       "companies": []
     },
     {
@@ -342,8 +338,83 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 25.2,
+      "score": 25.1,
       "companies": []
+    },
+    {
+      "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+      "desc": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+      "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+      "date": "2026-12-08T17:00:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 21.9,
+      "companies": [
+        "Apple",
+        "Google"
+      ]
+    },
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "desc": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help",
+      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "date": "2026-12-08T17:00:00+00:00",
+      "source": "MIT Tech Review",
+      "sources": [
+        {
+          "source": "MIT Tech Review",
+          "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 21.9,
+      "companies": []
+    },
+    {
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "desc": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "date": "2026-12-08T17:00:38+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": [
+        "Nvidia"
+      ]
+    },
+    {
+      "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
+      "desc": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+      "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "date": "2026-12-08T17:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": [
+        "Google"
+      ]
     },
     {
       "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
@@ -359,7 +430,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": []
     },
     {
@@ -376,7 +447,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": []
     },
     {
@@ -393,7 +464,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": [
         "Nvidia"
       ]
@@ -412,7 +483,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": []
     },
     {
@@ -429,7 +500,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "OpenAI"
       ]
@@ -448,7 +519,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": []
     },
     {
@@ -465,7 +536,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -482,7 +553,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -499,7 +570,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -516,7 +587,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -533,7 +604,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -550,7 +621,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -567,7 +638,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -601,7 +672,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": []
     },
     {
@@ -618,7 +689,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": []
     },
     {
@@ -635,7 +706,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": [
         "OpenAI"
       ]
@@ -654,7 +725,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -671,7 +742,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -688,7 +759,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -705,7 +776,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -722,7 +793,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -739,7 +810,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -756,7 +827,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -773,7 +844,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": [
         "xAI"
       ]
@@ -792,7 +863,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": [
         "xAI"
       ]
@@ -811,7 +882,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -828,7 +899,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -845,7 +916,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -862,7 +933,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": [
         "Nvidia"
       ]
@@ -881,24 +952,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
-      "companies": []
-    },
-    {
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "desc": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "date": "2026-12-05T18:51:03+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.3,
+      "score": 13.8,
       "companies": []
     }
   ]
