@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T07:30:16.789203+00:00",
-  "count": 45,
+  "updated": "2026-12-08T08:00:27.847999+00:00",
+  "count": 44,
   "items": [
     {
       "title": "Chainstack Hit by AI-Driven ARTEX Breach Exposing Customer Data and Password Hashes",
@@ -71,7 +71,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 53.3,
+      "score": 53.2,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -91,7 +91,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.6,
+      "score": 51.5,
       "companies": [
         "Meta"
       ]
@@ -110,24 +110,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.1,
-      "companies": []
-    },
-    {
-      "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
-      "desc": "If you&#;x26;#;39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers they pose, and every story ends",
-      "link": "https://isc.sans.edu/diary/rss/33582",
-      "date": "2026-12-07T20:05:35+00:00",
-      "source": "SANS ISC",
-      "sources": [
-        {
-          "source": "SANS ISC",
-          "link": "https://isc.sans.edu/diary/rss/33582"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "med",
-      "score": 43.1,
+      "score": 49.0,
       "companies": []
     },
     {
@@ -161,7 +144,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 40.3,
+      "score": 40.2,
       "companies": [
         "DeepSeek",
         "Nvidia"
@@ -181,7 +164,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.4,
+      "score": 39.3,
       "companies": [
         "OpenAI"
       ]
@@ -200,7 +183,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.6,
+      "score": 38.5,
       "companies": []
     },
     {
@@ -234,7 +217,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.9,
+      "score": 28.8,
       "companies": []
     },
     {
@@ -421,7 +404,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": []
     },
     {
@@ -438,7 +421,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": []
     },
     {
@@ -455,7 +438,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -472,7 +455,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -682,7 +665,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -699,7 +682,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -716,7 +699,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": [
         "Nvidia"
       ]
@@ -735,7 +718,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.5,
+      "score": 15.4,
       "companies": []
     },
     {
@@ -752,7 +735,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.9,
+      "score": 11.8,
       "companies": []
     },
     {
@@ -788,7 +771,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.9,
+      "score": 10.8,
       "companies": []
     }
   ]
