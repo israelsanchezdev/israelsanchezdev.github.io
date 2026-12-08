@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T10:53:19.116598+00:00",
+  "updated": "2026-12-08T11:00:23.742648+00:00",
   "count": 46,
   "items": [
     {
@@ -71,7 +71,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 52.8,
+      "score": 52.7,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -161,7 +161,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.8,
+      "score": 39.7,
       "companies": [
         "DeepSeek",
         "Nvidia"
@@ -234,7 +234,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 31.7,
+      "score": 31.6,
       "companies": [
         "Anthropic"
       ]
@@ -253,7 +253,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.4,
+      "score": 28.3,
       "companies": []
     },
     {
@@ -457,7 +457,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": []
     },
     {
@@ -807,7 +807,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.4,
+      "score": 10.3,
       "companies": []
     }
   ]
