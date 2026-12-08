@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:00:25.280337+00:00",
+  "updated": "2026-12-08T20:30:28.697360+00:00",
   "count": 55,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 58.7,
+      "score": 58.6,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 58.7,
+      "score": 58.6,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 54.7,
+      "score": 54.6,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 52.0,
+      "score": 51.9,
       "companies": [
         "Anthropic"
       ]
@@ -86,7 +86,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.5,
+      "score": 49.4,
       "companies": [
         "Meta"
       ]
@@ -105,7 +105,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.0,
+      "score": 46.9,
       "companies": []
     },
     {
@@ -142,7 +142,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 42.0,
+      "score": 41.9,
       "companies": [
         "Microsoft"
       ]
@@ -161,7 +161,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 41.2,
+      "score": 41.1,
       "companies": [
         "Microsoft",
         "OpenAI",
@@ -182,7 +182,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.0,
+      "score": 40.9,
       "companies": []
     },
     {
@@ -199,7 +199,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.6,
+      "score": 38.5,
       "companies": []
     },
     {
@@ -216,7 +216,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 38.2,
+      "score": 38.1,
       "companies": [
         "DeepSeek",
         "Nvidia"
@@ -236,7 +236,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 37.3,
+      "score": 37.2,
       "companies": [
         "OpenAI"
       ]
@@ -255,7 +255,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.5,
+      "score": 36.4,
       "companies": []
     },
     {
@@ -272,7 +272,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 32.7,
+      "score": 32.6,
       "companies": []
     },
     {
@@ -308,7 +308,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 26.8,
+      "score": 26.7,
       "companies": []
     },
     {
@@ -325,7 +325,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 24.7,
+      "score": 24.6,
       "companies": []
     },
     {
@@ -342,7 +342,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 24.7,
+      "score": 24.6,
       "companies": []
     },
     {
@@ -359,7 +359,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 24.7,
+      "score": 24.6,
       "companies": []
     },
     {
@@ -376,8 +376,27 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 24.7,
+      "score": 24.6,
       "companies": []
+    },
+    {
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "desc": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "date": "2026-12-08T20:08:46+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": [
+        "Nvidia"
+      ]
     },
     {
       "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
@@ -393,7 +412,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -410,7 +429,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -427,7 +446,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "Apple",
         "Google"
@@ -447,7 +466,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": []
     },
     {
@@ -464,7 +483,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "Nvidia"
       ]
@@ -483,7 +502,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "Google"
       ]
@@ -502,7 +521,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -519,7 +538,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -536,7 +555,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": [
         "Nvidia"
       ]
@@ -555,7 +574,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -572,7 +591,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": [
         "OpenAI"
       ]
@@ -591,7 +610,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": []
     },
     {
@@ -608,7 +627,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -625,7 +644,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -642,7 +661,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -659,7 +678,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -676,7 +695,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -693,7 +712,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -710,7 +729,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -744,7 +763,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -761,7 +780,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -778,7 +797,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": [
         "OpenAI"
       ]
@@ -797,7 +816,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -814,7 +833,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -831,7 +850,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -848,7 +867,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -865,7 +884,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -882,7 +901,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -899,7 +918,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -916,7 +935,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": [
         "xAI"
       ]
@@ -935,7 +954,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": [
         "xAI"
       ]
@@ -954,24 +973,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
-      "companies": []
-    },
-    {
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "desc": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "date": "2026-12-06T21:42:49+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.3,
+      "score": 14.6,
       "companies": []
     }
   ]
