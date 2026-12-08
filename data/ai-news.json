@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T07:00:22.870880+00:00",
-  "count": 44,
+  "updated": "2026-12-08T07:30:16.789203+00:00",
+  "count": 45,
   "items": [
     {
       "title": "Chainstack Hit by AI-Driven ARTEX Breach Exposing Customer Data and Password Hashes",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 60.8,
+      "score": 60.7,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 60.8,
+      "score": 60.7,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 56.8,
+      "score": 56.7,
       "companies": []
     },
     {
@@ -71,7 +71,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 53.4,
+      "score": 53.3,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -91,7 +91,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.7,
+      "score": 51.6,
       "companies": [
         "Meta"
       ]
@@ -110,7 +110,24 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.2,
+      "score": 49.1,
+      "companies": []
+    },
+    {
+      "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
+      "desc": "If you&#;x26;#;39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers they pose, and every story ends",
+      "link": "https://isc.sans.edu/diary/rss/33582",
+      "date": "2026-12-07T20:05:35+00:00",
+      "source": "SANS ISC",
+      "sources": [
+        {
+          "source": "SANS ISC",
+          "link": "https://isc.sans.edu/diary/rss/33582"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 43.1,
       "companies": []
     },
     {
@@ -127,7 +144,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.7,
+      "score": 40.6,
       "companies": []
     },
     {
@@ -144,7 +161,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 40.4,
+      "score": 40.3,
       "companies": [
         "DeepSeek",
         "Nvidia"
@@ -164,7 +181,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.5,
+      "score": 39.4,
       "companies": [
         "OpenAI"
       ]
@@ -183,7 +200,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.7,
+      "score": 38.6,
       "companies": []
     },
     {
@@ -200,7 +217,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 34.8,
+      "score": 34.7,
       "companies": []
     },
     {
@@ -217,7 +234,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.0,
+      "score": 28.9,
       "companies": []
     },
     {
@@ -234,7 +251,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 26.8,
+      "score": 26.7,
       "companies": []
     },
     {
@@ -251,7 +268,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 26.8,
+      "score": 26.7,
       "companies": []
     },
     {
@@ -268,7 +285,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 26.8,
+      "score": 26.7,
       "companies": []
     },
     {
@@ -285,7 +302,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 26.8,
+      "score": 26.7,
       "companies": []
     },
     {
@@ -302,7 +319,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -319,7 +336,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -336,7 +353,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -353,7 +370,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -370,7 +387,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -387,7 +404,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -404,7 +421,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -421,7 +438,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -438,7 +455,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -455,7 +472,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -472,7 +489,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": [
         "OpenAI"
       ]
@@ -491,7 +508,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -508,7 +525,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -525,7 +542,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -542,7 +559,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -559,7 +576,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -576,7 +593,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -593,7 +610,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -610,7 +627,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": [
         "xAI"
       ]
@@ -629,7 +646,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": [
         "xAI"
       ]
@@ -648,7 +665,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -665,7 +682,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.5,
+      "score": 16.4,
       "companies": []
     },
     {
@@ -718,7 +735,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.6,
+      "score": 15.5,
       "companies": []
     },
     {
@@ -735,7 +752,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.0,
+      "score": 11.9,
       "companies": []
     },
     {
@@ -752,7 +769,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.6,
+      "score": 11.5,
       "companies": [
         "Nvidia"
       ]
@@ -771,7 +788,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.0,
+      "score": 10.9,
       "companies": []
     }
   ]
