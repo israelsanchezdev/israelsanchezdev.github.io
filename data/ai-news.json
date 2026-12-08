@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T06:30:15.188081+00:00",
-  "count": 45,
+  "updated": "2026-12-08T07:00:22.870880+00:00",
+  "count": 44,
   "items": [
     {
       "title": "Chainstack Hit by AI-Driven ARTEX Breach Exposing Customer Data and Password Hashes",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 60.9,
+      "score": 60.8,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 60.9,
+      "score": 60.8,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 56.9,
+      "score": 56.8,
       "companies": []
     },
     {
@@ -71,7 +71,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 53.5,
+      "score": 53.4,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -114,23 +114,6 @@
       "companies": []
     },
     {
-      "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
-      "desc": "If you&#;x26;#;39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers they pose, and every story ends",
-      "link": "https://isc.sans.edu/diary/rss/33582",
-      "date": "2026-12-07T20:05:35+00:00",
-      "source": "SANS ISC",
-      "sources": [
-        {
-          "source": "SANS ISC",
-          "link": "https://isc.sans.edu/diary/rss/33582"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "med",
-      "score": 43.3,
-      "companies": []
-    },
-    {
       "title": "Instinct and DoorDash team up for agent-led deliveries",
       "desc": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
       "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
@@ -144,7 +127,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.8,
+      "score": 40.7,
       "companies": []
     },
     {
@@ -161,7 +144,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 40.5,
+      "score": 40.4,
       "companies": [
         "DeepSeek",
         "Nvidia"
@@ -217,7 +200,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 34.9,
+      "score": 34.8,
       "companies": []
     },
     {
@@ -234,7 +217,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.1,
+      "score": 29.0,
       "companies": []
     },
     {
@@ -251,7 +234,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 26.9,
+      "score": 26.8,
       "companies": []
     },
     {
@@ -268,7 +251,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 26.9,
+      "score": 26.8,
       "companies": []
     },
     {
@@ -285,7 +268,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 26.9,
+      "score": 26.8,
       "companies": []
     },
     {
@@ -302,7 +285,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 26.9,
+      "score": 26.8,
       "companies": []
     },
     {
@@ -319,7 +302,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -336,7 +319,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -353,7 +336,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -370,7 +353,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -387,7 +370,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -404,7 +387,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -438,7 +421,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": []
     },
     {
@@ -455,7 +438,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": []
     },
     {
@@ -489,7 +472,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": [
         "OpenAI"
       ]
@@ -508,7 +491,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -525,7 +508,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -542,7 +525,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -559,7 +542,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -576,7 +559,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -593,7 +576,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -610,7 +593,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -627,7 +610,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": [
         "xAI"
       ]
@@ -646,7 +629,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": [
         "xAI"
       ]
@@ -665,7 +648,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -699,7 +682,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -716,7 +699,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": [
         "Nvidia"
       ]
@@ -735,7 +718,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": []
     },
     {
@@ -752,7 +735,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.1,
+      "score": 12.0,
       "companies": []
     },
     {
@@ -769,7 +752,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.7,
+      "score": 11.6,
       "companies": [
         "Nvidia"
       ]
@@ -788,7 +771,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.1,
+      "score": 11.0,
       "companies": []
     }
   ]
