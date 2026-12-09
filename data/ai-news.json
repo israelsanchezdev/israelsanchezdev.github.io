@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T13:30:28.785495+00:00",
+  "updated": "2026-12-09T14:00:25.167983+00:00",
   "count": 41,
   "items": [
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.9,
+      "score": 51.8,
       "companies": []
     },
     {
@@ -86,7 +86,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.6,
+      "score": 46.5,
       "companies": [
         "Meta"
       ]
@@ -105,8 +105,27 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.1,
+      "score": 44.0,
       "companies": []
+    },
+    {
+      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+      "desc": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+      "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "date": "2026-12-09T14:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "med",
+      "score": 42.0,
+      "companies": [
+        "Amazon"
+      ]
     },
     {
       "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
@@ -122,7 +141,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 39.6,
+      "score": 39.5,
       "companies": [
         "Microsoft"
       ]
@@ -141,7 +160,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.4,
+      "score": 39.3,
       "companies": []
     },
     {
@@ -177,7 +196,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 38.3,
+      "score": 38.2,
       "companies": [
         "Microsoft",
         "OpenAI",
@@ -198,7 +217,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.1,
+      "score": 38.0,
       "companies": []
     },
     {
@@ -232,7 +251,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 35.3,
+      "score": 35.2,
       "companies": [
         "DeepSeek",
         "Nvidia"
@@ -252,7 +271,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.6,
+      "score": 33.5,
       "companies": []
     },
     {
@@ -269,27 +288,10 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.2,
+      "score": 27.1,
       "companies": [
         "Anthropic"
       ]
-    },
-    {
-      "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
-      "desc": "The deliberately rude chatbot is meant to stop you from contacting a former flame. Could it help me move on?",
-      "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
-      "date": "2026-12-09T11:45:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.7,
-      "companies": []
     },
     {
       "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
@@ -306,6 +308,23 @@
       "cat": "Model Releases",
       "sev": "info",
       "score": 21.7,
+      "companies": []
+    },
+    {
+      "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
+      "desc": "The deliberately rude chatbot is meant to stop you from contacting a former flame. Could it help me move on?",
+      "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+      "date": "2026-12-09T11:45:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.6,
       "companies": []
     },
     {
@@ -341,7 +360,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -358,7 +377,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": [
         "Nvidia"
       ]
@@ -377,7 +396,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -411,7 +430,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": [
         "Apple",
         "Google"
@@ -431,7 +450,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -448,7 +467,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": [
         "Nvidia"
       ]
@@ -467,7 +486,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": [
         "Google"
       ]
@@ -486,7 +505,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -503,7 +522,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -520,7 +539,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": [
         "Nvidia"
       ]
@@ -539,7 +558,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -556,7 +575,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": [
         "OpenAI"
       ]
@@ -575,7 +594,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -681,23 +700,6 @@
       "companies": []
     },
     {
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "desc": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "date": "2026-12-07T20:00:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 15.1,
-      "companies": []
-    },
-    {
       "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
       "desc": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear",
       "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
@@ -711,7 +713,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
