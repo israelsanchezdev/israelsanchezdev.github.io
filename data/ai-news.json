@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T04:30:17.410753+00:00",
+  "updated": "2026-12-09T05:00:21.505369+00:00",
   "count": 41,
   "items": [
     {
@@ -69,7 +69,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.1,
+      "score": 48.0,
       "companies": [
         "Meta"
       ]
@@ -88,7 +88,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.6,
+      "score": 45.5,
       "companies": []
     },
     {
@@ -105,7 +105,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 41.8,
+      "score": 41.7,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -125,7 +125,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 41.1,
+      "score": 41.0,
       "companies": [
         "Microsoft"
       ]
@@ -144,7 +144,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.9,
+      "score": 40.8,
       "companies": []
     },
     {
@@ -180,7 +180,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.8,
+      "score": 39.7,
       "companies": [
         "Microsoft",
         "OpenAI",
@@ -201,7 +201,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.6,
+      "score": 39.5,
       "companies": []
     },
     {
@@ -235,7 +235,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 36.8,
+      "score": 36.7,
       "companies": [
         "DeepSeek",
         "Nvidia"
@@ -255,7 +255,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 35.9,
+      "score": 35.8,
       "companies": [
         "OpenAI"
       ]
@@ -274,7 +274,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.1,
+      "score": 35.0,
       "companies": []
     },
     {
@@ -308,7 +308,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.7,
+      "score": 28.6,
       "companies": [
         "Anthropic"
       ]
@@ -346,7 +346,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -363,7 +363,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.6,
+      "score": 20.5,
       "companies": [
         "Nvidia"
       ]
@@ -382,7 +382,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": []
     },
     {
@@ -416,7 +416,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": [
         "Apple",
         "Google"
@@ -436,7 +436,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": []
     },
     {
@@ -453,7 +453,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": [
         "Nvidia"
       ]
@@ -472,27 +472,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": [
         "Google"
       ]
-    },
-    {
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "desc": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "date": "2026-12-08T16:00:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 19.9,
-      "companies": []
     },
     {
       "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
@@ -508,7 +491,24 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
+      "companies": []
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "desc": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "date": "2026-12-08T16:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 19.8,
       "companies": []
     },
     {
@@ -525,7 +525,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": [
         "Nvidia"
       ]
@@ -544,7 +544,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -561,7 +561,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": [
         "OpenAI"
       ]
@@ -580,7 +580,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -699,7 +699,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": []
     },
     {
@@ -716,7 +716,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
