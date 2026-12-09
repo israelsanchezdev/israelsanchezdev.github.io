@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T17:00:33.607173+00:00",
-  "count": 44,
+  "updated": "2026-12-09T17:30:22.474374+00:00",
+  "count": 45,
   "items": [
     {
       "title": "Chainstack Hit by AI-Driven ARTEX Breach Exposing Customer Data and Password Hashes",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 55.2,
+      "score": 55.1,
       "companies": []
     },
     {
@@ -33,7 +33,24 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 55.2,
+      "score": 55.1,
+      "companies": []
+    },
+    {
+      "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+      "desc": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+      "date": "2026-12-09T16:58:35+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 51.9,
       "companies": []
     },
     {
@@ -50,7 +67,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 51.6,
+      "score": 51.5,
       "companies": []
     },
     {
@@ -67,7 +84,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.3,
+      "score": 51.2,
       "companies": []
     },
     {
@@ -84,7 +101,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.5,
+      "score": 48.4,
       "companies": [
         "Anthropic"
       ]
@@ -103,7 +120,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.0,
+      "score": 45.9,
       "companies": [
         "Meta"
       ]
@@ -122,7 +139,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.5,
+      "score": 43.4,
       "companies": []
     },
     {
@@ -139,7 +156,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 41.9,
+      "score": 41.8,
       "companies": []
     },
     {
@@ -156,7 +173,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.8,
+      "score": 41.7,
       "companies": [
         "Anthropic"
       ]
@@ -175,7 +192,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 41.5,
+      "score": 41.4,
       "companies": [
         "Amazon"
       ]
@@ -194,7 +211,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 39.0,
+      "score": 38.9,
       "companies": [
         "Microsoft"
       ]
@@ -213,7 +230,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.8,
+      "score": 38.7,
       "companies": []
     },
     {
@@ -230,7 +247,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 38.5,
+      "score": 38.4,
       "companies": [
         "Microsoft"
       ]
@@ -249,7 +266,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 37.7,
+      "score": 37.6,
       "companies": [
         "Microsoft",
         "OpenAI",
@@ -270,7 +287,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.5,
+      "score": 37.4,
       "companies": []
     },
     {
@@ -287,7 +304,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.0,
+      "score": 32.9,
       "companies": []
     },
     {
@@ -307,6 +324,25 @@
       "score": 26.6,
       "companies": [
         "Anthropic"
+      ]
+    },
+    {
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "desc": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+      "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "date": "2026-12-09T17:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": [
+        "Amazon"
       ]
     },
     {
@@ -357,7 +393,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": [
         "Google"
       ]
@@ -376,7 +412,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -393,7 +429,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": []
     },
     {
@@ -410,7 +446,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": [
         "xAI"
       ]
@@ -429,7 +465,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -446,7 +482,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": [
         "Nvidia"
       ]
@@ -465,7 +501,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": []
     },
     {
@@ -482,7 +518,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": []
     },
     {
@@ -499,7 +535,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": [
         "Apple",
         "Google"
@@ -519,7 +555,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -536,7 +572,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": [
         "Nvidia"
       ]
@@ -555,27 +591,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": [
         "Google"
       ]
-    },
-    {
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "desc": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "date": "2026-12-08T16:00:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 17.8,
-      "companies": []
     },
     {
       "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
@@ -591,7 +610,24 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
+      "companies": []
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "desc": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "date": "2026-12-08T16:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 17.7,
       "companies": []
     },
     {
@@ -608,7 +644,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": [
         "Nvidia"
       ]
@@ -627,27 +663,8 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
-    },
-    {
-      "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
-      "desc": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
-      "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-      "date": "2026-12-08T14:00:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 17.5,
-      "companies": [
-        "OpenAI"
-      ]
     },
     {
       "title": "AI生成照女網友博老翁同情 苗警銀聯手阻詐",
@@ -663,7 +680,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -680,7 +697,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -697,7 +714,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -714,7 +731,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -731,7 +748,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -748,7 +765,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -782,7 +799,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": [
         "OpenAI"
       ]
