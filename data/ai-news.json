@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T05:30:19.985648+00:00",
+  "updated": "2026-12-09T06:00:29.274932+00:00",
   "count": 41,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 57.1,
+      "score": 57.0,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 57.1,
+      "score": 57.0,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.4,
+      "score": 50.3,
       "companies": [
         "Anthropic"
       ]
@@ -69,7 +69,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.9,
+      "score": 47.8,
       "companies": [
         "Meta"
       ]
@@ -88,7 +88,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.4,
+      "score": 45.3,
       "companies": []
     },
     {
@@ -105,7 +105,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 41.7,
+      "score": 41.6,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -144,7 +144,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.7,
+      "score": 40.6,
       "companies": []
     },
     {
@@ -161,7 +161,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 40.4,
+      "score": 40.3,
       "companies": [
         "Microsoft"
       ]
@@ -180,7 +180,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.6,
+      "score": 39.5,
       "companies": [
         "Microsoft",
         "OpenAI",
@@ -201,7 +201,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.4,
+      "score": 39.3,
       "companies": []
     },
     {
@@ -218,7 +218,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 37.0,
+      "score": 36.9,
       "companies": []
     },
     {
@@ -255,7 +255,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 35.7,
+      "score": 35.6,
       "companies": [
         "OpenAI"
       ]
@@ -274,7 +274,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.9,
+      "score": 34.8,
       "companies": []
     },
     {
@@ -291,7 +291,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 31.1,
+      "score": 31.0,
       "companies": []
     },
     {
@@ -308,7 +308,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.6,
+      "score": 28.5,
       "companies": [
         "Anthropic"
       ]
@@ -327,7 +327,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": [
         "xAI"
       ]
@@ -346,7 +346,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": []
     },
     {
@@ -382,7 +382,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": []
     },
     {
@@ -399,7 +399,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": []
     },
     {
@@ -416,7 +416,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": [
         "Apple",
         "Google"
@@ -436,7 +436,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -453,7 +453,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": [
         "Nvidia"
       ]
@@ -472,27 +472,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": [
         "Google"
       ]
-    },
-    {
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "desc": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "date": "2026-12-08T16:00:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 19.7,
-      "companies": []
     },
     {
       "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
@@ -512,6 +495,23 @@
       "companies": []
     },
     {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "desc": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "date": "2026-12-08T16:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 19.7,
+      "companies": []
+    },
+    {
       "title": "Nvidia keeps finding out about chip diversion from journalists",
       "desc": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
       "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
@@ -525,7 +525,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": [
         "Nvidia"
       ]
@@ -544,7 +544,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -561,7 +561,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": [
         "OpenAI"
       ]
@@ -580,7 +580,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": []
     },
     {
@@ -597,7 +597,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": []
     },
     {
@@ -614,7 +614,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": []
     },
     {
@@ -631,7 +631,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": []
     },
     {
@@ -648,7 +648,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": []
     },
     {
@@ -665,7 +665,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": []
     },
     {
@@ -682,7 +682,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": []
     },
     {
@@ -699,7 +699,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -716,7 +716,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": []
     },
     {
@@ -733,7 +733,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": [
         "OpenAI"
       ]
