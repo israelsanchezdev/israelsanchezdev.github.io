@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T15:30:19.725485+00:00",
-  "count": 43,
+  "updated": "2026-12-09T16:00:25.183899+00:00",
+  "count": 44,
   "items": [
     {
       "title": "Chainstack Hit by AI-Driven ARTEX Breach Exposing Customer Data and Password Hashes",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 55.4,
+      "score": 55.3,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 55.4,
+      "score": 55.3,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 51.8,
+      "score": 51.7,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.6,
+      "score": 51.5,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.7,
+      "score": 48.6,
       "companies": [
         "Anthropic"
       ]
@@ -126,6 +126,25 @@
       "companies": []
     },
     {
+      "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+      "desc": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+      "date": "2026-12-09T15:41:45+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 41.9,
+      "companies": [
+        "Anthropic"
+      ]
+    },
+    {
       "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
       "desc": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
       "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
@@ -158,7 +177,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 39.3,
+      "score": 39.2,
       "companies": [
         "Microsoft"
       ]
@@ -177,7 +196,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.0,
+      "score": 38.9,
       "companies": []
     },
     {
@@ -194,7 +213,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 38.7,
+      "score": 38.6,
       "companies": [
         "Microsoft"
       ]
@@ -213,7 +232,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 37.9,
+      "score": 37.8,
       "companies": [
         "Microsoft",
         "OpenAI",
@@ -234,7 +253,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.8,
+      "score": 37.7,
       "companies": []
     },
     {
@@ -268,7 +287,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 26.9,
+      "score": 26.8,
       "companies": [
         "Anthropic"
       ]
@@ -287,7 +306,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
       "companies": []
     },
     {
@@ -304,7 +323,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": []
     },
     {
@@ -321,7 +340,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": [
         "Google"
       ]
@@ -340,7 +359,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -357,7 +376,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -374,7 +393,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": [
         "xAI"
       ]
@@ -410,7 +429,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": [
         "Nvidia"
       ]
@@ -429,7 +448,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -446,27 +465,8 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.4,
-      "companies": []
-    },
-    {
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-      "desc": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-      "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-      "date": "2026-12-08T17:00:38+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
       "score": 18.3,
-      "companies": [
-        "Nvidia"
-      ]
+      "companies": []
     },
     {
       "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
@@ -506,6 +506,25 @@
       "companies": []
     },
     {
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "desc": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "date": "2026-12-08T17:00:38+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.2,
+      "companies": [
+        "Nvidia"
+      ]
+    },
+    {
       "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
       "desc": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
       "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
@@ -538,7 +557,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -555,7 +574,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -591,7 +610,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -644,7 +663,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -661,7 +680,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -678,7 +697,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -695,7 +714,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -712,7 +731,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -729,7 +748,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -746,7 +765,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -763,7 +782,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.3,
+      "score": 13.2,
       "companies": [
         "OpenAI"
       ]
