@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T09:30:18.165098+00:00",
+  "updated": "2026-12-09T10:00:31.457108+00:00",
   "count": 41,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 56.4,
+      "score": 56.3,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 56.4,
+      "score": 56.3,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.7,
+      "score": 49.6,
       "companies": [
         "Anthropic"
       ]
@@ -105,7 +105,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 41.0,
+      "score": 40.9,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -125,7 +125,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 40.3,
+      "score": 40.2,
       "companies": [
         "Microsoft"
       ]
@@ -144,7 +144,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.0,
+      "score": 39.9,
       "companies": []
     },
     {
@@ -161,7 +161,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 39.7,
+      "score": 39.6,
       "companies": [
         "Microsoft"
       ]
@@ -180,7 +180,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 38.9,
+      "score": 38.8,
       "companies": [
         "Microsoft",
         "OpenAI",
@@ -201,7 +201,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.8,
+      "score": 38.7,
       "companies": []
     },
     {
@@ -218,7 +218,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 36.3,
+      "score": 36.2,
       "companies": []
     },
     {
@@ -235,7 +235,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 36.0,
+      "score": 35.9,
       "companies": [
         "DeepSeek",
         "Nvidia"
@@ -291,7 +291,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 30.4,
+      "score": 30.3,
       "companies": []
     },
     {
@@ -308,7 +308,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.9,
+      "score": 27.8,
       "companies": [
         "Anthropic"
       ]
@@ -327,7 +327,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": [
         "xAI"
       ]
@@ -363,7 +363,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": [
         "Nvidia"
       ]
@@ -382,7 +382,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -399,27 +399,8 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.4,
-      "companies": []
-    },
-    {
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-      "desc": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-      "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-      "date": "2026-12-08T17:00:38+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
       "score": 19.3,
-      "companies": [
-        "Nvidia"
-      ]
+      "companies": []
     },
     {
       "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
@@ -459,6 +440,25 @@
       "companies": []
     },
     {
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "desc": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "date": "2026-12-08T17:00:38+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 19.2,
+      "companies": [
+        "Nvidia"
+      ]
+    },
+    {
       "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
       "desc": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
       "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
@@ -491,7 +491,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -508,7 +508,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -544,7 +544,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": []
     },
     {
@@ -597,7 +597,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -614,7 +614,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -631,7 +631,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -648,7 +648,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -665,7 +665,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -682,7 +682,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -716,7 +716,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.5,
+      "score": 15.4,
       "companies": []
     },
     {
@@ -733,7 +733,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": [
         "OpenAI"
       ]
