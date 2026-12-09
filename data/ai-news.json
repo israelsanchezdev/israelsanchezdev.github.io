@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:30:25.547467+00:00",
+  "updated": "2026-12-09T12:00:27.459400+00:00",
   "count": 40,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 56.1,
+      "score": 56.0,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 56.1,
+      "score": 56.0,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.4,
+      "score": 49.3,
       "companies": [
         "Anthropic"
       ]
@@ -69,7 +69,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.9,
+      "score": 46.8,
       "companies": [
         "Meta"
       ]
@@ -88,7 +88,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.4,
+      "score": 44.3,
       "companies": []
     },
     {
@@ -124,7 +124,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.7,
+      "score": 39.6,
       "companies": []
     },
     {
@@ -141,7 +141,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 39.4,
+      "score": 39.3,
       "companies": [
         "Microsoft"
       ]
@@ -160,7 +160,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 38.6,
+      "score": 38.5,
       "companies": [
         "Microsoft",
         "OpenAI",
@@ -181,7 +181,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.4,
+      "score": 38.3,
       "companies": []
     },
     {
@@ -198,7 +198,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 36.0,
+      "score": 35.9,
       "companies": []
     },
     {
@@ -222,25 +222,6 @@
       ]
     },
     {
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "desc": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "date": "2026-12-07T15:47:33+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "med",
-      "score": 34.7,
-      "companies": [
-        "OpenAI"
-      ]
-    },
-    {
       "title": "The FBI wants machine-speed defense. Can you trust the machine?",
       "desc": "Countershift asks organizations to move faster against AI attacks, but speed without accuracy just breaks things faster. The post The FBI wants machine-speed defense. Can you trust the machine? appeared first on CyberScoop .",
       "link": "https://cyberscoop.com/ai-cyber-defense-machine-speed-trust-fbi-countershift/",
@@ -254,24 +235,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.9,
-      "companies": []
-    },
-    {
-      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-      "desc": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
-      "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "date": "2026-12-06T12:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "med",
-      "score": 30.1,
+      "score": 33.8,
       "companies": []
     },
     {
@@ -288,10 +252,44 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.6,
+      "score": 27.5,
       "companies": [
         "Anthropic"
       ]
+    },
+    {
+      "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
+      "desc": "The deliberately rude chatbot is meant to stop you from contacting a former flame. Could it help me move on?",
+      "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+      "date": "2026-12-09T11:45:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.0,
+      "companies": []
+    },
+    {
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "desc": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tas",
+      "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "date": "2026-12-09T12:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 22.0,
+      "companies": []
     },
     {
       "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
@@ -307,7 +305,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": [
         "xAI"
       ]
@@ -326,7 +324,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": []
     },
     {
@@ -362,7 +360,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -379,7 +377,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -396,7 +394,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": [
         "Apple",
         "Google"
@@ -416,7 +414,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": []
     },
     {
@@ -433,7 +431,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": [
         "Nvidia"
       ]
@@ -452,27 +450,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": [
         "Google"
       ]
-    },
-    {
-      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-      "desc": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-      "date": "2026-12-08T16:00:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 18.7,
-      "companies": []
     },
     {
       "title": "Nori launches an AI agent to help families manage their everyday lives",
@@ -492,6 +473,23 @@
       "companies": []
     },
     {
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "desc": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "date": "2026-12-08T16:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.7,
+      "companies": []
+    },
+    {
       "title": "Nvidia keeps finding out about chip diversion from journalists",
       "desc": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
       "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
@@ -505,7 +503,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": [
         "Nvidia"
       ]
@@ -524,7 +522,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -541,7 +539,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": [
         "OpenAI"
       ]
@@ -560,7 +558,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -577,7 +575,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -594,7 +592,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -611,7 +609,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -628,7 +626,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -645,7 +643,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -662,7 +660,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -679,7 +677,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -696,7 +694,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -713,7 +711,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": [
         "OpenAI"
       ]
