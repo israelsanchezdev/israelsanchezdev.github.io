@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T01:00:24.389639+00:00",
+  "updated": "2026-12-09T01:30:18.722453+00:00",
   "count": 41,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 57.8,
+      "score": 57.7,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 57.8,
+      "score": 57.7,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.1,
+      "score": 51.0,
       "companies": [
         "Anthropic"
       ]
@@ -69,7 +69,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.7,
+      "score": 48.6,
       "companies": [
         "Meta"
       ]
@@ -88,7 +88,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.2,
+      "score": 46.1,
       "companies": []
     },
     {
@@ -105,7 +105,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 42.4,
+      "score": 42.3,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -125,7 +125,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 41.7,
+      "score": 41.6,
       "companies": [
         "Microsoft"
       ]
@@ -161,7 +161,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 41.1,
+      "score": 41.0,
       "companies": [
         "Microsoft"
       ]
@@ -201,7 +201,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.2,
+      "score": 40.1,
       "companies": []
     },
     {
@@ -218,7 +218,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 37.7,
+      "score": 37.6,
       "companies": []
     },
     {
@@ -235,7 +235,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 37.4,
+      "score": 37.3,
       "companies": [
         "DeepSeek",
         "Nvidia"
@@ -255,7 +255,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 36.5,
+      "score": 36.4,
       "companies": [
         "OpenAI"
       ]
@@ -274,7 +274,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.7,
+      "score": 35.6,
       "companies": []
     },
     {
@@ -291,7 +291,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 31.8,
+      "score": 31.7,
       "companies": []
     },
     {
@@ -308,7 +308,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.3,
+      "score": 29.2,
       "companies": [
         "Anthropic"
       ]
@@ -327,7 +327,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": [
         "xAI"
       ]
@@ -346,7 +346,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -363,7 +363,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": [
         "Nvidia"
       ]
@@ -399,7 +399,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -416,7 +416,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": [
         "Apple",
         "Google"
@@ -436,7 +436,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -453,7 +453,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": [
         "Nvidia"
       ]
@@ -472,27 +472,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": [
         "Google"
       ]
-    },
-    {
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "desc": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "date": "2026-12-08T16:00:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 20.5,
-      "companies": []
     },
     {
       "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
@@ -508,7 +491,24 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
+      "companies": []
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "desc": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "date": "2026-12-08T16:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 20.4,
       "companies": []
     },
     {
@@ -525,14 +525,14 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": [
         "Nvidia"
       ]
     },
     {
-      "title": "Roblox brings its AI game creation tool Build to the US",
-      "desc": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+      "title": "Roblox brings its AI game-creation tool Build to the US",
+      "desc": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
       "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
       "date": "2026-12-08T15:41:08+00:00",
       "source": "TechCrunch",
@@ -561,7 +561,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": [
         "OpenAI"
       ]
@@ -580,7 +580,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -597,7 +597,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -614,7 +614,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -631,7 +631,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -648,7 +648,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -665,7 +665,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -682,7 +682,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -699,7 +699,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.2,
+      "score": 17.1,
       "companies": []
     },
     {
@@ -716,7 +716,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -733,7 +733,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": [
         "OpenAI"
       ]
