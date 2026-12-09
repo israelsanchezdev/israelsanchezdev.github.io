@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T21:00:27.009434+00:00",
-  "count": 57,
+  "updated": "2026-12-09T21:30:18.971912+00:00",
+  "count": 58,
   "items": [
     {
       "title": "What Is a Prompt Injection Email Attack? Inside Two Zero-Day Phishing Campaigns Written for Your AI Assistant",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 58.5,
+      "score": 58.4,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 54.5,
+      "score": 54.4,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 54.5,
+      "score": 54.4,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 51.8,
+      "score": 51.7,
       "companies": [
         "Meta",
         "OpenAI"
@@ -87,7 +87,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.3,
+      "score": 51.2,
       "companies": []
     },
     {
@@ -104,7 +104,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 50.9,
+      "score": 50.8,
       "companies": []
     },
     {
@@ -121,7 +121,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.7,
+      "score": 50.6,
       "companies": []
     },
     {
@@ -138,7 +138,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.5,
+      "score": 48.4,
       "companies": []
     },
     {
@@ -155,7 +155,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.5,
+      "score": 48.4,
       "companies": []
     },
     {
@@ -172,7 +172,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.5,
+      "score": 48.4,
       "companies": [
         "OpenAI"
       ]
@@ -191,7 +191,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.5,
+      "score": 48.4,
       "companies": [
         "Google"
       ]
@@ -210,7 +210,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.8,
+      "score": 47.7,
       "companies": [
         "Anthropic"
       ]
@@ -229,27 +229,10 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.3,
+      "score": 45.2,
       "companies": [
         "Meta"
       ]
-    },
-    {
-      "title": "Apereo hacks show how hard an experienced hacker can go with open-source AI tools",
-      "desc": "Exclusive research from CrowdStrike reveals how an AI-assisted campaign breached three organizations in five days - getting better every time via human feedback. The post Apereo hacks show how hard an experienced hacker can go with open-source AI tools appeared first on CyberScoo",
-      "link": "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/",
-      "date": "2026-12-07T14:00:00+00:00",
-      "source": "CyberScoop",
-      "sources": [
-        {
-          "source": "CyberScoop",
-          "link": "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 42.8,
-      "companies": []
     },
     {
       "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
@@ -282,7 +265,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.1,
+      "score": 41.0,
       "companies": [
         "Anthropic"
       ]
@@ -301,7 +284,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.8,
+      "score": 40.7,
       "companies": [
         "Amazon"
       ]
@@ -320,7 +303,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.5,
+      "score": 38.4,
       "companies": []
     },
     {
@@ -337,7 +320,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 38.5,
+      "score": 38.4,
       "companies": [
         "OpenAI"
       ]
@@ -356,7 +339,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 38.4,
+      "score": 38.3,
       "companies": [
         "Microsoft"
       ]
@@ -375,7 +358,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.1,
+      "score": 38.0,
       "companies": []
     },
     {
@@ -392,7 +375,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 37.8,
+      "score": 37.7,
       "companies": [
         "Microsoft"
       ]
@@ -415,6 +398,23 @@
       "companies": []
     },
     {
+      "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+      "desc": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+      "date": "2026-12-09T21:14:07+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 32.0,
+      "companies": []
+    },
+    {
       "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
       "desc": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
       "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
@@ -428,9 +428,45 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 26.0,
+      "score": 25.9,
       "companies": [
         "Anthropic"
+      ]
+    },
+    {
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "desc": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
+      "date": "2026-12-09T21:17:22+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 22.0,
+      "companies": []
+    },
+    {
+      "title": "OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use",
+      "desc": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+      "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+      "date": "2026-12-09T21:00:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": [
+        "OpenAI"
       ]
     },
     {
@@ -447,7 +483,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
       "companies": []
     },
     {
@@ -481,7 +517,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": [
         "Anthropic"
       ]
@@ -500,7 +536,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "Google",
         "Meta"
@@ -520,7 +556,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "Apple",
         "Google",
@@ -541,7 +577,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": [
         "Amazon"
       ]
@@ -560,7 +596,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": []
     },
     {
@@ -577,7 +613,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": []
     },
     {
@@ -594,7 +630,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": [
         "Google"
       ]
@@ -613,7 +649,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": []
     },
     {
@@ -630,7 +666,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": []
     },
     {
@@ -647,7 +683,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -664,7 +700,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -681,7 +717,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -698,7 +734,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -715,7 +751,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -732,7 +768,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": [
         "xAI"
       ]
@@ -751,7 +787,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -768,7 +804,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Nvidia"
       ]
@@ -787,7 +823,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": []
     },
     {
@@ -804,44 +840,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.5,
-      "companies": []
-    },
-    {
-      "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
-      "desc": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
-      "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-      "date": "2026-12-08T17:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 17.3,
-      "companies": [
-        "Apple",
-        "Google"
-      ]
-    },
-    {
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "desc": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help",
-      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "date": "2026-12-08T17:00:00+00:00",
-      "source": "MIT Tech Review",
-      "sources": [
-        {
-          "source": "MIT Tech Review",
-          "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 17.3,
+      "score": 17.4,
       "companies": []
     },
     {
@@ -864,23 +863,41 @@
       ]
     },
     {
-      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-      "desc": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
-      "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+      "desc": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+      "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
       "date": "2026-12-08T17:00:00+00:00",
-      "source": "TechCrunch",
+      "source": "Wired",
       "sources": [
         {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+          "source": "Wired",
+          "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/"
         }
       ],
-      "cat": "Industry",
+      "cat": "Model Releases",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": [
+        "Apple",
         "Google"
       ]
+    },
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "desc": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help",
+      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "date": "2026-12-08T17:00:00+00:00",
+      "source": "MIT Tech Review",
+      "sources": [
+        {
+          "source": "MIT Tech Review",
+          "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 17.2,
+      "companies": []
     },
     {
       "title": "AI生成照女網友博老翁同情 苗警銀聯手阻詐",
@@ -896,7 +913,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -913,7 +930,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -930,7 +947,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -947,7 +964,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -964,7 +981,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -981,7 +998,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -998,7 +1015,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.6,
+      "score": 13.5,
       "companies": []
     },
     {
@@ -1015,7 +1032,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.4,
+      "score": 12.3,
       "companies": [
         "OpenAI"
       ]
