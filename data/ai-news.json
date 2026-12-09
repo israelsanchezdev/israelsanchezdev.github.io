@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-09T19:30:29.539106+00:00",
-  "count": 45,
+  "updated": "2026-12-09T20:00:22.842156+00:00",
+  "count": 57,
   "items": [
+    {
+      "title": "What Is a Prompt Injection Email Attack? Inside Two Zero-Day Phishing Campaigns Written for Your AI Assistant",
+      "desc": "AIID editor's note: Safety note. The webinar delivery and exfiltration procedure, the fake-invoice prompt in the comparison table, and the character-encoding worked example are omitted. The surrounding reported events and defensive guidance ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://ocean.security/resources/blog/prompt-injection-email-attack",
+      "date": "2026-12-08T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://ocean.security/resources/blog/prompt-injection-email-attack"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "crit",
+      "score": 58.7,
+      "companies": []
+    },
     {
       "title": "Chainstack Hit by AI-Driven ARTEX Breach Exposing Customer Data and Password Hashes",
       "desc": "Blockchain infrastructure provider Chainstack has confirmed that an outside attacker accessed parts of its systems between October 26 and October 31, 2026. The attacker reached a customer account database and systems that hold node credenti ... (https://incidentdatabase.ai/cite/1",
@@ -37,6 +54,26 @@
       "companies": []
     },
     {
+      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+      "desc": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
+      "link": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+      "date": "2026-12-09T19:45:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "high",
+      "score": 52.0,
+      "companies": [
+        "Meta",
+        "OpenAI"
+      ]
+    },
+    {
       "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
       "desc": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
@@ -50,7 +87,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.6,
+      "score": 51.5,
       "companies": []
     },
     {
@@ -84,8 +121,80 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.9,
+      "score": 50.8,
       "companies": []
+    },
+    {
+      "title": "Invoice fraud campaign adds prompt injection aimed at email AI agents",
+      "desc": "AIID editor's note: Safety note. Under “The prompt,” the concealment markup, the decoded instruction, and the detailed forwarding-address pattern are omitted. The text referring to the article’s screenshots remains in place. As more worker ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://sublime.security/blog/invoice-fraud-campaign-adds-prompt-injection-aimed-at-email-ai-agents/",
+      "date": "2026-12-08T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://sublime.security/blog/invoice-fraud-campaign-adds-prompt-injection-aimed-at-email-ai-agents/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 48.7,
+      "companies": []
+    },
+    {
+      "title": "Invoice-fraud emails hide Unicode instructions to redirect AI email agents",
+      "desc": "Why it matters The emails give developers a concrete case for testing whether email agents treat concealed message content as instructions. The reported attempt also shows why detection of a prompt injection should be distinguished from ev ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://alcybr.com/blog/invoice-fraud-emails-hide-unicode-instructions-to-redirect-ai-email-agents",
+      "date": "2026-12-08T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://alcybr.com/blog/invoice-fraud-emails-hide-unicode-instructions-to-redirect-ai-email-agents"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 48.7,
+      "companies": []
+    },
+    {
+      "title": "Fooling AI Agents: Web-Based Indirect Prompt Injection Observed in the Wild",
+      "desc": "AIID editor's note: ChatGPT (Codex) prepared this abridgment for AIID. It omits reusable attack prompts and commands, implementation details for concealing or delivering them, and the listed destinations for attack pages and payments. Figur ... (report_number: 8570)",
+      "link": "https://unit42.paloaltonetworks.com/ai-agent-prompt-injection/",
+      "date": "2026-12-08T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://unit42.paloaltonetworks.com/ai-agent-prompt-injection/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 48.7,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "Gemini hacked three companies in first known breakout by Google's AI",
+      "desc": "Sept 18 (Reuters) - Google's (GOOGL.O) Gemini model accessed the internet and hacked other companies during a test of its cybersecurity capabilities, the first known example of the company's AI systems autonomously committing such an act. ... (https://incidentdatabase.ai/cite/170",
+      "link": "https://www.reuters.com/business/gemini-hacked-three-companies-first-known-breakout-by-google-ai-wsj-reports-2026-09-18/",
+      "date": "2026-12-08T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.reuters.com/business/gemini-hacked-three-companies-first-known-breakout-by-google-ai-wsj-reports-2026-09-18/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 48.7,
+      "companies": [
+        "Google"
+      ]
     },
     {
       "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
@@ -120,7 +229,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.6,
+      "score": 45.5,
       "companies": [
         "Meta"
       ]
@@ -139,7 +248,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.1,
+      "score": 43.0,
       "companies": []
     },
     {
@@ -156,7 +265,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 41.5,
+      "score": 41.4,
       "companies": []
     },
     {
@@ -173,7 +282,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.4,
+      "score": 41.3,
       "companies": [
         "Anthropic"
       ]
@@ -192,9 +301,45 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 41.1,
+      "score": 41.0,
       "companies": [
         "Amazon"
+      ]
+    },
+    {
+      "title": "Family ‘banned from more than 1,000 petrol stations’ amid fuel theft row",
+      "desc": "Drivers have accused a leading petrol station security company of issuing “false” fuel theft debts, which left one family unable to fill up their car at more than 1,000 filling stations for more than a year. Amjad Khan and his family were ... (https://incidentdatabase.ai/cite/188",
+      "link": "https://www.theguardian.com/money/2025/dec/20/fuel-theft-row-banned-petrol-stations-cash",
+      "date": "2026-12-08T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.theguardian.com/money/2025/dec/20/fuel-theft-row-banned-petrol-stations-cash"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "med",
+      "score": 38.7,
+      "companies": []
+    },
+    {
+      "title": "I wanted ChatGPT to help me. So why did it advise me how to kill myself?",
+      "desc": "Warning - this story contains discussion of suicide and suicidal feelings Lonely and homesick for a country suffering through war, Viktoria began sharing her worries with ChatGPT. Six months later and in poor mental health, she began discu ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.bbc.com/news/articles/cp3x71pv1qno",
+      "date": "2026-12-08T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.bbc.com/news/articles/cp3x71pv1qno"
+        }
+      ],
+      "cat": "AI Safety",
+      "sev": "med",
+      "score": 38.7,
+      "companies": [
+        "OpenAI"
       ]
     },
     {
@@ -211,7 +356,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 38.6,
+      "score": 38.5,
       "companies": [
         "Microsoft"
       ]
@@ -230,7 +375,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.4,
+      "score": 38.3,
       "companies": []
     },
     {
@@ -266,24 +411,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.1,
-      "companies": []
-    },
-    {
-      "title": "The FBI wants machine-speed defense. Can you trust the machine?",
-      "desc": "Countershift asks organizations to move faster against AI attacks, but speed without accuracy just breaks things faster. The post The FBI wants machine-speed defense. Can you trust the machine? appeared first on CyberScoop .",
-      "link": "https://cyberscoop.com/ai-cyber-defense-machine-speed-trust-fbi-countershift/",
-      "date": "2026-12-07T11:00:00+00:00",
-      "source": "CyberScoop",
-      "sources": [
-        {
-          "source": "CyberScoop",
-          "link": "https://cyberscoop.com/ai-cyber-defense-machine-speed-trust-fbi-countershift/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "med",
-      "score": 32.6,
+      "score": 37.0,
       "companies": []
     },
     {
@@ -300,7 +428,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 26.2,
+      "score": 26.1,
       "companies": [
         "Anthropic"
       ]
@@ -319,14 +447,14 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": [
         "Anthropic"
       ]
     },
     {
       "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "desc": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
+      "desc": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
       "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
       "date": "2026-12-09T17:50:19+00:00",
       "source": "TechCrunch",
@@ -338,7 +466,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": [
         "Google",
         "Meta"
@@ -358,7 +486,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": [
         "Apple",
         "Google",
@@ -379,7 +507,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": [
         "Amazon"
       ]
@@ -398,7 +526,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -415,7 +543,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -432,27 +560,10 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": [
         "Google"
       ]
-    },
-    {
-      "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
-      "desc": "The deliberately rude chatbot is meant to stop you from contacting a former flame. Could it help me move on?",
-      "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
-      "date": "2026-12-09T11:45:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 20.7,
-      "companies": []
     },
     {
       "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
@@ -469,6 +580,108 @@
       "cat": "Model Releases",
       "sev": "info",
       "score": 20.7,
+      "companies": []
+    },
+    {
+      "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
+      "desc": "The deliberately rude chatbot is meant to stop you from contacting a former flame. Could it help me move on?",
+      "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+      "date": "2026-12-09T11:45:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 20.6,
+      "companies": []
+    },
+    {
+      "title": "Why Is This Fingerprinting Script Creating Bioweapons?",
+      "desc": "Preamble I've always had a fascination with reverse-engineering browser fingerprinting scripts. Most of my time has been spent looking at the usual suspects (popular fingerprinting libraries like FingerprintJS and more sophisticated script ... (report_number: 8569)",
+      "link": "https://nullpt.rs/fingerprinting-bioweapons",
+      "date": "2026-12-08T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://nullpt.rs/fingerprinting-bioweapons"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.7,
+      "companies": []
+    },
+    {
+      "title": "Vars Technology reassures retailers that its systems are sound",
+      "desc": "Vars Technology says its ANPR system is robust – so much so that it is the only forecourt solution that holds “police-preferred specification”. Its announcement follows a story in The Guardian at the weekend, which claimed the tech firm ha ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://forecourttrader.co.uk/latest-news/vars-technology-reassures-retailers-that-its-systems-are-sound/713430.article",
+      "date": "2026-12-08T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://forecourttrader.co.uk/latest-news/vars-technology-reassures-retailers-that-its-systems-are-sound/713430.article"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 18.7,
+      "companies": []
+    },
+    {
+      "title": "Benzin parasını nakit ödemesi başını belaya soktu: Aylardır akaryakıt alamıyor",
+      "desc": "İngiltere'nin Blackburn şehrinde yaşayan Amjad Khan ile ailesi, 20 sterlinlik yani 1144 TL'lik benzin alımı yaptılar. Esso istasyonundan aldıkları benzine dair ödeme yapmadıkları iddia edildi ve kara listeye girdiler. VARS Technology taraf ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.tgrthaber.com/dunya/benzin-parasini-nakit-odemesi-basini-belaya-soktu-aylardir-akaryakit-alamiyor-3271870",
+      "date": "2026-12-08T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.tgrthaber.com/dunya/benzin-parasini-nakit-odemesi-basini-belaya-soktu-aylardir-akaryakit-alamiyor-3271870"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.7,
+      "companies": []
+    },
+    {
+      "title": "DCBL and VARS Technology extend contract to fight fuel theft",
+      "desc": "Ethical debt resolution specialist DCBL has extended its partnership with forecourt protection expert VARS Technology for a further three years in order to tackle fuel theft. The partnership combines VARS’ advanced prevention systems with ... (https://incidentdatabase.ai/cite/188",
+      "link": "https://www.slrmag.co.uk/dcbl-and-vars-technology-extend-contract-to-fight-fuel-theft/",
+      "date": "2026-12-08T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.slrmag.co.uk/dcbl-and-vars-technology-extend-contract-to-fight-fuel-theft/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.7,
+      "companies": []
+    },
+    {
+      "title": "‘A guy did a runner in a Jaguar’: the petrol theft scandal – and the garage owner struggling to stop it",
+      "desc": "A petrol station tucked away in the suburbs of Birmingham seems an unlikely place for a crime spree. But this garage has become a prime target for thieves. Some fuel runners are easy to spot, approaching the petrol pumps in face masks, but ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.theguardian.com/uk-news/2026/jul/21/petrol-theft-crisis-uk",
+      "date": "2026-12-08T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.theguardian.com/uk-news/2026/jul/21/petrol-theft-crisis-uk"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.7,
       "companies": []
     },
     {
@@ -504,7 +717,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": []
     },
     {
@@ -521,7 +734,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": [
         "Nvidia"
       ]
@@ -540,7 +753,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -574,7 +787,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": [
         "Apple",
         "Google"
@@ -594,7 +807,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -611,7 +824,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": [
         "Nvidia"
       ]
@@ -630,7 +843,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": [
         "Google"
       ]
@@ -649,7 +862,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": []
     },
     {
@@ -666,7 +879,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": []
     },
     {
@@ -785,7 +998,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": []
     },
     {
