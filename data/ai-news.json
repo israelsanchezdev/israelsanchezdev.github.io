@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T14:30:21.034139+00:00",
+  "updated": "2026-12-09T15:00:33.307367+00:00",
   "count": 42,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 55.6,
+      "score": 55.5,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 55.6,
+      "score": 55.5,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 52.0,
+      "score": 51.9,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.9,
+      "score": 48.8,
       "companies": [
         "Anthropic"
       ]
@@ -103,7 +103,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.4,
+      "score": 46.3,
       "companies": [
         "Meta"
       ]
@@ -122,7 +122,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.9,
+      "score": 43.8,
       "companies": []
     },
     {
@@ -139,7 +139,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 41.9,
+      "score": 41.8,
       "companies": [
         "Amazon"
       ]
@@ -177,7 +177,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.2,
+      "score": 39.1,
       "companies": []
     },
     {
@@ -194,7 +194,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 38.9,
+      "score": 38.8,
       "companies": [
         "Microsoft"
       ]
@@ -213,7 +213,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 38.1,
+      "score": 38.0,
       "companies": [
         "Microsoft",
         "OpenAI",
@@ -234,7 +234,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.9,
+      "score": 37.8,
       "companies": []
     },
     {
@@ -251,28 +251,8 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 35.5,
+      "score": 35.4,
       "companies": []
-    },
-    {
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "desc": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "date": "2026-12-07T21:23:35+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "med",
-      "score": 35.1,
-      "companies": [
-        "DeepSeek",
-        "Nvidia"
-      ]
     },
     {
       "title": "The FBI wants machine-speed defense. Can you trust the machine?",
@@ -288,7 +268,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.4,
+      "score": 33.3,
       "companies": []
     },
     {
@@ -305,27 +285,29 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.1,
+      "score": 27.0,
       "companies": [
         "Anthropic"
       ]
     },
     {
-      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-      "desc": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tas",
-      "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-      "date": "2026-12-09T12:00:00+00:00",
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "desc": "Google has launched its own breed of cute little AI helpers.",
+      "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "date": "2026-12-09T14:30:00+00:00",
       "source": "TechCrunch",
       "sources": [
         {
           "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+          "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
         }
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.6,
-      "companies": []
+      "score": 21.9,
+      "companies": [
+        "Google"
+      ]
     },
     {
       "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
@@ -345,6 +327,23 @@
       "companies": []
     },
     {
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "desc": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tas",
+      "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "date": "2026-12-09T12:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 21.5,
+      "companies": []
+    },
+    {
       "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
       "desc": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
       "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
@@ -358,7 +357,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": [
         "xAI"
       ]
@@ -377,7 +376,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": []
     },
     {
@@ -413,7 +412,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -430,7 +429,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -447,7 +446,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": [
         "Apple",
         "Google"
@@ -467,7 +466,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -484,7 +483,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": [
         "Nvidia"
       ]
@@ -503,27 +502,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": [
         "Google"
       ]
-    },
-    {
-      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-      "desc": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-      "date": "2026-12-08T16:00:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 18.2,
-      "companies": []
     },
     {
       "title": "Nori launches an AI agent to help families manage their everyday lives",
@@ -543,6 +525,23 @@
       "companies": []
     },
     {
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "desc": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "date": "2026-12-08T16:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.2,
+      "companies": []
+    },
+    {
       "title": "Nvidia keeps finding out about chip diversion from journalists",
       "desc": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
       "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
@@ -556,7 +555,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": [
         "Nvidia"
       ]
@@ -575,7 +574,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": []
     },
     {
@@ -592,7 +591,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "OpenAI"
       ]
@@ -611,7 +610,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": []
     },
     {
@@ -628,7 +627,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.6,
+      "score": 15.5,
       "companies": []
     },
     {
@@ -645,7 +644,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.6,
+      "score": 15.5,
       "companies": []
     },
     {
@@ -662,7 +661,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.6,
+      "score": 15.5,
       "companies": []
     },
     {
@@ -679,7 +678,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.6,
+      "score": 15.5,
       "companies": []
     },
     {
@@ -696,7 +695,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.6,
+      "score": 15.5,
       "companies": []
     },
     {
@@ -713,7 +712,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.6,
+      "score": 15.5,
       "companies": []
     },
     {
@@ -730,7 +729,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -747,7 +746,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": [
         "OpenAI"
       ]
