@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T21:30:18.971912+00:00",
+  "updated": "2026-12-09T22:00:24.829560+00:00",
   "count": 58,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 58.4,
+      "score": 58.3,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 54.4,
+      "score": 54.3,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 54.4,
+      "score": 54.3,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 51.7,
+      "score": 51.6,
       "companies": [
         "Meta",
         "OpenAI"
@@ -104,7 +104,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 50.8,
+      "score": 50.7,
       "companies": []
     },
     {
@@ -121,7 +121,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.6,
+      "score": 50.5,
       "companies": []
     },
     {
@@ -138,7 +138,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.4,
+      "score": 48.3,
       "companies": []
     },
     {
@@ -155,7 +155,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.4,
+      "score": 48.3,
       "companies": []
     },
     {
@@ -172,7 +172,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.4,
+      "score": 48.3,
       "companies": [
         "OpenAI"
       ]
@@ -191,7 +191,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.4,
+      "score": 48.3,
       "companies": [
         "Google"
       ]
@@ -210,7 +210,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.7,
+      "score": 47.6,
       "companies": [
         "Anthropic"
       ]
@@ -248,7 +248,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 41.2,
+      "score": 41.1,
       "companies": []
     },
     {
@@ -265,7 +265,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.0,
+      "score": 40.9,
       "companies": [
         "Anthropic"
       ]
@@ -303,7 +303,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.4,
+      "score": 38.3,
       "companies": []
     },
     {
@@ -320,7 +320,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 38.4,
+      "score": 38.3,
       "companies": [
         "OpenAI"
       ]
@@ -339,7 +339,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 38.3,
+      "score": 38.2,
       "companies": [
         "Microsoft"
       ]
@@ -358,7 +358,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.0,
+      "score": 37.9,
       "companies": []
     },
     {
@@ -375,7 +375,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 37.7,
+      "score": 37.6,
       "companies": [
         "Microsoft"
       ]
@@ -394,7 +394,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.8,
+      "score": 36.7,
       "companies": []
     },
     {
@@ -411,7 +411,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 32.0,
+      "score": 31.9,
       "companies": []
     },
     {
@@ -428,30 +428,49 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 25.9,
+      "score": 25.8,
       "companies": [
         "Anthropic"
       ]
     },
     {
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "desc": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
-      "date": "2026-12-09T21:17:22+00:00",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "desc": "n a 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "date": "2026-12-09T21:48:56+00:00",
       "source": "TechCrunch",
       "sources": [
         {
           "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/"
+          "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
         }
       ],
       "cat": "Model Releases",
       "sev": "info",
       "score": 22.0,
+      "companies": [
+        "Nvidia"
+      ]
+    },
+    {
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "desc": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "date": "2026-12-09T21:17:22+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 21.9,
       "companies": []
     },
     {
-      "title": "OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use",
+      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
       "desc": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
       "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
       "date": "2026-12-09T21:00:00+00:00",
@@ -464,7 +483,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": [
         "OpenAI"
       ]
@@ -483,7 +502,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": []
     },
     {
@@ -500,7 +519,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": []
     },
     {
@@ -517,7 +536,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": [
         "Anthropic"
       ]
@@ -536,7 +555,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": [
         "Google",
         "Meta"
@@ -556,7 +575,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": [
         "Apple",
         "Google",
@@ -596,7 +615,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": []
     },
     {
@@ -613,7 +632,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -630,7 +649,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": [
         "Google"
       ]
@@ -649,7 +668,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": []
     },
     {
@@ -666,7 +685,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": []
     },
     {
@@ -683,7 +702,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -700,7 +719,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -717,7 +736,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -734,7 +753,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -751,7 +770,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -768,7 +787,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": [
         "xAI"
       ]
@@ -804,7 +823,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": [
         "Nvidia"
       ]
@@ -823,7 +842,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": []
     },
     {
@@ -840,27 +859,8 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.4,
-      "companies": []
-    },
-    {
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-      "desc": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-      "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-      "date": "2026-12-08T17:00:38+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
       "score": 17.3,
-      "companies": [
-        "Nvidia"
-      ]
+      "companies": []
     },
     {
       "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
@@ -913,7 +913,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": []
     },
     {
@@ -930,7 +930,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": []
     },
     {
@@ -947,7 +947,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": []
     },
     {
@@ -964,7 +964,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": []
     },
     {
@@ -981,7 +981,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": []
     },
     {
@@ -998,7 +998,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": []
     },
     {
@@ -1015,7 +1015,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": []
     },
     {
@@ -1032,7 +1032,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.3,
+      "score": 12.2,
       "companies": [
         "OpenAI"
       ]
