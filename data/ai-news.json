@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T22:24:18.409368+00:00",
+  "updated": "2026-12-09T22:30:21.816663+00:00",
   "count": 58,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 58.3,
+      "score": 58.2,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 54.3,
+      "score": 54.2,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 54.3,
+      "score": 54.2,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 51.6,
+      "score": 51.5,
       "companies": [
         "Meta",
         "OpenAI"
@@ -104,7 +104,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 50.7,
+      "score": 50.6,
       "companies": []
     },
     {
@@ -138,7 +138,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.3,
+      "score": 48.2,
       "companies": []
     },
     {
@@ -155,7 +155,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.3,
+      "score": 48.2,
       "companies": []
     },
     {
@@ -172,7 +172,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.3,
+      "score": 48.2,
       "companies": [
         "OpenAI"
       ]
@@ -191,7 +191,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.3,
+      "score": 48.2,
       "companies": [
         "Google"
       ]
@@ -210,7 +210,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.6,
+      "score": 47.5,
       "companies": [
         "Anthropic"
       ]
@@ -303,7 +303,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.3,
+      "score": 38.2,
       "companies": []
     },
     {
@@ -320,7 +320,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 38.3,
+      "score": 38.2,
       "companies": [
         "OpenAI"
       ]
@@ -375,7 +375,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 37.6,
+      "score": 37.5,
       "companies": [
         "Microsoft"
       ]
@@ -434,6 +434,23 @@
       ]
     },
     {
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "desc": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "date": "2026-12-09T22:26:39+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 22.0,
+      "companies": []
+    },
+    {
       "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
       "desc": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
       "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
@@ -470,25 +487,6 @@
       ]
     },
     {
-      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-      "desc": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
-      "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-      "date": "2026-12-09T21:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.8,
-      "companies": [
-        "OpenAI"
-      ]
-    },
-    {
       "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
       "desc": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
       "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
@@ -504,6 +502,25 @@
       "sev": "info",
       "score": 21.8,
       "companies": []
+    },
+    {
+      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+      "desc": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+      "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+      "date": "2026-12-09T21:00:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.7,
+      "companies": [
+        "OpenAI"
+      ]
     },
     {
       "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
@@ -672,23 +689,6 @@
       ]
     },
     {
-      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-      "desc": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tas",
-      "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-      "date": "2026-12-09T12:00:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 20.3,
-      "companies": []
-    },
-    {
       "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
       "desc": "The deliberately rude Ex-Bot is meant to stop you from contacting a former flame. Could it help me move on?",
       "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
@@ -701,6 +701,23 @@
         }
       ],
       "cat": "Industry",
+      "sev": "info",
+      "score": 20.2,
+      "companies": []
+    },
+    {
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "desc": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tas",
+      "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "date": "2026-12-09T12:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+        }
+      ],
+      "cat": "Model Releases",
       "sev": "info",
       "score": 20.2,
       "companies": []
@@ -719,7 +736,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
@@ -736,7 +753,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
@@ -753,7 +770,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
@@ -770,7 +787,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
@@ -787,7 +804,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
@@ -804,7 +821,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": [
         "xAI"
       ]
@@ -844,23 +861,6 @@
       "companies": [
         "Nvidia"
       ]
-    },
-    {
-      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-      "desc": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
-      "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-      "date": "2026-12-08T18:04:02+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 17.3,
-      "companies": []
     },
     {
       "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
@@ -913,7 +913,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -930,7 +930,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -947,7 +947,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -964,7 +964,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -981,7 +981,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -998,7 +998,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -1032,7 +1032,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.2,
+      "score": 12.1,
       "companies": [
         "OpenAI"
       ]
