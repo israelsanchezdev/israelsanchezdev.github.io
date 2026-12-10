@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:30:20.860389+00:00",
+  "updated": "2026-12-10T19:00:21.962038+00:00",
   "count": 50,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 54.9,
+      "score": 54.8,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 48.2,
+      "score": 48.1,
       "companies": [
         "Meta",
         "OpenAI"
@@ -70,7 +70,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 47.3,
+      "score": 47.2,
       "companies": []
     },
     {
@@ -87,7 +87,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.1,
+      "score": 47.0,
       "companies": []
     },
     {
@@ -104,7 +104,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.9,
+      "score": 44.8,
       "companies": []
     },
     {
@@ -121,7 +121,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.9,
+      "score": 44.8,
       "companies": []
     },
     {
@@ -138,7 +138,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.9,
+      "score": 44.8,
       "companies": [
         "OpenAI"
       ]
@@ -157,7 +157,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.9,
+      "score": 44.8,
       "companies": [
         "Google"
       ]
@@ -176,7 +176,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.0,
+      "score": 38.9,
       "companies": [
         "Nvidia"
       ]
@@ -195,7 +195,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 38.7,
+      "score": 38.6,
       "companies": [
         "Nvidia"
       ]
@@ -214,7 +214,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 37.7,
+      "score": 37.6,
       "companies": []
     },
     {
@@ -231,7 +231,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.5,
+      "score": 37.4,
       "companies": [
         "Anthropic"
       ]
@@ -250,7 +250,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 34.9,
+      "score": 34.8,
       "companies": []
     },
     {
@@ -267,7 +267,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 34.9,
+      "score": 34.8,
       "companies": [
         "OpenAI"
       ]
@@ -286,7 +286,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.5,
+      "score": 34.4,
       "companies": []
     },
     {
@@ -303,27 +303,10 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 34.2,
+      "score": 34.1,
       "companies": [
         "Microsoft"
       ]
-    },
-    {
-      "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
-      "desc": "If you&#;x26;#;39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers they pose, and every story ends",
-      "link": "https://isc.sans.edu/diary/rss/33582",
-      "date": "2026-12-07T20:05:35+00:00",
-      "source": "SANS ISC",
-      "sources": [
-        {
-          "source": "SANS ISC",
-          "link": "https://isc.sans.edu/diary/rss/33582"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "med",
-      "score": 33.3,
-      "companies": []
     },
     {
       "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
@@ -339,7 +322,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.5,
+      "score": 28.4,
       "companies": []
     },
     {
@@ -356,10 +339,46 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 22.4,
+      "score": 22.3,
       "companies": [
         "Anthropic"
       ]
+    },
+    {
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "desc": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "date": "2026-12-10T18:49:39+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.0,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+      "desc": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+      "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+      "date": "2026-12-10T18:38:50+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": []
     },
     {
       "title": "Instinct brings its AI agent to Google Messages with RCS support",
@@ -375,7 +394,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": [
         "Google"
       ]
@@ -394,7 +413,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": []
     },
     {
@@ -411,12 +430,12 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": []
     },
     {
       "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "desc": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+      "desc": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
       "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
       "date": "2026-12-10T14:58:02+00:00",
       "source": "TechCrunch",
@@ -428,7 +447,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": [
         "Anthropic",
         "Nvidia"
@@ -465,7 +484,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": []
     },
     {
@@ -516,7 +535,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -550,7 +569,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": [
         "Nvidia"
       ]
@@ -569,7 +588,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -586,7 +605,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": [
         "OpenAI"
       ]
@@ -605,7 +624,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -622,7 +641,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
@@ -639,7 +658,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": [
         "Anthropic"
       ]
@@ -658,7 +677,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Google",
         "Meta"
@@ -678,7 +697,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Apple",
         "Google",
@@ -718,7 +737,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": []
     },
     {
@@ -735,27 +754,8 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.4,
-      "companies": []
-    },
-    {
-      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-      "desc": "Google has launched its own breed of cute little AI helpers.",
-      "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-      "date": "2026-12-09T14:30:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
       "score": 17.3,
-      "companies": [
-        "Google"
-      ]
+      "companies": []
     },
     {
       "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
@@ -771,7 +771,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -788,7 +788,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -805,7 +805,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -822,7 +822,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -839,7 +839,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -856,7 +856,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
