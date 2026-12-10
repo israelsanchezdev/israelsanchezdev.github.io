@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T02:00:32.929718+00:00",
+  "updated": "2026-12-10T02:30:20.112812+00:00",
   "count": 51,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 57.7,
+      "score": 57.6,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 51.0,
+      "score": 50.9,
       "companies": [
         "Meta",
         "OpenAI"
@@ -53,7 +53,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.5,
+      "score": 50.4,
       "companies": []
     },
     {
@@ -70,7 +70,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 50.1,
+      "score": 50.0,
       "companies": []
     },
     {
@@ -87,7 +87,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.8,
+      "score": 49.7,
       "companies": []
     },
     {
@@ -104,7 +104,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.7,
+      "score": 47.6,
       "companies": []
     },
     {
@@ -121,7 +121,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.7,
+      "score": 47.6,
       "companies": []
     },
     {
@@ -138,7 +138,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.7,
+      "score": 47.6,
       "companies": [
         "OpenAI"
       ]
@@ -157,7 +157,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.7,
+      "score": 47.6,
       "companies": [
         "Google"
       ]
@@ -176,7 +176,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.5,
+      "score": 44.4,
       "companies": [
         "Meta"
       ]
@@ -195,7 +195,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 41.8,
+      "score": 41.7,
       "companies": [
         "Nvidia"
       ]
@@ -214,7 +214,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 41.5,
+      "score": 41.4,
       "companies": [
         "Nvidia"
       ]
@@ -233,7 +233,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.4,
+      "score": 40.3,
       "companies": []
     },
     {
@@ -250,7 +250,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.3,
+      "score": 40.2,
       "companies": [
         "Anthropic"
       ]
@@ -269,7 +269,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.0,
+      "score": 39.9,
       "companies": [
         "Amazon"
       ]
@@ -288,7 +288,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 37.7,
+      "score": 37.6,
       "companies": []
     },
     {
@@ -305,7 +305,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 37.7,
+      "score": 37.6,
       "companies": [
         "OpenAI"
       ]
@@ -324,7 +324,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 37.5,
+      "score": 37.4,
       "companies": [
         "Microsoft"
       ]
@@ -343,7 +343,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.3,
+      "score": 37.2,
       "companies": []
     },
     {
@@ -360,7 +360,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 37.0,
+      "score": 36.9,
       "companies": [
         "Microsoft"
       ]
@@ -379,7 +379,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.0,
+      "score": 35.9,
       "companies": []
     },
     {
@@ -396,7 +396,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.2,
+      "score": 31.1,
       "companies": []
     },
     {
@@ -419,6 +419,23 @@
       ]
     },
     {
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "desc": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "date": "2026-12-10T02:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": []
+    },
+    {
       "title": "Former product chief at X launches trust infrastructure startup called Foil",
       "desc": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
       "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
@@ -432,7 +449,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -449,7 +466,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -466,7 +483,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": [
         "Nvidia"
       ]
@@ -485,7 +502,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": [
         "OpenAI"
       ]
@@ -504,7 +521,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -538,7 +555,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": []
     },
     {
@@ -555,7 +572,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": [
         "Anthropic"
       ]
@@ -594,7 +611,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.6,
+      "score": 20.5,
       "companies": [
         "Apple",
         "Google",
@@ -615,7 +632,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": [
         "Amazon"
       ]
@@ -668,7 +685,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": [
         "Google"
       ]
@@ -687,7 +704,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -704,7 +721,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -721,7 +738,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": []
     },
     {
@@ -738,7 +755,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": []
     },
     {
@@ -755,7 +772,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": []
     },
     {
@@ -772,7 +789,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": []
     },
     {
@@ -789,7 +806,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": []
     },
     {
@@ -806,7 +823,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": [
         "xAI"
       ]
@@ -825,27 +842,8 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
-      "companies": []
-    },
-    {
-      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-      "desc": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
-      "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-      "date": "2026-12-08T20:08:46+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
       "score": 17.0,
-      "companies": [
-        "Nvidia"
-      ]
+      "companies": []
     },
     {
       "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
@@ -861,7 +859,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.5,
+      "score": 16.4,
       "companies": [
         "Apple",
         "Google"
@@ -881,7 +879,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.5,
+      "score": 16.4,
       "companies": []
     },
     {
@@ -915,7 +913,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.6,
+      "score": 11.5,
       "companies": [
         "OpenAI"
       ]
