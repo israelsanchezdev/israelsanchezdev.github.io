@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T11:00:20.849536+00:00",
+  "updated": "2026-12-10T11:30:19.167458+00:00",
   "count": 51,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 56.2,
+      "score": 56.1,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 49.5,
+      "score": 49.4,
       "companies": [
         "Meta",
         "OpenAI"
@@ -53,7 +53,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.0,
+      "score": 48.9,
       "companies": []
     },
     {
@@ -70,7 +70,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 48.6,
+      "score": 48.5,
       "companies": []
     },
     {
@@ -87,7 +87,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.3,
+      "score": 48.2,
       "companies": []
     },
     {
@@ -104,7 +104,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.2,
+      "score": 46.1,
       "companies": []
     },
     {
@@ -121,7 +121,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.2,
+      "score": 46.1,
       "companies": []
     },
     {
@@ -138,7 +138,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.2,
+      "score": 46.1,
       "companies": [
         "OpenAI"
       ]
@@ -157,7 +157,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.2,
+      "score": 46.1,
       "companies": [
         "Google"
       ]
@@ -176,7 +176,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.0,
+      "score": 42.9,
       "companies": [
         "Meta"
       ]
@@ -195,7 +195,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.3,
+      "score": 40.2,
       "companies": [
         "Nvidia"
       ]
@@ -214,7 +214,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 40.0,
+      "score": 39.9,
       "companies": [
         "Nvidia"
       ]
@@ -233,7 +233,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.9,
+      "score": 38.8,
       "companies": []
     },
     {
@@ -250,7 +250,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.8,
+      "score": 38.7,
       "companies": [
         "Anthropic"
       ]
@@ -269,7 +269,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.5,
+      "score": 38.4,
       "companies": [
         "Amazon"
       ]
@@ -288,7 +288,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 36.2,
+      "score": 36.1,
       "companies": []
     },
     {
@@ -305,7 +305,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 36.2,
+      "score": 36.1,
       "companies": [
         "OpenAI"
       ]
@@ -324,7 +324,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 36.0,
+      "score": 35.9,
       "companies": [
         "Microsoft"
       ]
@@ -343,7 +343,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.8,
+      "score": 35.7,
       "companies": []
     },
     {
@@ -360,10 +360,27 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 35.5,
+      "score": 35.4,
       "companies": [
         "Microsoft"
       ]
+    },
+    {
+      "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
+      "desc": "If you&#;x26;#;39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers they pose, and every story ends",
+      "link": "https://isc.sans.edu/diary/rss/33582",
+      "date": "2026-12-07T20:05:35+00:00",
+      "source": "SANS ISC",
+      "sources": [
+        {
+          "source": "SANS ISC",
+          "link": "https://isc.sans.edu/diary/rss/33582"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 34.4,
+      "companies": []
     },
     {
       "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
@@ -379,7 +396,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.7,
+      "score": 29.6,
       "companies": []
     },
     {
@@ -415,7 +432,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": []
     },
     {
@@ -432,7 +449,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": []
     },
     {
@@ -449,7 +466,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -466,7 +483,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -483,7 +500,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": [
         "Nvidia"
       ]
@@ -502,7 +519,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": [
         "OpenAI"
       ]
@@ -521,7 +538,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -555,7 +572,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": []
     },
     {
@@ -572,7 +589,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": [
         "Anthropic"
       ]
@@ -611,7 +628,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": [
         "Apple",
         "Google",
@@ -632,7 +649,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": [
         "Amazon"
       ]
@@ -685,7 +702,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": [
         "Google"
       ]
@@ -704,7 +721,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": []
     },
     {
@@ -721,7 +738,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -738,7 +755,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": []
     },
     {
@@ -755,7 +772,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": []
     },
     {
@@ -772,7 +789,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": []
     },
     {
@@ -789,7 +806,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": []
     },
     {
@@ -806,7 +823,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": []
     },
     {
@@ -823,7 +840,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": [
         "xAI"
       ]
@@ -842,7 +859,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.6,
+      "score": 15.5,
       "companies": []
     },
     {
@@ -859,7 +876,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": [
         "Apple",
         "Google"
@@ -879,7 +896,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": []
     },
     {
@@ -898,25 +915,6 @@
       "sev": "info",
       "score": 11.2,
       "companies": []
-    },
-    {
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "desc": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development ",
-      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "date": "2026-12-07T11:21:08+00:00",
-      "source": "MIT Tech Review",
-      "sources": [
-        {
-          "source": "MIT Tech Review",
-          "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.1,
-      "companies": [
-        "OpenAI"
-      ]
     }
   ]
 }
