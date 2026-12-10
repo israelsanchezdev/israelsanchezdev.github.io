@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T10:49:23.519323+00:00",
-  "count": 52,
+  "updated": "2026-12-10T11:00:20.849536+00:00",
+  "count": 51,
   "items": [
     {
       "title": "What Is a Prompt Injection Email Attack? Inside Two Zero-Day Phishing Campaigns Written for Your AI Assistant",
@@ -87,7 +87,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.4,
+      "score": 48.3,
       "companies": []
     },
     {
@@ -366,23 +366,6 @@
       ]
     },
     {
-      "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
-      "desc": "If you&#;x26;#;39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers they pose, and every story ends",
-      "link": "https://isc.sans.edu/diary/rss/33582",
-      "date": "2026-12-07T20:05:35+00:00",
-      "source": "SANS ISC",
-      "sources": [
-        {
-          "source": "SANS ISC",
-          "link": "https://isc.sans.edu/diary/rss/33582"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "med",
-      "score": 34.5,
-      "companies": []
-    },
-    {
       "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
       "desc": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
@@ -413,7 +396,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 23.7,
+      "score": 23.6,
       "companies": [
         "Anthropic"
       ]
@@ -555,7 +538,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -589,7 +572,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": [
         "Anthropic"
       ]
@@ -608,7 +591,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": [
         "Google",
         "Meta"
@@ -628,7 +611,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": [
         "Apple",
         "Google",
@@ -668,7 +651,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -685,7 +668,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -708,23 +691,6 @@
       ]
     },
     {
-      "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
-      "desc": "The deliberately rude Ex-Bot is meant to stop you from contacting a former flame. Could it help me move on?",
-      "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
-      "date": "2026-12-09T11:45:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 18.2,
-      "companies": []
-    },
-    {
       "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
       "desc": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tas",
       "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
@@ -739,6 +705,23 @@
       "cat": "Model Releases",
       "sev": "info",
       "score": 18.2,
+      "companies": []
+    },
+    {
+      "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
+      "desc": "The deliberately rude Ex-Bot is meant to stop you from contacting a former flame. Could it help me move on?",
+      "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+      "date": "2026-12-09T11:45:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.1,
       "companies": []
     },
     {
@@ -913,7 +896,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.3,
+      "score": 11.2,
       "companies": []
     },
     {
