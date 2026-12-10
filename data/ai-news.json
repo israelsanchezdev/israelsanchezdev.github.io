@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T02:30:20.112812+00:00",
+  "updated": "2026-12-10T03:00:23.353452+00:00",
   "count": 51,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 57.6,
+      "score": 57.5,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 50.9,
+      "score": 50.8,
       "companies": [
         "Meta",
         "OpenAI"
@@ -53,7 +53,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.4,
+      "score": 50.3,
       "companies": []
     },
     {
@@ -70,7 +70,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 50.0,
+      "score": 49.9,
       "companies": []
     },
     {
@@ -104,7 +104,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.6,
+      "score": 47.5,
       "companies": []
     },
     {
@@ -121,7 +121,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.6,
+      "score": 47.5,
       "companies": []
     },
     {
@@ -138,7 +138,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.6,
+      "score": 47.5,
       "companies": [
         "OpenAI"
       ]
@@ -157,7 +157,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.6,
+      "score": 47.5,
       "companies": [
         "Google"
       ]
@@ -176,7 +176,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.4,
+      "score": 44.3,
       "companies": [
         "Meta"
       ]
@@ -195,7 +195,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 41.7,
+      "score": 41.6,
       "companies": [
         "Nvidia"
       ]
@@ -214,7 +214,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 41.4,
+      "score": 41.3,
       "companies": [
         "Nvidia"
       ]
@@ -233,7 +233,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.3,
+      "score": 40.2,
       "companies": []
     },
     {
@@ -250,7 +250,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.2,
+      "score": 40.1,
       "companies": [
         "Anthropic"
       ]
@@ -269,7 +269,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.9,
+      "score": 39.8,
       "companies": [
         "Amazon"
       ]
@@ -288,7 +288,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 37.6,
+      "score": 37.5,
       "companies": []
     },
     {
@@ -305,7 +305,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 37.6,
+      "score": 37.5,
       "companies": [
         "OpenAI"
       ]
@@ -343,7 +343,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.2,
+      "score": 37.1,
       "companies": []
     },
     {
@@ -360,7 +360,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 36.9,
+      "score": 36.8,
       "companies": [
         "Microsoft"
       ]
@@ -379,7 +379,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.9,
+      "score": 35.8,
       "companies": []
     },
     {
@@ -396,7 +396,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.1,
+      "score": 31.0,
       "companies": []
     },
     {
@@ -413,7 +413,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 25.1,
+      "score": 25.0,
       "companies": [
         "Anthropic"
       ]
@@ -432,7 +432,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": []
     },
     {
@@ -449,7 +449,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -466,7 +466,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -483,7 +483,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": [
         "Nvidia"
       ]
@@ -502,7 +502,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": [
         "OpenAI"
       ]
@@ -521,7 +521,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": []
     },
     {
@@ -538,7 +538,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": []
     },
     {
@@ -555,7 +555,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -591,7 +591,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.6,
+      "score": 20.5,
       "companies": [
         "Google",
         "Meta"
@@ -632,7 +632,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": [
         "Amazon"
       ]
@@ -651,7 +651,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -668,7 +668,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": []
     },
     {
@@ -685,27 +685,10 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": [
         "Google"
       ]
-    },
-    {
-      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-      "desc": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tas",
-      "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-      "date": "2026-12-09T12:00:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 19.6,
-      "companies": []
     },
     {
       "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
@@ -725,6 +708,23 @@
       "companies": []
     },
     {
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "desc": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tas",
+      "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "date": "2026-12-09T12:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 19.5,
+      "companies": []
+    },
+    {
       "title": "Why Is This Fingerprinting Script Creating Bioweapons?",
       "desc": "Preamble I've always had a fascination with reverse-engineering browser fingerprinting scripts. Most of my time has been spent looking at the usual suspects (popular fingerprinting libraries like FingerprintJS and more sophisticated script ... (report_number: 8569)",
       "link": "https://nullpt.rs/fingerprinting-bioweapons",
@@ -738,7 +738,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -755,7 +755,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -772,7 +772,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -789,7 +789,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -806,7 +806,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -823,7 +823,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": [
         "xAI"
       ]
@@ -842,7 +842,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -859,7 +859,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": [
         "Apple",
         "Google"
@@ -879,7 +879,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -896,7 +896,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.7,
+      "score": 12.6,
       "companies": []
     },
     {
@@ -913,7 +913,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.5,
+      "score": 11.4,
       "companies": [
         "OpenAI"
       ]
