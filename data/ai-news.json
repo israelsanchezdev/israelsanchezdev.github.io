@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T22:30:22.779547+00:00",
-  "count": 53,
+  "updated": "2026-12-10T23:00:21.991498+00:00",
+  "count": 54,
   "items": [
     {
       "title": "What Is a Prompt Injection Email Attack? Inside Two Zero-Day Phishing Campaigns Written for Your AI Assistant",
@@ -17,6 +17,23 @@
       "cat": "AI Security",
       "sev": "crit",
       "score": 54.2,
+      "companies": []
+    },
+    {
+      "title": "Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks",
+      "desc": "As AI-powered hacks run roughshod, experts pointed to years of technical debt while Democrats decried the Trump administration’s pullback on AI safety and workforce purges. The post Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks appeared first on Cy",
+      "link": "https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/",
+      "date": "2026-12-10T22:56:15+00:00",
+      "source": "CyberScoop",
+      "sources": [
+        {
+          "source": "CyberScoop",
+          "link": "https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 52.0,
       "companies": []
     },
     {
@@ -53,7 +70,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.1,
+      "score": 47.0,
       "companies": []
     },
     {
@@ -87,7 +104,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.4,
+      "score": 46.3,
       "companies": []
     },
     {
@@ -176,7 +193,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.9,
+      "score": 41.8,
       "companies": [
         "Amazon"
       ]
@@ -195,7 +212,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.4,
+      "score": 38.3,
       "companies": [
         "Nvidia"
       ]
@@ -233,7 +250,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.9,
+      "score": 36.8,
       "companies": [
         "Anthropic"
       ]
@@ -288,7 +305,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.9,
+      "score": 33.8,
       "companies": []
     },
     {
@@ -324,7 +341,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.4,
+      "score": 31.3,
       "companies": []
     },
     {
@@ -341,7 +358,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.8,
+      "score": 27.7,
       "companies": []
     },
     {
@@ -358,7 +375,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": [
         "Nvidia"
       ]
@@ -377,7 +394,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": [
         "Google"
       ]
@@ -396,7 +413,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": [
         "Nvidia"
       ]
@@ -415,7 +432,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -432,7 +449,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -449,7 +466,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": [
         "Google"
       ]
@@ -468,7 +485,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": [
         "Google"
       ]
@@ -487,7 +504,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -504,7 +521,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -541,7 +558,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.6,
+      "score": 20.5,
       "companies": []
     },
     {
@@ -558,7 +575,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": []
     },
     {
@@ -575,7 +592,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -592,7 +609,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -609,7 +626,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -626,7 +643,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -643,27 +660,10 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Nvidia"
       ]
-    },
-    {
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "desc": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "date": "2026-12-09T21:17:22+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 17.8,
-      "companies": []
     },
     {
       "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
@@ -685,6 +685,23 @@
       ]
     },
     {
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "desc": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "date": "2026-12-09T21:17:22+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 17.7,
+      "companies": []
+    },
+    {
       "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
       "desc": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
       "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
@@ -698,7 +715,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": []
     },
     {
@@ -715,7 +732,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -732,7 +749,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": [
         "Anthropic"
       ]
@@ -751,7 +768,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.2,
+      "score": 17.1,
       "companies": [
         "Google",
         "Meta"
@@ -771,7 +788,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.2,
+      "score": 17.1,
       "companies": [
         "Apple",
         "Google",
@@ -792,7 +809,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": [
         "Amazon"
       ]
@@ -811,7 +828,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": []
     },
     {
@@ -828,7 +845,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": []
     },
     {
@@ -930,7 +947,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": [
         "Apple",
         "Google"
@@ -950,7 +967,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": []
     }
   ]
