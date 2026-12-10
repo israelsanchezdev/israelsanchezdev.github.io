@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T13:30:22.458923+00:00",
+  "updated": "2026-12-10T14:00:24.463319+00:00",
   "count": 51,
   "items": [
     {
@@ -53,7 +53,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.6,
+      "score": 48.5,
       "companies": []
     },
     {
@@ -87,7 +87,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.9,
+      "score": 47.8,
       "companies": []
     },
     {
@@ -176,7 +176,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 42.6,
+      "score": 42.5,
       "companies": [
         "Meta"
       ]
@@ -195,7 +195,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.9,
+      "score": 39.8,
       "companies": [
         "Nvidia"
       ]
@@ -233,12 +233,12 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.5,
+      "score": 38.4,
       "companies": []
     },
     {
       "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
-      "desc": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.",
+      "desc": "Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you're not looking.",
       "link": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
       "date": "2026-12-09T15:41:45+00:00",
       "source": "Dark Reading",
@@ -250,7 +250,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.4,
+      "score": 38.3,
       "companies": [
         "Anthropic"
       ]
@@ -269,7 +269,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.1,
+      "score": 38.0,
       "companies": [
         "Amazon"
       ]
@@ -324,7 +324,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 35.6,
+      "score": 35.5,
       "companies": [
         "Microsoft"
       ]
@@ -343,7 +343,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.4,
+      "score": 35.3,
       "companies": []
     },
     {
@@ -379,12 +379,12 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.1,
+      "score": 34.0,
       "companies": []
     },
     {
       "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
-      "desc": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.",
+      "desc": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
       "date": "2026-12-09T21:14:07+00:00",
       "source": "Dark Reading",
@@ -396,7 +396,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.3,
+      "score": 29.2,
       "companies": []
     },
     {
@@ -413,7 +413,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 23.2,
+      "score": 23.1,
       "companies": [
         "Anthropic"
       ]
@@ -432,7 +432,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": []
     },
     {
@@ -449,7 +449,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": []
     },
     {
@@ -466,7 +466,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": []
     },
     {
@@ -483,7 +483,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": []
     },
     {
@@ -500,7 +500,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": []
     },
     {
@@ -517,27 +517,10 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": [
         "Nvidia"
       ]
-    },
-    {
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "desc": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "date": "2026-12-09T21:17:22+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 19.3,
-      "companies": []
     },
     {
       "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
@@ -559,6 +542,23 @@
       ]
     },
     {
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "desc": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "date": "2026-12-09T21:17:22+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 19.2,
+      "companies": []
+    },
+    {
       "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
       "desc": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
       "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
@@ -572,7 +572,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -589,7 +589,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -606,7 +606,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": [
         "Anthropic"
       ]
@@ -625,7 +625,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": [
         "Google",
         "Meta"
@@ -645,7 +645,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": [
         "Apple",
         "Google",
@@ -666,7 +666,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": [
         "Amazon"
       ]
@@ -685,7 +685,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
@@ -702,7 +702,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": []
     },
     {
@@ -719,27 +719,10 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": [
         "Google"
       ]
-    },
-    {
-      "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
-      "desc": "The deliberately rude Ex-Bot is meant to stop you from contacting a former flame. Could it help me move on?",
-      "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
-      "date": "2026-12-09T11:45:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 17.7,
-      "companies": []
     },
     {
       "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
@@ -756,6 +739,23 @@
       "cat": "Model Releases",
       "sev": "info",
       "score": 17.7,
+      "companies": []
+    },
+    {
+      "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
+      "desc": "The deliberately rude Ex-Bot is meant to stop you from contacting a former flame. Could it help me move on?",
+      "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+      "date": "2026-12-09T11:45:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 17.6,
       "companies": []
     },
     {
@@ -876,7 +876,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": [
         "Apple",
         "Google"
@@ -896,7 +896,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": []
     },
     {
@@ -913,7 +913,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.8,
+      "score": 10.7,
       "companies": []
     }
   ]
