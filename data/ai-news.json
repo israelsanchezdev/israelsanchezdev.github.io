@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T20:30:17.886029+00:00",
+  "updated": "2026-12-11T21:00:23.868023+00:00",
   "count": 41,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.4,
+      "score": 48.3,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 43.9,
+      "score": 43.8,
       "companies": [
         "Meta",
         "OpenAI"
@@ -53,7 +53,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.4,
+      "score": 43.3,
       "companies": []
     },
     {
@@ -70,7 +70,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 43.0,
+      "score": 42.9,
       "companies": []
     },
     {
@@ -91,6 +91,23 @@
       "companies": []
     },
     {
+      "title": "SpaceX is building a 64-foot wall around its data centers. Will it stop complaints?",
+      "desc": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "date": "2026-12-11T20:57:05+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "med",
+      "score": 42.0,
+      "companies": []
+    },
+    {
       "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
       "desc": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
       "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
@@ -104,7 +121,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.2,
+      "score": 38.1,
       "companies": [
         "Amazon"
       ]
@@ -123,7 +140,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 34.7,
+      "score": 34.6,
       "companies": [
         "Nvidia"
       ]
@@ -142,7 +159,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 34.4,
+      "score": 34.3,
       "companies": [
         "Nvidia"
       ]
@@ -161,7 +178,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.2,
+      "score": 33.1,
       "companies": [
         "Anthropic"
       ]
@@ -180,7 +197,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 30.2,
+      "score": 30.1,
       "companies": []
     },
     {
@@ -214,7 +231,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.1,
+      "score": 24.0,
       "companies": []
     },
     {
@@ -248,7 +265,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -265,7 +282,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -299,7 +316,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -335,7 +352,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": [
         "Nvidia"
       ]
@@ -354,7 +371,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": [
         "Nvidia"
       ]
@@ -392,7 +409,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": [
         "Google"
       ]
@@ -411,7 +428,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": [
         "Nvidia"
       ]
@@ -430,7 +447,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -447,7 +464,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": []
     },
     {
@@ -464,7 +481,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": [
         "Google"
       ]
@@ -483,7 +500,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": [
         "Google"
       ]
@@ -536,7 +553,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": [
         "Anthropic",
         "Nvidia"
@@ -556,7 +573,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -590,7 +607,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -607,7 +624,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -624,7 +641,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -641,7 +658,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -658,7 +675,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": [
         "Nvidia"
       ]
@@ -677,7 +694,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": [
         "OpenAI"
       ]
@@ -696,24 +713,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-      "desc": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-      "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-      "date": "2026-12-09T20:53:13+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": []
     },
     {
@@ -730,7 +730,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": []
     }
   ]
