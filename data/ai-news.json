@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T19:30:18.801261+00:00",
-  "count": 42,
+  "updated": "2026-12-11T20:00:24.209506+00:00",
+  "count": 41,
   "items": [
     {
       "title": "Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.6,
+      "score": 48.5,
       "companies": []
     },
     {
@@ -53,7 +53,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.6,
+      "score": 43.5,
       "companies": []
     },
     {
@@ -87,7 +87,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 42.9,
+      "score": 42.8,
       "companies": []
     },
     {
@@ -104,7 +104,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.4,
+      "score": 38.3,
       "companies": [
         "Amazon"
       ]
@@ -123,7 +123,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 34.9,
+      "score": 34.8,
       "companies": [
         "Nvidia"
       ]
@@ -161,7 +161,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.4,
+      "score": 33.3,
       "companies": [
         "Anthropic"
       ]
@@ -180,27 +180,8 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 30.4,
+      "score": 30.3,
       "companies": []
-    },
-    {
-      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-      "desc": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-      "date": "2026-12-08T19:44:47+00:00",
-      "source": "Ars Technica",
-      "sources": [
-        {
-          "source": "Ars Technica",
-          "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
-        }
-      ],
-      "cat": "AI Safety",
-      "sev": "med",
-      "score": 30.0,
-      "companies": [
-        "Microsoft"
-      ]
     },
     {
       "title": "At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI",
@@ -216,7 +197,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.9,
+      "score": 27.8,
       "companies": []
     },
     {
@@ -233,7 +214,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.3,
+      "score": 24.2,
       "companies": []
     },
     {
@@ -250,7 +231,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": []
     },
     {
@@ -284,7 +265,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -301,7 +282,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -318,7 +299,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": []
     },
     {
@@ -335,7 +316,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": [
         "Nvidia"
       ]
@@ -392,7 +373,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": [
         "Nvidia"
       ]
@@ -411,7 +392,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": [
         "Google"
       ]
@@ -430,7 +411,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": [
         "Nvidia"
       ]
@@ -449,7 +430,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": []
     },
     {
@@ -466,7 +447,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -483,7 +464,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Google"
       ]
@@ -502,7 +483,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": [
         "Google"
       ]
@@ -521,7 +502,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": []
     },
     {
@@ -538,7 +519,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": []
     },
     {
@@ -575,7 +556,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": []
     },
     {
@@ -592,7 +573,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -609,7 +590,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -626,7 +607,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -643,7 +624,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -660,7 +641,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -677,27 +658,10 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": [
         "Nvidia"
       ]
-    },
-    {
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "desc": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "date": "2026-12-09T21:17:22+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 14.3,
-      "companies": []
     },
     {
       "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
@@ -719,6 +683,23 @@
       ]
     },
     {
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "desc": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "date": "2026-12-09T21:17:22+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 14.2,
+      "companies": []
+    },
+    {
       "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
       "desc": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
       "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
@@ -732,7 +713,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": []
     },
     {
@@ -749,7 +730,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": []
     }
   ]
