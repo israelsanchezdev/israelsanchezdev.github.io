@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T16:00:22.760880+00:00",
+  "updated": "2026-12-11T16:30:19.607913+00:00",
   "count": 42,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.2,
+      "score": 49.1,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 44.6,
+      "score": 44.5,
       "companies": [
         "Meta",
         "OpenAI"
@@ -53,7 +53,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.2,
+      "score": 44.1,
       "companies": []
     },
     {
@@ -70,7 +70,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 43.7,
+      "score": 43.6,
       "companies": []
     },
     {
@@ -87,7 +87,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.5,
+      "score": 43.4,
       "companies": []
     },
     {
@@ -104,7 +104,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.0,
+      "score": 38.9,
       "companies": [
         "Amazon"
       ]
@@ -142,7 +142,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 35.1,
+      "score": 35.0,
       "companies": [
         "Nvidia"
       ]
@@ -197,7 +197,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 30.6,
+      "score": 30.5,
       "companies": [
         "Microsoft"
       ]
@@ -216,7 +216,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.5,
+      "score": 28.4,
       "companies": []
     },
     {
@@ -233,7 +233,41 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.9,
+      "score": 24.8,
+      "companies": []
+    },
+    {
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "desc": "Heat pump startup Karman Industries landed a massive $320 million Series B after pivoting to data center cooling.",
+      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "date": "2026-12-11T16:10:27+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": []
+    },
+    {
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "desc": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "date": "2026-12-11T16:05:06+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
       "companies": []
     },
     {
@@ -250,7 +284,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
       "companies": []
     },
     {
@@ -267,7 +301,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.6,
+      "score": 20.5,
       "companies": []
     },
     {
@@ -284,7 +318,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": [
         "Nvidia"
       ]
@@ -303,7 +337,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": [
         "Nvidia"
       ]
@@ -322,7 +356,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": [
         "Nvidia"
       ]
@@ -341,7 +375,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": [
         "Nvidia"
       ]
@@ -360,7 +394,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": [
         "Google"
       ]
@@ -379,7 +413,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": [
         "Nvidia"
       ]
@@ -398,27 +432,8 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
-    },
-    {
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "desc": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "date": "2026-12-10T18:49:39+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 18.5,
-      "companies": [
-        "Google"
-      ]
     },
     {
       "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
@@ -438,6 +453,25 @@
       "companies": []
     },
     {
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "desc": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "date": "2026-12-10T18:49:39+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.4,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
       "title": "Instinct brings its AI agent to Google Messages with RCS support",
       "desc": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
       "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
@@ -451,7 +485,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": [
         "Google"
       ]
@@ -470,7 +504,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -487,7 +521,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -504,7 +538,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": [
         "Anthropic",
         "Nvidia"
@@ -524,7 +558,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": []
     },
     {
@@ -541,7 +575,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": []
     },
     {
@@ -558,7 +592,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": []
     },
     {
@@ -575,7 +609,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": []
     },
     {
@@ -592,7 +626,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -609,7 +643,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -626,7 +660,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": [
         "Nvidia"
       ]
@@ -645,7 +679,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -662,7 +696,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": [
         "OpenAI"
       ]
@@ -681,44 +715,8 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.8,
-      "companies": []
-    },
-    {
-      "title": "AI’s Jevons paradox may be losing steam",
-      "desc": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
-      "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-      "date": "2026-12-09T20:04:30+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
       "score": 14.7,
       "companies": []
-    },
-    {
-      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-      "desc": "Anthropic is also releasing a curated page of public artifacts.",
-      "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-      "date": "2026-12-09T19:00:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.5,
-      "companies": [
-        "Anthropic"
-      ]
     },
     {
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
@@ -734,7 +732,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": []
     },
     {
@@ -751,7 +749,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.2,
+      "score": 10.1,
       "companies": []
     }
   ]
