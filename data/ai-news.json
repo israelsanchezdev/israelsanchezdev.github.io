@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T04:22:44.198653+00:00",
+  "updated": "2026-12-11T04:30:22.363872+00:00",
   "count": 42,
   "items": [
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 46.6,
+      "score": 46.5,
       "companies": [
         "Meta",
         "OpenAI"
@@ -70,7 +70,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 45.7,
+      "score": 45.6,
       "companies": []
     },
     {
@@ -142,7 +142,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 37.1,
+      "score": 37.0,
       "companies": [
         "Nvidia"
       ]
@@ -197,7 +197,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 32.6,
+      "score": 32.5,
       "companies": [
         "Microsoft"
       ]
@@ -269,7 +269,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": [
         "Nvidia"
       ]
@@ -288,7 +288,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": [
         "Nvidia"
       ]
@@ -470,7 +470,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": [
         "Anthropic",
         "Nvidia"
@@ -598,25 +598,6 @@
       ]
     },
     {
-      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-      "desc": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
-      "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-      "date": "2026-12-09T21:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 16.8,
-      "companies": [
-        "OpenAI"
-      ]
-    },
-    {
       "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
       "desc": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
       "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
@@ -634,6 +615,25 @@
       "companies": []
     },
     {
+      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+      "desc": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+      "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+      "date": "2026-12-09T21:00:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 16.7,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
       "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
       "desc": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
       "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
@@ -647,7 +647,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -741,7 +741,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": []
     },
     {
