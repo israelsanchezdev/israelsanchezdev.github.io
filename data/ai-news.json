@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T22:00:23.168129+00:00",
-  "count": 58,
+  "updated": "2026-12-11T22:30:20.587077+00:00",
+  "count": 59,
   "items": [
     {
       "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.3,
+      "score": 48.2,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.2,
+      "score": 48.1,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 43.6,
+      "score": 43.5,
       "companies": [
         "Meta",
         "OpenAI"
@@ -70,7 +70,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.2,
+      "score": 43.1,
       "companies": []
     },
     {
@@ -87,7 +87,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 42.7,
+      "score": 42.6,
       "companies": []
     },
     {
@@ -104,7 +104,24 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 42.5,
+      "score": 42.4,
+      "companies": []
+    },
+    {
+      "title": "Trump memo directs agencies to improve security with AI ‘wherever possible’",
+      "desc": "The directive comes as AI-fueled cybersecurity threats stoke fears in the public and private sectors. The post Trump memo directs agencies to improve security with AI ‘wherever possible’ appeared first on CyberScoop .",
+      "link": "https://fedscoop.com/trump-memo-agency-ai-security-threats-si/",
+      "date": "2026-12-11T22:09:35+00:00",
+      "source": "CyberScoop",
+      "sources": [
+        {
+          "source": "CyberScoop",
+          "link": "https://fedscoop.com/trump-memo-agency-ai-security-threats-si/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 41.9,
       "companies": []
     },
     {
@@ -121,7 +138,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 41.8,
+      "score": 41.7,
       "companies": []
     },
     {
@@ -138,7 +155,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.3,
+      "score": 38.2,
       "companies": []
     },
     {
@@ -155,7 +172,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.0,
+      "score": 37.9,
       "companies": [
         "Amazon"
       ]
@@ -193,7 +210,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 34.1,
+      "score": 34.0,
       "companies": [
         "Nvidia"
       ]
@@ -231,7 +248,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.3,
+      "score": 28.2,
       "companies": []
     },
     {
@@ -248,7 +265,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.5,
+      "score": 27.4,
       "companies": []
     },
     {
@@ -265,7 +282,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.9,
+      "score": 23.8,
       "companies": []
     },
     {
@@ -282,7 +299,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.3,
+      "score": 22.2,
       "companies": []
     },
     {
@@ -299,7 +316,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.3,
+      "score": 22.2,
       "companies": []
     },
     {
@@ -316,7 +333,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.3,
+      "score": 22.2,
       "companies": []
     },
     {
@@ -333,7 +350,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.3,
+      "score": 22.2,
       "companies": []
     },
     {
@@ -350,7 +367,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.3,
+      "score": 22.2,
       "companies": [
         "OpenAI"
       ]
@@ -369,7 +386,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.3,
+      "score": 22.2,
       "companies": []
     },
     {
@@ -386,7 +403,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.3,
+      "score": 22.2,
       "companies": []
     },
     {
@@ -403,7 +420,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.3,
+      "score": 22.2,
       "companies": []
     },
     {
@@ -420,7 +437,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -437,7 +454,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": []
     },
     {
@@ -454,7 +471,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": []
     },
     {
@@ -471,7 +488,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": []
     },
     {
@@ -488,7 +505,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -505,7 +522,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": [
         "Nvidia"
       ]
@@ -524,7 +541,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
@@ -541,7 +558,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
@@ -558,7 +575,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
@@ -575,7 +592,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
@@ -592,7 +609,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
@@ -609,7 +626,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": [
         "Nvidia"
       ]
@@ -628,7 +645,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": [
         "Nvidia"
       ]
@@ -647,7 +664,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Nvidia"
       ]
@@ -666,7 +683,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Google"
       ]
@@ -685,7 +702,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": [
         "Nvidia"
       ]
@@ -704,27 +721,8 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
-    },
-    {
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "desc": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "date": "2026-12-10T18:49:39+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 17.5,
-      "companies": [
-        "Google"
-      ]
     },
     {
       "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
@@ -744,6 +742,25 @@
       "companies": []
     },
     {
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "desc": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "date": "2026-12-10T18:49:39+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 17.4,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
       "title": "Instinct brings its AI agent to Google Messages with RCS support",
       "desc": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
       "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
@@ -757,7 +774,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": [
         "Google"
       ]
@@ -776,7 +793,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -793,7 +810,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -810,7 +827,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": [
         "Anthropic",
         "Nvidia"
@@ -830,7 +847,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": []
     },
     {
@@ -847,7 +864,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.5,
+      "score": 16.4,
       "companies": []
     },
     {
@@ -864,7 +881,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": []
     },
     {
@@ -881,7 +898,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -898,7 +915,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -915,7 +932,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -932,7 +949,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": []
     },
     {
@@ -949,7 +966,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": []
     },
     {
@@ -966,7 +983,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": [
         "Nvidia"
       ]
@@ -985,7 +1002,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": []
     },
     {
@@ -1002,7 +1019,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": [
         "OpenAI"
       ]
@@ -1021,7 +1038,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 12.8,
+      "score": 12.7,
       "companies": []
     }
   ]
