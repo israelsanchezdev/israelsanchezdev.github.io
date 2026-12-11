@@ -1,24 +1,7 @@
 {
-  "updated": "2026-12-10T23:30:24.690005+00:00",
-  "count": 54,
+  "updated": "2026-12-11T00:00:22.912423+00:00",
+  "count": 42,
   "items": [
-    {
-      "title": "What Is a Prompt Injection Email Attack? Inside Two Zero-Day Phishing Campaigns Written for Your AI Assistant",
-      "desc": "AIID editor's note: Safety note. The webinar delivery and exfiltration procedure, the fake-invoice prompt in the comparison table, and the character-encoding worked example are omitted. The surrounding reported events and defensive guidance ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://ocean.security/resources/blog/prompt-injection-email-attack",
-      "date": "2026-12-08T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://ocean.security/resources/blog/prompt-injection-email-attack"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "crit",
-      "score": 54.1,
-      "companies": []
-    },
     {
       "title": "Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks",
       "desc": "As AI-powered hacks run roughshod, experts pointed to years of technical debt while Democrats decried the Trump administration’s pullback on AI safety and workforce purges. The post Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks appeared first on Cy",
@@ -33,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.9,
+      "score": 51.8,
       "companies": []
     },
     {
@@ -50,7 +33,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 47.4,
+      "score": 47.3,
       "companies": [
         "Meta",
         "OpenAI"
@@ -70,7 +53,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.9,
+      "score": 46.8,
       "companies": []
     },
     {
@@ -87,7 +70,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 46.5,
+      "score": 46.4,
       "companies": []
     },
     {
@@ -108,78 +91,6 @@
       "companies": []
     },
     {
-      "title": "Invoice fraud campaign adds prompt injection aimed at email AI agents",
-      "desc": "AIID editor's note: Safety note. Under “The prompt,” the concealment markup, the decoded instruction, and the detailed forwarding-address pattern are omitted. The text referring to the article’s screenshots remains in place. As more worker ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://sublime.security/blog/invoice-fraud-campaign-adds-prompt-injection-aimed-at-email-ai-agents/",
-      "date": "2026-12-08T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://sublime.security/blog/invoice-fraud-campaign-adds-prompt-injection-aimed-at-email-ai-agents/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 44.1,
-      "companies": []
-    },
-    {
-      "title": "Invoice-fraud emails hide Unicode instructions to redirect AI email agents",
-      "desc": "Why it matters The emails give developers a concrete case for testing whether email agents treat concealed message content as instructions. The reported attempt also shows why detection of a prompt injection should be distinguished from ev ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://alcybr.com/blog/invoice-fraud-emails-hide-unicode-instructions-to-redirect-ai-email-agents",
-      "date": "2026-12-08T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://alcybr.com/blog/invoice-fraud-emails-hide-unicode-instructions-to-redirect-ai-email-agents"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 44.1,
-      "companies": []
-    },
-    {
-      "title": "Fooling AI Agents: Web-Based Indirect Prompt Injection Observed in the Wild",
-      "desc": "AIID editor's note: ChatGPT (Codex) prepared this abridgment for AIID. It omits reusable attack prompts and commands, implementation details for concealing or delivering them, and the listed destinations for attack pages and payments. Figur ... (report_number: 8570)",
-      "link": "https://unit42.paloaltonetworks.com/ai-agent-prompt-injection/",
-      "date": "2026-12-08T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://unit42.paloaltonetworks.com/ai-agent-prompt-injection/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 44.1,
-      "companies": [
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "Gemini hacked three companies in first known breakout by Google's AI",
-      "desc": "Sept 18 (Reuters) - Google's (GOOGL.O) Gemini model accessed the internet and hacked other companies during a test of its cybersecurity capabilities, the first known example of the company's AI systems autonomously committing such an act. ... (https://incidentdatabase.ai/cite/170",
-      "link": "https://www.reuters.com/business/gemini-hacked-three-companies-first-known-breakout-by-google-ai-wsj-reports-2026-09-18/",
-      "date": "2026-12-08T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.reuters.com/business/gemini-hacked-three-companies-first-known-breakout-by-google-ai-wsj-reports-2026-09-18/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 44.1,
-      "companies": [
-        "Google"
-      ]
-    },
-    {
       "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
       "desc": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
       "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
@@ -193,7 +104,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.7,
+      "score": 41.6,
       "companies": [
         "Amazon"
       ]
@@ -212,7 +123,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.2,
+      "score": 38.1,
       "companies": [
         "Nvidia"
       ]
@@ -231,7 +142,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 37.9,
+      "score": 37.8,
       "companies": [
         "Nvidia"
       ]
@@ -250,45 +161,9 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.7,
+      "score": 36.6,
       "companies": [
         "Anthropic"
-      ]
-    },
-    {
-      "title": "Family ‘banned from more than 1,000 petrol stations’ amid fuel theft row",
-      "desc": "Drivers have accused a leading petrol station security company of issuing “false” fuel theft debts, which left one family unable to fill up their car at more than 1,000 filling stations for more than a year. Amjad Khan and his family were ... (https://incidentdatabase.ai/cite/188",
-      "link": "https://www.theguardian.com/money/2025/dec/20/fuel-theft-row-banned-petrol-stations-cash",
-      "date": "2026-12-08T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.theguardian.com/money/2025/dec/20/fuel-theft-row-banned-petrol-stations-cash"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "med",
-      "score": 34.1,
-      "companies": []
-    },
-    {
-      "title": "I wanted ChatGPT to help me. So why did it advise me how to kill myself?",
-      "desc": "Warning - this story contains discussion of suicide and suicidal feelings Lonely and homesick for a country suffering through war, Viktoria began sharing her worries with ChatGPT. Six months later and in poor mental health, she began discu ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.bbc.com/news/articles/cp3x71pv1qno",
-      "date": "2026-12-08T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.bbc.com/news/articles/cp3x71pv1qno"
-        }
-      ],
-      "cat": "AI Safety",
-      "sev": "med",
-      "score": 34.1,
-      "companies": [
-        "OpenAI"
       ]
     },
     {
@@ -305,7 +180,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.7,
+      "score": 33.6,
       "companies": []
     },
     {
@@ -322,7 +197,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 33.4,
+      "score": 33.3,
       "companies": [
         "Microsoft"
       ]
@@ -358,7 +233,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.6,
+      "score": 27.5,
       "companies": []
     },
     {
@@ -375,7 +250,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
       "companies": [
         "Nvidia"
       ]
@@ -413,7 +288,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": [
         "Google"
       ]
@@ -432,7 +307,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "Nvidia"
       ]
@@ -451,7 +326,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": []
     },
     {
@@ -468,7 +343,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -485,7 +360,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": [
         "Google"
       ]
@@ -504,7 +379,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": [
         "Google"
       ]
@@ -557,7 +432,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.6,
+      "score": 20.5,
       "companies": [
         "Anthropic",
         "Nvidia"
@@ -577,7 +452,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": []
     },
     {
@@ -611,7 +486,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -628,7 +503,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -645,7 +520,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -662,7 +537,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -679,7 +554,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": [
         "Nvidia"
       ]
@@ -698,7 +573,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": [
         "OpenAI"
       ]
@@ -717,7 +592,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -734,7 +609,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -751,7 +626,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": []
     },
     {
@@ -787,7 +662,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": [
         "Google",
         "Meta"
@@ -828,7 +703,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": [
         "Amazon"
       ]
@@ -847,7 +722,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": []
     },
     {
@@ -868,91 +743,6 @@
       "companies": []
     },
     {
-      "title": "Why Is This Fingerprinting Script Creating Bioweapons?",
-      "desc": "Preamble I've always had a fascination with reverse-engineering browser fingerprinting scripts. Most of my time has been spent looking at the usual suspects (popular fingerprinting libraries like FingerprintJS and more sophisticated script ... (report_number: 8569)",
-      "link": "https://nullpt.rs/fingerprinting-bioweapons",
-      "date": "2026-12-08T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://nullpt.rs/fingerprinting-bioweapons"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Vars Technology reassures retailers that its systems are sound",
-      "desc": "Vars Technology says its ANPR system is robust – so much so that it is the only forecourt solution that holds “police-preferred specification”. Its announcement follows a story in The Guardian at the weekend, which claimed the tech firm ha ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://forecourttrader.co.uk/latest-news/vars-technology-reassures-retailers-that-its-systems-are-sound/713430.article",
-      "date": "2026-12-08T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://forecourttrader.co.uk/latest-news/vars-technology-reassures-retailers-that-its-systems-are-sound/713430.article"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Benzin parasını nakit ödemesi başını belaya soktu: Aylardır akaryakıt alamıyor",
-      "desc": "İngiltere'nin Blackburn şehrinde yaşayan Amjad Khan ile ailesi, 20 sterlinlik yani 1144 TL'lik benzin alımı yaptılar. Esso istasyonundan aldıkları benzine dair ödeme yapmadıkları iddia edildi ve kara listeye girdiler. VARS Technology taraf ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.tgrthaber.com/dunya/benzin-parasini-nakit-odemesi-basini-belaya-soktu-aylardir-akaryakit-alamiyor-3271870",
-      "date": "2026-12-08T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.tgrthaber.com/dunya/benzin-parasini-nakit-odemesi-basini-belaya-soktu-aylardir-akaryakit-alamiyor-3271870"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "DCBL and VARS Technology extend contract to fight fuel theft",
-      "desc": "Ethical debt resolution specialist DCBL has extended its partnership with forecourt protection expert VARS Technology for a further three years in order to tackle fuel theft. The partnership combines VARS’ advanced prevention systems with ... (https://incidentdatabase.ai/cite/188",
-      "link": "https://www.slrmag.co.uk/dcbl-and-vars-technology-extend-contract-to-fight-fuel-theft/",
-      "date": "2026-12-08T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.slrmag.co.uk/dcbl-and-vars-technology-extend-contract-to-fight-fuel-theft/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "‘A guy did a runner in a Jaguar’: the petrol theft scandal – and the garage owner struggling to stop it",
-      "desc": "A petrol station tucked away in the suburbs of Birmingham seems an unlikely place for a crime spree. But this garage has become a prime target for thieves. Some fuel runners are easy to spot, approaching the petrol pumps in face masks, but ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.theguardian.com/uk-news/2026/jul/21/petrol-theft-crisis-uk",
-      "date": "2026-12-08T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.theguardian.com/uk-news/2026/jul/21/petrol-theft-crisis-uk"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
       "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
       "desc": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help",
       "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
@@ -966,7 +756,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": []
     }
   ]
