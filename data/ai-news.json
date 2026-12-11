@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T18:30:23.745575+00:00",
-  "count": 41,
+  "updated": "2026-12-11T19:00:26.664143+00:00",
+  "count": 42,
   "items": [
     {
       "title": "Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks",
@@ -33,7 +33,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 44.2,
+      "score": 44.1,
       "companies": [
         "Meta",
         "OpenAI"
@@ -70,7 +70,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 43.3,
+      "score": 43.2,
       "companies": []
     },
     {
@@ -87,7 +87,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.1,
+      "score": 43.0,
       "companies": []
     },
     {
@@ -123,7 +123,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 35.0,
+      "score": 34.9,
       "companies": [
         "Nvidia"
       ]
@@ -142,7 +142,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 34.7,
+      "score": 34.6,
       "companies": [
         "Nvidia"
       ]
@@ -161,7 +161,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.5,
+      "score": 33.4,
       "companies": [
         "Anthropic"
       ]
@@ -180,7 +180,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 30.5,
+      "score": 30.4,
       "companies": []
     },
     {
@@ -197,7 +197,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 30.2,
+      "score": 30.1,
       "companies": [
         "Microsoft"
       ]
@@ -216,7 +216,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.1,
+      "score": 28.0,
       "companies": []
     },
     {
@@ -233,7 +233,24 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.5,
+      "score": 24.4,
+      "companies": []
+    },
+    {
+      "title": "Why dim software factories are the way forward",
+      "desc": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxur",
+      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "date": "2026-12-11T18:23:07+00:00",
+      "source": "MIT Tech Review",
+      "sources": [
+        {
+          "source": "MIT Tech Review",
+          "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
       "companies": []
     },
     {
@@ -250,7 +267,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": []
     },
     {
@@ -267,7 +284,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": []
     },
     {
@@ -284,7 +301,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": []
     },
     {
@@ -301,12 +318,12 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
       "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "desc": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "desc": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
       "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
       "date": "2026-12-11T00:55:42+00:00",
       "source": "TechCrunch",
@@ -318,7 +335,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": [
         "Nvidia"
       ]
@@ -337,7 +354,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": [
         "Nvidia"
       ]
@@ -356,7 +373,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": [
         "Nvidia"
       ]
@@ -375,7 +392,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": [
         "Nvidia"
       ]
@@ -394,27 +411,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": [
         "Google"
       ]
-    },
-    {
-      "title": "Who Knew DNA Could Secure Data Storage?",
-      "desc": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
-      "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
-      "date": "2026-12-10T20:38:29+00:00",
-      "source": "Dark Reading",
-      "sources": [
-        {
-          "source": "Dark Reading",
-          "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 18.4,
-      "companies": []
     },
     {
       "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
@@ -436,6 +436,23 @@
       ]
     },
     {
+      "title": "Who Knew DNA Could Secure Data Storage?",
+      "desc": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
+      "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
+      "date": "2026-12-10T20:38:29+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.3,
+      "companies": []
+    },
+    {
       "title": "Gemini in Chrome can now automatically apply saved AI skills",
       "desc": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
       "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
@@ -449,7 +466,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": [
         "Google"
       ]
@@ -468,7 +485,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -485,7 +502,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": [
         "Google"
       ]
@@ -504,7 +521,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -521,7 +538,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": []
     },
     {
@@ -538,7 +555,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": [
         "Anthropic",
         "Nvidia"
@@ -575,7 +592,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": []
     },
     {
@@ -626,7 +643,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -660,7 +677,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": [
         "Nvidia"
       ]
@@ -679,7 +696,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -696,7 +713,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": [
         "OpenAI"
       ]
@@ -715,7 +732,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": []
     },
     {
@@ -732,7 +749,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.4,
+      "score": 13.3,
       "companies": []
     }
   ]
