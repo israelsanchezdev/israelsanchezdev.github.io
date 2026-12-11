@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-11T21:00:23.868023+00:00",
-  "count": 41,
+  "updated": "2026-12-11T21:25:24.922527+00:00",
+  "count": 59,
   "items": [
+    {
+      "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
+      "desc": "Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, a government official told The Associated Press on Wednesday. The official in an aff ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+      "date": "2026-12-10T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 48.4,
+      "companies": []
+    },
     {
       "title": "Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks",
       "desc": "As AI-powered hacks run roughshod, experts pointed to years of technical debt while Democrats decried the Trump administration’s pullback on AI safety and workforce purges. The post Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks appeared first on Cy",
@@ -33,7 +50,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 43.8,
+      "score": 43.7,
       "companies": [
         "Meta",
         "OpenAI"
@@ -70,7 +87,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 42.9,
+      "score": 42.8,
       "companies": []
     },
     {
@@ -87,11 +104,11 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 42.7,
+      "score": 42.6,
       "companies": []
     },
     {
-      "title": "SpaceX is building a 64-foot wall around its data centers. Will it stop complaints?",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
       "desc": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
       "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
       "date": "2026-12-11T20:57:05+00:00",
@@ -104,7 +121,24 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 42.0,
+      "score": 41.9,
+      "companies": []
+    },
+    {
+      "title": "Texas Workforce Commission portal down as officials respond to 'cyber incident,' agency confirms",
+      "desc": "The Texas Workforce Commission's unemployment benefits portal was down Thursday morning as unemployment systems in at least 17 states were reportedly targeted by Artificial Intelligence attacks. The commission said its portal was down for ... (https://incidentdatabase.ai/cite/188",
+      "link": "https://www.houstonchronicle.com/news/houston-texas/trending/article/texas-workforce-commission-portal-down-22574127.php",
+      "date": "2026-12-10T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.houstonchronicle.com/news/houston-texas/trending/article/texas-workforce-commission-portal-down-22574127.php"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 38.4,
       "companies": []
     },
     {
@@ -140,7 +174,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 34.6,
+      "score": 34.5,
       "companies": [
         "Nvidia"
       ]
@@ -159,7 +193,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 34.3,
+      "score": 34.2,
       "companies": [
         "Nvidia"
       ]
@@ -178,7 +212,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.1,
+      "score": 33.0,
       "companies": [
         "Anthropic"
       ]
@@ -197,7 +231,24 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 30.1,
+      "score": 30.0,
+      "companies": []
+    },
+    {
+      "title": "Maryland unemployment portal taken offline in response to cybersecurity incident",
+      "desc": "Maryland's unemployment portal was temporarily taken offline in response to a cybersecurity incident affecting more than a dozen unemployment systems across the country, according to state officials. The state said taking the system offlin ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.cbsnews.com/baltimore/news/maryland-unemployment-portal-taken-offline-in-response-to-cybersecurity-incident/",
+      "date": "2026-12-10T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.cbsnews.com/baltimore/news/maryland-unemployment-portal-taken-offline-in-response-to-cybersecurity-incident/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 28.4,
       "companies": []
     },
     {
@@ -214,7 +265,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.7,
+      "score": 27.6,
       "companies": []
     },
     {
@@ -235,6 +286,144 @@
       "companies": []
     },
     {
+      "title": "Airbnb, Inc. v. Tillman (D. Kan.) — Memorandum and Order (Dkt. 130)",
+      "desc": "This action is an appeal of a Trademark Trial and Appeal Board order, which denied Plaintiff Airbnb, Inc.’s (“Airbnb”) petition to cancel pro se Defendant Alan Tillman’s (“Tillman”) trademark registration. This matter is before the Court on ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://ecf.ksd.uscourts.gov/cgi-bin/show_public_doc?2025cv2702-130=",
+      "date": "2026-12-11T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://ecf.ksd.uscourts.gov/cgi-bin/show_public_doc?2025cv2702-130="
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 22.4,
+      "companies": []
+    },
+    {
+      "title": "Violation of AI Protective Order",
+      "desc": "“This matter is before the Court on two related motions arising from Tillman’s use of an artificial intelligence (‘AI’) enabled program to access and review Airbnb’s designated confidential information…. Airbnb has filed a Motion for Sanct ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://edrm.net/2026/12/violation-of-ai-protective-order/",
+      "date": "2026-12-11T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://edrm.net/2026/12/violation-of-ai-protective-order/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 22.4,
+      "companies": []
+    },
+    {
+      "title": "Kansas court says an AI agent’s folder access was submission under a protective order",
+      "desc": "Editor’s Note: U.S. Magistrate Judge Jennifer B. Wieland of the District of Kansas ruled Dec. 2, 2026, in Airbnb, Inc. v. Tillman that pro se trademark defendant Alan Tillman violated the case’s protective order. He gave a Codex desktop wor ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://complexdiscovery.com/kansas-court-says-an-ai-agents-folder-access-was-submission-under-a-protective-order/",
+      "date": "2026-12-11T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://complexdiscovery.com/kansas-court-says-an-ai-agents-folder-access-was-submission-under-a-protective-order/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 22.4,
+      "companies": []
+    },
+    {
+      "title": "AI Agent Access Counts as Submission, Kansas Court Rules",
+      "desc": "The short version A Kansas federal magistrate ruled that letting a desktop AI agent read confidential files stored on a local drive counted as submitting them to an AI tool. Giving an AI agent access to confidential discovery files is the ... (https://incidentdatabase.ai/cite/189",
+      "link": "https://legaltechcircle.com/insights/ai-agent-protective-order-airbnb-tillman/",
+      "date": "2026-12-11T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://legaltechcircle.com/insights/ai-agent-protective-order-airbnb-tillman/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 22.4,
+      "companies": []
+    },
+    {
+      "title": "IP Law Daily, TRADEMARK—D. Kan.: Trademark registrant sanctioned for using ChatGPT to analyze Airbnb’s confidential documents, (Dec 7, 2026)",
+      "desc": "A federal district court in Kansas has granted in part Airbnb, Inc.’s motion for sanctions against a self-represented trademark registrant who used an AI tool to review the online accommodation booking platform’s confidential information in ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.vitallaw.com/news/trademark-d-kan-trademark-registrant-sanctioned-for-using-chatgpt-to-analyze-airbnb-s-confidential-documents/ipm01aa38b18c00fb4b5abce4a818fbec0b91",
+      "date": "2026-12-11T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.vitallaw.com/news/trademark-d-kan-trademark-registrant-sanctioned-for-using-chatgpt-to-analyze-airbnb-s-confidential-documents/ipm01aa38b18c00fb4b5abce4a818fbec0b91"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 22.4,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "Court Tosses ​​Sentence After A.I. Video of Victim ‘Forgiving’ His Killer Is Played",
+      "desc": "An appeals court in Arizona on Wednesday threw out the prison sentence of a man convicted of manslaughter after a video created by artificial intelligence depicting the victim forgiving his killer was played in court. The three-judge panel ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.nytimes.com/2026/10/04/us/manslaughter-conviction-overturned-ai-video-statement.html",
+      "date": "2026-12-11T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.nytimes.com/2026/10/04/us/manslaughter-conviction-overturned-ai-video-statement.html"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 22.4,
+      "companies": []
+    },
+    {
+      "title": "Christopher Pelkey’s AI Sentencing Video Reaches the Arizona Supreme Court: What the New Filings Ask the Justices to Decide",
+      "desc": "At a Glance The legal dispute over an artificial-intelligence-generated video of Christopher Pelkey has reached the Arizona Supreme Court. On November 30, 2026, the State of Arizona filed a petition for review, and Pelkey’s family submitte ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://facesinthefootnotes.com/2026/12/04/christopher-pelkey-ai-video-arizona-supreme-court-november-2026-filings/",
+      "date": "2026-12-11T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://facesinthefootnotes.com/2026/12/04/christopher-pelkey-ai-video-arizona-supreme-court-november-2026-filings/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 22.4,
+      "companies": []
+    },
+    {
+      "title": "AI video of his victim played during trial. Arizona appeals court says he should be resentenced",
+      "desc": "Stacey Wales still carries some of her baby brother’s things around with her, like his military jacket and the flag the government gave their family after he died. “These are hard objects to look at. It's hard to be reminded of a life that ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.kjzz.org/kjzz-news/2026-10-30/ai-video-of-his-victim-played-during-trial-arizona-appeals-court-says-he-should-be-resentenced",
+      "date": "2026-12-11T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.kjzz.org/kjzz-news/2026-10-30/ai-video-of-his-victim-played-during-trial-arizona-appeals-court-says-he-should-be-resentenced"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 22.4,
+      "companies": []
+    },
+    {
       "title": "Why dim software factories are the way forward",
       "desc": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxur",
       "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
@@ -248,7 +437,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": []
     },
     {
@@ -265,7 +454,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -282,7 +471,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -299,7 +488,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -316,7 +505,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": []
     },
     {
@@ -333,10 +522,95 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": [
         "Nvidia"
       ]
+    },
+    {
+      "title": "East Windsor teacher used AI to turn photos of real kids into child pornography, police say",
+      "desc": "FARMINGTON — A now-former East Windsor teacher used AI to change pictures of real children into pornography, Farmington police said Wednesday. Christopher Gold-Thomas, 30, of Farmington, was arrested Tuesday and charged with first-degree p ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.ctinsider.com/news/article/farmington-csam-east-windsor-teacher-gold-thomas-22572187.php",
+      "date": "2026-12-10T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.ctinsider.com/news/article/farmington-csam-east-windsor-teacher-gold-thomas-22572187.php"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.4,
+      "companies": []
+    },
+    {
+      "title": "Nearly 30 self-driving Waymo vehicles line up outside NW Miami-Dade home; homeowner seeks answers",
+      "desc": "NORTHWEST MIAMI-DADE, FLA. (WSVN) - A Northwest Miami-Dade woman stepped out of her home overnight to find nearly 30 Waymo vehicles and their passengers lined up in front of her driveway and down her street. The incident unfolded near Nort ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://wsvn.com/news/local/miami-dade/waymo-vehicles-block-nw-miami-dade-driveway/",
+      "date": "2026-12-10T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://wsvn.com/news/local/miami-dade/waymo-vehicles-block-nw-miami-dade-driveway/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.4,
+      "companies": []
+    },
+    {
+      "title": "Vecinos de Miami-Dade denuncian que vehículos autónomos de Waymo bloquearon acceso a viviendas",
+      "desc": "Lo que para muchos representa un avance tecnológico se convirtió este fin de semana en un dolor de cabeza para varios residentes de un vecindario de Miami-Dade. Vecinos del área de la avenida 31 y la calle 45 del noroeste del condado denun ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.telemundo51.com/noticias/local/vecinos-de-miami-dade-denuncian-que-vehiculos-autonomos-de-waymo-bloquearon-acceso-a-viviendas/2857750/",
+      "date": "2026-12-10T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.telemundo51.com/noticias/local/vecinos-de-miami-dade-denuncian-que-vehiculos-autonomos-de-waymo-bloquearon-acceso-a-viviendas/2857750/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.4,
+      "companies": []
+    },
+    {
+      "title": "Miami-Dade neighbors say Waymo self-driving vehicles blocked access to homes",
+      "desc": "What many see as a technological breakthrough turned into a headache for several residents in a Miami-Dade neighborhood over the weekend. Neighbors near Northwest 31st Avenue and 45th Street said numerous Waymo self-driving vehicles arrive ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.nbcmiami.com/news/local/miami-dade-neighbors-say-waymo-self-driving-vehicles-blocked-access-to-homes/3897355/",
+      "date": "2026-12-10T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.nbcmiami.com/news/local/miami-dade-neighbors-say-waymo-self-driving-vehicles-blocked-access-to-homes/3897355/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.4,
+      "companies": []
+    },
+    {
+      "title": "Fleet of Waymos line up on South Florida street overnight",
+      "desc": "Waymo is apologizing after a fleet of its self-driving cars suddenly appeared on a Miami-Dade County street early Monday morning. According to ABC News affiliate WSVN, a woman who asked not to be identified said she exited her home to go t ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://abcnews.com/US/fleet-waymos-line-south-florida-street-overnight/story?id=138752538",
+      "date": "2026-12-10T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://abcnews.com/US/fleet-waymos-line-south-florida-street-overnight/story?id=138752538"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.4,
+      "companies": []
     },
     {
       "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
@@ -352,7 +626,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": [
         "Nvidia"
       ]
@@ -371,7 +645,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": [
         "Nvidia"
       ]
@@ -390,7 +664,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": [
         "Nvidia"
       ]
@@ -451,23 +725,6 @@
       "companies": []
     },
     {
-      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-      "desc": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
-      "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-      "date": "2026-12-10T18:38:50+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 17.6,
-      "companies": []
-    },
-    {
       "title": "Gemini in Chrome can now automatically apply saved AI skills",
       "desc": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
       "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
@@ -487,6 +744,23 @@
       ]
     },
     {
+      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+      "desc": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+      "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+      "date": "2026-12-10T18:38:50+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 17.5,
+      "companies": []
+    },
+    {
       "title": "Instinct brings its AI agent to Google Messages with RCS support",
       "desc": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
       "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
@@ -500,7 +774,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": [
         "Google"
       ]
@@ -519,7 +793,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.2,
+      "score": 17.1,
       "companies": []
     },
     {
@@ -536,7 +810,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": []
     },
     {
@@ -553,7 +827,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": [
         "Anthropic",
         "Nvidia"
@@ -590,7 +864,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": []
     },
     {
@@ -625,6 +899,40 @@
       "cat": "Industry",
       "sev": "info",
       "score": 14.8,
+      "companies": []
+    },
+    {
+      "title": "Lenitamae Laverne Smith v. Lily Berger Pettyjohn",
+      "desc": "On October 20, 2026, self-represented appellant Lenitamae Laverne Smith filed an amended initial brief and appendix, after months of motion practice and multiple amendments. In addition to not complying with relevant rules governing the con ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://flcourts-media.flcourts.gov/content/download/2499258/opinion/Opinion_2026-1436.pdf",
+      "date": "2026-12-09T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://flcourts-media.flcourts.gov/content/download/2499258/opinion/Opinion_2026-1436.pdf"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 14.4,
+      "companies": []
+    },
+    {
+      "title": "Florida litigant admits not checking AI citations in one of two appeals rulings on fake cases",
+      "desc": "Key facts Florida's District Court of Appeal issued two rulings on December 9, 2026 over briefs by self-represented litigants citing cases or arguments that do not exist. The brief and an emergency motion in Smith v. Pettyjohn cited nonex ... (https://incidentdatabase.ai/cite/188",
+      "link": "https://reskillreport.com/news/florida-appeals-court-finds-ai-made-fake-cases-in-litigant-s-brief/",
+      "date": "2026-12-09T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://reskillreport.com/news/florida-appeals-court-finds-ai-made-fake-cases-in-litigant-s-brief/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 14.4,
       "companies": []
     },
     {
@@ -681,25 +989,6 @@
       ]
     },
     {
-      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-      "desc": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
-      "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-      "date": "2026-12-09T21:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.0,
-      "companies": [
-        "OpenAI"
-      ]
-    },
-    {
       "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
       "desc": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
       "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
@@ -717,6 +1006,25 @@
       "companies": []
     },
     {
+      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+      "desc": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+      "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+      "date": "2026-12-09T21:00:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 13.9,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
       "desc": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former ",
       "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
@@ -730,7 +1038,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.0,
+      "score": 12.9,
       "companies": []
     }
   ]
