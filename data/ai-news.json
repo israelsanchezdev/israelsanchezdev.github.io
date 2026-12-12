@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T09:30:30.710483+00:00",
+  "updated": "2026-12-12T10:00:20.383307+00:00",
   "count": 57,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.4,
+      "score": 46.3,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 41.7,
+      "score": 41.6,
       "companies": [
         "Meta",
         "OpenAI"
@@ -87,7 +87,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 40.8,
+      "score": 40.7,
       "companies": []
     },
     {
@@ -104,7 +104,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.6,
+      "score": 40.5,
       "companies": []
     },
     {
@@ -121,7 +121,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.1,
+      "score": 40.0,
       "companies": []
     },
     {
@@ -138,7 +138,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.9,
+      "score": 39.8,
       "companies": []
     },
     {
@@ -155,7 +155,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.4,
+      "score": 36.3,
       "companies": []
     },
     {
@@ -191,7 +191,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 32.5,
+      "score": 32.4,
       "companies": [
         "Nvidia"
       ]
@@ -210,7 +210,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 32.2,
+      "score": 32.1,
       "companies": [
         "Nvidia"
       ]
@@ -229,7 +229,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 31.0,
+      "score": 30.9,
       "companies": [
         "Anthropic"
       ]
@@ -248,7 +248,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 26.4,
+      "score": 26.3,
       "companies": []
     },
     {
@@ -265,7 +265,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 25.6,
+      "score": 25.5,
       "companies": []
     },
     {
@@ -282,145 +282,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 22.0,
-      "companies": []
-    },
-    {
-      "title": "Airbnb, Inc. v. Tillman (D. Kan.) — Memorandum and Order (Dkt. 130)",
-      "desc": "This action is an appeal of a Trademark Trial and Appeal Board order, which denied Plaintiff Airbnb, Inc.’s (“Airbnb”) petition to cancel pro se Defendant Alan Tillman’s (“Tillman”) trademark registration. This matter is before the Court on ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://ecf.ksd.uscourts.gov/cgi-bin/show_public_doc?2025cv2702-130=",
-      "date": "2026-12-11T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://ecf.ksd.uscourts.gov/cgi-bin/show_public_doc?2025cv2702-130="
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 20.4,
-      "companies": []
-    },
-    {
-      "title": "Violation of AI Protective Order",
-      "desc": "“This matter is before the Court on two related motions arising from Tillman’s use of an artificial intelligence (‘AI’) enabled program to access and review Airbnb’s designated confidential information…. Airbnb has filed a Motion for Sanct ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://edrm.net/2026/12/violation-of-ai-protective-order/",
-      "date": "2026-12-11T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://edrm.net/2026/12/violation-of-ai-protective-order/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 20.4,
-      "companies": []
-    },
-    {
-      "title": "Kansas court says an AI agent’s folder access was submission under a protective order",
-      "desc": "Editor’s Note: U.S. Magistrate Judge Jennifer B. Wieland of the District of Kansas ruled Dec. 2, 2026, in Airbnb, Inc. v. Tillman that pro se trademark defendant Alan Tillman violated the case’s protective order. He gave a Codex desktop wor ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://complexdiscovery.com/kansas-court-says-an-ai-agents-folder-access-was-submission-under-a-protective-order/",
-      "date": "2026-12-11T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://complexdiscovery.com/kansas-court-says-an-ai-agents-folder-access-was-submission-under-a-protective-order/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 20.4,
-      "companies": []
-    },
-    {
-      "title": "AI Agent Access Counts as Submission, Kansas Court Rules",
-      "desc": "The short version A Kansas federal magistrate ruled that letting a desktop AI agent read confidential files stored on a local drive counted as submitting them to an AI tool. Giving an AI agent access to confidential discovery files is the ... (https://incidentdatabase.ai/cite/189",
-      "link": "https://legaltechcircle.com/insights/ai-agent-protective-order-airbnb-tillman/",
-      "date": "2026-12-11T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://legaltechcircle.com/insights/ai-agent-protective-order-airbnb-tillman/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 20.4,
-      "companies": []
-    },
-    {
-      "title": "IP Law Daily, TRADEMARK—D. Kan.: Trademark registrant sanctioned for using ChatGPT to analyze Airbnb’s confidential documents, (Dec 7, 2026)",
-      "desc": "A federal district court in Kansas has granted in part Airbnb, Inc.’s motion for sanctions against a self-represented trademark registrant who used an AI tool to review the online accommodation booking platform’s confidential information in ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.vitallaw.com/news/trademark-d-kan-trademark-registrant-sanctioned-for-using-chatgpt-to-analyze-airbnb-s-confidential-documents/ipm01aa38b18c00fb4b5abce4a818fbec0b91",
-      "date": "2026-12-11T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.vitallaw.com/news/trademark-d-kan-trademark-registrant-sanctioned-for-using-chatgpt-to-analyze-airbnb-s-confidential-documents/ipm01aa38b18c00fb4b5abce4a818fbec0b91"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 20.4,
-      "companies": [
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "Court Tosses ​​Sentence After A.I. Video of Victim ‘Forgiving’ His Killer Is Played",
-      "desc": "An appeals court in Arizona on Wednesday threw out the prison sentence of a man convicted of manslaughter after a video created by artificial intelligence depicting the victim forgiving his killer was played in court. The three-judge panel ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.nytimes.com/2026/10/04/us/manslaughter-conviction-overturned-ai-video-statement.html",
-      "date": "2026-12-11T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.nytimes.com/2026/10/04/us/manslaughter-conviction-overturned-ai-video-statement.html"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 20.4,
-      "companies": []
-    },
-    {
-      "title": "Christopher Pelkey’s AI Sentencing Video Reaches the Arizona Supreme Court: What the New Filings Ask the Justices to Decide",
-      "desc": "At a Glance The legal dispute over an artificial-intelligence-generated video of Christopher Pelkey has reached the Arizona Supreme Court. On November 30, 2026, the State of Arizona filed a petition for review, and Pelkey’s family submitte ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://facesinthefootnotes.com/2026/12/04/christopher-pelkey-ai-video-arizona-supreme-court-november-2026-filings/",
-      "date": "2026-12-11T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://facesinthefootnotes.com/2026/12/04/christopher-pelkey-ai-video-arizona-supreme-court-november-2026-filings/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 20.4,
-      "companies": []
-    },
-    {
-      "title": "AI video of his victim played during trial. Arizona appeals court says he should be resentenced",
-      "desc": "Stacey Wales still carries some of her baby brother’s things around with her, like his military jacket and the flag the government gave their family after he died. “These are hard objects to look at. It's hard to be reminded of a life that ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.kjzz.org/kjzz-news/2026-10-30/ai-video-of-his-victim-played-during-trial-arizona-appeals-court-says-he-should-be-resentenced",
-      "date": "2026-12-11T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.kjzz.org/kjzz-news/2026-10-30/ai-video-of-his-victim-played-during-trial-arizona-appeals-court-says-he-should-be-resentenced"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 20.4,
+      "score": 21.9,
       "companies": []
     },
     {
@@ -441,6 +303,144 @@
       "companies": []
     },
     {
+      "title": "Airbnb, Inc. v. Tillman (D. Kan.) — Memorandum and Order (Dkt. 130)",
+      "desc": "This action is an appeal of a Trademark Trial and Appeal Board order, which denied Plaintiff Airbnb, Inc.’s (“Airbnb”) petition to cancel pro se Defendant Alan Tillman’s (“Tillman”) trademark registration. This matter is before the Court on ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://ecf.ksd.uscourts.gov/cgi-bin/show_public_doc?2025cv2702-130=",
+      "date": "2026-12-11T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://ecf.ksd.uscourts.gov/cgi-bin/show_public_doc?2025cv2702-130="
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 20.3,
+      "companies": []
+    },
+    {
+      "title": "Violation of AI Protective Order",
+      "desc": "“This matter is before the Court on two related motions arising from Tillman’s use of an artificial intelligence (‘AI’) enabled program to access and review Airbnb’s designated confidential information…. Airbnb has filed a Motion for Sanct ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://edrm.net/2026/12/violation-of-ai-protective-order/",
+      "date": "2026-12-11T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://edrm.net/2026/12/violation-of-ai-protective-order/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 20.3,
+      "companies": []
+    },
+    {
+      "title": "Kansas court says an AI agent’s folder access was submission under a protective order",
+      "desc": "Editor’s Note: U.S. Magistrate Judge Jennifer B. Wieland of the District of Kansas ruled Dec. 2, 2026, in Airbnb, Inc. v. Tillman that pro se trademark defendant Alan Tillman violated the case’s protective order. He gave a Codex desktop wor ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://complexdiscovery.com/kansas-court-says-an-ai-agents-folder-access-was-submission-under-a-protective-order/",
+      "date": "2026-12-11T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://complexdiscovery.com/kansas-court-says-an-ai-agents-folder-access-was-submission-under-a-protective-order/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 20.3,
+      "companies": []
+    },
+    {
+      "title": "AI Agent Access Counts as Submission, Kansas Court Rules",
+      "desc": "The short version A Kansas federal magistrate ruled that letting a desktop AI agent read confidential files stored on a local drive counted as submitting them to an AI tool. Giving an AI agent access to confidential discovery files is the ... (https://incidentdatabase.ai/cite/189",
+      "link": "https://legaltechcircle.com/insights/ai-agent-protective-order-airbnb-tillman/",
+      "date": "2026-12-11T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://legaltechcircle.com/insights/ai-agent-protective-order-airbnb-tillman/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 20.3,
+      "companies": []
+    },
+    {
+      "title": "IP Law Daily, TRADEMARK—D. Kan.: Trademark registrant sanctioned for using ChatGPT to analyze Airbnb’s confidential documents, (Dec 7, 2026)",
+      "desc": "A federal district court in Kansas has granted in part Airbnb, Inc.’s motion for sanctions against a self-represented trademark registrant who used an AI tool to review the online accommodation booking platform’s confidential information in ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.vitallaw.com/news/trademark-d-kan-trademark-registrant-sanctioned-for-using-chatgpt-to-analyze-airbnb-s-confidential-documents/ipm01aa38b18c00fb4b5abce4a818fbec0b91",
+      "date": "2026-12-11T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.vitallaw.com/news/trademark-d-kan-trademark-registrant-sanctioned-for-using-chatgpt-to-analyze-airbnb-s-confidential-documents/ipm01aa38b18c00fb4b5abce4a818fbec0b91"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 20.3,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "Court Tosses ​​Sentence After A.I. Video of Victim ‘Forgiving’ His Killer Is Played",
+      "desc": "An appeals court in Arizona on Wednesday threw out the prison sentence of a man convicted of manslaughter after a video created by artificial intelligence depicting the victim forgiving his killer was played in court. The three-judge panel ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.nytimes.com/2026/10/04/us/manslaughter-conviction-overturned-ai-video-statement.html",
+      "date": "2026-12-11T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.nytimes.com/2026/10/04/us/manslaughter-conviction-overturned-ai-video-statement.html"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 20.3,
+      "companies": []
+    },
+    {
+      "title": "Christopher Pelkey’s AI Sentencing Video Reaches the Arizona Supreme Court: What the New Filings Ask the Justices to Decide",
+      "desc": "At a Glance The legal dispute over an artificial-intelligence-generated video of Christopher Pelkey has reached the Arizona Supreme Court. On November 30, 2026, the State of Arizona filed a petition for review, and Pelkey’s family submitte ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://facesinthefootnotes.com/2026/12/04/christopher-pelkey-ai-video-arizona-supreme-court-november-2026-filings/",
+      "date": "2026-12-11T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://facesinthefootnotes.com/2026/12/04/christopher-pelkey-ai-video-arizona-supreme-court-november-2026-filings/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 20.3,
+      "companies": []
+    },
+    {
+      "title": "AI video of his victim played during trial. Arizona appeals court says he should be resentenced",
+      "desc": "Stacey Wales still carries some of her baby brother’s things around with her, like his military jacket and the flag the government gave their family after he died. “These are hard objects to look at. It's hard to be reminded of a life that ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.kjzz.org/kjzz-news/2026-10-30/ai-video-of-his-victim-played-during-trial-arizona-appeals-court-says-he-should-be-resentenced",
+      "date": "2026-12-11T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.kjzz.org/kjzz-news/2026-10-30/ai-video-of-his-victim-played-during-trial-arizona-appeals-court-says-he-should-be-resentenced"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 20.3,
+      "companies": []
+    },
+    {
       "title": "Why dim software factories are the way forward",
       "desc": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxur",
       "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
@@ -454,7 +454,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": []
     },
     {
@@ -471,7 +471,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -488,7 +488,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -505,7 +505,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -522,7 +522,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": []
     },
     {
@@ -539,7 +539,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": [
         "Nvidia"
       ]
@@ -558,7 +558,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -575,7 +575,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -592,7 +592,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -609,7 +609,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -626,7 +626,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -643,7 +643,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": [
         "Nvidia"
       ]
@@ -662,7 +662,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": [
         "Nvidia"
       ]
@@ -681,7 +681,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": [
         "Nvidia"
       ]
@@ -700,27 +700,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": [
         "Google"
       ]
-    },
-    {
-      "title": "Who Knew DNA Could Secure Data Storage?",
-      "desc": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
-      "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
-      "date": "2026-12-10T20:38:29+00:00",
-      "source": "Dark Reading",
-      "sources": [
-        {
-          "source": "Dark Reading",
-          "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 15.9,
-      "companies": []
     },
     {
       "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
@@ -742,6 +725,23 @@
       ]
     },
     {
+      "title": "Who Knew DNA Could Secure Data Storage?",
+      "desc": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
+      "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
+      "date": "2026-12-10T20:38:29+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 15.8,
+      "companies": []
+    },
+    {
       "title": "Gemini in Chrome can now automatically apply saved AI skills",
       "desc": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
       "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
@@ -755,7 +755,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.6,
+      "score": 15.5,
       "companies": [
         "Google"
       ]
@@ -774,7 +774,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.5,
+      "score": 15.4,
       "companies": []
     },
     {
@@ -791,7 +791,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": [
         "Google"
       ]
@@ -810,7 +810,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -827,7 +827,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": []
     },
     {
@@ -844,7 +844,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": [
         "Anthropic",
         "Nvidia"
@@ -881,7 +881,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": []
     },
     {
@@ -932,7 +932,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 12.2,
+      "score": 12.1,
       "companies": []
     },
     {
@@ -966,7 +966,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 12.1,
+      "score": 12.0,
       "companies": [
         "Nvidia"
       ]
@@ -985,7 +985,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.9,
+      "score": 11.8,
       "companies": [
         "OpenAI"
       ]
@@ -1004,7 +1004,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.9,
+      "score": 10.8,
       "companies": []
     }
   ]
