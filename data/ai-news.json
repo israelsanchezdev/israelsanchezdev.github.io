@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T20:30:20.820110+00:00",
-  "count": 53,
+  "updated": "2026-12-12T21:00:29.928336+00:00",
+  "count": 52,
   "items": [
     {
       "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
@@ -16,7 +16,7 @@
       ],
       "cat": "Model Releases",
       "sev": "high",
-      "score": 50.3,
+      "score": 50.2,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.6,
+      "score": 44.5,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.4,
+      "score": 44.3,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 41.6,
+      "score": 41.5,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -104,7 +104,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.3,
+      "score": 38.2,
       "companies": []
     },
     {
@@ -121,7 +121,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 38.1,
+      "score": 38.0,
       "companies": []
     },
     {
@@ -138,7 +138,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.6,
+      "score": 34.5,
       "companies": []
     },
     {
@@ -155,7 +155,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.2,
+      "score": 34.1,
       "companies": [
         "Amazon"
       ]
@@ -174,7 +174,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 30.7,
+      "score": 30.6,
       "companies": [
         "Nvidia"
       ]
@@ -193,7 +193,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 30.4,
+      "score": 30.3,
       "companies": [
         "Nvidia"
       ]
@@ -212,7 +212,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.6,
+      "score": 24.5,
       "companies": []
     },
     {
@@ -233,6 +233,25 @@
       "companies": []
     },
     {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "desc": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "date": "2026-12-12T20:50:56+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.0,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
       "title": "OpenAI reportedly sees major revenue slowdown",
       "desc": "OpenAI reportedly missed most of its revenue targets in November.",
       "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
@@ -246,7 +265,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "OpenAI"
       ]
@@ -265,7 +284,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 20.1,
+      "score": 20.0,
       "companies": []
     },
     {
@@ -282,7 +301,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -299,7 +318,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -316,7 +335,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -333,7 +352,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -350,7 +369,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": [
         "OpenAI"
       ]
@@ -369,7 +388,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -386,7 +405,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -403,7 +422,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -420,7 +439,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -454,7 +473,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": []
     },
     {
@@ -471,7 +490,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": []
     },
     {
@@ -505,7 +524,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -541,7 +560,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": []
     },
     {
@@ -558,7 +577,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": []
     },
     {
@@ -575,7 +594,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": []
     },
     {
@@ -592,7 +611,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": []
     },
     {
@@ -609,7 +628,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": []
     },
     {
@@ -626,7 +645,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": [
         "Nvidia"
       ]
@@ -645,7 +664,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": [
         "Nvidia"
       ]
@@ -683,7 +702,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": [
         "Google"
       ]
@@ -702,7 +721,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": [
         "Nvidia"
       ]
@@ -721,7 +740,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": []
     },
     {
@@ -738,7 +757,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.7,
+      "score": 13.6,
       "companies": []
     },
     {
@@ -755,7 +774,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.7,
+      "score": 13.6,
       "companies": [
         "Google"
       ]
@@ -774,7 +793,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.4,
+      "score": 13.3,
       "companies": [
         "Google"
       ]
@@ -827,7 +846,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": [
         "Anthropic",
         "Nvidia"
@@ -847,7 +866,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": []
     },
     {
@@ -881,7 +900,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.9,
+      "score": 11.8,
       "companies": []
     },
     {
@@ -898,44 +917,8 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.9,
+      "score": 10.8,
       "companies": []
-    },
-    {
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "desc": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-      "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "date": "2026-12-09T22:26:39+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 10.3,
-      "companies": []
-    },
-    {
-      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-      "desc": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
-      "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-      "date": "2026-12-09T21:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.1,
-      "companies": [
-        "OpenAI"
-      ]
     }
   ]
 }
