@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T17:00:20.494162+00:00",
+  "updated": "2026-12-12T17:30:26.367293+00:00",
   "count": 53,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "Model Releases",
       "sev": "high",
-      "score": 50.9,
+      "score": 50.8,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.2,
+      "score": 45.1,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.0,
+      "score": 44.9,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.3,
+      "score": 41.2,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.9,
+      "score": 38.8,
       "companies": []
     },
     {
@@ -101,7 +101,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 38.7,
+      "score": 38.6,
       "companies": []
     },
     {
@@ -118,7 +118,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.2,
+      "score": 35.1,
       "companies": []
     },
     {
@@ -135,7 +135,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.8,
+      "score": 34.7,
       "companies": [
         "Amazon"
       ]
@@ -154,7 +154,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 31.3,
+      "score": 31.2,
       "companies": [
         "Nvidia"
       ]
@@ -173,7 +173,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 31.0,
+      "score": 30.9,
       "companies": [
         "Nvidia"
       ]
@@ -192,7 +192,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 25.2,
+      "score": 25.1,
       "companies": []
     },
     {
@@ -209,8 +209,27 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.3,
+      "score": 24.2,
       "companies": []
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "desc": "OpenAI reportedly missed most of its revenue targets in November.",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "date": "2026-12-12T17:27:55+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.0,
+      "companies": [
+        "OpenAI"
+      ]
     },
     {
       "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
@@ -226,7 +245,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -243,7 +262,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -260,7 +279,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -277,7 +296,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -294,7 +313,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -311,7 +330,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": [
         "OpenAI"
       ]
@@ -330,7 +349,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -347,7 +366,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -364,7 +383,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -381,7 +400,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -398,7 +417,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": []
     },
     {
@@ -415,7 +434,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -449,7 +468,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -483,7 +502,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.3,
+      "score": 15.2,
       "companies": [
         "Nvidia"
       ]
@@ -502,7 +521,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -519,7 +538,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -536,7 +555,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -553,7 +572,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -570,7 +589,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -587,7 +606,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": [
         "Nvidia"
       ]
@@ -606,7 +625,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": [
         "Nvidia"
       ]
@@ -625,7 +644,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": [
         "Nvidia"
       ]
@@ -644,7 +663,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": [
         "Google"
       ]
@@ -663,7 +682,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": [
         "Nvidia"
       ]
@@ -682,7 +701,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": []
     },
     {
@@ -699,7 +718,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -716,7 +735,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": [
         "Google"
       ]
@@ -754,7 +773,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": []
     },
     {
@@ -771,7 +790,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.7,
+      "score": 13.6,
       "companies": []
     },
     {
@@ -788,7 +807,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.7,
+      "score": 13.6,
       "companies": [
         "Anthropic",
         "Nvidia"
@@ -808,7 +827,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": []
     },
     {
@@ -825,7 +844,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.3,
+      "score": 13.2,
       "companies": []
     },
     {
@@ -842,7 +861,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.5,
+      "score": 12.4,
       "companies": []
     },
     {
@@ -859,7 +878,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.5,
+      "score": 11.4,
       "companies": []
     },
     {
@@ -876,7 +895,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.9,
+      "score": 10.8,
       "companies": []
     },
     {
@@ -893,27 +912,8 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.9,
-      "companies": []
-    },
-    {
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "desc": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-      "date": "2026-12-09T21:48:56+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
       "score": 10.8,
-      "companies": [
-        "Nvidia"
-      ]
+      "companies": []
     },
     {
       "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
@@ -929,7 +929,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.7,
+      "score": 10.6,
       "companies": [
         "OpenAI"
       ]
