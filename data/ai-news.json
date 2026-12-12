@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T00:00:23.598096+00:00",
+  "updated": "2026-12-12T00:30:19.964482+00:00",
   "count": 57,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.0,
+      "score": 47.9,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.8,
+      "score": 47.7,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 43.3,
+      "score": 43.2,
       "companies": [
         "Meta",
         "OpenAI"
@@ -70,7 +70,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 42.8,
+      "score": 42.7,
       "companies": []
     },
     {
@@ -87,7 +87,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 42.4,
+      "score": 42.3,
       "companies": []
     },
     {
@@ -104,7 +104,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 42.2,
+      "score": 42.1,
       "companies": []
     },
     {
@@ -121,7 +121,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.7,
+      "score": 41.6,
       "companies": []
     },
     {
@@ -138,7 +138,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 41.5,
+      "score": 41.4,
       "companies": []
     },
     {
@@ -155,7 +155,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.0,
+      "score": 37.9,
       "companies": []
     },
     {
@@ -172,7 +172,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.6,
+      "score": 37.5,
       "companies": [
         "Amazon"
       ]
@@ -191,7 +191,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 34.1,
+      "score": 34.0,
       "companies": [
         "Nvidia"
       ]
@@ -210,7 +210,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 33.8,
+      "score": 33.7,
       "companies": [
         "Nvidia"
       ]
@@ -229,7 +229,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 32.6,
+      "score": 32.5,
       "companies": [
         "Anthropic"
       ]
@@ -248,7 +248,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.0,
+      "score": 27.9,
       "companies": []
     },
     {
@@ -265,7 +265,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.2,
+      "score": 27.1,
       "companies": []
     },
     {
@@ -299,7 +299,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
       "companies": []
     },
     {
@@ -316,7 +316,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
       "companies": []
     },
     {
@@ -333,7 +333,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
       "companies": []
     },
     {
@@ -350,7 +350,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
       "companies": []
     },
     {
@@ -367,7 +367,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
       "companies": [
         "OpenAI"
       ]
@@ -386,7 +386,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
       "companies": []
     },
     {
@@ -403,7 +403,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
       "companies": []
     },
     {
@@ -420,7 +420,24 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
+      "companies": []
+    },
+    {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "desc": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "date": "2026-12-12T00:11:21+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
       "companies": []
     },
     {
@@ -437,7 +454,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": []
     },
     {
@@ -454,7 +471,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -471,7 +488,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -488,7 +505,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -505,7 +522,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": []
     },
     {
@@ -522,7 +539,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": [
         "Nvidia"
       ]
@@ -541,7 +558,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -558,7 +575,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -575,7 +592,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -592,7 +609,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -609,7 +626,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -626,7 +643,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": [
         "Nvidia"
       ]
@@ -645,7 +662,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Nvidia"
       ]
@@ -664,7 +681,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": [
         "Nvidia"
       ]
@@ -689,25 +706,6 @@
       ]
     },
     {
-      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-      "desc": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
-      "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-      "date": "2026-12-10T20:31:32+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 17.4,
-      "companies": [
-        "Nvidia"
-      ]
-    },
-    {
       "title": "Who Knew DNA Could Secure Data Storage?",
       "desc": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
       "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
@@ -725,21 +723,23 @@
       "companies": []
     },
     {
-      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-      "desc": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
-      "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-      "date": "2026-12-10T18:38:50+00:00",
+      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+      "desc": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+      "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "date": "2026-12-10T20:31:32+00:00",
       "source": "Wired",
       "sources": [
         {
           "source": "Wired",
-          "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/"
+          "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
         }
       ],
-      "cat": "Industry",
+      "cat": "AI Policy",
       "sev": "info",
-      "score": 17.1,
-      "companies": []
+      "score": 17.3,
+      "companies": [
+        "Nvidia"
+      ]
     },
     {
       "title": "Gemini in Chrome can now automatically apply saved AI skills",
@@ -761,6 +761,23 @@
       ]
     },
     {
+      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+      "desc": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+      "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+      "date": "2026-12-10T18:38:50+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 17.0,
+      "companies": []
+    },
+    {
       "title": "Instinct brings its AI agent to Google Messages with RCS support",
       "desc": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
       "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
@@ -774,7 +791,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": [
         "Google"
       ]
@@ -793,7 +810,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": []
     },
     {
@@ -810,7 +827,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": []
     },
     {
@@ -827,7 +844,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.5,
+      "score": 16.4,
       "companies": [
         "Anthropic",
         "Nvidia"
@@ -847,7 +864,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -864,7 +881,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": []
     },
     {
@@ -881,7 +898,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.3,
+      "score": 15.2,
       "companies": []
     },
     {
@@ -898,7 +915,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -932,7 +949,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.7,
+      "score": 13.6,
       "companies": []
     },
     {
@@ -968,27 +985,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": [
         "OpenAI"
       ]
-    },
-    {
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "desc": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "date": "2026-12-09T21:17:22+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 13.5,
-      "companies": []
     },
     {
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
@@ -1004,7 +1004,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 12.5,
+      "score": 12.4,
       "companies": []
     }
   ]
