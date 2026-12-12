@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T14:00:30.950751+00:00",
-  "count": 57,
+  "updated": "2026-12-12T14:30:30.365151+00:00",
+  "count": 56,
   "items": [
     {
       "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
@@ -16,7 +16,7 @@
       ],
       "cat": "Model Releases",
       "sev": "high",
-      "score": 51.4,
+      "score": 51.3,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.7,
+      "score": 45.6,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.5,
+      "score": 45.4,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.8,
+      "score": 41.7,
       "companies": []
     },
     {
@@ -84,24 +84,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.5,
-      "companies": []
-    },
-    {
-      "title": "Fraud prevention as a catalyst for growth",
-      "desc": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process o",
-      "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "date": "2026-12-09T14:22:13+00:00",
-      "source": "MIT Tech Review",
-      "sources": [
-        {
-          "source": "MIT Tech Review",
-          "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "high",
-      "score": 40.1,
+      "score": 40.4,
       "companies": []
     },
     {
@@ -118,7 +101,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.4,
+      "score": 39.3,
       "companies": []
     },
     {
@@ -135,7 +118,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.2,
+      "score": 39.1,
       "companies": []
     },
     {
@@ -152,7 +135,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.7,
+      "score": 35.6,
       "companies": []
     },
     {
@@ -169,7 +152,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.3,
+      "score": 35.2,
       "companies": [
         "Amazon"
       ]
@@ -188,7 +171,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 31.8,
+      "score": 31.7,
       "companies": [
         "Nvidia"
       ]
@@ -207,7 +190,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 31.5,
+      "score": 31.4,
       "companies": [
         "Nvidia"
       ]
@@ -226,7 +209,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 30.3,
+      "score": 30.2,
       "companies": [
         "Anthropic"
       ]
@@ -245,7 +228,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 25.7,
+      "score": 25.6,
       "companies": []
     },
     {
@@ -262,7 +245,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.8,
+      "score": 24.7,
       "companies": []
     },
     {
@@ -279,7 +262,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -296,7 +279,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -313,7 +296,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -330,7 +313,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -347,7 +330,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -364,7 +347,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": [
         "OpenAI"
       ]
@@ -383,7 +366,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -400,7 +383,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -417,7 +400,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -434,7 +417,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -451,7 +434,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -468,7 +451,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -502,7 +485,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
@@ -536,7 +519,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": [
         "Nvidia"
       ]
@@ -555,7 +538,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": []
     },
     {
@@ -572,7 +555,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": []
     },
     {
@@ -589,7 +572,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": []
     },
     {
@@ -606,7 +589,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": []
     },
     {
@@ -623,7 +606,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": []
     },
     {
@@ -640,7 +623,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": [
         "Nvidia"
       ]
@@ -659,7 +642,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.6,
+      "score": 15.5,
       "companies": [
         "Nvidia"
       ]
@@ -678,7 +661,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": [
         "Nvidia"
       ]
@@ -697,7 +680,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": [
         "Google"
       ]
@@ -716,7 +699,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": [
         "Nvidia"
       ]
@@ -735,7 +718,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -752,7 +735,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -769,7 +752,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": [
         "Google"
       ]
@@ -807,7 +790,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -824,7 +807,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": []
     },
     {
@@ -841,7 +824,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": [
         "Anthropic",
         "Nvidia"
@@ -861,7 +844,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": []
     },
     {
@@ -878,7 +861,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": []
     },
     {
@@ -895,7 +878,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.0,
+      "score": 12.9,
       "companies": []
     },
     {
@@ -912,7 +895,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.0,
+      "score": 11.9,
       "companies": []
     },
     {
@@ -929,7 +912,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 11.4,
+      "score": 11.3,
       "companies": []
     },
     {
@@ -946,7 +929,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 11.4,
+      "score": 11.3,
       "companies": []
     },
     {
@@ -963,7 +946,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 11.3,
+      "score": 11.2,
       "companies": [
         "Nvidia"
       ]
@@ -982,7 +965,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.2,
+      "score": 11.1,
       "companies": [
         "OpenAI"
       ]
