@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T04:30:19.151439+00:00",
+  "updated": "2026-12-12T05:00:20.480357+00:00",
   "count": 57,
   "items": [
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.1,
+      "score": 47.0,
       "companies": []
     },
     {
@@ -70,7 +70,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 42.1,
+      "score": 42.0,
       "companies": []
     },
     {
@@ -104,7 +104,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 41.4,
+      "score": 41.3,
       "companies": []
     },
     {
@@ -172,7 +172,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.9,
+      "score": 36.8,
       "companies": [
         "Amazon"
       ]
@@ -191,7 +191,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 33.4,
+      "score": 33.3,
       "companies": [
         "Nvidia"
       ]
@@ -229,7 +229,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 31.9,
+      "score": 31.8,
       "companies": [
         "Anthropic"
       ]
@@ -265,7 +265,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 26.4,
+      "score": 26.3,
       "companies": []
     },
     {
@@ -282,24 +282,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 22.8,
-      "companies": []
-    },
-    {
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "desc": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "date": "2026-12-12T00:11:21+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.3,
+      "score": 22.7,
       "companies": []
     },
     {
@@ -441,6 +424,23 @@
       "companies": []
     },
     {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "desc": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "date": "2026-12-12T00:11:21+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.2,
+      "companies": []
+    },
+    {
       "title": "Why dim software factories are the way forward",
       "desc": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxur",
       "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
@@ -454,7 +454,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": []
     },
     {
@@ -488,7 +488,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -505,7 +505,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -522,7 +522,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -539,7 +539,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": [
         "Nvidia"
       ]
@@ -681,7 +681,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": [
         "Nvidia"
       ]
@@ -700,7 +700,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": [
         "Google"
       ]
@@ -719,7 +719,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": [
         "Nvidia"
       ]
@@ -738,7 +738,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": []
     },
     {
@@ -755,7 +755,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -772,7 +772,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": [
         "Google"
       ]
@@ -791,7 +791,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": [
         "Google"
       ]
@@ -810,7 +810,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -827,7 +827,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": []
     },
     {
@@ -864,7 +864,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.6,
+      "score": 15.5,
       "companies": []
     },
     {
@@ -881,7 +881,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -898,7 +898,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": []
     },
     {
@@ -915,7 +915,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.6,
+      "score": 13.5,
       "companies": []
     },
     {
@@ -932,7 +932,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.0,
+      "score": 12.9,
       "companies": []
     },
     {
@@ -949,7 +949,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.0,
+      "score": 12.9,
       "companies": []
     },
     {
@@ -966,7 +966,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": [
         "Nvidia"
       ]
@@ -1004,7 +1004,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 11.7,
+      "score": 11.6,
       "companies": []
     }
   ]
