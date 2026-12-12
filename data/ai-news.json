@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-12T10:30:16.484195+00:00",
+  "updated": "2026-12-12T11:00:22.340219+00:00",
   "count": 57,
   "items": [
+    {
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "desc": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "date": "2026-12-12T10:30:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "high",
+      "score": 51.9,
+      "companies": []
+    },
     {
       "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
       "desc": "Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, a government official told The Associated Press on Wednesday. The official in an aff ... (https://incidentdatabase.ai/cite/18",
@@ -33,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.1,
+      "score": 46.0,
       "companies": []
     },
     {
@@ -70,7 +87,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 41.1,
+      "score": 41.0,
       "companies": []
     },
     {
@@ -88,23 +105,6 @@
       "cat": "Industry",
       "sev": "high",
       "score": 40.6,
-      "companies": []
-    },
-    {
-      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
-      "desc": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
-      "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
-      "date": "2026-12-09T13:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 40.4,
       "companies": []
     },
     {
@@ -172,7 +172,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.9,
+      "score": 35.8,
       "companies": [
         "Amazon"
       ]
@@ -191,7 +191,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 32.4,
+      "score": 32.3,
       "companies": [
         "Nvidia"
       ]
@@ -229,7 +229,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 30.9,
+      "score": 30.8,
       "companies": [
         "Anthropic"
       ]
@@ -265,7 +265,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 25.4,
+      "score": 25.3,
       "companies": []
     },
     {
@@ -282,24 +282,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 21.8,
-      "companies": []
-    },
-    {
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "desc": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "date": "2026-12-12T00:11:21+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 20.3,
+      "score": 21.7,
       "companies": []
     },
     {
@@ -441,6 +424,23 @@
       "companies": []
     },
     {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "desc": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "date": "2026-12-12T00:11:21+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 20.2,
+      "companies": []
+    },
+    {
       "title": "Why dim software factories are the way forward",
       "desc": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxur",
       "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
@@ -454,7 +454,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": []
     },
     {
@@ -488,7 +488,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": []
     },
     {
@@ -505,7 +505,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": []
     },
     {
@@ -522,7 +522,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": []
     },
     {
@@ -539,7 +539,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": [
         "Nvidia"
       ]
@@ -681,7 +681,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": [
         "Nvidia"
       ]
@@ -700,7 +700,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": [
         "Google"
       ]
@@ -719,7 +719,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": [
         "Nvidia"
       ]
@@ -738,7 +738,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": []
     },
     {
@@ -755,7 +755,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -772,7 +772,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": [
         "Google"
       ]
@@ -791,7 +791,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": [
         "Google"
       ]
@@ -810,7 +810,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -827,7 +827,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -864,7 +864,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": []
     },
     {
@@ -881,7 +881,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": []
     },
     {
@@ -898,7 +898,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.6,
+      "score": 13.5,
       "companies": []
     },
     {
@@ -915,7 +915,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.6,
+      "score": 12.5,
       "companies": []
     },
     {
@@ -932,7 +932,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 12.0,
+      "score": 11.9,
       "companies": []
     },
     {
@@ -949,7 +949,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 12.0,
+      "score": 11.9,
       "companies": []
     },
     {
@@ -966,7 +966,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 11.9,
+      "score": 11.8,
       "companies": [
         "Nvidia"
       ]
@@ -1004,7 +1004,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.7,
+      "score": 10.6,
       "companies": []
     }
   ]
