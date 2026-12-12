@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T23:30:18.248401+00:00",
-  "count": 59,
+  "updated": "2026-12-12T00:00:23.598096+00:00",
+  "count": 57,
   "items": [
     {
       "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.1,
+      "score": 48.0,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.9,
+      "score": 47.8,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 43.4,
+      "score": 43.3,
       "companies": [
         "Meta",
         "OpenAI"
@@ -70,7 +70,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 42.9,
+      "score": 42.8,
       "companies": []
     },
     {
@@ -87,7 +87,7 @@
       ],
       "cat": "Industry",
       "sev": "high",
-      "score": 42.5,
+      "score": 42.4,
       "companies": []
     },
     {
@@ -121,7 +121,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.8,
+      "score": 41.7,
       "companies": []
     },
     {
@@ -138,7 +138,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 41.6,
+      "score": 41.5,
       "companies": []
     },
     {
@@ -155,7 +155,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.1,
+      "score": 38.0,
       "companies": []
     },
     {
@@ -172,7 +172,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.7,
+      "score": 37.6,
       "companies": [
         "Amazon"
       ]
@@ -191,7 +191,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 34.2,
+      "score": 34.1,
       "companies": [
         "Nvidia"
       ]
@@ -210,7 +210,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 33.9,
+      "score": 33.8,
       "companies": [
         "Nvidia"
       ]
@@ -229,7 +229,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 32.7,
+      "score": 32.6,
       "companies": [
         "Anthropic"
       ]
@@ -248,7 +248,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.1,
+      "score": 28.0,
       "companies": []
     },
     {
@@ -282,7 +282,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.6,
+      "score": 23.5,
       "companies": []
     },
     {
@@ -299,7 +299,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.1,
+      "score": 22.0,
       "companies": []
     },
     {
@@ -316,7 +316,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.1,
+      "score": 22.0,
       "companies": []
     },
     {
@@ -333,7 +333,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.1,
+      "score": 22.0,
       "companies": []
     },
     {
@@ -350,7 +350,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.1,
+      "score": 22.0,
       "companies": []
     },
     {
@@ -367,7 +367,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.1,
+      "score": 22.0,
       "companies": [
         "OpenAI"
       ]
@@ -386,7 +386,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.1,
+      "score": 22.0,
       "companies": []
     },
     {
@@ -403,7 +403,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.1,
+      "score": 22.0,
       "companies": []
     },
     {
@@ -420,7 +420,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 22.1,
+      "score": 22.0,
       "companies": []
     },
     {
@@ -454,7 +454,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -471,12 +471,12 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
       "title": "Jensen Huang had another bad day in Congress",
-      "desc": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "desc": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
       "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
       "date": "2026-12-11T15:59:27+00:00",
       "source": "TechCrunch",
@@ -505,7 +505,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -541,7 +541,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -558,7 +558,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -575,7 +575,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -592,7 +592,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -609,7 +609,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -626,7 +626,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": [
         "Nvidia"
       ]
@@ -645,7 +645,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": [
         "Nvidia"
       ]
@@ -683,7 +683,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": [
         "Google"
       ]
@@ -702,7 +702,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": [
         "Nvidia"
       ]
@@ -721,7 +721,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": []
     },
     {
@@ -738,7 +738,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.2,
+      "score": 17.1,
       "companies": []
     },
     {
@@ -755,7 +755,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.2,
+      "score": 17.1,
       "companies": [
         "Google"
       ]
@@ -774,7 +774,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": [
         "Google"
       ]
@@ -827,7 +827,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": [
         "Anthropic",
         "Nvidia"
@@ -847,7 +847,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -881,7 +881,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -898,41 +898,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
-      "companies": []
-    },
-    {
-      "title": "Lenitamae Laverne Smith v. Lily Berger Pettyjohn",
-      "desc": "On October 20, 2026, self-represented appellant Lenitamae Laverne Smith filed an amended initial brief and appendix, after months of motion practice and multiple amendments. In addition to not complying with relevant rules governing the con ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://flcourts-media.flcourts.gov/content/download/2499258/opinion/Opinion_2026-1436.pdf",
-      "date": "2026-12-09T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://flcourts-media.flcourts.gov/content/download/2499258/opinion/Opinion_2026-1436.pdf"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Florida litigant admits not checking AI citations in one of two appeals rulings on fake cases",
-      "desc": "Key facts Florida's District Court of Appeal issued two rulings on December 9, 2026 over briefs by self-represented litigants citing cases or arguments that do not exist. The brief and an emergency motion in Smith v. Pettyjohn cited nonex ... (https://incidentdatabase.ai/cite/188",
-      "link": "https://reskillreport.com/news/florida-appeals-court-finds-ai-made-fake-cases-in-litigant-s-brief/",
-      "date": "2026-12-09T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://reskillreport.com/news/florida-appeals-court-finds-ai-made-fake-cases-in-litigant-s-brief/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 14.1,
+      "score": 14.3,
       "companies": []
     },
     {
@@ -949,7 +915,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": []
     },
     {
@@ -966,7 +932,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": []
     },
     {
@@ -983,7 +949,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.7,
+      "score": 13.6,
       "companies": [
         "Nvidia"
       ]
@@ -1002,7 +968,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.6,
+      "score": 13.5,
       "companies": [
         "OpenAI"
       ]
@@ -1021,7 +987,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.6,
+      "score": 13.5,
       "companies": []
     },
     {
@@ -1038,7 +1004,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 12.6,
+      "score": 12.5,
       "companies": []
     }
   ]
