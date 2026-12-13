@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-13T19:00:21.941751+00:00",
-  "count": 34,
+  "updated": "2026-12-13T19:30:16.888687+00:00",
+  "count": 46,
   "items": [
+    {
+      "title": "Interac cyberattack latest in wave of data breaches",
+      "desc": "Interac Corp. said a cyberattack last month exposed “personal or sensitive information” belonging to thousands of people, according to a confidential letter sent Friday to affected participants. The corporation, which manages Canada’s nati ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.theglobeandmail.com/business/article-interac-ai-assisted-cyberattack-exposed-personal-or-sensitive/",
+      "date": "2026-12-13T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.theglobeandmail.com/business/article-interac-ai-assisted-cyberattack-exposed-personal-or-sensitive/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "crit",
+      "score": 62.7,
+      "companies": []
+    },
     {
       "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
       "desc": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
@@ -16,7 +33,7 @@
       ],
       "cat": "Model Releases",
       "sev": "high",
-      "score": 46.6,
+      "score": 46.5,
       "companies": []
     },
     {
@@ -37,6 +54,40 @@
       "companies": []
     },
     {
+      "title": "Letter from Senators Mark R. Warner, Jack Reed, and Christopher A. Coons Requesting an Investigation into AI-Enabled Targeting Errors",
+      "desc": "The Honorable Pete Hegseth Secretary of Defense US Department of Defense 1000 Defense Pentagon Washington, DC 20301 The Honorable Jay Clayton Director of National Intelligence Office of the Director of National Intelligence 1500 Tysons McL ... (https://incidentdatabase.ai/cite/17",
+      "link": "https://www.warner.senate.gov/wp-content/uploads/2026/09/Warner-Reed-Coons-to-Hegseth-Clayton-re-AI-targeting-09.19.2026.pdf",
+      "date": "2026-12-13T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.warner.senate.gov/wp-content/uploads/2026/09/Warner-Reed-Coons-to-Hegseth-Clayton-re-AI-targeting-09.19.2026.pdf"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "med",
+      "score": 42.7,
+      "companies": []
+    },
+    {
+      "title": "Democrats call for investigation into faulty AI-assisted intel report",
+      "desc": "A group of top Democratic senators is calling on government watchdogs to investigate a series of mistakes in US military targeting plans caused by artificial intelligence, after a CNN report detailed how one such error, according to a sourc ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.cnn.com/2026/09/19/politics/democrats-letter-ai-investigation-military",
+      "date": "2026-12-13T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.cnn.com/2026/09/19/politics/democrats-letter-ai-investigation-military"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "med",
+      "score": 42.7,
+      "companies": []
+    },
+    {
       "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
       "desc": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
       "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
@@ -50,7 +101,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.3,
+      "score": 41.2,
       "companies": []
     },
     {
@@ -67,7 +118,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.7,
+      "score": 40.6,
       "companies": []
     },
     {
@@ -84,7 +135,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 37.8,
+      "score": 37.7,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -104,7 +155,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.0,
+      "score": 36.9,
       "companies": []
     },
     {
@@ -121,7 +172,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.5,
+      "score": 34.4,
       "companies": []
     },
     {
@@ -138,7 +189,24 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 34.3,
+      "score": 34.2,
+      "companies": []
+    },
+    {
+      "title": "False AI-generated US intelligence highlights urgent need for China-US cooperation on AI safety: experts",
+      "desc": "A reported US military plan to board a Chinese ship over false intelligence generated with artificial intelligence has highlighted the urgency of China-US cooperation on AI safety, Chinese analysts said. CNN reported on Friday that US forc ... (https://incidentdatabase.ai/cite/17",
+      "link": "https://www.globaltimes.cn/page/202609/1370982.shtml",
+      "date": "2026-12-13T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.globaltimes.cn/page/202609/1370982.shtml"
+        }
+      ],
+      "cat": "AI Safety",
+      "sev": "low",
+      "score": 32.7,
       "companies": []
     },
     {
@@ -155,10 +223,146 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 30.5,
+      "score": 30.4,
       "companies": [
         "Amazon"
       ]
+    },
+    {
+      "title": "Interac statement on data security incident: payment and verification services not affected",
+      "desc": "On November 23, 2026, Interac detected a data security incident. An unauthorized party, using AI-assisted methods, gained access to non-critical administrative reporting tools. These tools are used by some of the financial institutions that ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/",
+      "date": "2026-12-13T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
+      "companies": []
+    },
+    {
+      "title": "Payment systems unaffected by Interac data security incident",
+      "desc": "Payments Canada is aware of the data security incident reported by Interac. We can confirm that Payments Canada’s systems, including the Real-Time Rail (RTR), were not impacted and continue to operate normally, safely and securely. For any ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.payments.ca/payment-systems-unaffected-interac-data-security-incident",
+      "date": "2026-12-13T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.payments.ca/payment-systems-unaffected-interac-data-security-incident"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
+      "companies": []
+    },
+    {
+      "title": "Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on September 21, 2026",
+      "desc": "Xinhua News Agency: China just announced President Xi’s state visit to the United States. Could you please share more information about the schedule and China’s expectation for China-U.S. relations? Guo Jiakun: At the invitation of Preside ... (https://incidentdatabase.ai/cite/17",
+      "link": "https://www.mfa.gov.cn/eng/xw/fyrbt/202609/t20260921_12027763.html",
+      "date": "2026-12-13T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.mfa.gov.cn/eng/xw/fyrbt/202609/t20260921_12027763.html"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 22.7,
+      "companies": []
+    },
+    {
+      "title": "Erin Burnett Outfront",
+      "desc": "\\[19:00:26] ERIN BURNETT, CNN HOST: OUTFRONT next: The breaking news, banning CNN. The president making that surprise announcement this afternoon. Even conservative legal experts say it's unconstitutional. So, what happens now? The very l ... (https://incidentdatabase.ai/cite/170",
+      "link": "https://transcripts.cnn.com/show/ebo/date/2026-09-18/segment/01",
+      "date": "2026-12-13T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://transcripts.cnn.com/show/ebo/date/2026-09-18/segment/01"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 22.7,
+      "companies": []
+    },
+    {
+      "title": "Flawed AI-linked intel almost led US to board China ship: Report",
+      "desc": "WASHINGTON - The US military came close to boarding a Chinese vessel in the Middle East earlier in 2026 based on a flawed intelligence report prepared with the help of artificial intelligence, CNN said on Sept 18. US intelligence indicated ... (https://incidentdatabase.ai/cite/17",
+      "link": "https://www.straitstimes.com/world/united-states/flawed-ai-linked-intel-almost-led-us-to-board-china-ship-report",
+      "date": "2026-12-13T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.straitstimes.com/world/united-states/flawed-ai-linked-intel-almost-led-us-to-board-china-ship-report"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
+      "companies": []
+    },
+    {
+      "title": "AI捏造情报 美军险在中东拦截中国船",
+      "desc": "（德国之声中文网）据美国媒体报道，一份借助人工智能生成的错误情报报告，险些导致美军在伊朗战争期间强行登上一艘中国船只。美国有线电视新闻网（CNN）在当地时间周五援引熟悉该事件的知情人士报道称，关于该船载有核武器部件的情报信息“完全错误”，但在今年春季“差点引发一场战争”。 根据该报道，美军士兵此前已经做好登船准备。有消息人士透露，空军战机当时甚至已经升空。在中东的这次军事行动随后被取消，原因是官员们发现一名分析人员使用的AI聊天机器人错误识别了该船只的货物。 致命误判如何 ... (https://incidentdatabase.ai/cite/170",
+      "link": "https://www.dw.com/zh/%E7%BE%8E%E5%86%9B%E9%99%A9%E7%99%BB%E4%B8%AD%E5%9B%BD%E8%88%B9-%E5%8F%AA%E5%9B%A0ai%E5%81%87%E6%8A%A5%E5%91%8A%E6%83%B9%E7%A5%B8/a-79339041",
+      "date": "2026-12-13T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.dw.com/zh/%E7%BE%8E%E5%86%9B%E9%99%A9%E7%99%BB%E4%B8%AD%E5%9B%BD%E8%88%B9-%E5%8F%AA%E5%9B%A0ai%E5%81%87%E6%8A%A5%E5%91%8A%E6%83%B9%E7%A5%B8/a-79339041"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
+      "companies": []
+    },
+    {
+      "title": "When AI Fails Dangerously",
+      "desc": "1\\. Bottom Line Up Front This spring, during the war with Iran, a special operations command analyst used an AI chatbot to assess intelligence on a Chinese cargo ship’s manifest. The chatbot got the cargo wrong. The analyst then used AI ag ... (https://incidentdatabase.ai/cite/17",
+      "link": "https://www.sofx.com/when-ai-fails-dangerously/",
+      "date": "2026-12-13T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.sofx.com/when-ai-fails-dangerously/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
+      "companies": []
+    },
+    {
+      "title": "A Chatbot Wrote the Intelligence Report, and an Armed Boarding Team Was Preparing to Act on It",
+      "desc": "Disclosure Source labels are Verified, Probable or Unverified and appear beside each claim. CNN’s report of 18 September 2026 and its follow-up of 19 September were read in full on 3 October 2026. The only sourcing for the incident itself ... (https://incidentdatabase.ai/cite/170",
+      "link": "https://brokenctrl.com/chatbot-intelligence-report-boarding-team",
+      "date": "2026-12-13T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://brokenctrl.com/chatbot-intelligence-report-boarding-team"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
+      "companies": []
     },
     {
       "title": "There’s more to the AI viking slop that’s circulating the internet",
@@ -174,7 +378,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": []
     },
     {
@@ -210,7 +414,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": [
         "Google"
       ]
@@ -248,7 +452,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -265,7 +469,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -282,7 +486,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -299,7 +503,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -316,7 +520,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -333,7 +537,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": [
         "OpenAI"
       ]
@@ -352,7 +556,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -369,7 +573,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -386,7 +590,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -403,7 +607,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": []
     },
     {
@@ -420,7 +624,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": []
     },
     {
@@ -437,7 +641,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": []
     },
     {
@@ -454,7 +658,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": []
     },
     {
@@ -471,7 +675,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 12.1,
+      "score": 12.0,
       "companies": []
     },
     {
@@ -488,7 +692,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.0,
+      "score": 10.9,
       "companies": [
         "Nvidia"
       ]
@@ -507,7 +711,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.8,
+      "score": 10.7,
       "companies": [
         "Nvidia"
       ]
@@ -526,7 +730,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.7,
+      "score": 10.6,
       "companies": [
         "Nvidia"
       ]
@@ -545,7 +749,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 10.4,
+      "score": 10.3,
       "companies": [
         "Nvidia"
       ]
@@ -564,7 +768,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.4,
+      "score": 10.3,
       "companies": [
         "Google"
       ]
@@ -583,7 +787,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 10.3,
+      "score": 10.2,
       "companies": [
         "Nvidia"
       ]
@@ -602,7 +806,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.3,
+      "score": 10.2,
       "companies": []
     }
   ]
