@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T07:00:18.783070+00:00",
+  "updated": "2026-12-13T07:30:19.346180+00:00",
   "count": 40,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "Model Releases",
       "sev": "high",
-      "score": 48.6,
+      "score": 48.5,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 42.7,
+      "score": 42.6,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 39.8,
+      "score": 39.7,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -70,7 +70,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.0,
+      "score": 38.9,
       "companies": []
     },
     {
@@ -87,7 +87,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.5,
+      "score": 36.4,
       "companies": []
     },
     {
@@ -104,7 +104,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 36.3,
+      "score": 36.2,
       "companies": []
     },
     {
@@ -121,7 +121,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 32.5,
+      "score": 32.4,
       "companies": [
         "Amazon"
       ]
@@ -140,7 +140,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 22.0,
+      "score": 21.9,
       "companies": []
     },
     {
@@ -157,7 +157,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": [
         "Google"
       ]
@@ -195,7 +195,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -212,7 +212,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -229,7 +229,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -246,7 +246,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -263,7 +263,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -280,7 +280,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": [
         "OpenAI"
       ]
@@ -299,7 +299,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -316,7 +316,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -333,7 +333,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -350,7 +350,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -367,7 +367,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.5,
+      "score": 15.4,
       "companies": []
     },
     {
@@ -384,7 +384,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.5,
+      "score": 15.4,
       "companies": []
     },
     {
@@ -401,7 +401,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 15.5,
+      "score": 15.4,
       "companies": []
     },
     {
@@ -418,7 +418,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": []
     },
     {
@@ -435,7 +435,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.0,
+      "score": 12.9,
       "companies": [
         "Nvidia"
       ]
@@ -454,7 +454,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.8,
+      "score": 12.7,
       "companies": [
         "Nvidia"
       ]
@@ -473,7 +473,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.7,
+      "score": 12.6,
       "companies": [
         "Nvidia"
       ]
@@ -492,7 +492,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 12.4,
+      "score": 12.3,
       "companies": [
         "Nvidia"
       ]
@@ -511,7 +511,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.4,
+      "score": 12.3,
       "companies": [
         "Google"
       ]
@@ -530,7 +530,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 12.3,
+      "score": 12.2,
       "companies": [
         "Nvidia"
       ]
@@ -549,27 +549,8 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.3,
+      "score": 12.2,
       "companies": []
-    },
-    {
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "desc": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "date": "2026-12-10T18:49:39+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 12.0,
-      "companies": [
-        "Google"
-      ]
     },
     {
       "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
@@ -589,6 +570,25 @@
       "companies": []
     },
     {
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "desc": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "date": "2026-12-10T18:49:39+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 11.9,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
       "title": "Instinct brings its AI agent to Google Messages with RCS support",
       "desc": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
       "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
@@ -602,7 +602,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.6,
+      "score": 11.5,
       "companies": [
         "Google"
       ]
@@ -621,7 +621,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.5,
+      "score": 11.4,
       "companies": []
     },
     {
@@ -638,7 +638,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.4,
+      "score": 11.3,
       "companies": []
     },
     {
@@ -655,7 +655,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.3,
+      "score": 11.2,
       "companies": [
         "Anthropic",
         "Nvidia"
@@ -675,7 +675,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.2,
+      "score": 11.1,
       "companies": []
     },
     {
@@ -692,7 +692,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.0,
+      "score": 10.9,
       "companies": []
     },
     {
@@ -709,7 +709,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.2,
+      "score": 10.1,
       "companies": []
     }
   ]
