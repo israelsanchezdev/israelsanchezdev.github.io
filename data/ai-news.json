@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T06:00:21.802358+00:00",
+  "updated": "2026-12-13T06:30:26.926487+00:00",
   "count": 40,
   "items": [
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 42.8,
+      "score": 42.7,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 40.0,
+      "score": 39.9,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -70,7 +70,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.2,
+      "score": 39.1,
       "companies": []
     },
     {
@@ -87,7 +87,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.7,
+      "score": 36.6,
       "companies": []
     },
     {
@@ -104,7 +104,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 36.5,
+      "score": 36.4,
       "companies": []
     },
     {
@@ -121,7 +121,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 32.6,
+      "score": 32.5,
       "companies": [
         "Amazon"
       ]
@@ -140,7 +140,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 22.2,
+      "score": 22.1,
       "companies": []
     },
     {
@@ -157,7 +157,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": [
         "Google"
       ]
@@ -176,7 +176,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": [
         "OpenAI"
       ]
@@ -195,7 +195,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -212,7 +212,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -229,7 +229,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -246,7 +246,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -263,7 +263,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": [
         "OpenAI"
       ]
@@ -282,7 +282,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -299,7 +299,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -316,7 +316,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -333,7 +333,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -350,7 +350,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -367,7 +367,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": []
     },
     {
@@ -384,7 +384,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": []
     },
     {
@@ -401,7 +401,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": []
     },
     {
@@ -418,7 +418,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -435,7 +435,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": [
         "Nvidia"
       ]
@@ -454,7 +454,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.0,
+      "score": 12.9,
       "companies": [
         "Nvidia"
       ]
@@ -473,7 +473,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": [
         "Nvidia"
       ]
@@ -492,7 +492,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 12.6,
+      "score": 12.5,
       "companies": [
         "Nvidia"
       ]
@@ -517,25 +517,6 @@
       ]
     },
     {
-      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-      "desc": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
-      "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-      "date": "2026-12-10T20:31:32+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 12.4,
-      "companies": [
-        "Nvidia"
-      ]
-    },
-    {
       "title": "Who Knew DNA Could Secure Data Storage?",
       "desc": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
       "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
@@ -553,21 +534,23 @@
       "companies": []
     },
     {
-      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-      "desc": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
-      "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-      "date": "2026-12-10T18:38:50+00:00",
+      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+      "desc": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+      "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "date": "2026-12-10T20:31:32+00:00",
       "source": "Wired",
       "sources": [
         {
           "source": "Wired",
-          "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/"
+          "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
         }
       ],
-      "cat": "Industry",
+      "cat": "AI Policy",
       "sev": "info",
-      "score": 12.1,
-      "companies": []
+      "score": 12.3,
+      "companies": [
+        "Nvidia"
+      ]
     },
     {
       "title": "Gemini in Chrome can now automatically apply saved AI skills",
@@ -589,6 +572,23 @@
       ]
     },
     {
+      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+      "desc": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+      "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+      "date": "2026-12-10T18:38:50+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 12.0,
+      "companies": []
+    },
+    {
       "title": "Instinct brings its AI agent to Google Messages with RCS support",
       "desc": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
       "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
@@ -602,7 +602,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.8,
+      "score": 11.7,
       "companies": [
         "Google"
       ]
@@ -621,7 +621,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.7,
+      "score": 11.6,
       "companies": []
     },
     {
@@ -638,7 +638,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.6,
+      "score": 11.5,
       "companies": []
     },
     {
@@ -655,7 +655,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.5,
+      "score": 11.4,
       "companies": [
         "Anthropic",
         "Nvidia"
@@ -675,7 +675,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.3,
+      "score": 11.2,
       "companies": []
     },
     {
@@ -692,7 +692,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.2,
+      "score": 11.1,
       "companies": []
     },
     {
@@ -709,7 +709,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.3,
+      "score": 10.2,
       "companies": []
     }
   ]
