@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T18:27:30.288904+00:00",
+  "updated": "2026-12-13T18:30:19.298065+00:00",
   "count": 37,
   "items": [
     {
@@ -252,23 +252,6 @@
       ]
     },
     {
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "desc": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "date": "2026-12-12T00:11:21+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 15.0,
-      "companies": []
-    },
-    {
       "title": "Airbnb, Inc. v. Tillman (D. Kan.) — Memorandum and Order (Dkt. 130)",
       "desc": "This action is an appeal of a Trademark Trial and Appeal Board order, which denied Plaintiff Airbnb, Inc.’s (“Airbnb”) petition to cancel pro se Defendant Alan Tillman’s (“Tillman”) trademark registration. This matter is before the Court on ... (https://incidentdatabase.ai/cite/1",
       "link": "https://ecf.ksd.uscourts.gov/cgi-bin/show_public_doc?2025cv2702-130=",
@@ -402,6 +385,23 @@
         }
       ],
       "cat": "AI Policy",
+      "sev": "info",
+      "score": 14.9,
+      "companies": []
+    },
+    {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "desc": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "date": "2026-12-12T00:11:21+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+        }
+      ],
+      "cat": "Industry",
       "sev": "info",
       "score": 14.9,
       "companies": []
