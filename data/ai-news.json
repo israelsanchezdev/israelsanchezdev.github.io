@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T20:30:23.424319+00:00",
-  "count": 47,
+  "updated": "2026-12-13T21:00:33.592792+00:00",
+  "count": 45,
   "items": [
     {
       "title": "Interac cyberattack latest in wave of data breaches",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 62.6,
+      "score": 62.5,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "Model Releases",
       "sev": "high",
-      "score": 46.3,
+      "score": 46.2,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 44.1,
+      "score": 44.0,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 42.6,
+      "score": 42.5,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 42.6,
+      "score": 42.5,
       "companies": []
     },
     {
@@ -101,7 +101,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.1,
+      "score": 41.0,
       "companies": []
     },
     {
@@ -118,7 +118,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.4,
+      "score": 40.3,
       "companies": []
     },
     {
@@ -135,7 +135,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 37.6,
+      "score": 37.5,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -172,7 +172,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.3,
+      "score": 34.2,
       "companies": []
     },
     {
@@ -189,7 +189,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 34.1,
+      "score": 34.0,
       "companies": []
     },
     {
@@ -206,7 +206,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 32.6,
+      "score": 32.5,
       "companies": []
     },
     {
@@ -242,7 +242,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 30.2,
+      "score": 30.1,
       "companies": [
         "Amazon"
       ]
@@ -261,7 +261,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.6,
+      "score": 22.5,
       "companies": []
     },
     {
@@ -278,7 +278,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.6,
+      "score": 22.5,
       "companies": []
     },
     {
@@ -295,7 +295,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 22.6,
+      "score": 22.5,
       "companies": []
     },
     {
@@ -312,7 +312,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 22.6,
+      "score": 22.5,
       "companies": []
     },
     {
@@ -329,7 +329,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.6,
+      "score": 22.5,
       "companies": []
     },
     {
@@ -346,7 +346,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.6,
+      "score": 22.5,
       "companies": []
     },
     {
@@ -363,7 +363,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.6,
+      "score": 22.5,
       "companies": []
     },
     {
@@ -380,7 +380,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.6,
+      "score": 22.5,
       "companies": []
     },
     {
@@ -414,7 +414,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": [
         "Google"
       ]
@@ -433,7 +433,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": [
         "Google"
       ]
@@ -452,7 +452,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": [
         "OpenAI"
       ]
@@ -471,7 +471,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": []
     },
     {
@@ -488,7 +488,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": []
     },
     {
@@ -505,7 +505,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": []
     },
     {
@@ -522,7 +522,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": []
     },
     {
@@ -539,7 +539,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": [
         "OpenAI"
       ]
@@ -558,7 +558,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": []
     },
     {
@@ -575,7 +575,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": []
     },
     {
@@ -592,7 +592,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": []
     },
     {
@@ -609,7 +609,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": []
     },
     {
@@ -643,7 +643,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.3,
+      "score": 13.2,
       "companies": []
     },
     {
@@ -660,7 +660,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.3,
+      "score": 13.2,
       "companies": []
     },
     {
@@ -694,7 +694,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 11.9,
+      "score": 11.8,
       "companies": []
     },
     {
@@ -730,7 +730,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.6,
+      "score": 10.5,
       "companies": [
         "Nvidia"
       ]
@@ -749,7 +749,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.5,
+      "score": 10.4,
       "companies": [
         "Nvidia"
       ]
@@ -787,46 +787,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.1,
+      "score": 10.0,
       "companies": [
         "Google"
       ]
-    },
-    {
-      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-      "desc": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
-      "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-      "date": "2026-12-10T20:31:32+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 10.0,
-      "companies": [
-        "Nvidia"
-      ]
-    },
-    {
-      "title": "Who Knew DNA Could Secure Data Storage?",
-      "desc": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
-      "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
-      "date": "2026-12-10T20:38:29+00:00",
-      "source": "Dark Reading",
-      "sources": [
-        {
-          "source": "Dark Reading",
-          "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.0,
-      "companies": []
     }
   ]
 }
