@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T23:30:20.277683+00:00",
-  "count": 50,
+  "updated": "2026-12-13T00:00:21.808558+00:00",
+  "count": 42,
   "items": [
     {
       "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
@@ -16,24 +16,7 @@
       ],
       "cat": "Model Releases",
       "sev": "high",
-      "score": 49.8,
-      "companies": []
-    },
-    {
-      "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
-      "desc": "Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, a government official told The Associated Press on Wednesday. The official in an aff ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
-      "date": "2026-12-10T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 44.1,
+      "score": 49.7,
       "companies": []
     },
     {
@@ -50,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.9,
+      "score": 43.8,
       "companies": []
     },
     {
@@ -67,7 +50,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 41.1,
+      "score": 41.0,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -104,7 +87,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.8,
+      "score": 37.7,
       "companies": []
     },
     {
@@ -121,24 +104,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 37.6,
-      "companies": []
-    },
-    {
-      "title": "Texas Workforce Commission portal down as officials respond to 'cyber incident,' agency confirms",
-      "desc": "The Texas Workforce Commission's unemployment benefits portal was down Thursday morning as unemployment systems in at least 17 states were reportedly targeted by Artificial Intelligence attacks. The commission said its portal was down for ... (https://incidentdatabase.ai/cite/188",
-      "link": "https://www.houstonchronicle.com/news/houston-texas/trending/article/texas-workforce-commission-portal-down-22574127.php",
-      "date": "2026-12-10T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.houstonchronicle.com/news/houston-texas/trending/article/texas-workforce-commission-portal-down-22574127.php"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "med",
-      "score": 34.1,
+      "score": 37.5,
       "companies": []
     },
     {
@@ -155,7 +121,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.7,
+      "score": 33.6,
       "companies": [
         "Amazon"
       ]
@@ -174,27 +140,10 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 30.2,
+      "score": 30.1,
       "companies": [
         "Nvidia"
       ]
-    },
-    {
-      "title": "Maryland unemployment portal taken offline in response to cybersecurity incident",
-      "desc": "Maryland's unemployment portal was temporarily taken offline in response to a cybersecurity incident affecting more than a dozen unemployment systems across the country, according to state officials. The state said taking the system offlin ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.cbsnews.com/baltimore/news/maryland-unemployment-portal-taken-offline-in-response-to-cybersecurity-incident/",
-      "date": "2026-12-10T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.cbsnews.com/baltimore/news/maryland-unemployment-portal-taken-offline-in-response-to-cybersecurity-incident/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 24.1,
-      "companies": []
     },
     {
       "title": "At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI",
@@ -227,7 +176,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": [
         "Google"
       ]
@@ -246,7 +195,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": [
         "OpenAI"
       ]
@@ -265,7 +214,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -282,7 +231,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -299,7 +248,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -316,7 +265,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -333,7 +282,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": [
         "OpenAI"
       ]
@@ -352,7 +301,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -369,7 +318,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -386,7 +335,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -403,7 +352,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -437,7 +386,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -454,7 +403,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -488,7 +437,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -511,91 +460,6 @@
       ]
     },
     {
-      "title": "East Windsor teacher used AI to turn photos of real kids into child pornography, police say",
-      "desc": "FARMINGTON — A now-former East Windsor teacher used AI to change pictures of real children into pornography, Farmington police said Wednesday. Christopher Gold-Thomas, 30, of Farmington, was arrested Tuesday and charged with first-degree p ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.ctinsider.com/news/article/farmington-csam-east-windsor-teacher-gold-thomas-22572187.php",
-      "date": "2026-12-10T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.ctinsider.com/news/article/farmington-csam-east-windsor-teacher-gold-thomas-22572187.php"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Nearly 30 self-driving Waymo vehicles line up outside NW Miami-Dade home; homeowner seeks answers",
-      "desc": "NORTHWEST MIAMI-DADE, FLA. (WSVN) - A Northwest Miami-Dade woman stepped out of her home overnight to find nearly 30 Waymo vehicles and their passengers lined up in front of her driveway and down her street. The incident unfolded near Nort ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://wsvn.com/news/local/miami-dade/waymo-vehicles-block-nw-miami-dade-driveway/",
-      "date": "2026-12-10T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://wsvn.com/news/local/miami-dade/waymo-vehicles-block-nw-miami-dade-driveway/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Vecinos de Miami-Dade denuncian que vehículos autónomos de Waymo bloquearon acceso a viviendas",
-      "desc": "Lo que para muchos representa un avance tecnológico se convirtió este fin de semana en un dolor de cabeza para varios residentes de un vecindario de Miami-Dade. Vecinos del área de la avenida 31 y la calle 45 del noroeste del condado denun ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.telemundo51.com/noticias/local/vecinos-de-miami-dade-denuncian-que-vehiculos-autonomos-de-waymo-bloquearon-acceso-a-viviendas/2857750/",
-      "date": "2026-12-10T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.telemundo51.com/noticias/local/vecinos-de-miami-dade-denuncian-que-vehiculos-autonomos-de-waymo-bloquearon-acceso-a-viviendas/2857750/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Miami-Dade neighbors say Waymo self-driving vehicles blocked access to homes",
-      "desc": "What many see as a technological breakthrough turned into a headache for several residents in a Miami-Dade neighborhood over the weekend. Neighbors near Northwest 31st Avenue and 45th Street said numerous Waymo self-driving vehicles arrive ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.nbcmiami.com/news/local/miami-dade-neighbors-say-waymo-self-driving-vehicles-blocked-access-to-homes/3897355/",
-      "date": "2026-12-10T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.nbcmiami.com/news/local/miami-dade-neighbors-say-waymo-self-driving-vehicles-blocked-access-to-homes/3897355/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Fleet of Waymos line up on South Florida street overnight",
-      "desc": "Waymo is apologizing after a fleet of its self-driving cars suddenly appeared on a Miami-Dade County street early Monday morning. According to ABC News affiliate WSVN, a woman who asked not to be identified said she exited her home to go t ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://abcnews.com/US/fleet-waymos-line-south-florida-street-overnight/story?id=138752538",
-      "date": "2026-12-10T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://abcnews.com/US/fleet-waymos-line-south-florida-street-overnight/story?id=138752538"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
       "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
       "desc": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
       "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
@@ -609,7 +473,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": [
         "Nvidia"
       ]
@@ -628,7 +492,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": [
         "Nvidia"
       ]
@@ -666,7 +530,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.6,
+      "score": 13.5,
       "companies": [
         "Google"
       ]
@@ -685,7 +549,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": [
         "Nvidia"
       ]
@@ -704,7 +568,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": []
     },
     {
@@ -721,7 +585,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": []
     },
     {
@@ -738,7 +602,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": [
         "Google"
       ]
@@ -757,7 +621,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": [
         "Google"
       ]
@@ -810,7 +674,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.6,
+      "score": 12.5,
       "companies": [
         "Anthropic",
         "Nvidia"
@@ -830,7 +694,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.4,
+      "score": 12.3,
       "companies": []
     },
     {
@@ -864,7 +728,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.4,
+      "score": 11.3,
       "companies": []
     },
     {
@@ -881,7 +745,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.4,
+      "score": 10.3,
       "companies": []
     }
   ]
