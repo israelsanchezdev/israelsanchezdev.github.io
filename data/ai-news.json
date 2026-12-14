@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:30:20.596596+00:00",
+  "updated": "2026-12-14T21:00:22.243552+00:00",
   "count": 38,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 58.6,
+      "score": 58.5,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "Model Releases",
       "sev": "high",
-      "score": 42.3,
+      "score": 42.2,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.1,
+      "score": 40.0,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.6,
+      "score": 38.5,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 38.6,
+      "score": 38.5,
       "companies": []
     },
     {
@@ -101,7 +101,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.1,
+      "score": 37.0,
       "companies": []
     },
     {
@@ -118,7 +118,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 33.6,
+      "score": 33.5,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -155,7 +155,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.8,
+      "score": 31.7,
       "companies": [
         "Amazon"
       ]
@@ -174,7 +174,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 30.4,
+      "score": 30.3,
       "companies": []
     },
     {
@@ -191,24 +191,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 30.3,
-      "companies": []
-    },
-    {
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "desc": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "date": "2026-12-11T20:57:05+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "med",
-      "score": 30.1,
+      "score": 30.2,
       "companies": []
     },
     {
@@ -225,7 +208,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.6,
+      "score": 28.5,
       "companies": []
     },
     {
@@ -248,6 +231,25 @@
       ]
     },
     {
+      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "desc": "Perplexity's pivot to enterprise AI is working.",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "date": "2026-12-14T20:41:52+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": [
+        "Nvidia"
+      ]
+    },
+    {
       "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
       "desc": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
       "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
@@ -261,7 +263,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": [
         "OpenAI"
       ]
@@ -299,7 +301,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": []
     },
     {
@@ -316,7 +318,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": [
         "Google",
         "Meta"
@@ -336,7 +338,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": [
         "Google"
       ]
@@ -355,7 +357,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -372,7 +374,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.6,
+      "score": 20.5,
       "companies": []
     },
     {
@@ -389,7 +391,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": []
     },
     {
@@ -406,7 +408,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": [
         "Nvidia"
       ]
@@ -442,7 +444,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -459,7 +461,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -476,7 +478,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -493,7 +495,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -510,7 +512,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -527,7 +529,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -544,7 +546,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -561,7 +563,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -578,7 +580,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": [
         "Apple"
       ]
@@ -614,7 +616,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.5,
+      "score": 16.4,
       "companies": [
         "Google"
       ]
@@ -633,7 +635,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": [
         "Google"
       ]
@@ -652,7 +654,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": [
         "OpenAI"
       ]
@@ -671,7 +673,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.6,
+      "score": 10.5,
       "companies": []
     }
   ]
