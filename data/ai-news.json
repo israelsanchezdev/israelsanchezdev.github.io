@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T12:00:25.295016+00:00",
-  "count": 33,
+  "updated": "2026-12-14T12:30:31.063690+00:00",
+  "count": 35,
   "items": [
     {
       "title": "Interac cyberattack latest in wave of data breaches",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 60.0,
+      "score": 59.9,
       "companies": []
     },
     {
@@ -37,6 +37,23 @@
       "companies": []
     },
     {
+      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+      "desc": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before t",
+      "link": "https://isc.sans.edu/diary/rss/33618",
+      "date": "2026-12-13T15:02:32+00:00",
+      "source": "SANS ISC",
+      "sources": [
+        {
+          "source": "SANS ISC",
+          "link": "https://isc.sans.edu/diary/rss/33618"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 41.4,
+      "companies": []
+    },
+    {
       "title": "Letter from Senators Mark R. Warner, Jack Reed, and Christopher A. Coons Requesting an Investigation into AI-Enabled Targeting Errors",
       "desc": "The Honorable Pete Hegseth Secretary of Defense US Department of Defense 1000 Defense Pentagon Washington, DC 20301 The Honorable Jay Clayton Director of National Intelligence Office of the Director of National Intelligence 1500 Tysons McL ... (https://incidentdatabase.ai/cite/17",
       "link": "https://www.warner.senate.gov/wp-content/uploads/2026/09/Warner-Reed-Coons-to-Hegseth-Clayton-re-AI-targeting-09.19.2026.pdf",
@@ -50,7 +67,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.0,
+      "score": 39.9,
       "companies": []
     },
     {
@@ -67,7 +84,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 40.0,
+      "score": 39.9,
       "companies": []
     },
     {
@@ -84,7 +101,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.5,
+      "score": 38.4,
       "companies": []
     },
     {
@@ -101,7 +118,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 35.0,
+      "score": 34.9,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -121,7 +138,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.2,
+      "score": 34.1,
       "companies": []
     },
     {
@@ -138,7 +155,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.8,
+      "score": 31.7,
       "companies": []
     },
     {
@@ -155,7 +172,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 31.7,
+      "score": 31.6,
       "companies": []
     },
     {
@@ -172,7 +189,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 31.5,
+      "score": 31.4,
       "companies": []
     },
     {
@@ -189,7 +206,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 30.0,
+      "score": 29.9,
       "companies": []
     },
     {
@@ -206,10 +223,27 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.3,
+      "score": 29.2,
       "companies": [
         "Anthropic"
       ]
+    },
+    {
+      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+      "desc": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
+      "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+      "date": "2026-12-14T12:00:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": []
     },
     {
       "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
@@ -225,7 +259,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": []
     },
     {
@@ -242,7 +276,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": [
         "Nvidia"
       ]
@@ -261,7 +295,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -278,7 +312,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": []
     },
     {
@@ -295,7 +329,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": []
     },
     {
@@ -312,7 +346,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": []
     },
     {
@@ -329,7 +363,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": []
     },
     {
@@ -346,7 +380,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": []
     },
     {
@@ -363,7 +397,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": []
     },
     {
@@ -380,7 +414,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": []
     },
     {
@@ -397,7 +431,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": []
     },
     {
@@ -433,7 +467,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -450,7 +484,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Google"
       ]
@@ -469,7 +503,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.5,
+      "score": 15.4,
       "companies": [
         "Google"
       ]
@@ -488,7 +522,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": [
         "OpenAI"
       ]
@@ -507,7 +541,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.0,
+      "score": 11.9,
       "companies": []
     },
     {
@@ -524,7 +558,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.1,
+      "score": 11.0,
       "companies": []
     },
     {
@@ -541,7 +575,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.7,
+      "score": 10.6,
       "companies": []
     },
     {
@@ -558,7 +592,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.7,
+      "score": 10.6,
       "companies": []
     },
     {
@@ -575,7 +609,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 10.7,
+      "score": 10.6,
       "companies": []
     }
   ]
