@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T08:17:12.895050+00:00",
+  "updated": "2026-12-14T08:30:22.131242+00:00",
   "count": 30,
   "items": [
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "Model Releases",
       "sev": "high",
-      "score": 44.4,
+      "score": 44.3,
       "companies": []
     },
     {
@@ -138,7 +138,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.8,
+      "score": 34.7,
       "companies": []
     },
     {
@@ -206,7 +206,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.9,
+      "score": 29.8,
       "companies": [
         "Anthropic"
       ]
@@ -361,7 +361,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": [
         "Apple"
       ]
@@ -380,7 +380,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": []
     },
     {
@@ -454,7 +454,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.7,
+      "score": 12.6,
       "companies": []
     },
     {
@@ -471,7 +471,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.7,
+      "score": 11.6,
       "companies": []
     },
     {
@@ -522,7 +522,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 11.3,
+      "score": 11.2,
       "companies": []
     }
   ]
