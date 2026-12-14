@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T22:30:21.571456+00:00",
-  "count": 37,
+  "updated": "2026-12-14T23:00:23.529742+00:00",
+  "count": 38,
   "items": [
     {
       "title": "Interac cyberattack latest in wave of data breaches",
@@ -33,7 +33,7 @@
       ],
       "cat": "Model Releases",
       "sev": "high",
-      "score": 42.0,
+      "score": 41.9,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.8,
+      "score": 39.7,
       "companies": []
     },
     {
@@ -138,7 +138,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 32.4,
+      "score": 32.3,
       "companies": []
     },
     {
@@ -155,7 +155,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.5,
+      "score": 31.4,
       "companies": [
         "Amazon"
       ]
@@ -174,7 +174,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 30.1,
+      "score": 30.0,
       "companies": []
     },
     {
@@ -208,7 +208,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.5,
+      "score": 27.4,
       "companies": [
         "Anthropic"
       ]
@@ -227,7 +227,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": [
         "Nvidia"
       ]
@@ -246,7 +246,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "OpenAI"
       ]
@@ -265,7 +265,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "Apple"
       ]
@@ -284,7 +284,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -301,11 +301,28 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": [
         "Google",
         "Meta"
       ]
+    },
+    {
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "desc": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "date": "2026-12-14T17:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.0,
+      "companies": []
     },
     {
       "title": "Google’s new Gemini agent takes on Muse and Instinct",
@@ -321,7 +338,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": [
         "Google"
       ]
@@ -374,7 +391,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -391,7 +408,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": [
         "Nvidia"
       ]
@@ -410,7 +427,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -563,7 +580,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Apple"
       ]
@@ -582,7 +599,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -599,7 +616,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": [
         "Google"
       ]
@@ -618,7 +635,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.7,
+      "score": 13.6,
       "companies": [
         "Google"
       ]
@@ -637,7 +654,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": [
         "OpenAI"
       ]
@@ -656,7 +673,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.3,
+      "score": 10.2,
       "companies": []
     }
   ]
