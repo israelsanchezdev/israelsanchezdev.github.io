@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T23:30:22.405007+00:00",
-  "count": 41,
+  "updated": "2026-12-14T00:00:27.900716+00:00",
+  "count": 31,
   "items": [
     {
       "title": "Interac cyberattack latest in wave of data breaches",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 62.1,
+      "score": 62.0,
       "companies": []
     },
     {
@@ -33,24 +33,7 @@
       ],
       "cat": "Model Releases",
       "sev": "high",
-      "score": 45.8,
-      "companies": []
-    },
-    {
-      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
-      "desc": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before t",
-      "link": "https://isc.sans.edu/diary/rss/33618",
-      "date": "2026-12-13T15:02:32+00:00",
-      "source": "SANS ISC",
-      "sources": [
-        {
-          "source": "SANS ISC",
-          "link": "https://isc.sans.edu/diary/rss/33618"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "med",
-      "score": 43.6,
+      "score": 45.7,
       "companies": []
     },
     {
@@ -67,7 +50,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 42.1,
+      "score": 42.0,
       "companies": []
     },
     {
@@ -84,7 +67,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 42.1,
+      "score": 42.0,
       "companies": []
     },
     {
@@ -101,7 +84,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.6,
+      "score": 40.5,
       "companies": []
     },
     {
@@ -118,7 +101,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 37.1,
+      "score": 37.0,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -155,7 +138,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.8,
+      "score": 33.7,
       "companies": []
     },
     {
@@ -172,7 +155,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 33.6,
+      "score": 33.5,
       "companies": []
     },
     {
@@ -189,7 +172,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 32.1,
+      "score": 32.0,
       "companies": []
     },
     {
@@ -225,7 +208,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.1,
+      "score": 22.0,
       "companies": []
     },
     {
@@ -242,7 +225,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.1,
+      "score": 22.0,
       "companies": []
     },
     {
@@ -259,7 +242,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 22.1,
+      "score": 22.0,
       "companies": []
     },
     {
@@ -276,7 +259,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 22.1,
+      "score": 22.0,
       "companies": []
     },
     {
@@ -293,7 +276,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.1,
+      "score": 22.0,
       "companies": []
     },
     {
@@ -310,7 +293,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.1,
+      "score": 22.0,
       "companies": []
     },
     {
@@ -327,7 +310,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.1,
+      "score": 22.0,
       "companies": []
     },
     {
@@ -344,7 +327,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.1,
+      "score": 22.0,
       "companies": []
     },
     {
@@ -361,7 +344,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": [
         "Apple"
       ]
@@ -397,7 +380,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": [
         "Google"
       ]
@@ -416,7 +399,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": [
         "Google"
       ]
@@ -435,148 +418,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": [
         "OpenAI"
       ]
-    },
-    {
-      "title": "Airbnb, Inc. v. Tillman (D. Kan.) — Memorandum and Order (Dkt. 130)",
-      "desc": "This action is an appeal of a Trademark Trial and Appeal Board order, which denied Plaintiff Airbnb, Inc.’s (“Airbnb”) petition to cancel pro se Defendant Alan Tillman’s (“Tillman”) trademark registration. This matter is before the Court on ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://ecf.ksd.uscourts.gov/cgi-bin/show_public_doc?2025cv2702-130=",
-      "date": "2026-12-11T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://ecf.ksd.uscourts.gov/cgi-bin/show_public_doc?2025cv2702-130="
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Violation of AI Protective Order",
-      "desc": "“This matter is before the Court on two related motions arising from Tillman’s use of an artificial intelligence (‘AI’) enabled program to access and review Airbnb’s designated confidential information…. Airbnb has filed a Motion for Sanct ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://edrm.net/2026/12/violation-of-ai-protective-order/",
-      "date": "2026-12-11T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://edrm.net/2026/12/violation-of-ai-protective-order/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Kansas court says an AI agent’s folder access was submission under a protective order",
-      "desc": "Editor’s Note: U.S. Magistrate Judge Jennifer B. Wieland of the District of Kansas ruled Dec. 2, 2026, in Airbnb, Inc. v. Tillman that pro se trademark defendant Alan Tillman violated the case’s protective order. He gave a Codex desktop wor ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://complexdiscovery.com/kansas-court-says-an-ai-agents-folder-access-was-submission-under-a-protective-order/",
-      "date": "2026-12-11T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://complexdiscovery.com/kansas-court-says-an-ai-agents-folder-access-was-submission-under-a-protective-order/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "AI Agent Access Counts as Submission, Kansas Court Rules",
-      "desc": "The short version A Kansas federal magistrate ruled that letting a desktop AI agent read confidential files stored on a local drive counted as submitting them to an AI tool. Giving an AI agent access to confidential discovery files is the ... (https://incidentdatabase.ai/cite/189",
-      "link": "https://legaltechcircle.com/insights/ai-agent-protective-order-airbnb-tillman/",
-      "date": "2026-12-11T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://legaltechcircle.com/insights/ai-agent-protective-order-airbnb-tillman/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "IP Law Daily, TRADEMARK—D. Kan.: Trademark registrant sanctioned for using ChatGPT to analyze Airbnb’s confidential documents, (Dec 7, 2026)",
-      "desc": "A federal district court in Kansas has granted in part Airbnb, Inc.’s motion for sanctions against a self-represented trademark registrant who used an AI tool to review the online accommodation booking platform’s confidential information in ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.vitallaw.com/news/trademark-d-kan-trademark-registrant-sanctioned-for-using-chatgpt-to-analyze-airbnb-s-confidential-documents/ipm01aa38b18c00fb4b5abce4a818fbec0b91",
-      "date": "2026-12-11T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.vitallaw.com/news/trademark-d-kan-trademark-registrant-sanctioned-for-using-chatgpt-to-analyze-airbnb-s-confidential-documents/ipm01aa38b18c00fb4b5abce4a818fbec0b91"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 14.1,
-      "companies": [
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "Court Tosses ​​Sentence After A.I. Video of Victim ‘Forgiving’ His Killer Is Played",
-      "desc": "An appeals court in Arizona on Wednesday threw out the prison sentence of a man convicted of manslaughter after a video created by artificial intelligence depicting the victim forgiving his killer was played in court. The three-judge panel ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.nytimes.com/2026/10/04/us/manslaughter-conviction-overturned-ai-video-statement.html",
-      "date": "2026-12-11T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.nytimes.com/2026/10/04/us/manslaughter-conviction-overturned-ai-video-statement.html"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Christopher Pelkey’s AI Sentencing Video Reaches the Arizona Supreme Court: What the New Filings Ask the Justices to Decide",
-      "desc": "At a Glance The legal dispute over an artificial-intelligence-generated video of Christopher Pelkey has reached the Arizona Supreme Court. On November 30, 2026, the State of Arizona filed a petition for review, and Pelkey’s family submitte ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://facesinthefootnotes.com/2026/12/04/christopher-pelkey-ai-video-arizona-supreme-court-november-2026-filings/",
-      "date": "2026-12-11T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://facesinthefootnotes.com/2026/12/04/christopher-pelkey-ai-video-arizona-supreme-court-november-2026-filings/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "AI video of his victim played during trial. Arizona appeals court says he should be resentenced",
-      "desc": "Stacey Wales still carries some of her baby brother’s things around with her, like his military jacket and the flag the government gave their family after he died. “These are hard objects to look at. It's hard to be reminded of a life that ... (https://incidentdatabase.ai/cite/18",
-      "link": "https://www.kjzz.org/kjzz-news/2026-10-30/ai-video-of-his-victim-played-during-trial-arizona-appeals-court-says-he-should-be-resentenced",
-      "date": "2026-12-11T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.kjzz.org/kjzz-news/2026-10-30/ai-video-of-his-victim-played-during-trial-arizona-appeals-court-says-he-should-be-resentenced"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
     },
     {
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -592,7 +437,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": []
     },
     {
@@ -626,7 +471,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.8,
+      "score": 12.7,
       "companies": []
     },
     {
@@ -643,7 +488,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.8,
+      "score": 12.7,
       "companies": []
     },
     {
@@ -677,7 +522,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 11.4,
+      "score": 11.3,
       "companies": []
     },
     {
@@ -695,25 +540,6 @@
       "cat": "Industry",
       "sev": "info",
       "score": 10.2,
-      "companies": [
-        "Nvidia"
-      ]
-    },
-    {
-      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-      "desc": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
-      "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-      "date": "2026-12-11T00:00:13+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.1,
       "companies": [
         "Nvidia"
       ]
