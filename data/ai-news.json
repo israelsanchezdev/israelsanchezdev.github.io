@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T12:00:26.030884+00:00",
-  "count": 40,
+  "updated": "2026-12-15T12:30:18.139300+00:00",
+  "count": 42,
   "items": [
     {
       "title": "Interac cyberattack latest in wave of data breaches",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 56.0,
+      "score": 55.9,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.8,
+      "score": 49.7,
       "companies": [
         "Microsoft"
       ]
@@ -52,7 +52,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.5,
+      "score": 37.4,
       "companies": []
     },
     {
@@ -69,7 +69,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 36.0,
+      "score": 35.9,
       "companies": []
     },
     {
@@ -86,7 +86,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 36.0,
+      "score": 35.9,
       "companies": []
     },
     {
@@ -103,7 +103,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.5,
+      "score": 34.4,
       "companies": []
     },
     {
@@ -120,7 +120,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 31.0,
+      "score": 30.9,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -140,7 +140,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 30.2,
+      "score": 30.1,
       "companies": []
     },
     {
@@ -157,7 +157,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.2,
+      "score": 29.1,
       "companies": [
         "Amazon"
       ]
@@ -176,7 +176,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.8,
+      "score": 27.7,
       "companies": []
     },
     {
@@ -193,7 +193,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 26.0,
+      "score": 25.9,
       "companies": []
     },
     {
@@ -210,10 +210,46 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 25.3,
+      "score": 25.2,
       "companies": [
         "Anthropic"
       ]
+    },
+    {
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "desc": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+      "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "date": "2026-12-15T12:24:20+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.0,
+      "companies": [
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "desc": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "date": "2026-12-15T12:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": []
     },
     {
       "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
@@ -229,7 +265,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": [
         "Google"
       ]
@@ -248,7 +284,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -265,7 +301,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": []
     },
     {
@@ -301,7 +337,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": [
         "OpenAI"
       ]
@@ -320,13 +356,13 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": [
         "Apple"
       ]
     },
     {
-      "title": "The AI clone economy",
+      "title": "We might be easier to clone than we think",
       "desc": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), ",
       "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
       "date": "2026-12-14T18:07:49+00:00",
@@ -339,7 +375,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": []
     },
     {
@@ -376,7 +412,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -393,7 +429,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": [
         "Google"
       ]
@@ -412,7 +448,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -429,7 +465,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -446,7 +482,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -463,7 +499,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": [
         "Nvidia"
       ]
@@ -482,7 +518,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": []
     },
     {
@@ -499,7 +535,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": []
     },
     {
@@ -516,7 +552,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": []
     },
     {
@@ -533,7 +569,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": []
     },
     {
@@ -550,7 +586,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": []
     },
     {
@@ -567,7 +603,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": []
     },
     {
@@ -584,7 +620,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": []
     },
     {
@@ -601,7 +637,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": []
     },
     {
@@ -618,7 +654,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": []
     },
     {
@@ -654,7 +690,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -671,7 +707,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": [
         "Google"
       ]
@@ -690,7 +726,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.5,
+      "score": 11.4,
       "companies": [
         "Google"
       ]
@@ -709,7 +745,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.9,
+      "score": 10.8,
       "companies": [
         "OpenAI"
       ]
