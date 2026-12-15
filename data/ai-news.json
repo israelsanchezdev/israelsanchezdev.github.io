@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T05:30:22.846678+00:00",
+  "updated": "2026-12-15T05:40:36.092675+00:00",
   "count": 39,
   "items": [
     {
@@ -282,7 +282,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": [
         "OpenAI"
       ]
@@ -393,7 +393,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -671,7 +671,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.6,
+      "score": 12.5,
       "companies": [
         "Google"
       ]
