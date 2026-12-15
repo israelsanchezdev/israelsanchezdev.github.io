@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T12:30:18.139300+00:00",
-  "count": 42,
+  "updated": "2026-12-15T13:00:26.491994+00:00",
+  "count": 41,
   "items": [
     {
       "title": "Interac cyberattack latest in wave of data breaches",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 55.9,
+      "score": 55.8,
       "companies": []
     },
     {
@@ -33,27 +33,29 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.7,
+      "score": 49.6,
       "companies": [
         "Microsoft"
       ]
     },
     {
-      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
-      "desc": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before t",
-      "link": "https://isc.sans.edu/diary/rss/33618",
-      "date": "2026-12-13T15:02:32+00:00",
-      "source": "SANS ISC",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "desc": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "date": "2026-12-15T12:41:58+00:00",
+      "source": "TechCrunch",
       "sources": [
         {
-          "source": "SANS ISC",
-          "link": "https://isc.sans.edu/diary/rss/33618"
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
         }
       ],
-      "cat": "AI Security",
+      "cat": "Industry",
       "sev": "med",
-      "score": 37.4,
-      "companies": []
+      "score": 41.9,
+      "companies": [
+        "Meta"
+      ]
     },
     {
       "title": "Letter from Senators Mark R. Warner, Jack Reed, and Christopher A. Coons Requesting an Investigation into AI-Enabled Targeting Errors",
@@ -69,7 +71,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 35.9,
+      "score": 35.8,
       "companies": []
     },
     {
@@ -86,7 +88,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 35.9,
+      "score": 35.8,
       "companies": []
     },
     {
@@ -103,7 +105,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.4,
+      "score": 34.3,
       "companies": []
     },
     {
@@ -120,28 +122,11 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 30.9,
+      "score": 30.8,
       "companies": [
         "Anthropic",
         "OpenAI"
       ]
-    },
-    {
-      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-      "desc": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-      "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-      "date": "2026-12-12T13:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "med",
-      "score": 30.1,
-      "companies": []
     },
     {
       "title": "Researchers baited AI agents with retro video games. It worked.",
@@ -157,7 +142,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.1,
+      "score": 29.0,
       "companies": [
         "Amazon"
       ]
@@ -193,7 +178,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 25.9,
+      "score": 25.8,
       "companies": []
     },
     {
@@ -210,7 +195,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 25.2,
+      "score": 25.1,
       "companies": [
         "Anthropic"
       ]
@@ -229,7 +214,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
       "companies": [
         "Anthropic"
       ]
@@ -248,7 +233,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": []
     },
     {
@@ -265,7 +250,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": [
         "Google"
       ]
@@ -284,7 +269,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -318,7 +303,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": [
         "Nvidia"
       ]
@@ -337,7 +322,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": [
         "OpenAI"
       ]
@@ -356,7 +341,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": [
         "Apple"
       ]
@@ -392,7 +377,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": [
         "Google",
         "Meta"
@@ -448,7 +433,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -465,7 +450,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -482,7 +467,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -518,7 +503,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -535,7 +520,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -552,7 +537,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -569,7 +554,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -586,7 +571,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -603,7 +588,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -620,7 +605,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -637,7 +622,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -654,7 +639,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -671,7 +656,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.6,
+      "score": 15.5,
       "companies": [
         "Apple"
       ]
@@ -690,7 +675,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": []
     },
     {
@@ -707,7 +692,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": [
         "Google"
       ]
@@ -726,7 +711,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.4,
+      "score": 11.3,
       "companies": [
         "Google"
       ]
@@ -745,7 +730,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.8,
+      "score": 10.7,
       "companies": [
         "OpenAI"
       ]
