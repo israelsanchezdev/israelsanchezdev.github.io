@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T23:00:22.361191+00:00",
-  "count": 44,
+  "updated": "2026-12-15T23:30:19.788757+00:00",
+  "count": 45,
   "items": [
     {
       "title": "Interac cyberattack latest in wave of data breaches",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 54.2,
+      "score": 54.1,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.9,
+      "score": 51.8,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.9,
+      "score": 47.8,
       "companies": [
         "Microsoft"
       ]
@@ -69,7 +69,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.3,
+      "score": 40.2,
       "companies": [
         "Meta"
       ]
@@ -96,6 +96,23 @@
       "companies": []
     },
     {
+      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+      "desc": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before t",
+      "link": "https://isc.sans.edu/diary/rss/33618",
+      "date": "2026-12-13T15:02:32+00:00",
+      "source": "SANS ISC",
+      "sources": [
+        {
+          "source": "SANS ISC",
+          "link": "https://isc.sans.edu/diary/rss/33618"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 35.6,
+      "companies": []
+    },
+    {
       "title": "Letter from Senators Mark R. Warner, Jack Reed, and Christopher A. Coons Requesting an Investigation into AI-Enabled Targeting Errors",
       "desc": "The Honorable Pete Hegseth Secretary of Defense US Department of Defense 1000 Defense Pentagon Washington, DC 20301 The Honorable Jay Clayton Director of National Intelligence Office of the Director of National Intelligence 1500 Tysons McL ... (https://incidentdatabase.ai/cite/17",
       "link": "https://www.warner.senate.gov/wp-content/uploads/2026/09/Warner-Reed-Coons-to-Hegseth-Clayton-re-AI-targeting-09.19.2026.pdf",
@@ -109,7 +126,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 34.2,
+      "score": 34.1,
       "companies": []
     },
     {
@@ -126,7 +143,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 34.2,
+      "score": 34.1,
       "companies": []
     },
     {
@@ -143,7 +160,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 32.7,
+      "score": 32.6,
       "companies": []
     },
     {
@@ -160,7 +177,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.4,
+      "score": 27.3,
       "companies": [
         "Amazon"
       ]
@@ -179,7 +196,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 26.0,
+      "score": 25.9,
       "companies": []
     },
     {
@@ -196,7 +213,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 24.2,
+      "score": 24.1,
       "companies": []
     },
     {
@@ -213,7 +230,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 23.4,
+      "score": 23.3,
       "companies": [
         "Anthropic"
       ]
@@ -232,7 +249,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": [
         "Nvidia"
       ]
@@ -251,7 +268,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": []
     },
     {
@@ -268,7 +285,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": []
     },
     {
@@ -285,7 +302,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": [
         "Nvidia"
       ]
@@ -304,7 +321,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": []
     },
     {
@@ -340,7 +357,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -357,7 +374,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": [
         "Google"
       ]
@@ -376,7 +393,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -393,7 +410,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
@@ -410,7 +427,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": [
         "Nvidia"
       ]
@@ -448,7 +465,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": [
         "Apple"
       ]
@@ -467,7 +484,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.2,
+      "score": 17.1,
       "companies": []
     },
     {
@@ -484,7 +501,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": [
         "Google",
         "Meta"
@@ -504,7 +521,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -521,7 +538,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": [
         "Google"
       ]
@@ -540,7 +557,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": []
     },
     {
@@ -557,7 +574,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -574,7 +591,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": [
         "Nvidia"
       ]
@@ -593,7 +610,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": []
     },
     {
@@ -610,7 +627,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": []
     },
     {
@@ -627,7 +644,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": []
     },
     {
@@ -644,7 +661,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": []
     },
     {
@@ -661,7 +678,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": []
     },
     {
@@ -678,7 +695,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": []
     },
     {
@@ -695,7 +712,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": []
     },
     {
@@ -712,7 +729,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": []
     },
     {
@@ -729,7 +746,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": []
     },
     {
@@ -746,7 +763,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": [
         "Apple"
       ]
@@ -765,7 +782,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.8,
+      "score": 12.7,
       "companies": []
     },
     {
@@ -782,7 +799,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.1,
+      "score": 12.0,
       "companies": [
         "Google"
       ]
