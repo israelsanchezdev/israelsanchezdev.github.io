@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T19:30:22.764866+00:00",
-  "count": 43,
+  "updated": "2026-12-15T20:00:22.673927+00:00",
+  "count": 44,
   "items": [
     {
       "title": "Interac cyberattack latest in wave of data breaches",
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.5,
+      "score": 48.4,
       "companies": [
         "Microsoft"
       ]
@@ -52,7 +52,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.9,
+      "score": 40.8,
       "companies": [
         "Meta"
       ]
@@ -71,7 +71,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.3,
+      "score": 36.2,
       "companies": []
     },
     {
@@ -139,7 +139,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.0,
+      "score": 27.9,
       "companies": [
         "Amazon"
       ]
@@ -158,7 +158,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 26.6,
+      "score": 26.5,
       "companies": []
     },
     {
@@ -192,10 +192,27 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 24.0,
+      "score": 23.9,
       "companies": [
         "Anthropic"
       ]
+    },
+    {
+      "title": "AI agents are running into a busywork problem",
+      "desc": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "date": "2026-12-15T19:48:51+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.0,
+      "companies": []
     },
     {
       "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
@@ -211,7 +228,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": []
     },
     {
@@ -228,7 +245,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": [
         "Nvidia"
       ]
@@ -247,7 +264,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": []
     },
     {
@@ -264,7 +281,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": [
         "Anthropic"
       ]
@@ -300,7 +317,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": [
         "Google"
       ]
@@ -319,7 +336,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -336,7 +353,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": []
     },
     {
@@ -353,7 +370,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": [
         "Nvidia"
       ]
@@ -372,7 +389,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": [
         "OpenAI"
       ]
@@ -391,7 +408,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": [
         "Apple"
       ]
@@ -410,7 +427,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -427,7 +444,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": [
         "Google",
         "Meta"
@@ -447,7 +464,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -464,7 +481,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": [
         "Google"
       ]
@@ -517,7 +534,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": []
     },
     {
@@ -534,7 +551,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": [
         "Nvidia"
       ]
@@ -553,7 +570,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -706,7 +723,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": [
         "Apple"
       ]
@@ -725,7 +742,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.4,
+      "score": 13.3,
       "companies": []
     },
     {
@@ -742,7 +759,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.7,
+      "score": 12.6,
       "companies": [
         "Google"
       ]
@@ -761,7 +778,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.2,
+      "score": 10.1,
       "companies": [
         "Google"
       ]
