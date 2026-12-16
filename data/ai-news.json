@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:30:18.133390+00:00",
+  "updated": "2026-12-16T01:33:17.439704+00:00",
   "count": 34,
   "items": [
     {
@@ -109,7 +109,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.3,
+      "score": 35.2,
       "companies": []
     },
     {
@@ -236,7 +236,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": []
     },
     {
@@ -344,7 +344,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
