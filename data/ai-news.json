@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:30:22.802085+00:00",
+  "updated": "2026-12-16T16:00:29.955889+00:00",
   "count": 66,
   "items": [
     {
@@ -20,7 +20,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 61.1,
+      "score": 61.0,
       "companies": [
         "Microsoft"
       ]
@@ -39,7 +39,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 52.9,
+      "score": 52.8,
       "companies": []
     },
     {
@@ -56,7 +56,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.4,
+      "score": 49.3,
       "companies": []
     },
     {
@@ -73,7 +73,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.4,
+      "score": 49.3,
       "companies": []
     },
     {
@@ -90,7 +90,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.4,
+      "score": 49.3,
       "companies": []
     },
     {
@@ -107,7 +107,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.4,
+      "score": 49.3,
       "companies": []
     },
     {
@@ -124,7 +124,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.4,
+      "score": 49.3,
       "companies": []
     },
     {
@@ -141,7 +141,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.4,
+      "score": 49.3,
       "companies": []
     },
     {
@@ -158,7 +158,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.2,
+      "score": 45.1,
       "companies": [
         "Microsoft"
       ]
@@ -177,7 +177,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.4,
+      "score": 39.3,
       "companies": [
         "Microsoft"
       ]
@@ -196,7 +196,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.4,
+      "score": 39.3,
       "companies": []
     },
     {
@@ -213,7 +213,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.4,
+      "score": 39.3,
       "companies": []
     },
     {
@@ -230,7 +230,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.4,
+      "score": 39.3,
       "companies": []
     },
     {
@@ -264,7 +264,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 37.5,
+      "score": 37.4,
       "companies": [
         "Meta"
       ]
@@ -287,8 +287,27 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 36.9,
+      "score": 36.8,
       "companies": []
+    },
+    {
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "desc": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "date": "2026-12-16T15:34:04+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
+        }
+      ],
+      "cat": "AI Safety",
+      "sev": "low",
+      "score": 31.9,
+      "companies": [
+        "Meta"
+      ]
     },
     {
       "title": "ZZStealer: Abusing the Software Supply Chain for Credential Theft",
@@ -304,7 +323,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.4,
+      "score": 29.3,
       "companies": []
     },
     {
@@ -321,7 +340,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.4,
+      "score": 29.3,
       "companies": []
     },
     {
@@ -338,7 +357,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.4,
+      "score": 29.3,
       "companies": []
     },
     {
@@ -374,7 +393,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.6,
+      "score": 24.5,
       "companies": [
         "Amazon"
       ]
@@ -397,6 +416,23 @@
       "companies": []
     },
     {
+      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "desc": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "date": "2026-12-16T15:54:58+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.0,
+      "companies": []
+    },
+    {
       "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
       "desc": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
       "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
@@ -410,7 +446,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": []
     },
     {
@@ -423,23 +459,6 @@
         {
           "source": "MIT Tech Review",
           "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.7,
-      "companies": []
-    },
-    {
-      "title": "Modernizing enterprise infrastructure for AI",
-      "desc": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical sys",
-      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "date": "2026-12-16T13:30:00+00:00",
-      "source": "MIT Tech Review",
-      "sources": [
-        {
-          "source": "MIT Tech Review",
-          "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
         }
       ],
       "cat": "Industry",
@@ -465,6 +484,23 @@
       "companies": []
     },
     {
+      "title": "Modernizing enterprise infrastructure for AI",
+      "desc": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical sys",
+      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "date": "2026-12-16T13:30:00+00:00",
+      "source": "MIT Tech Review",
+      "sources": [
+        {
+          "source": "MIT Tech Review",
+          "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.6,
+      "companies": []
+    },
+    {
       "title": "Making data security an advantage in the AI era",
       "desc": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental c",
       "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
@@ -478,7 +514,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": []
     },
     {
@@ -495,7 +531,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": [
         "Amazon",
         "Meta"
@@ -503,7 +539,7 @@
     },
     {
       "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
-      "desc": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial.",
+      "desc": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
       "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
       "date": "2026-12-16T11:00:00+00:00",
       "source": "Wired",
@@ -534,7 +570,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": [
         "Meta"
       ]
@@ -553,7 +589,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -570,7 +606,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": [
         "DeepSeek"
       ]
@@ -589,7 +625,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -606,7 +642,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -623,7 +659,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -640,7 +676,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -657,7 +693,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -674,7 +710,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -691,7 +727,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -708,7 +744,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -725,7 +761,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -742,7 +778,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -759,7 +795,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -776,7 +812,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -793,7 +829,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": [
         "Nvidia"
       ]
@@ -812,7 +848,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -829,7 +865,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -882,7 +918,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": [
         "Anthropic"
       ]
@@ -901,7 +937,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": []
     },
     {
@@ -918,7 +954,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": [
         "Google"
       ]
@@ -937,7 +973,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -971,7 +1007,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": [
         "Nvidia"
       ]
@@ -990,7 +1026,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": [
         "OpenAI"
       ]
@@ -1009,7 +1045,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": [
         "Apple"
       ]
@@ -1045,7 +1081,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": [
         "Google",
         "Meta"
@@ -1069,25 +1105,6 @@
       "companies": []
     },
     {
-      "title": "Google’s new Gemini agent takes on Muse and Instinct",
-      "desc": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "date": "2026-12-14T17:00:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.2,
-      "companies": [
-        "Google"
-      ]
-    },
-    {
       "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
       "desc": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
       "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
@@ -1101,7 +1118,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.4,
+      "score": 13.3,
       "companies": []
     },
     {
@@ -1118,7 +1135,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.3,
+      "score": 13.2,
       "companies": []
     },
     {
@@ -1154,27 +1171,8 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": []
-    },
-    {
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "desc": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "date": "2026-12-13T21:51:05+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 11.1,
-      "companies": [
-        "Apple"
-      ]
     }
   ]
 }
