@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T14:00:27.085118+00:00",
-  "count": 65,
+  "updated": "2026-12-16T14:30:24.859685+00:00",
+  "count": 66,
   "items": [
     {
       "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
@@ -20,7 +20,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 61.4,
+      "score": 61.3,
       "companies": [
         "Microsoft"
       ]
@@ -39,7 +39,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 53.2,
+      "score": 53.1,
       "companies": []
     },
     {
@@ -56,7 +56,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.7,
+      "score": 49.6,
       "companies": []
     },
     {
@@ -73,7 +73,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.7,
+      "score": 49.6,
       "companies": []
     },
     {
@@ -90,7 +90,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.7,
+      "score": 49.6,
       "companies": []
     },
     {
@@ -107,7 +107,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.7,
+      "score": 49.6,
       "companies": []
     },
     {
@@ -124,7 +124,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.7,
+      "score": 49.6,
       "companies": []
     },
     {
@@ -141,7 +141,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.7,
+      "score": 49.6,
       "companies": []
     },
     {
@@ -158,7 +158,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.4,
+      "score": 45.3,
       "companies": [
         "Microsoft"
       ]
@@ -177,7 +177,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.7,
+      "score": 39.6,
       "companies": [
         "Microsoft"
       ]
@@ -196,7 +196,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.7,
+      "score": 39.6,
       "companies": []
     },
     {
@@ -213,7 +213,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.7,
+      "score": 39.6,
       "companies": []
     },
     {
@@ -247,7 +247,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.4,
+      "score": 39.3,
       "companies": []
     },
     {
@@ -264,7 +264,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 37.8,
+      "score": 37.7,
       "companies": [
         "Meta"
       ]
@@ -304,7 +304,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.2,
+      "score": 33.1,
       "companies": []
     },
     {
@@ -321,7 +321,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.7,
+      "score": 29.6,
       "companies": []
     },
     {
@@ -338,7 +338,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.7,
+      "score": 29.6,
       "companies": []
     },
     {
@@ -355,7 +355,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.7,
+      "score": 29.6,
       "companies": []
     },
     {
@@ -372,7 +372,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.6,
+      "score": 29.5,
       "companies": [
         "OpenAI"
       ]
@@ -391,7 +391,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.9,
+      "score": 24.8,
       "companies": [
         "Amazon"
       ]
@@ -410,7 +410,41 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.5,
+      "score": 23.4,
+      "companies": []
+    },
+    {
+      "title": "Bots have taken over the internet. The data confirms it",
+      "desc": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a k",
+      "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "date": "2026-12-16T14:00:00+00:00",
+      "source": "MIT Tech Review",
+      "sources": [
+        {
+          "source": "MIT Tech Review",
+          "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": []
+    },
+    {
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "desc": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "date": "2026-12-16T14:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
       "companies": []
     },
     {
@@ -427,7 +461,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": []
     },
     {
@@ -444,7 +478,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": []
     },
     {
@@ -461,7 +495,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": [
         "Amazon",
         "Meta"
@@ -481,28 +515,9 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "OpenAI"
-      ]
-    },
-    {
-      "title": "Claude users’ biggest request is AI safety",
-      "desc": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "date": "2026-12-13T19:33:17+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
-        }
-      ],
-      "cat": "AI Safety",
-      "sev": "low",
-      "score": 20.9,
-      "companies": [
-        "Anthropic"
       ]
     },
     {
@@ -519,7 +534,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": [
         "Meta"
       ]
@@ -538,7 +553,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -555,7 +570,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": [
         "DeepSeek"
       ]
@@ -574,7 +589,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -591,7 +606,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -608,7 +623,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -625,7 +640,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -642,7 +657,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -659,7 +674,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -676,7 +691,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -693,7 +708,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -710,7 +725,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -727,7 +742,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -744,7 +759,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -761,7 +776,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -778,7 +793,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": [
         "Nvidia"
       ]
@@ -797,7 +812,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -814,7 +829,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": []
     },
     {
@@ -831,7 +846,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": [
         "Nvidia"
       ]
@@ -850,7 +865,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -867,7 +882,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": [
         "Anthropic"
       ]
@@ -886,7 +901,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": []
     },
     {
@@ -903,7 +918,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": [
         "Google"
       ]
@@ -922,7 +937,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": []
     },
     {
@@ -939,7 +954,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": []
     },
     {
@@ -956,7 +971,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": [
         "Nvidia"
       ]
@@ -994,7 +1009,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": [
         "Apple"
       ]
@@ -1013,7 +1028,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -1030,7 +1045,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": [
         "Google",
         "Meta"
@@ -1050,7 +1065,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -1067,7 +1082,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": [
         "Google"
       ]
@@ -1086,7 +1101,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.7,
+      "score": 13.6,
       "companies": []
     },
     {
@@ -1103,7 +1118,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.6,
+      "score": 13.5,
       "companies": []
     },
     {
@@ -1120,7 +1135,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": [
         "Nvidia"
       ]
@@ -1139,7 +1154,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.3,
+      "score": 13.2,
       "companies": []
     },
     {
@@ -1156,7 +1171,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 11.3,
+      "score": 11.2,
       "companies": [
         "Apple"
       ]
