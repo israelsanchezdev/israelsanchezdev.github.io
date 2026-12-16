@@ -1,7 +1,30 @@
 {
-  "updated": "2026-12-16T04:00:26.967258+00:00",
-  "count": 34,
+  "updated": "2026-12-16T04:30:17.925876+00:00",
+  "count": 61,
   "items": [
+    {
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "desc": "In early December 2026, Microsoft Threat Intelligence investigated a software supply chain attack that delivered credential-stealing malware to endpoints across hundreds of organizations. The campaign, initially reported by Field Effect, in ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "date": "2026-12-15T22:06:45+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+        },
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 62.9,
+      "companies": [
+        "Microsoft"
+      ]
+    },
     {
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "desc": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusio",
@@ -20,20 +43,105 @@
       "companies": []
     },
     {
-      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-      "desc": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
-      "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-      "date": "2026-12-15T22:06:45+00:00",
-      "source": "Dark Reading",
+      "title": "Credential-stealing VBS malware references DEUTZ",
+      "desc": "At a glance: Field Effect has observed Visual Basic Script (VBS) malware on Windows endpoints across multiple client environments, written to the \\*C:\\ProgramData\\zz9911probe\\* directory. The malware collects browser, Windows, cloud, deve ... (https://incidentdatabase.ai/cite/189",
+      "link": "https://fieldeffect.com/blog/credential-stealing-vbs-malware-deutz",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
       "sources": [
         {
-          "source": "Dark Reading",
-          "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
+          "source": "AI Incident DB",
+          "link": "https://fieldeffect.com/blog/credential-stealing-vbs-malware-deutz"
         }
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.0,
+      "score": 51.2,
+      "companies": []
+    },
+    {
+      "title": "Kazakhstan-linked hackers used AI to steal Tajik government documents, researchers say",
+      "desc": "WASHINGTON, Nov 11 (Reuters) - A hacking group tied to Kazakhstan recently used AI to steal more than 2,000 national security-related documents from neighboring ​Tajikistan, a cybersecurity company said in a report it published on Wednesday ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.reuters.com/legal/government/kazakhstan-linked-hackers-used-ai-steal-tajik-government-documents-researchers-2026-11-11/",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.reuters.com/legal/government/kazakhstan-linked-hackers-used-ai-steal-tajik-government-documents-researchers-2026-11-11/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 51.2,
+      "companies": []
+    },
+    {
+      "title": "Kazakhstan-linked hackers used AI agent to spy on Central Asian governments",
+      "desc": "Suspected Kazakhstan-linked hackers used an artificial intelligence agent to help spy on Central Asian governments, steal sensitive documents and infiltrate critical infrastructure networks, according to new research. Singapore-based cyber ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://therecord.media/kazakhstan-hackers-central-asia",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://therecord.media/kazakhstan-hackers-central-asia"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 51.2,
+      "companies": []
+    },
+    {
+      "title": "Hacker erbeuten Backups von Infomaniak-Kunden",
+      "desc": "Der Genfer Cloud- und Hosting-Anbieter Infomaniak muss einen Datenabfluss eingestehen. Unbekannte Angreifer gelangten an verschlüsselte Kunden-Backups samt Sicherheitsschlüssel. «Am 4. Dezember 2026 haben unsere Sicherheitssysteme einen unb ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.watson.ch/digital/datenschutz/158942868-hacker-erbeuten-datenbank-backups-von-infomaniak-kunden",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.watson.ch/digital/datenschutz/158942868-hacker-erbeuten-datenbank-backups-von-infomaniak-kunden"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 51.2,
+      "companies": []
+    },
+    {
+      "title": "Hackers steal customer database backups from Infomaniak, using AI tools",
+      "desc": "Infomaniak, the Geneva-based web host, has reported a security incident in which attackers downloaded part of the backups of its customers’ website databases. According to the company, the vulnerability that made this possible was found and ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://nothuman.ch/ai-news/infomaniak-database-backups-stolen-ai-tools/",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://nothuman.ch/ai-news/infomaniak-database-backups-stolen-ai-tools/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 51.2,
+      "companies": []
+    },
+    {
+      "title": "Greece tightens cybersecurity after major AI-assisted attack, concerns raised ahead of election year",
+      "desc": "ATHENS, Greece (AP) — Greece announced additional measures Thursday to strengthen the security of its online services following an AI-assisted cyberattack described as one of the most serious in the country’s history. The attack, detected ... (https://incidentdatabase.ai/cite/190",
+      "link": "https://apnews.com/article/greece-cyberattack-security-ai-0e82fc4057e979e8eac8507888899074",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://apnews.com/article/greece-cyberattack-security-ai-0e82fc4057e979e8eac8507888899074"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 51.2,
       "companies": []
     },
     {
@@ -50,10 +158,63 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.1,
+      "score": 47.0,
       "companies": [
         "Microsoft"
       ]
+    },
+    {
+      "title": "DEUTZ SerDia: Über 1.000 Geräte, 7 Skripte in 103 Min",
+      "desc": "Am 14. Dezember 2026 veröffentlichte Microsoft Threat Intelligence eine Analyse, die den DEUTZ SerDia Supply-Chain-Angriff erstmals im Detail beschreibt: Der Update-Kanal der Diagnosesoftware des deutschen Motorenherstellers DEUTZ AG liefer ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://shattered.io/at/deutz-serdia-supply-chain-angriff-microsoft-1000-geraete/",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://shattered.io/at/deutz-serdia-supply-chain-angriff-microsoft-1000-geraete/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "med",
+      "score": 41.2,
+      "companies": [
+        "Microsoft"
+      ]
+    },
+    {
+      "title": "Infomaniak : des sauvegardes de bases de données téléchargées",
+      "desc": "Mise à jour du 8 décembre 2026 : selon Infomaniak, cité par Le Temps, le téléchargement illicite s’est limité à un seul serveur de sauvegarde. La faille, antérieure à l’attaque, a été trouvée et exploitée à l’aide d’outils d’intelligence ar ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://geneveinfos.ch/2026/12/06/infomaniak-des-sauvegardes-de-bases-de-donnees-telechargees/",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://geneveinfos.ch/2026/12/06/infomaniak-des-sauvegardes-de-bases-de-donnees-telechargees/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 41.2,
+      "companies": []
+    },
+    {
+      "title": "Infomaniak: database backups downloaded without authorisation",
+      "desc": "Updated on 8 December 2026 : according to Infomaniak, quoted by Le Temps, the unauthorised download was limited to a single server for backups. The flaw, which predated the attack, was found and exploited using advanced artificial intellige ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://geneveinfos.ch/en/2026/12/06/infomaniak-des-sauvegardes-de-bases-de-donnees-telechargees/",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://geneveinfos.ch/en/2026/12/06/infomaniak-des-sauvegardes-de-bases-de-donnees-telechargees/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 41.2,
+      "companies": []
     },
     {
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
@@ -69,7 +230,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.3,
+      "score": 41.2,
       "companies": []
     },
     {
@@ -109,7 +270,75 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 38.8,
+      "score": 38.7,
+      "companies": []
+    },
+    {
+      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+      "desc": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before t",
+      "link": "https://isc.sans.edu/diary/rss/33618",
+      "date": "2026-12-13T15:02:32+00:00",
+      "source": "SANS ISC",
+      "sources": [
+        {
+          "source": "SANS ISC",
+          "link": "https://isc.sans.edu/diary/rss/33618"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 34.8,
+      "companies": []
+    },
+    {
+      "title": "ZZStealer: Abusing the Software Supply Chain for Credential Theft",
+      "desc": "Key Takeaways On December 3, 2026, Blackpoint Cyber identified a software supply chain incident involving the legitimate update tool for DEUTZ’s SerDia engine diagnostic software across multiple customer environments. Blackpoint’s Adversa ... (https://incidentdatabase.ai/cite/189",
+      "link": "https://blackpointcyber.com/blog/zzstealer-abusing-the-software-supply-chain-for-credential-theft/",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://blackpointcyber.com/blog/zzstealer-abusing-the-software-supply-chain-for-credential-theft/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 31.2,
+      "companies": []
+    },
+    {
+      "title": "Cyberangriff auf Infomaniak",
+      "desc": "Der Genfer Hostinganbieter Infomaniak ist Opfer eines Cyberangriffs geworden. Wie das Unternehmen auf seiner Statusseite mitteilt, haben seine Sicherheitssysteme einen unbefugten Download von Datenbank-Backups gehosteter Kundenwebsites fest ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.inside-it.ch/infomaniak-meldet-datendiebstahl-20261208",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.inside-it.ch/infomaniak-meldet-datendiebstahl-20261208"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 31.2,
+      "companies": []
+    },
+    {
+      "title": "AI Suspected in Cyberattack on Greece’s Government IT Systems",
+      "desc": "Artificial intelligence may have played a central role in last week’s major cyberattack on Greece’s General Secretariat for Information Systems (GSIS), according to cybersecurity experts cited by the newspaper TA NEA. Technical teams were ... (https://incidentdatabase.ai/cite/190",
+      "link": "https://www.tovima.com/society/ai-suspected-in-cyberattack-on-greeces-government-it-systems/",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.tovima.com/society/ai-suspected-in-cyberattack-on-greeces-government-it-systems/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 31.2,
       "companies": []
     },
     {
@@ -126,7 +355,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 31.3,
+      "score": 31.2,
       "companies": [
         "OpenAI"
       ]
@@ -164,7 +393,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 25.2,
+      "score": 25.1,
       "companies": []
     },
     {
@@ -181,7 +410,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 22.6,
+      "score": 22.5,
       "companies": [
         "Anthropic"
       ]
@@ -206,6 +435,246 @@
       ]
     },
     {
+      "title": "Off the Rails: Inside an Exposed Silent Lynx Server",
+      "desc": "Executive Summary An exposed open directory belonging to Silent Lynx, a Central Asia-focused espionage cluster, gave CloudSEK an inside view of the group's operations through October 2026. The directory held the group's tooling alongside d ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.cloudsek.com/blog/off-the-rails-inside-an-exposed-silent-lynx-server",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.cloudsek.com/blog/off-the-rails-inside-an-exposed-silent-lynx-server"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.2,
+      "companies": []
+    },
+    {
+      "title": "CloudSek аз рабуда шудани ҳуҷҷатҳои ҳарбӣ ва амниятии Тоҷикистон дар як ҳамлаи интернетӣ хабар дод",
+      "desc": "Ширкати амнияти сайберӣ ё кибернетикии CloudSek дар гузорише рӯзи 11-уми ноябр хабар дод. ки гурӯҳи ҳакерии Silent Lynx чанде пеш бо истифода аз ҳуши маснуии чинии DeepSeek зиёда аз 2 ҳазор ҳуҷҷати вобаста ба амнияти миллиро аз Идораи Роҳи ... (https://incidentdatabase.ai/cite/18",
+      "link": "https://www.ozodi.org/a/duzdii-hujjathoi-harbi-va-amniyatii-tojikiston-dar-yak-hamlai-rakhnagaroni-interneti/33895371.html",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.ozodi.org/a/duzdii-hujjathoi-harbi-va-amniyatii-tojikiston-dar-yak-hamlai-rakhnagaroni-interneti/33895371.html"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.2,
+      "companies": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "title": "Reuters: Қазақстанға қатысы бар хакерлер Тәжікстанның мемлекеттік жүйесінен құжаттарды ұрлаған",
+      "desc": "Қазақстанға қатысы бар деп айтылған Silent Lynx хакерлер тобы Тәжікстанның мемлекеттік органдары пайдаланатын электрондық құжат айналымы жүйесіне кіріп, екі мыңнан астам құжатты ұрлаған. Олардың арасында қорғаныс пен ұлттық қауіпсіздікке қа ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.azattyq.org/a/33896793.html",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.azattyq.org/a/33896793.html"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.2,
+      "companies": []
+    },
+    {
+      "title": "Хакеры, связанные с Казахстаном, похитили документы минобороны Таджикистана – Reuters",
+      "desc": "Что произошло Хакерская группа Silent Lynx, которую исследователи с умеренной степенью уверенности связывают с Казахстаном, взломала систему электронного документооборота государственных органов Таджикистана. Как произошла кибератака Со ... (https://incidentdatabase.ai/cite/1899#",
+      "link": "https://bes.media/news/hakery-svyazannye-s-kazahstanom-pohitili-dokumenty-minoborony-tadzhikistana-reuters/",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://bes.media/news/hakery-svyazannye-s-kazahstanom-pohitili-dokumenty-minoborony-tadzhikistana-reuters/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.2,
+      "companies": []
+    },
+    {
+      "title": "Минцифры проверит информацию о причастности хакеров из Казахстана к кибератаке на Таджикистан",
+      "desc": "Астана. 13 ноября. KAZAKHSTAN TODAY - Министерство искусственного интеллекта и цифрового развития Казахстана проверит сообщения о причастности связанных с Казахстаном хакеров к краже более 2 тысяч документов государственных органов Таджикис ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.kt.kz/rus/state/mintsifry_proverit_informatsiyu_o_prichastnosti_hakerov_iz_1378004154.html",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.kt.kz/rus/state/mintsifry_proverit_informatsiyu_o_prichastnosti_hakerov_iz_1378004154.html"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.2,
+      "companies": []
+    },
+    {
+      "title": "Incident de sécurité sur des sauvegardes de bases de données",
+      "desc": "Terminé 09/12/2026 17:39 L'évènement est terminé. Nous vous remercions de votre patience et nous nous excusons pour le dérangement occasionné 09/12/2026 17:39 Cet incident est clos. Il a concerné quelques centaines de comptes clients. Le ... (https://incidentdatabase.ai/cite/1900",
+      "link": "https://infomaniakstatus.com/l1jPWM4PEW/",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://infomaniakstatus.com/l1jPWM4PEW/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.2,
+      "companies": []
+    },
+    {
+      "title": "Security incident involving database backups",
+      "desc": "Closed 09/12/2026 17:39 The event is over. We would like to thank you for your patience and apologise for the inconvenience caused 09/12/2026 17:39 This incident is now closed. It affected a few hundred customer accounts. The hosted webs ... (https://incidentdatabase.ai/cite/1900",
+      "link": "https://infomaniakstatus.com/en/l1jPWM4PEW/",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://infomaniakstatus.com/en/l1jPWM4PEW/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.2,
+      "companies": []
+    },
+    {
+      "title": "Infomaniak detects unauthorized download of website database backups",
+      "desc": "At a glance Who’s affected Infomaniak web-hosting customers identified in its December 4 email. The provider puts potential exposure below 0.2% of its total customer base. What to do Confirm the exact snapshot with the provider. Invento ... (https://incidentdatabase.ai/cite/1900#",
+      "link": "https://www.ipcrime.com/2026/12/06/infomaniak-website-database-backup-security-incident-december-2026/",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.ipcrime.com/2026/12/06/infomaniak-website-database-backup-security-incident-december-2026/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.2,
+      "companies": []
+    },
+    {
+      "title": "Ανακοίνωση της ΓΓΠΣΨΔ σχετικά με εντοπισμό και αντιμετώπιση περιστατικού κυβερνοεπίθεσης",
+      "desc": "Καθημερινά καταγράφονται και αντιμετωπίζονται εκατοντάδες απόπειρες κυβερνοεπιθέσεων. Η Γενική Γραμματεία Πληροφοριακών Συστημάτων και Ψηφιακής Διακυβέρνησης έχει εντοπίσει περιστατικό κυβερνοεπίθεσης σε συστήματα που εμπίπτουν στο πεδίο τω ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://pylinews.gr/%CE%B1%CE%BD%CE%B1%CE%BA%CE%BF%CE%AF%CE%BD%CF%89%CF%83%CE%B7-%CF%84%CE%B7%CF%82-%CE%B3%CE%B3%CF%80%CF%83%CF%88%CE%B4-%CF%83%CF%87%CE%B5%CF%84%CE%B9%CE%BA%CE%AC-%CE%BC%CE%B5-%CE%B5%CE%BD%CF%84%CE%BF/",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://pylinews.gr/%CE%B1%CE%BD%CE%B1%CE%BA%CE%BF%CE%AF%CE%BD%CF%89%CF%83%CE%B7-%CF%84%CE%B7%CF%82-%CE%B3%CE%B3%CF%80%CF%83%CF%88%CE%B4-%CF%83%CF%87%CE%B5%CF%84%CE%B9%CE%BA%CE%AC-%CE%BC%CE%B5-%CE%B5%CE%BD%CF%84%CE%BF/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.2,
+      "companies": []
+    },
+    {
+      "title": "Αναβάθμιση των υποδομών της Γενικής Γραμματείας Πληροφοριακών Συστημάτων και Ψηφιακής Διακυβέρνησης - Μη διαθεσιμότητα Ψηφιακών Υπηρεσιών (9/12/2026)",
+      "desc": "Με στόχο τη συνεχή βελτίωση της απόδοσης και της ασφάλειας των ψηφιακών υπηρεσιών που παρέχονται στους πολίτες, η Γενική Γραμματεία Πληροφοριακών Συστημάτων και Ψηφιακής Διακυβέρνησης του Υπουργείου Ψηφιακής Διακυβέρνησης προχωρά σε σημαντι ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.gsis.gr/anabathmisi-ton-ypodomon-9-12-2026",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.gsis.gr/anabathmisi-ton-ypodomon-9-12-2026"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.2,
+      "companies": []
+    },
+    {
+      "title": "Δημήτρης Παπαστεργίου: Ενισχύουμε την κυβερνοασφάλεια του Δημοσίου με παρεμβάσεις και επενδύσεις 320 εκατ. ευρώ – Υποχρεωτική αλλαγή κωδικών TAXISnet ανά εξάμηνο",
+      "desc": "Συνέντευξη Τύπου σχετικά με την κυβερνοεπίθεση που δέχτηκαν πρόσφατα οι ψηφιακές υποδομές του Δημοσίου πραγματοποιήθηκε σήμερα, Πέμπτη 10 Δεκεμβρίου, στο Υπουργείο Ψηφιακής Διακυβέρνησης και Τεχνητής Νοημοσύνης. Στη συνέντευξη έλαβαν μέρος ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://www.mindigital.gr/archives/9475",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.mindigital.gr/archives/9475"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.2,
+      "companies": []
+    },
+    {
+      "title": "Σε εξέλιξη η κυβερνοεπίθεση στη ΓΓΠΣ: «Γίνεται με AI, είναι σαν παρτίδα σκάκι με υπολογιστή» – Σημαντική η συχνή αλλαγή κωδικών στο Taxis",
+      "desc": "Σε εξέλιξη βρίσκεται κυβερνοεπίθεση στις υποδομές της Γενικής Γραμματείας Πληροφοριακών Συστημάτων του υπουργείου Ψηφιακής Διακυβέρνησης, επιβεβαίωσε στο ΕΡΤnews ο Γενικός Γραμματέας Πληροφοριακών Συστημάτων και Ψηφιακής Διακυβέρνησης, Δημο ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.ertnews.gr/roi-idiseon/se-ekseliksi-i-kyvernoepithesi-sti-ggps-ginetai-me-ai-einai-san-partida-skaki-me-ypologisti-simantiki-i-syxni-allagi-kodikon-sto-taxis/",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.ertnews.gr/roi-idiseon/se-ekseliksi-i-kyvernoepithesi-sti-ggps-ginetai-me-ai-einai-san-partida-skaki-me-ypologisti-simantiki-i-syxni-allagi-kodikon-sto-taxis/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.2,
+      "companies": []
+    },
+    {
+      "title": "Τι μας είπαν και τι όχι στη συνέντευξη τύπου για κυβερνοεπιθέσεις",
+      "desc": "Πότε απέκτησαν οι κυβερνοεπιτιθέμενοι πρόσβαση στα πληροφοριακά συστήματα του ελληνικού Δημοσίου; Μέχρι πού κατάφεραν να φτάσουν; Γιατί ευπάθειες που υπήρχαν εδώ και χρόνια στις ψηφιακές υποδομές αποκαλύφθηκαν τώρα; Και, εφόσον οι επιτιθέμε ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.tovima.gr/2026/12/10/texnologia/syneynteyksi-typou-gia-kyvernoepitheseis-ti-mas-eipan-kai-ti-oxi/",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.tovima.gr/2026/12/10/texnologia/syneynteyksi-typou-gia-kyvernoepitheseis-ti-mas-eipan-kai-ti-oxi/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.2,
+      "companies": []
+    },
+    {
+      "title": "Κυβερνοεπίθεση στη ΓΓΠΣ: Η τεχνητή νοημοσύνη βρήκε το κενό ασφαλείας",
+      "desc": "Τη χρησιμοποίηση εργαλείων τεχνητής νοημοσύνης για την κυβερνοεπίθεση κατά της Γενικής Γραμματείας Πληροφοριακών Συστημάτων επιβεβαιώνει στην «Κ» πηγή με γνώση του συμβάντος, αναφέροντας ότι υπάρχει σχετική ένδειξη. Παράλληλα, επισημαίνει ό ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.kathimerini.gr/society/reportaz/564638704/kyvernoepithesi-sti-ggps-i-techniti-noimosyni-vrike-to-keno-asfaleias/",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.kathimerini.gr/society/reportaz/564638704/kyvernoepithesi-sti-ggps-i-techniti-noimosyni-vrike-to-keno-asfaleias/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.2,
+      "companies": []
+    },
+    {
       "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
       "desc": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
       "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
@@ -219,7 +688,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": [
         "Nvidia"
       ]
@@ -272,7 +741,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": [
         "Nvidia"
       ]
@@ -291,7 +760,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -308,7 +777,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": [
         "Anthropic"
       ]
@@ -327,7 +796,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": []
     },
     {
@@ -344,7 +813,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": [
         "Google"
       ]
@@ -380,7 +849,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": []
     },
     {
@@ -397,7 +866,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": [
         "Nvidia"
       ]
@@ -416,7 +885,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": [
         "OpenAI"
       ]
@@ -435,7 +904,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": [
         "Apple"
       ]
@@ -454,7 +923,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -471,7 +940,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": [
         "Google",
         "Meta"
@@ -491,7 +960,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": []
     },
     {
@@ -508,7 +977,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": [
         "Google"
       ]
@@ -527,7 +996,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.3,
+      "score": 15.2,
       "companies": []
     },
     {
@@ -561,7 +1030,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": [
         "Nvidia"
       ]
@@ -580,7 +1049,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": []
     },
     {
@@ -597,7 +1066,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.0,
+      "score": 12.9,
       "companies": [
         "Apple"
       ]
