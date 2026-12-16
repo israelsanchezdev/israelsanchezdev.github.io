@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T11:00:27.205635+00:00",
+  "updated": "2026-12-16T11:30:18.820046+00:00",
   "count": 61,
   "items": [
     {
@@ -20,7 +20,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 61.9,
+      "score": 61.8,
       "companies": [
         "Microsoft"
       ]
@@ -39,7 +39,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 53.7,
+      "score": 53.6,
       "companies": []
     },
     {
@@ -56,7 +56,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.2,
+      "score": 50.1,
       "companies": []
     },
     {
@@ -73,7 +73,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.2,
+      "score": 50.1,
       "companies": []
     },
     {
@@ -90,7 +90,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.2,
+      "score": 50.1,
       "companies": []
     },
     {
@@ -107,7 +107,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.2,
+      "score": 50.1,
       "companies": []
     },
     {
@@ -124,7 +124,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.2,
+      "score": 50.1,
       "companies": []
     },
     {
@@ -141,7 +141,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.2,
+      "score": 50.1,
       "companies": []
     },
     {
@@ -158,7 +158,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.9,
+      "score": 45.8,
       "companies": [
         "Microsoft"
       ]
@@ -177,7 +177,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.2,
+      "score": 40.1,
       "companies": [
         "Microsoft"
       ]
@@ -196,7 +196,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.2,
+      "score": 40.1,
       "companies": []
     },
     {
@@ -213,7 +213,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.2,
+      "score": 40.1,
       "companies": []
     },
     {
@@ -247,7 +247,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.3,
+      "score": 38.2,
       "companies": [
         "Meta"
       ]
@@ -287,7 +287,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.7,
+      "score": 33.6,
       "companies": []
     },
     {
@@ -304,7 +304,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 30.2,
+      "score": 30.1,
       "companies": []
     },
     {
@@ -321,7 +321,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 30.2,
+      "score": 30.1,
       "companies": []
     },
     {
@@ -338,7 +338,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 30.2,
+      "score": 30.1,
       "companies": []
     },
     {
@@ -355,7 +355,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 30.1,
+      "score": 30.0,
       "companies": [
         "OpenAI"
       ]
@@ -374,7 +374,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 25.4,
+      "score": 25.3,
       "companies": [
         "Amazon"
       ]
@@ -393,8 +393,27 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.0,
+      "score": 23.9,
       "companies": []
+    },
+    {
+      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+      "desc": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial.",
+      "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+      "date": "2026-12-16T11:00:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 21.9,
+      "companies": [
+        "OpenAI"
+      ]
     },
     {
       "title": "Claude users’ biggest request is AI safety",
@@ -410,7 +429,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 21.4,
+      "score": 21.3,
       "companies": [
         "Anthropic"
       ]
@@ -429,7 +448,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": [
         "Meta"
       ]
@@ -448,7 +467,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -465,7 +484,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": [
         "DeepSeek"
       ]
@@ -484,7 +503,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -501,7 +520,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -518,7 +537,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -535,7 +554,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -552,7 +571,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -569,7 +588,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -586,7 +605,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -603,7 +622,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -620,7 +639,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -637,7 +656,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -654,7 +673,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -671,7 +690,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -688,7 +707,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": [
         "Nvidia"
       ]
@@ -707,7 +726,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": []
     },
     {
@@ -724,7 +743,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": []
     },
     {
@@ -741,7 +760,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": [
         "Nvidia"
       ]
@@ -760,7 +779,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -796,7 +815,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": []
     },
     {
@@ -813,7 +832,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": [
         "Google"
       ]
@@ -832,7 +851,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -849,7 +868,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -866,7 +885,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.6,
+      "score": 15.5,
       "companies": [
         "Nvidia"
       ]
@@ -904,7 +923,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": [
         "Apple"
       ]
@@ -923,7 +942,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -940,7 +959,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": [
         "Google",
         "Meta"
@@ -960,7 +979,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": []
     },
     {
@@ -977,7 +996,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": [
         "Google"
       ]
@@ -996,7 +1015,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": []
     },
     {
@@ -1013,7 +1032,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": []
     },
     {
@@ -1030,7 +1049,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": [
         "Nvidia"
       ]
@@ -1049,7 +1068,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": []
     },
     {
@@ -1066,28 +1085,9 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 11.8,
+      "score": 11.7,
       "companies": [
         "Apple"
-      ]
-    },
-    {
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-      "desc": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
-      "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "date": "2026-12-13T11:30:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.1,
-      "companies": [
-        "Google"
       ]
     }
   ]
