@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:53:15.158508+00:00",
+  "updated": "2026-12-16T13:00:23.316070+00:00",
   "count": 62,
   "items": [
     {
@@ -39,7 +39,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 53.4,
+      "score": 53.3,
       "companies": []
     },
     {
@@ -56,7 +56,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.9,
+      "score": 49.8,
       "companies": []
     },
     {
@@ -73,7 +73,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.9,
+      "score": 49.8,
       "companies": []
     },
     {
@@ -90,7 +90,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.9,
+      "score": 49.8,
       "companies": []
     },
     {
@@ -107,7 +107,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.9,
+      "score": 49.8,
       "companies": []
     },
     {
@@ -124,7 +124,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.9,
+      "score": 49.8,
       "companies": []
     },
     {
@@ -141,7 +141,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.9,
+      "score": 49.8,
       "companies": []
     },
     {
@@ -177,7 +177,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.9,
+      "score": 39.8,
       "companies": [
         "Microsoft"
       ]
@@ -196,7 +196,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.9,
+      "score": 39.8,
       "companies": []
     },
     {
@@ -213,7 +213,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.9,
+      "score": 39.8,
       "companies": []
     },
     {
@@ -247,7 +247,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.0,
+      "score": 37.9,
       "companies": [
         "Meta"
       ]
@@ -287,7 +287,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.4,
+      "score": 33.3,
       "companies": []
     },
     {
@@ -304,7 +304,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.9,
+      "score": 29.8,
       "companies": []
     },
     {
@@ -321,7 +321,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.9,
+      "score": 29.8,
       "companies": []
     },
     {
@@ -338,7 +338,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.9,
+      "score": 29.8,
       "companies": []
     },
     {
@@ -374,7 +374,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 25.1,
+      "score": 25.0,
       "companies": [
         "Amazon"
       ]
@@ -468,7 +468,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": [
         "Meta"
       ]
@@ -487,7 +487,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -504,7 +504,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": [
         "DeepSeek"
       ]
@@ -523,7 +523,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -540,7 +540,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -557,7 +557,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -574,7 +574,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -591,7 +591,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -608,7 +608,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -625,7 +625,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -642,7 +642,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -659,7 +659,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -676,7 +676,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -693,7 +693,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -710,7 +710,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -746,7 +746,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": []
     },
     {
@@ -763,7 +763,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -835,7 +835,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -871,7 +871,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": []
     },
     {
@@ -1035,7 +1035,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": []
     },
     {
@@ -1052,7 +1052,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": []
     },
     {
