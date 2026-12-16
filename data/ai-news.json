@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T21:00:23.257372+00:00",
-  "count": 70,
+  "updated": "2026-12-16T21:30:18.026367+00:00",
+  "count": 69,
   "items": [
     {
       "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
@@ -20,7 +20,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 60.2,
+      "score": 60.1,
       "companies": [
         "Microsoft"
       ]
@@ -39,7 +39,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 52.0,
+      "score": 51.9,
       "companies": []
     },
     {
@@ -56,7 +56,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.3,
+      "score": 51.2,
       "companies": []
     },
     {
@@ -73,7 +73,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.5,
+      "score": 48.4,
       "companies": []
     },
     {
@@ -90,7 +90,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.5,
+      "score": 48.4,
       "companies": []
     },
     {
@@ -107,7 +107,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.5,
+      "score": 48.4,
       "companies": []
     },
     {
@@ -124,7 +124,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.5,
+      "score": 48.4,
       "companies": []
     },
     {
@@ -141,7 +141,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.5,
+      "score": 48.4,
       "companies": []
     },
     {
@@ -158,7 +158,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.5,
+      "score": 48.4,
       "companies": []
     },
     {
@@ -175,7 +175,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.3,
+      "score": 44.2,
       "companies": [
         "Microsoft"
       ]
@@ -194,7 +194,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 42.0,
+      "score": 41.9,
       "companies": []
     },
     {
@@ -211,7 +211,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.5,
+      "score": 38.4,
       "companies": [
         "Microsoft"
       ]
@@ -230,7 +230,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.5,
+      "score": 38.4,
       "companies": []
     },
     {
@@ -247,7 +247,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.5,
+      "score": 38.4,
       "companies": []
     },
     {
@@ -264,7 +264,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.5,
+      "score": 38.4,
       "companies": []
     },
     {
@@ -281,7 +281,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.2,
+      "score": 38.1,
       "companies": []
     },
     {
@@ -298,7 +298,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 36.6,
+      "score": 36.5,
       "companies": [
         "Meta"
       ]
@@ -321,7 +321,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 36.0,
+      "score": 35.9,
       "companies": []
     },
     {
@@ -338,7 +338,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.8,
+      "score": 31.7,
       "companies": [
         "Google"
       ]
@@ -357,7 +357,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.7,
+      "score": 31.6,
       "companies": []
     },
     {
@@ -374,7 +374,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.5,
+      "score": 31.4,
       "companies": []
     },
     {
@@ -391,7 +391,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.3,
+      "score": 31.2,
       "companies": []
     },
     {
@@ -408,7 +408,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 31.1,
+      "score": 31.0,
       "companies": [
         "Meta"
       ]
@@ -427,7 +427,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.5,
+      "score": 28.4,
       "companies": []
     },
     {
@@ -444,7 +444,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.5,
+      "score": 28.4,
       "companies": []
     },
     {
@@ -461,7 +461,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.5,
+      "score": 28.4,
       "companies": []
     },
     {
@@ -478,7 +478,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.4,
+      "score": 28.3,
       "companies": [
         "OpenAI"
       ]
@@ -497,27 +497,10 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.7,
+      "score": 23.6,
       "companies": [
         "Amazon"
       ]
-    },
-    {
-      "title": "The FCC must secure the nervous system of the AI age",
-      "desc": "Securing advanced chips means little if AI data centers rely on geopolitical competitors for the optical transceivers connecting them—and the FCC is right to consider restrictions. The post The FCC must secure the nervous system of the AI age appeared first on CyberScoop .",
-      "link": "https://cyberscoop.com/fcc-chinese-optical-transceivers-ai-data-center-security-op-ed/",
-      "date": "2026-12-14T11:00:00+00:00",
-      "source": "CyberScoop",
-      "sources": [
-        {
-          "source": "CyberScoop",
-          "link": "https://cyberscoop.com/fcc-chinese-optical-transceivers-ai-data-center-security-op-ed/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 22.3,
-      "companies": []
     },
     {
       "title": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared",
@@ -533,7 +516,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
       "companies": []
     },
     {
@@ -607,7 +590,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -624,7 +607,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": []
     },
     {
@@ -641,24 +624,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
-      "companies": []
-    },
-    {
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "desc": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "date": "2026-12-16T14:00:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -671,6 +637,23 @@
         {
           "source": "MIT Tech Review",
           "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 20.7,
+      "companies": []
+    },
+    {
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "desc": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "date": "2026-12-16T14:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
         }
       ],
       "cat": "Industry",
@@ -692,7 +675,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -709,7 +692,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": [
         "Amazon",
         "Meta"
@@ -729,7 +712,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": [
         "OpenAI"
       ]
@@ -748,7 +731,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": [
         "Meta"
       ]
@@ -767,7 +750,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -784,7 +767,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": [
         "DeepSeek"
       ]
@@ -803,7 +786,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -820,7 +803,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -837,7 +820,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -854,7 +837,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -871,7 +854,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -888,7 +871,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -905,7 +888,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -922,7 +905,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -939,7 +922,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -956,7 +939,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -973,7 +956,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -990,7 +973,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -1007,7 +990,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": [
         "Nvidia"
       ]
@@ -1026,7 +1009,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -1043,7 +1026,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -1060,7 +1043,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": [
         "Nvidia"
       ]
@@ -1079,7 +1062,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -1096,7 +1079,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": [
         "Anthropic"
       ]
@@ -1115,7 +1098,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": [
         "Google"
       ]
@@ -1134,7 +1117,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -1151,7 +1134,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": []
     },
     {
@@ -1188,7 +1171,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.5,
+      "score": 12.4,
       "companies": []
     },
     {
@@ -1205,7 +1188,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.4,
+      "score": 12.3,
       "companies": []
     },
     {
@@ -1222,7 +1205,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.3,
+      "score": 12.2,
       "companies": [
         "Nvidia"
       ]
@@ -1241,7 +1224,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.2,
+      "score": 12.1,
       "companies": []
     }
   ]
