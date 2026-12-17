@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:30:39.032888+00:00",
+  "updated": "2026-12-17T12:00:31.859516+00:00",
   "count": 70,
   "items": [
     {
@@ -20,7 +20,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 57.8,
+      "score": 57.7,
       "companies": [
         "Microsoft"
       ]
@@ -39,7 +39,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.8,
+      "score": 49.7,
       "companies": []
     },
     {
@@ -56,7 +56,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.6,
+      "score": 49.5,
       "companies": []
     },
     {
@@ -73,7 +73,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.9,
+      "score": 48.8,
       "companies": []
     },
     {
@@ -90,7 +90,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.1,
+      "score": 46.0,
       "companies": []
     },
     {
@@ -107,7 +107,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.1,
+      "score": 46.0,
       "companies": []
     },
     {
@@ -124,7 +124,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.1,
+      "score": 46.0,
       "companies": []
     },
     {
@@ -141,7 +141,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.1,
+      "score": 46.0,
       "companies": []
     },
     {
@@ -158,7 +158,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.1,
+      "score": 46.0,
       "companies": []
     },
     {
@@ -175,7 +175,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.1,
+      "score": 46.0,
       "companies": []
     },
     {
@@ -211,7 +211,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.8,
+      "score": 39.7,
       "companies": [
         "Google"
       ]
@@ -230,7 +230,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 39.6,
+      "score": 39.5,
       "companies": []
     },
     {
@@ -247,7 +247,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 36.1,
+      "score": 36.0,
       "companies": [
         "Microsoft"
       ]
@@ -266,7 +266,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.1,
+      "score": 36.0,
       "companies": []
     },
     {
@@ -283,7 +283,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.1,
+      "score": 36.0,
       "companies": []
     },
     {
@@ -300,7 +300,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.1,
+      "score": 36.0,
       "companies": []
     },
     {
@@ -317,7 +317,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 35.8,
+      "score": 35.7,
       "companies": []
     },
     {
@@ -338,7 +338,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 33.6,
+      "score": 33.5,
       "companies": []
     },
     {
@@ -355,7 +355,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.7,
+      "score": 31.6,
       "companies": []
     },
     {
@@ -392,7 +392,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.4,
+      "score": 29.3,
       "companies": [
         "Google"
       ]
@@ -411,7 +411,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.3,
+      "score": 29.2,
       "companies": []
     },
     {
@@ -428,7 +428,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.1,
+      "score": 29.0,
       "companies": []
     },
     {
@@ -445,7 +445,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.9,
+      "score": 28.8,
       "companies": []
     },
     {
@@ -462,7 +462,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.7,
+      "score": 28.6,
       "companies": [
         "Meta"
       ]
@@ -481,7 +481,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 26.1,
+      "score": 26.0,
       "companies": []
     },
     {
@@ -498,7 +498,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 26.1,
+      "score": 26.0,
       "companies": []
     },
     {
@@ -515,7 +515,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 26.1,
+      "score": 26.0,
       "companies": []
     },
     {
@@ -532,16 +532,16 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 26.0,
+      "score": 25.9,
       "companies": [
         "OpenAI"
       ]
     },
     {
-      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 10th)",
+      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
       "desc": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]",
       "link": "https://isc.sans.edu/diary/rss/33596",
-      "date": "2026-12-17T10:55:27+00:00",
+      "date": "2026-12-17T11:41:08+00:00",
       "source": "SANS ISC",
       "sources": [
         {
@@ -552,6 +552,23 @@
       "cat": "Industry",
       "sev": "info",
       "score": 24.9,
+      "companies": []
+    },
+    {
+      "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+      "desc": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
+      "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+      "date": "2026-12-17T11:45:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.0,
       "companies": []
     },
     {
@@ -585,7 +602,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 21.3,
+      "score": 21.2,
       "companies": [
         "Amazon"
       ]
@@ -604,7 +621,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -621,7 +638,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": [
         "Meta"
       ]
@@ -657,7 +674,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": [
         "Nvidia"
       ]
@@ -676,7 +693,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": [
         "Meta"
       ]
@@ -695,7 +712,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": [
         "Google"
       ]
@@ -748,7 +765,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -765,7 +782,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -782,7 +799,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
@@ -836,7 +853,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "OpenAI"
       ]
@@ -855,7 +872,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": [
         "Meta"
       ]
@@ -874,7 +891,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -891,7 +908,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": [
         "DeepSeek"
       ]
@@ -910,7 +927,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -927,7 +944,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -944,7 +961,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -961,7 +978,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -978,7 +995,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -995,7 +1012,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -1012,7 +1029,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -1029,7 +1046,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -1046,7 +1063,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -1063,7 +1080,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -1080,7 +1097,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -1097,7 +1114,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -1114,7 +1131,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": [
         "Nvidia"
       ]
@@ -1133,7 +1150,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.5,
+      "score": 15.4,
       "companies": []
     },
     {
@@ -1150,7 +1167,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -1186,7 +1203,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": []
     },
     {
@@ -1203,7 +1220,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.1,
+      "score": 11.0,
       "companies": []
     },
     {
@@ -1220,28 +1237,11 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.9,
+      "score": 10.8,
       "companies": [
         "Google",
         "Meta"
       ]
-    },
-    {
-      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-      "desc": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
-      "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
-      "date": "2026-12-14T12:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.1,
-      "companies": []
     }
   ]
 }
