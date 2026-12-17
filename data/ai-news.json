@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T21:00:30.883212+00:00",
-  "count": 72,
+  "updated": "2026-12-17T21:30:24.676022+00:00",
+  "count": 73,
   "items": [
     {
       "title": "Five Healthcare Providers Report Ransomware-Related Data Breaches",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 58.5,
+      "score": 58.4,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 58.5,
+      "score": 58.4,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 58.5,
+      "score": 58.4,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.5,
+      "score": 48.4,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.5,
+      "score": 48.4,
       "companies": []
     },
     {
@@ -101,7 +101,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.5,
+      "score": 48.4,
       "companies": []
     },
     {
@@ -118,7 +118,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.5,
+      "score": 48.4,
       "companies": []
     },
     {
@@ -135,7 +135,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.2,
+      "score": 48.1,
       "companies": []
     },
     {
@@ -152,7 +152,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.0,
+      "score": 47.9,
       "companies": []
     },
     {
@@ -169,7 +169,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.3,
+      "score": 47.2,
       "companies": []
     },
     {
@@ -186,7 +186,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.2,
+      "score": 44.1,
       "companies": []
     },
     {
@@ -203,7 +203,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 41.8,
+      "score": 41.7,
       "companies": []
     },
     {
@@ -220,7 +220,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.5,
+      "score": 40.4,
       "companies": []
     },
     {
@@ -237,7 +237,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.3,
+      "score": 40.2,
       "companies": [
         "Microsoft"
       ]
@@ -256,7 +256,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.2,
+      "score": 38.1,
       "companies": [
         "Google"
       ]
@@ -275,7 +275,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 38.0,
+      "score": 37.9,
       "companies": []
     },
     {
@@ -292,7 +292,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 34.2,
+      "score": 34.1,
       "companies": []
     },
     {
@@ -309,7 +309,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 31.9,
+      "score": 31.8,
       "companies": []
     },
     {
@@ -326,7 +326,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 31.7,
+      "score": 31.6,
       "companies": []
     },
     {
@@ -343,7 +343,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 31.1,
+      "score": 31.0,
       "companies": []
     },
     {
@@ -360,7 +360,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 30.1,
+      "score": 30.0,
       "companies": []
     },
     {
@@ -377,7 +377,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.6,
+      "score": 28.5,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -397,7 +397,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.5,
+      "score": 28.4,
       "companies": []
     },
     {
@@ -414,7 +414,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.5,
+      "score": 28.4,
       "companies": []
     },
     {
@@ -431,7 +431,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.5,
+      "score": 28.4,
       "companies": []
     },
     {
@@ -448,7 +448,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.8,
+      "score": 27.7,
       "companies": [
         "Google"
       ]
@@ -467,7 +467,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.7,
+      "score": 27.6,
       "companies": []
     },
     {
@@ -484,7 +484,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.3,
+      "score": 27.2,
       "companies": []
     },
     {
@@ -505,6 +505,23 @@
       "companies": []
     },
     {
+      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+      "desc": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+      "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+      "date": "2026-12-17T21:19:42+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 22.0,
+      "companies": []
+    },
+    {
       "title": "Mercor acknowledges customers paused projects after security incident",
       "desc": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
       "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
@@ -518,7 +535,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
       "companies": []
     },
     {
@@ -535,7 +552,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
       "companies": [
         "Nvidia"
       ]
@@ -554,7 +571,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": []
     },
     {
@@ -571,26 +588,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.6,
-      "companies": [
-        "Mistral"
-      ]
-    },
-    {
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "desc": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "date": "2026-12-17T18:29:37+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": [
         "Mistral"
       ]
@@ -616,6 +614,25 @@
       ]
     },
     {
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "desc": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "date": "2026-12-17T18:29:37+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 21.5,
+      "companies": [
+        "Mistral"
+      ]
+    },
+    {
       "title": "Lovable now lets you vibe-code native iOS and Android apps",
       "desc": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
       "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
@@ -629,7 +646,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "Apple",
         "Google"
@@ -649,7 +666,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "Meta"
       ]
@@ -668,7 +685,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "Anthropic"
       ]
@@ -687,7 +704,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "Nvidia"
       ]
@@ -706,7 +723,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": [
         "Anthropic"
       ]
@@ -725,7 +742,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -742,7 +759,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": [
         "Nvidia"
       ]
@@ -761,7 +778,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": []
     },
     {
@@ -778,7 +795,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -795,7 +812,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": []
     },
     {
@@ -812,7 +829,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": [
         "Meta"
       ]
@@ -831,7 +848,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -848,7 +865,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -865,7 +882,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -882,7 +899,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -899,7 +916,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -916,7 +933,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -933,7 +950,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -950,7 +967,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -967,7 +984,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -984,7 +1001,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -1001,7 +1018,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -1018,7 +1035,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -1035,7 +1052,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -1052,7 +1069,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -1069,7 +1086,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -1086,7 +1103,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -1141,7 +1158,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -1158,7 +1175,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -1192,7 +1209,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": []
     },
     {
@@ -1209,7 +1226,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.5,
+      "score": 16.4,
       "companies": [
         "Amazon",
         "Meta"
@@ -1229,7 +1246,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": [
         "OpenAI"
       ]
@@ -1248,7 +1265,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.2,
+      "score": 12.1,
       "companies": [
         "Google"
       ]
@@ -1267,7 +1284,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.9,
+      "score": 11.8,
       "companies": []
     }
   ]
