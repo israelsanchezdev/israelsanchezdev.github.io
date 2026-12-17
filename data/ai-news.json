@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:58:31.497513+00:00",
+  "updated": "2026-12-17T20:00:19.750599+00:00",
   "count": 71,
   "items": [
     {
@@ -541,25 +541,6 @@
       ]
     },
     {
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "desc": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "date": "2026-12-17T18:29:37+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 21.8,
-      "companies": [
-        "Mistral"
-      ]
-    },
-    {
       "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
       "desc": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
       "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
@@ -577,6 +558,25 @@
       "companies": [
         "Anthropic",
         "OpenAI"
+      ]
+    },
+    {
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "desc": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "date": "2026-12-17T18:29:37+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 21.7,
+      "companies": [
+        "Mistral"
       ]
     },
     {
@@ -712,8 +712,8 @@
       ]
     },
     {
-      "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
-      "desc": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
+      "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
+      "desc": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
       "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
       "date": "2026-12-17T11:45:00+00:00",
       "source": "Wired",
