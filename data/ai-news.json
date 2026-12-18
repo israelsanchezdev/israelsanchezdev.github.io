@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T15:44:12.326401+00:00",
+  "updated": "2026-12-18T16:00:23.052230+00:00",
   "count": 72,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 55.4,
+      "score": 55.3,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 55.4,
+      "score": 55.3,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 55.4,
+      "score": 55.3,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.4,
+      "score": 45.3,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.4,
+      "score": 45.3,
       "companies": []
     },
     {
@@ -101,7 +101,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.4,
+      "score": 45.3,
       "companies": []
     },
     {
@@ -118,7 +118,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.4,
+      "score": 45.3,
       "companies": []
     },
     {
@@ -152,7 +152,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.9,
+      "score": 44.8,
       "companies": []
     },
     {
@@ -169,7 +169,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.2,
+      "score": 44.1,
       "companies": []
     },
     {
@@ -186,7 +186,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 41.1,
+      "score": 41.0,
       "companies": []
     },
     {
@@ -203,7 +203,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.1,
+      "score": 39.0,
       "companies": [
         "xAI"
       ]
@@ -222,7 +222,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.0,
+      "score": 38.9,
       "companies": [
         "Microsoft"
       ]
@@ -258,7 +258,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.4,
+      "score": 37.3,
       "companies": []
     },
     {
@@ -279,23 +279,6 @@
       "companies": [
         "Google"
       ]
-    },
-    {
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "desc": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "date": "2026-12-16T20:48:54+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
-        }
-      ],
-      "cat": "AI Safety",
-      "sev": "med",
-      "score": 34.8,
-      "companies": []
     },
     {
       "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
@@ -328,7 +311,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.8,
+      "score": 28.7,
       "companies": []
     },
     {
@@ -345,7 +328,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.6,
+      "score": 28.5,
       "companies": []
     },
     {
@@ -379,58 +362,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.0,
-      "companies": []
-    },
-    {
-      "title": "Cyberangriff",
-      "desc": "Aktuelle Informationen Aktuelle Informationen zum technischen Stand der Services sind unter Abaservices Service Status zu finden. Mitteilung vom 14.12.2026, 20:00 Uhr Mit dieser Information schliessen wir unsere Information zum Cyber-Ang ... (https://incidentdatabase.ai/cite/1902",
-      "link": "https://www.abacus.ch/cyberangriff",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.abacus.ch/cyberangriff"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 25.4,
-      "companies": []
-    },
-    {
-      "title": "Cyberangriff zwingt Abacus, Server vom Netz zu nehmen",
-      "desc": "Der erste öffentliche Hinweis auf die Störung erschien am Mittwoch, 9. Dezember, um 2.51 Uhr Schweizer Zeit auf der Statusseite von Abacus. Um 16.45 Uhr meldete die Geschäftsleitung einen Angriff auf das interne Firmennetz. Abacus zog exter ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.leaderdigital.ch/news/cyberangriff-zwingt-abacus-server-vom-netz-zu-nehmen-17077.html",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.leaderdigital.ch/news/cyberangriff-zwingt-abacus-server-vom-netz-zu-nehmen-17077.html"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 25.4,
-      "companies": []
-    },
-    {
-      "title": "Update: Abacus kehrt nach Cyberangriff schrittweise zum Normalbetrieb zurück",
-      "desc": "Update vom 16.12.2026: Abacus Research ist nach dem Cyberangriff auf dem Weg zurück zum Normalbetrieb. Wie der Ostschweizer Softwareanbieter am 14. Dezember in seiner abschliessenden Mitteilung zum Vorfall schreibt, ging der Angriff mit ein ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.netzwoche.ch/news/2026-12-09/abacus-research-kaempft-gegen-ki-gestuetzten-cyberangriff",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.netzwoche.ch/news/2026-12-09/abacus-research-kaempft-gegen-ki-gestuetzten-cyberangriff"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 25.4,
+      "score": 26.9,
       "companies": []
     },
     {
@@ -454,6 +386,57 @@
       ]
     },
     {
+      "title": "Cyberangriff",
+      "desc": "Aktuelle Informationen Aktuelle Informationen zum technischen Stand der Services sind unter Abaservices Service Status zu finden. Mitteilung vom 14.12.2026, 20:00 Uhr Mit dieser Information schliessen wir unsere Information zum Cyber-Ang ... (https://incidentdatabase.ai/cite/1902",
+      "link": "https://www.abacus.ch/cyberangriff",
+      "date": "2026-12-16T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.abacus.ch/cyberangriff"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 25.3,
+      "companies": []
+    },
+    {
+      "title": "Cyberangriff zwingt Abacus, Server vom Netz zu nehmen",
+      "desc": "Der erste öffentliche Hinweis auf die Störung erschien am Mittwoch, 9. Dezember, um 2.51 Uhr Schweizer Zeit auf der Statusseite von Abacus. Um 16.45 Uhr meldete die Geschäftsleitung einen Angriff auf das interne Firmennetz. Abacus zog exter ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.leaderdigital.ch/news/cyberangriff-zwingt-abacus-server-vom-netz-zu-nehmen-17077.html",
+      "date": "2026-12-16T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.leaderdigital.ch/news/cyberangriff-zwingt-abacus-server-vom-netz-zu-nehmen-17077.html"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 25.3,
+      "companies": []
+    },
+    {
+      "title": "Update: Abacus kehrt nach Cyberangriff schrittweise zum Normalbetrieb zurück",
+      "desc": "Update vom 16.12.2026: Abacus Research ist nach dem Cyberangriff auf dem Weg zurück zum Normalbetrieb. Wie der Ostschweizer Softwareanbieter am 14. Dezember in seiner abschliessenden Mitteilung zum Vorfall schreibt, ging der Angriff mit ein ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.netzwoche.ch/news/2026-12-09/abacus-research-kaempft-gegen-ki-gestuetzten-cyberangriff",
+      "date": "2026-12-16T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.netzwoche.ch/news/2026-12-09/abacus-research-kaempft-gegen-ki-gestuetzten-cyberangriff"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 25.3,
+      "companies": []
+    },
+    {
       "title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
       "desc": "Access will run through a new Fairwind Beacon tier for critical infrastructure operators, allied governments and authorized red-team providers. The post Google debuts Titanium, a restricted-access AI model for cyber defense appeared first on CyberScoop .",
       "link": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/",
@@ -467,7 +450,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.7,
+      "score": 24.6,
       "companies": [
         "Google"
       ]
@@ -486,8 +469,27 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.2,
+      "score": 24.1,
       "companies": []
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "desc": "The feature is powered by a new model called GPT-Live-1.2",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "date": "2026-12-18T16:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 22.0,
+      "companies": [
+        "OpenAI"
+      ]
     },
     {
       "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
@@ -503,7 +505,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -622,7 +624,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": []
     },
     {
@@ -639,7 +641,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": [
         "Nvidia"
       ]
@@ -681,25 +683,6 @@
       ]
     },
     {
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "desc": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "date": "2026-12-17T18:29:37+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 18.5,
-      "companies": [
-        "Mistral"
-      ]
-    },
-    {
       "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
       "desc": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
       "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
@@ -717,6 +700,25 @@
       "companies": [
         "Anthropic",
         "OpenAI"
+      ]
+    },
+    {
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "desc": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "date": "2026-12-17T18:29:37+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 18.4,
+      "companies": [
+        "Mistral"
       ]
     },
     {
@@ -753,7 +755,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": [
         "Meta"
       ]
@@ -772,7 +774,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": [
         "Anthropic"
       ]
@@ -846,7 +848,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": [
         "Nvidia"
       ]
@@ -899,7 +901,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": []
     },
     {
@@ -916,7 +918,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.6,
+      "score": 15.5,
       "companies": [
         "Meta"
       ]
@@ -935,7 +937,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -952,7 +954,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -969,7 +971,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -986,7 +988,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -1003,7 +1005,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -1020,7 +1022,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -1037,7 +1039,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -1054,7 +1056,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -1071,7 +1073,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -1088,7 +1090,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -1105,7 +1107,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -1122,7 +1124,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -1139,7 +1141,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -1156,7 +1158,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -1173,7 +1175,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
