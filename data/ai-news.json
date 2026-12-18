@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:30:22.773320+00:00",
+  "updated": "2026-12-18T20:00:26.797223+00:00",
   "count": 73,
   "items": [
     {
@@ -135,7 +135,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.5,
+      "score": 44.4,
       "companies": []
     },
     {
@@ -152,7 +152,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.3,
+      "score": 44.2,
       "companies": []
     },
     {
@@ -186,7 +186,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.6,
+      "score": 41.5,
       "companies": [
         "Microsoft"
       ]
@@ -222,7 +222,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.5,
+      "score": 38.4,
       "companies": [
         "xAI"
       ]
@@ -241,14 +241,14 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.3,
+      "score": 38.2,
       "companies": [
         "Microsoft"
       ]
     },
     {
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "desc": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "desc": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
       "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
       "date": "2026-12-17T19:55:41+00:00",
       "source": "TechCrunch",
@@ -260,7 +260,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.1,
+      "score": 38.0,
       "companies": []
     },
     {
@@ -294,7 +294,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.4,
+      "score": 34.3,
       "companies": [
         "Google"
       ]
@@ -313,7 +313,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 30.5,
+      "score": 30.4,
       "companies": []
     },
     {
@@ -330,7 +330,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.2,
+      "score": 28.1,
       "companies": []
     },
     {
@@ -364,7 +364,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.3,
+      "score": 27.2,
       "companies": []
     },
     {
@@ -381,28 +381,8 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 26.4,
+      "score": 26.3,
       "companies": []
-    },
-    {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "desc": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "date": "2026-12-17T00:21:58+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
-        }
-      ],
-      "cat": "AI Safety",
-      "sev": "low",
-      "score": 24.8,
-      "companies": [
-        "Anthropic",
-        "OpenAI"
-      ]
     },
     {
       "title": "Cyberangriff",
@@ -456,6 +436,26 @@
       "companies": []
     },
     {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "desc": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "date": "2026-12-17T00:21:58+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+        }
+      ],
+      "cat": "AI Safety",
+      "sev": "low",
+      "score": 24.7,
+      "companies": [
+        "Anthropic",
+        "OpenAI"
+      ]
+    },
+    {
       "title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
       "desc": "Access will run through a new Fairwind Beacon tier for critical infrastructure operators, allied governments and authorized red-team providers. The post Google debuts Titanium, a restricted-access AI model for cyber defense appeared first on CyberScoop .",
       "link": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/",
@@ -469,7 +469,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.1,
+      "score": 24.0,
       "companies": [
         "Google"
       ]
@@ -505,7 +505,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": [
         "Nvidia"
       ]
@@ -524,7 +524,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": [
         "OpenAI"
       ]
@@ -560,7 +560,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.6,
+      "score": 20.5,
       "companies": []
     },
     {
@@ -577,7 +577,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": []
     },
     {
@@ -594,7 +594,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -611,7 +611,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": []
     },
     {
@@ -628,7 +628,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": []
     },
     {
@@ -645,7 +645,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
@@ -679,14 +679,14 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": [
         "Nvidia"
       ]
     },
     {
-      "title": "Small pipes could be a big business—if Autofac can automate it",
-      "desc": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities e",
+      "title": "Small pipes could be a big business — if Autofac can automate it",
+      "desc": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities ",
       "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
       "date": "2026-12-17T19:30:32+00:00",
       "source": "TechCrunch",
@@ -698,7 +698,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -715,7 +715,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Mistral"
       ]
@@ -734,7 +734,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -754,7 +754,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": [
         "Mistral"
       ]
@@ -773,7 +773,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": [
         "Apple",
         "Google"
@@ -793,7 +793,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": [
         "Meta"
       ]
@@ -831,7 +831,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": [
         "Nvidia"
       ]
@@ -850,7 +850,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": [
         "Anthropic"
       ]
@@ -869,7 +869,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -886,7 +886,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.2,
+      "score": 17.1,
       "companies": [
         "Nvidia"
       ]
@@ -905,7 +905,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": []
     },
     {
@@ -922,7 +922,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -939,7 +939,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.6,
+      "score": 15.5,
       "companies": []
     },
     {
@@ -1230,7 +1230,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": []
     },
     {
@@ -1247,7 +1247,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": []
     },
     {
@@ -1264,7 +1264,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.0,
+      "score": 12.9,
       "companies": []
     },
     {
@@ -1281,7 +1281,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": []
     }
   ]
