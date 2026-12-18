@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T02:43:45.051132+00:00",
+  "updated": "2026-12-18T03:00:20.003149+00:00",
   "count": 73,
   "items": [
     {
@@ -135,7 +135,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.3,
+      "score": 47.2,
       "companies": []
     },
     {
@@ -203,7 +203,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.3,
+      "score": 41.2,
       "companies": [
         "xAI"
       ]
@@ -241,7 +241,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.9,
+      "score": 40.8,
       "companies": []
     },
     {
@@ -311,7 +311,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 33.3,
+      "score": 33.2,
       "companies": []
     },
     {
@@ -328,7 +328,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 31.0,
+      "score": 30.9,
       "companies": []
     },
     {
@@ -379,7 +379,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.2,
+      "score": 29.1,
       "companies": []
     },
     {
@@ -467,7 +467,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 26.9,
+      "score": 26.8,
       "companies": [
         "Google"
       ]
@@ -503,7 +503,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.5,
+      "score": 22.4,
       "companies": []
     },
     {
@@ -624,29 +624,9 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.7,
-      "companies": [
-        "Mistral"
-      ]
-    },
-    {
-      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-      "desc": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-      "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-      "date": "2026-12-17T18:16:09+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
       "score": 20.6,
       "companies": [
-        "Anthropic",
-        "OpenAI"
+        "Mistral"
       ]
     },
     {
@@ -669,6 +649,26 @@
       ]
     },
     {
+      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "desc": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+      "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "date": "2026-12-17T18:16:09+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 20.5,
+      "companies": [
+        "Anthropic",
+        "OpenAI"
+      ]
+    },
+    {
       "title": "Lovable now lets you vibe-code native iOS and Android apps",
       "desc": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
       "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
@@ -682,7 +682,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.6,
+      "score": 20.5,
       "companies": [
         "Apple",
         "Google"
@@ -759,7 +759,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": [
         "Anthropic"
       ]
@@ -778,7 +778,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": []
     },
     {
@@ -795,7 +795,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": [
         "Nvidia"
       ]
@@ -848,7 +848,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -1173,7 +1173,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -1190,7 +1190,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": []
     },
     {
@@ -1244,7 +1244,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": [
         "OpenAI"
       ]
