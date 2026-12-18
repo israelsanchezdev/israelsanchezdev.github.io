@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T19:00:25.830819+00:00",
-  "count": 72,
+  "updated": "2026-12-18T19:30:22.773320+00:00",
+  "count": 73,
   "items": [
     {
       "title": "Five Healthcare Providers Report Ransomware-Related Data Breaches",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 54.8,
+      "score": 54.7,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 54.8,
+      "score": 54.7,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 54.8,
+      "score": 54.7,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.8,
+      "score": 44.7,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.8,
+      "score": 44.7,
       "companies": []
     },
     {
@@ -101,7 +101,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.8,
+      "score": 44.7,
       "companies": []
     },
     {
@@ -118,7 +118,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.8,
+      "score": 44.7,
       "companies": []
     },
     {
@@ -135,7 +135,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.6,
+      "score": 44.5,
       "companies": []
     },
     {
@@ -169,7 +169,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.6,
+      "score": 43.5,
       "companies": []
     },
     {
@@ -186,7 +186,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.7,
+      "score": 41.6,
       "companies": [
         "Microsoft"
       ]
@@ -205,7 +205,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.5,
+      "score": 40.4,
       "companies": []
     },
     {
@@ -241,7 +241,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.4,
+      "score": 38.3,
       "companies": [
         "Microsoft"
       ]
@@ -260,7 +260,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.2,
+      "score": 38.1,
       "companies": []
     },
     {
@@ -277,7 +277,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.8,
+      "score": 36.7,
       "companies": []
     },
     {
@@ -294,7 +294,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.5,
+      "score": 34.4,
       "companies": [
         "Google"
       ]
@@ -313,7 +313,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 30.6,
+      "score": 30.5,
       "companies": []
     },
     {
@@ -347,7 +347,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.0,
+      "score": 27.9,
       "companies": []
     },
     {
@@ -364,7 +364,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.4,
+      "score": 27.3,
       "companies": []
     },
     {
@@ -398,7 +398,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 24.9,
+      "score": 24.8,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -418,7 +418,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.8,
+      "score": 24.7,
       "companies": []
     },
     {
@@ -435,7 +435,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.8,
+      "score": 24.7,
       "companies": []
     },
     {
@@ -452,7 +452,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.8,
+      "score": 24.7,
       "companies": []
     },
     {
@@ -488,7 +488,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.6,
+      "score": 23.5,
       "companies": []
     },
     {
@@ -505,7 +505,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "Nvidia"
       ]
@@ -524,7 +524,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "OpenAI"
       ]
@@ -543,7 +543,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -560,7 +560,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -577,7 +577,24 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.6,
+      "score": 20.5,
+      "companies": []
+    },
+    {
+      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
+      "desc": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]",
+      "link": "https://isc.sans.edu/diary/rss/33596",
+      "date": "2026-12-17T11:41:08+00:00",
+      "source": "SANS ISC",
+      "sources": [
+        {
+          "source": "SANS ISC",
+          "link": "https://isc.sans.edu/diary/rss/33596"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 19.7,
       "companies": []
     },
     {
@@ -594,7 +611,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -611,7 +628,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": []
     },
     {
@@ -628,7 +645,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -645,12 +662,12 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
       "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "desc": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "desc": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
       "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
       "date": "2026-12-17T20:52:29+00:00",
       "source": "TechCrunch",
@@ -662,7 +679,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": [
         "Nvidia"
       ]
@@ -681,7 +698,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -698,7 +715,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": [
         "Mistral"
       ]
@@ -717,7 +734,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -737,7 +754,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Mistral"
       ]
@@ -756,7 +773,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Apple",
         "Google"
@@ -795,7 +812,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": [
         "Anthropic"
       ]
@@ -814,7 +831,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": [
         "Nvidia"
       ]
@@ -833,7 +850,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": [
         "Anthropic"
       ]
@@ -852,7 +869,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": []
     },
     {
@@ -888,7 +905,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -905,7 +922,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.5,
+      "score": 16.4,
       "companies": []
     },
     {
@@ -939,7 +956,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": [
         "Meta"
       ]
@@ -958,7 +975,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -975,7 +992,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -992,7 +1009,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -1009,7 +1026,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -1026,7 +1043,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -1043,7 +1060,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -1060,7 +1077,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -1077,7 +1094,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -1094,7 +1111,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -1111,7 +1128,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -1128,7 +1145,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -1145,7 +1162,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -1162,7 +1179,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -1179,7 +1196,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -1196,7 +1213,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -1213,7 +1230,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.3,
+      "score": 13.2,
       "companies": []
     },
     {
@@ -1230,7 +1247,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": []
     },
     {
@@ -1247,7 +1264,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": []
     },
     {
@@ -1264,7 +1281,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.0,
+      "score": 12.9,
       "companies": []
     }
   ]
