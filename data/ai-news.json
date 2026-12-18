@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T16:30:23.299394+00:00",
-  "count": 72,
+  "updated": "2026-12-18T17:00:50.008859+00:00",
+  "count": 73,
   "items": [
     {
       "title": "Five Healthcare Providers Report Ransomware-Related Data Breaches",
@@ -135,7 +135,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.0,
+      "score": 44.9,
       "companies": []
     },
     {
@@ -152,7 +152,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.8,
+      "score": 44.7,
       "companies": []
     },
     {
@@ -173,6 +173,25 @@
       "companies": []
     },
     {
+      "title": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
+      "desc": "Citing an AI-accelerated threat landscape, Microsoft moves up its migration deadline to the end of 2027 and joins a Linux Foundation alliance to standardize the switch. The post Microsoft joins tech industry push for faster post-quantum encryption adoption appeared first on Cyber",
+      "link": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+      "date": "2026-12-18T17:00:00+00:00",
+      "source": "CyberScoop",
+      "sources": [
+        {
+          "source": "CyberScoop",
+          "link": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 42.0,
+      "companies": [
+        "Microsoft"
+      ]
+    },
+    {
       "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
       "desc": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
       "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
@@ -186,7 +205,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.9,
+      "score": 40.8,
       "companies": []
     },
     {
@@ -203,7 +222,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.0,
+      "score": 38.9,
       "companies": [
         "xAI"
       ]
@@ -222,7 +241,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.8,
+      "score": 38.7,
       "companies": [
         "Microsoft"
       ]
@@ -241,7 +260,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.6,
+      "score": 38.5,
       "companies": []
     },
     {
@@ -275,7 +294,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.9,
+      "score": 34.8,
       "companies": [
         "Google"
       ]
@@ -294,7 +313,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 31.0,
+      "score": 30.9,
       "companies": []
     },
     {
@@ -311,7 +330,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.7,
+      "score": 28.6,
       "companies": []
     },
     {
@@ -345,7 +364,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.8,
+      "score": 27.7,
       "companies": []
     },
     {
@@ -362,28 +381,8 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 26.9,
+      "score": 26.8,
       "companies": []
-    },
-    {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "desc": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "date": "2026-12-17T00:21:58+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
-        }
-      ],
-      "cat": "AI Safety",
-      "sev": "low",
-      "score": 25.3,
-      "companies": [
-        "Anthropic",
-        "OpenAI"
-      ]
     },
     {
       "title": "Cyberangriff",
@@ -437,6 +436,26 @@
       "companies": []
     },
     {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "desc": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "date": "2026-12-17T00:21:58+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+        }
+      ],
+      "cat": "AI Safety",
+      "sev": "low",
+      "score": 25.2,
+      "companies": [
+        "Anthropic",
+        "OpenAI"
+      ]
+    },
+    {
       "title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
       "desc": "Access will run through a new Fairwind Beacon tier for critical infrastructure operators, allied governments and authorized red-team providers. The post Google debuts Titanium, a restricted-access AI model for cyber defense appeared first on CyberScoop .",
       "link": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/",
@@ -450,7 +469,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.6,
+      "score": 24.5,
       "companies": [
         "Google"
       ]
@@ -486,7 +505,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": [
         "Nvidia"
       ]
@@ -505,7 +524,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": [
         "OpenAI"
       ]
@@ -541,7 +560,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": []
     },
     {
@@ -558,7 +577,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": []
     },
     {
@@ -575,7 +594,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -592,7 +611,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": []
     },
     {
@@ -609,7 +628,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.4,
+      "score": 19.3,
       "companies": []
     },
     {
@@ -626,7 +645,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -660,7 +679,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": [
         "Nvidia"
       ]
@@ -679,7 +698,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -696,7 +715,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": [
         "Mistral"
       ]
@@ -715,7 +734,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -735,7 +754,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": [
         "Mistral"
       ]
@@ -754,7 +773,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": [
         "Apple",
         "Google"
@@ -774,7 +793,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": [
         "Meta"
       ]
@@ -812,7 +831,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": [
         "Nvidia"
       ]
@@ -831,7 +850,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": [
         "Anthropic"
       ]
@@ -850,7 +869,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -867,7 +886,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": [
         "Nvidia"
       ]
@@ -886,7 +905,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.2,
+      "score": 17.1,
       "companies": []
     },
     {
@@ -903,7 +922,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -920,7 +939,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -1211,7 +1230,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.7,
+      "score": 13.6,
       "companies": []
     },
     {
@@ -1228,7 +1247,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.6,
+      "score": 13.5,
       "companies": []
     },
     {
@@ -1245,7 +1264,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": []
     },
     {
@@ -1262,7 +1281,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.4,
+      "score": 13.3,
       "companies": []
     }
   ]
