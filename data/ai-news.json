@@ -1,58 +1,7 @@
 {
-  "updated": "2026-12-18T23:40:03.773548+00:00",
-  "count": 72,
+  "updated": "2026-12-19T00:00:26.535368+00:00",
+  "count": 47,
   "items": [
-    {
-      "title": "Five Healthcare Providers Report Ransomware-Related Data Breaches",
-      "desc": "Data breaches have been confirmed by Alta Orthopaedics in California, Cornerstone Behavioral Healthcare in Maine, Cameron Regional Medical Center in Missouri, Suntree Internal Medicine in Florida, and Associated Endocrinologists in Michigan ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.hipaajournal.com/ransomware-healthcare-providers-ca-ma-mo-fl-mi/",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.hipaajournal.com/ransomware-healthcare-providers-ca-ma-mo-fl-mi/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "crit",
-      "score": 54.1,
-      "companies": []
-    },
-    {
-      "title": "Missouri hospital hit by ransomware attack",
-      "desc": "Cameron (Mo.) Regional Medical Center discovered June 18 that it was the victim of a ransomware attack that may have exposed patients’ protected health information. The hospital took steps to secure its systems and engaged third-party fore ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/missouri-hospital-hit-by-ransomware-attack/",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/missouri-hospital-hit-by-ransomware-attack/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "crit",
-      "score": 54.1,
-      "companies": []
-    },
-    {
-      "title": "Personal Data Breach Notice",
-      "desc": "James Cook University Singapore (\"JCU Singapore\") wishes to inform its current and former students, alumni and other potentially affected individuals of a personal data breach involving certain University systems. On 24 November 2026, Jame ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://www.jcu.edu.sg/personal-data-breach-notice",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.jcu.edu.sg/personal-data-breach-notice"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "crit",
-      "score": 54.1,
-      "companies": []
-    },
     {
       "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
       "desc": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
@@ -67,75 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.7,
-      "companies": []
-    },
-    {
-      "title": "Cyberattacke - Hacker greifen Ostschweizer Software-Anbieter Abacus an",
-      "desc": "Das Unternehmen mit Sitz in Wittenbach SG hat den Cyberangriff am Mittwochabend öffentlich gemacht. Betroffen sei die Abacus Research AG als Unternehmen, nicht aber seine ERP-Software. Was ist eine ERP-Software? ERP ist ein Kürzel und ste ... (https://incidentdatabase.ai/cite/190",
-      "link": "https://www.srf.ch/news/schweiz/cyberattacke-hacker-greifen-ostschweizer-software-anbieter-abacus-an",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.srf.ch/news/schweiz/cyberattacke-hacker-greifen-ostschweizer-software-anbieter-abacus-an"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 44.1,
-      "companies": []
-    },
-    {
-      "title": "Hacker erbeuten E-Mails und Kontaktdaten",
-      "desc": "Nachdem Abacus vergangene Woche noch offengelassen hatte, ob beim Cyberangriff Daten entwendet wurden, liefert die Geschäftsleitung am Montag, 14. Dezember, neue Erkenntnisse zum Ausmass der Attacke. Demnach geriet auch der Mailserver des ... (https://incidentdatabase.ai/cite/190",
-      "link": "https://www.leaderdigital.ch/news/hacker-erbeuten-e-mails-und-kontaktdaten-17102.html",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.leaderdigital.ch/news/hacker-erbeuten-e-mails-und-kontaktdaten-17102.html"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 44.1,
-      "companies": []
-    },
-    {
-      "title": "Three detained over fire department hack to solicit funeral clients",
-      "desc": "A funeral service is being investigated for allegedly hacking into fire department systems to steal emergency dispatch data and solicit business from grieving families, with prosecutors detaining three suspects and releasing one on bail. T ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/16/2003867840",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/16/2003867840"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 44.1,
-      "companies": []
-    },
-    {
-      "title": "How Hackers Are Stealing Your Deepest Secrets",
-      "desc": "In June, a group of international cybercriminals unleashed an artificial intelligence agent on a small hospital in rural Missouri. The A.I. analyzed troves of data and found the most sensitive information: financials, employee files and th ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 44.1,
+      "score": 51.6,
       "companies": []
     },
     {
@@ -152,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.8,
+      "score": 43.7,
       "companies": []
     },
     {
@@ -169,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.6,
+      "score": 43.5,
       "companies": []
     },
     {
@@ -186,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 42.9,
+      "score": 42.8,
       "companies": []
     },
     {
@@ -203,7 +84,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.9,
+      "score": 40.8,
       "companies": [
         "Microsoft"
       ]
@@ -222,7 +103,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.8,
+      "score": 37.7,
       "companies": [
         "xAI"
       ]
@@ -260,7 +141,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 37.4,
+      "score": 37.3,
       "companies": []
     },
     {
@@ -277,7 +158,24 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.1,
+      "score": 36.0,
+      "companies": []
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "desc": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "date": "2026-12-18T23:43:27+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 32.0,
       "companies": []
     },
     {
@@ -313,7 +211,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.5,
+      "score": 27.4,
       "companies": []
     },
     {
@@ -330,7 +228,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.3,
+      "score": 27.2,
       "companies": []
     },
     {
@@ -364,58 +262,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 25.7,
-      "companies": []
-    },
-    {
-      "title": "Cyberangriff",
-      "desc": "Aktuelle Informationen Aktuelle Informationen zum technischen Stand der Services sind unter Abaservices Service Status zu finden. Mitteilung vom 14.12.2026, 20:00 Uhr Mit dieser Information schliessen wir unsere Information zum Cyber-Ang ... (https://incidentdatabase.ai/cite/1902",
-      "link": "https://www.abacus.ch/cyberangriff",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.abacus.ch/cyberangriff"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 24.1,
-      "companies": []
-    },
-    {
-      "title": "Cyberangriff zwingt Abacus, Server vom Netz zu nehmen",
-      "desc": "Der erste öffentliche Hinweis auf die Störung erschien am Mittwoch, 9. Dezember, um 2.51 Uhr Schweizer Zeit auf der Statusseite von Abacus. Um 16.45 Uhr meldete die Geschäftsleitung einen Angriff auf das interne Firmennetz. Abacus zog exter ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.leaderdigital.ch/news/cyberangriff-zwingt-abacus-server-vom-netz-zu-nehmen-17077.html",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.leaderdigital.ch/news/cyberangriff-zwingt-abacus-server-vom-netz-zu-nehmen-17077.html"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 24.1,
-      "companies": []
-    },
-    {
-      "title": "Update: Abacus kehrt nach Cyberangriff schrittweise zum Normalbetrieb zurück",
-      "desc": "Update vom 16.12.2026: Abacus Research ist nach dem Cyberangriff auf dem Weg zurück zum Normalbetrieb. Wie der Ostschweizer Softwareanbieter am 14. Dezember in seiner abschliessenden Mitteilung zum Vorfall schreibt, ging der Angriff mit ein ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.netzwoche.ch/news/2026-12-09/abacus-research-kaempft-gegen-ki-gestuetzten-cyberangriff",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.netzwoche.ch/news/2026-12-09/abacus-research-kaempft-gegen-ki-gestuetzten-cyberangriff"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 24.1,
+      "score": 25.6,
       "companies": []
     },
     {
@@ -432,7 +279,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.4,
+      "score": 23.3,
       "companies": [
         "Google"
       ]
@@ -468,7 +315,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": [
         "Google"
       ]
@@ -525,7 +372,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": []
     },
     {
@@ -542,7 +389,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -559,7 +406,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": []
     },
     {
@@ -576,7 +423,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": []
     },
     {
@@ -644,7 +491,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -697,29 +544,9 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.2,
-      "companies": [
-        "Mistral"
-      ]
-    },
-    {
-      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-      "desc": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-      "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-      "date": "2026-12-17T18:16:09+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
       "score": 17.1,
       "companies": [
-        "Anthropic",
-        "OpenAI"
+        "Mistral"
       ]
     },
     {
@@ -742,6 +569,26 @@
       ]
     },
     {
+      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "desc": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+      "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "date": "2026-12-17T18:16:09+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 17.0,
+      "companies": [
+        "Anthropic",
+        "OpenAI"
+      ]
+    },
+    {
       "title": "Lovable now lets you vibe-code native iOS and Android apps",
       "desc": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
       "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
@@ -755,7 +602,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": [
         "Apple",
         "Google"
@@ -775,14 +622,14 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": [
         "Meta"
       ]
     },
     {
       "title": "Claude will now let you trigger tasks and write emails by voice",
-      "desc": "Claude can also now live translate a conversation with another person",
+      "desc": "Claude can also now live translate a conversation with another person.",
       "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
       "date": "2026-12-17T18:00:08+00:00",
       "source": "TechCrunch",
@@ -794,7 +641,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": [
         "Anthropic"
       ]
@@ -832,7 +679,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": [
         "Anthropic"
       ]
@@ -851,7 +698,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -868,7 +715,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 16.5,
+      "score": 16.4,
       "companies": [
         "Nvidia"
       ]
@@ -921,281 +768,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
-      "companies": []
-    },
-    {
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "desc": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "date": "2026-12-17T01:09:22+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.2,
-      "companies": [
-        "Meta"
-      ]
-    },
-    {
-      "title": "調查局破獲駭侵消防救護系統案 揪出涉嫌跨國攻擊之駭客",
-      "desc": "調查局於偵辦殯葬業者非法取得救護資訊案件時，發現駭客自今（115）年4月起利用AI代理程式(AI Agent)為滲透工具攻擊我國中央與地方消防機關系統，不法獲取OHCA等救護救災勤務派遣資訊，再將該等資訊販售予殯葬業者，使業者得以在民眾往生後第一時間抵達現場接觸家屬、招攬殯葬業務牟利，嚴重侵害公務機密、民眾隱私及家屬權益。 調查局掌握上開情資後，運用資安專業追查，發現我國張姓、林姓和李姓3名駭客涉有重嫌，隨即由資安工作站報請臺灣桃園地方檢察署(下稱：桃園地檢署)騰股檢察官陳 ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://www.mjib.gov.tw/news/Details/1/1227",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.mjib.gov.tw/news/Details/1/1227"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "中壢分局偵辦非法殯葬業者勾結駭客案",
-      "desc": "中壢警分局於115年9月2日查獲蘇姓男子涉嫌以未合法登記之禮儀公司名義，向往生者家屬謊稱係公務機關指派協助喪葬事宜，收取高額費用卻未履約，更因此查獲蘇男毒品案。經移送法辦後，在臺灣桃園地方檢察署檢察官陳肯指揮下，與法務部調查局資安工作站、桃園市調查處等單位組成專案小組，持續溯源追查其取得事故資訊之來源。 經專案小組清查系統異常連線紀錄，比對網路使用軌跡及數位證據，查悉蘇嫌涉嫌與具資訊技術背景之張姓、林姓及李姓男子合作，以非法手段入侵內政部消防署及桃園市政府消防局相關救災救護 ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://www.typd.gov.tw/index.php?action=view&catid=18&cid=1&id=131292&pg=0",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.typd.gov.tw/index.php?action=view&catid=18&cid=1&id=131292&pg=0"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "殯葬業者勾結駭客攻擊消防系統 桃檢指揮警調追查羈押2人",
-      "desc": "桃園地方檢察署今天表示，檢方偵辦非法殯葬業者詐欺案，查出業者涉嫌勾結駭客入侵消防系統，竊取救護派遣個資並非法截聽無線電通訊，檢方近日搜索傳喚，2名駭客遭羈押禁見。 桃園地檢署發布新聞稿表示，檢察官陳肯偵辦蘇姓男業者涉嫌假冒公務機關名義，向往生者家屬收取高額喪葬費用卻未履約案，經向法院聲請羈押禁見獲准。 檢方發現取得事故資訊來源異常，追查發現蘇男分別與具資訊技術背景的張男、林男及李男合作，涉非法入侵內政部消防署及桃園市消防局救災救護資訊系統，取得報案時間、地點及案類等資料。 ... (https://incidentdatabase.ai/cite/190",
-      "link": "https://www.cna.com.tw/news/asoc/202611160099.aspx",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.cna.com.tw/news/asoc/202611160099.aspx"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "非法殯葬業者勾結駭客 AI入侵消防系統截聽救護通訊",
-      "desc": "往生者家屬和殯葬業者發生激烈口角，警方到場處理並搜身，當場在他身上查獲1顆第1級毒品依托咪酯煙彈將人逮捕。 這起9月搶生意糾紛和詐欺案，檢察官偵辦涉案業者沒有合法登記禮儀公司，卻謊稱是公務機關指派協助喪葬，全案向上溯源，進一步查出殯葬勾結駭客犯罪。 桃園地檢署襄閱主任檢察官吳靜怡說明，「循線查獲業者有勾結駭客及張姓被告等4人，認為其等犯罪情節重大，有涉犯《電信法》及妨害電腦使用罪章等罪嫌，已向法院聲請羈押禁見其中3人獲准。」 檢調追查發現，蘇姓男子為搶生意，從今年4月起 ... (https://incidentdatabase.ai/cite/1903",
-      "link": "https://news.pts.org.tw/article/835881",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://news.pts.org.tw/article/835881"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "月收10多萬賣「死亡快訊」！AI駭客入侵消防系統 盜個資給殯葬業者搶生意",
-      "desc": "駭客如何利用AI技術竊取救護個資？ 這起案件的犯罪手法相當精密，調查局查出張姓、林姓與李姓3名具備資訊技術背景的駭客，自2026年4月起利用境外VPS（虛擬專用伺服器）作為跳板，成功架設名為「BOSSAI」的AI自動化攻擊系統。 該集團運用多個AI代理程式（AI Agent）針對內政部消防署及桃園市消防局的派遣系統進行弱點偵查與攻擊，導致報案時間、地點、案件類型等即時救護派遣資料全數外洩。自稱「bossjy」及「jy技術團隊」的駭客們，將這些高價值的情報轉化為一門暴利生意 ... (https://incidentdatabase.ai/cite/190",
-      "link": "https://www.mirrormedia.mg/story/20261116edi037",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.mirrormedia.mg/story/20261116edi037"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "無良！中壢男自營殯葬業疑向喪家敲竹槓 口袋竟藏喪屍煙彈",
-      "desc": "桃園市中壢區日前爆發一起離譜的殯葬糾紛與詐欺案件。一名27歲蘇姓男子涉嫌趁喪家痛失親人、悲痛無助之際，假冒殯儀館人員，或以殯葬業者身分主動接觸，並以未合法登記的禮儀公司名義接案，事後向家屬層層加價或未履約。其他殯葬業者看不下去，昨(2)日下午2時許在中壢殯儀館將其攔下，並由中壢區殯葬服務中心通報警方到場處理。經警方調查，目前累計有4人受害，損失金額合計29萬350元。此外，員警調查時在蘇男口袋搜出喪屍煙彈，全案依毒品危害防制條例及詐欺罪嫌移送法辦。 中福派出所表示，27歲蘇 ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://tyenews.com/2026/09/1402299/",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://tyenews.com/2026/09/1402299/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "駭客入侵消防救護系統！賣OHCA資訊協助殯葬業搶大體 桃園消防局：已調整安全機制",
-      "desc": "桃園地檢署偵辦不法殯葬業者勾結駭客一案，入侵消防署、桃園市消防局救護系統，竊取OHCA（到院前心肺功能停止）等救護資訊，再轉賣殯葬業者，讓業者得以搶先接觸往生者家屬、招攬殯葬生意牟利，桃園市政府消防局今日指出，接獲情資後已調整系統介接安全機制。 調查局偵辦殯葬業者非法取得救護資訊案件時，發現駭客集團從今年4月起，利用AI代理程式作為滲透工具，攻擊中央及地方消防機關系統，非法取得OHCA等救護救災勤務派遣資訊，並將相關資訊販售給殯葬業者，使業者得以在民眾往生後第一時間趕抵現場 ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://newtalk.tw/news/view/2026-11-16/1071463",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://newtalk.tw/news/view/2026-11-16/1071463"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "詹姆斯库克大学学生个资恐外泄 疑有人利用AI代理查询数据库",
-      "desc": "詹姆斯库克大学多个系统遭入侵，目前和曾在新加坡校区就读的学生的个人资料可能外泄，包括姓名、联络方式、住址、护照和身份证号码等。校方调查发现，有人疑似利用人工智能代理大量查询数据库中的资料。 澳大利亚詹姆斯库克大学（James Cook University）星期四（12月10日）发声明说，校方于11月24日发现网络安全事件，涉及澳洲和新加坡校区的多个大学系统。 调查证实，存储在新加坡校区系统内的个人资料遭未经授权访问。 尽管校方尚未发现有人下载这些资料，但调查发现，有人 ... (https://incidentdatabase.ai/cite/1905",
-      "link": "https://www.zaobao.com.sg/news/singapore/story20261210-10133650",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.zaobao.com.sg/news/singapore/story20261210-10133650"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "詹姆斯库克大学系统遭未经授权访问 新加坡校区学生个人资料受影响",
-      "desc": "詹姆斯库克大学（James Cook University）发生网络安全事故。校方证实，新加坡校区系统储存的学生个人资料遭未经授权访问，可能涉及现任和前任学生的姓名、联系方式、住址及身份证件信息。 詹姆斯库克大学今天（10日）发声明指出，校方在11月24日发现网络安全事故，涉及大学在澳大利亚和新加坡校区的多个系统出现未经授权的活动。 调查证实，新加坡校区系统内的个人资料遭人擅自访问。 校方发现事故后，立即启动网络安全事故应对机制，隔离受影响的系统，并聘请独立网络安全公司 ... (https://incidentdatabase.ai/cite/1905",
-      "link": "https://www.8world.com/singapore/james-cook-university-cyber-security-incident-3366241",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.8world.com/singapore/james-cook-university-cyber-security-incident-3366241"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "当社が管理するシステムへの不正アクセスに関するご質問と回答",
-      "desc": "この度は、不正アクセスによる情報漏洩の可能性につき、お客様ならびに関係者の皆様に多大なるご心配とご迷惑をおかけしておりますことを、お詫び申し上げます。 12月8日に開示しました「当社が管理するシステムへの不正アクセスによる個人情報等の漏えいの可能性に関するお詫びとお知らせ」はこちらをご覧ください。 https://jp.asteria.com/news/2026120846869/ 今回の不正アクセスに関して、ユーザーの皆様からいただいております典型的なご質問を以下にまと ... (https://incidentdatabase.ai/cite/190",
-      "link": "https://jp.asteria.com/cs-info-faq202612/",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://jp.asteria.com/cs-info-faq202612/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "当社が管理するシステムへの不正アクセスによる個人情報等の漏えいの可能性に関するお詫びとお知らせ",
-      "desc": "各 位 このたび、当社が管理する一部システムにおいて第三者による不正アクセスを受け、当社製品・サービスの一部のお客様や販売代理店様の個人情報等が読み取られた可能性があることが判明いたしました。お客様やお取引先様をはじめ関係者の皆さまに、多大なるご心配とご迷惑をおかけしておりますことを、心よりお詫び申し上げます。 本件につきまして、以下のとおりお知らせいたします。 １．本件の概要 2026年11月24日から12月1日にかけて、当社システムや当社が管理する契約管理システ ... (https://incidentdatabase.ai/cite/1906#8",
-      "link": "https://jp.asteria.com/news/2026120846869/",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://jp.asteria.com/news/2026120846869/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "不正アクセスの可能性に関するご報告",
-      "desc": "弊社の契約管理システムが外部から不正アクセスを受け、ご登録いただいている一部のお客様の情報が読み取られた可能性があることが判明しました。緊急かつ予防的な措置として、同システムにおけるお客様のパスワード変更をお願いしております。大変恐縮ではございますが、弊社より当該通知をお受け取りになりましたらご対応をお願いいたします。被害の範囲と原因は現在調査を進めておりますので、新たな事実が判明しましたら速やかにお知らせいたします。 お客様には多大なるご心配とご迷惑をおかけしておりますこと ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://jp.asteria.com/news/2026120346734/",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://jp.asteria.com/news/2026120346734/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "アステリアへの不正アクセス続報、顧客アカウント最大2万635件と株主情報延べ2万901件が対象に。攻撃にAIが使われた可能性が高いと同社が判断",
-      "desc": "30秒で分かる結論 アステリアは2026年12月8日、不正アクセスの続報として、契約管理システムの顧客・販売代理店アカウント最大20,635件、問い合わせ最大2,543件、Platio開発者アカウント185件、株主関連情報延べ20,901件が読み取られた可能性があると公表しました。 公式Q\\&Aでは、攻撃の手法からAIが使われた可能性が高いと同社が判断したこと、2019年に閉鎖した旧ADN Forumの登録情報最大約2,100件も対象になり得ることが示されました。 製品 ... (https://incidentdatabase.ai/cite/1906",
-      "link": "https://itpostjp.com/security/asteria-unauthorized-access-20635-accounts-shareholder-ai-attack-followup/",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://itpostjp.com/security/asteria-unauthorized-access-20635-accounts-shareholder-ai-attack-followup/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Asteria confirms some support comments and attachments were taken",
-      "desc": "Asteria confirmed that someone obtained the full text of some customer support comments and some attachments during the intrusion it disclosed on December 8. The company’s December 15 FAQ (Japanese) also gives new totals for records that ma ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.ipcrime.com/2026/12/08/asteria-20635-customer-reseller-records-possible-exposure-december-2026/",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.ipcrime.com/2026/12/08/asteria-20635-customer-reseller-records-possible-exposure-december-2026/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "株主総会システムへの不正アクセスによる個人情報等の漏えいの可能性に関するお詫びとお知らせ",
-      "desc": "このたび、弊社の株主総会システムが外部から不正アクセスを受け、2022年3月末および2023年3月末時点の一部の株主様に関する情報（個人株主数14,414名、延べ20,901件／対象項目：株主番号、持株数、議決権数、議決権行使データ、株主総会での質問内容、利用者ID、パスワードのハッシュ値 等）が読み取られた可能性があることが判明いたしました。当該システムに登録された株主様に関する情報の項目には、氏名、住所、電話番号、メールアドレス、口座情報等は含まれておりません。 弊社で ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://jp.asteria.com/news/2026121647115/",
-      "date": "2026-12-16T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://jp.asteria.com/news/2026121647115/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -1229,7 +802,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.4,
+      "score": 12.3,
       "companies": []
     },
     {
@@ -1246,7 +819,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.3,
+      "score": 12.2,
       "companies": []
     },
     {
