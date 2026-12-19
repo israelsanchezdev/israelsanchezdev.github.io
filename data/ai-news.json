@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T22:00:35.680714+00:00",
+  "updated": "2026-12-19T22:04:29.696494+00:00",
   "count": 62,
   "items": [
     {
@@ -262,7 +262,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 33.7,
+      "score": 33.6,
       "companies": []
     },
     {
@@ -629,7 +629,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": [
         "Google"
       ]
@@ -943,7 +943,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": [
         "Mistral"
       ]
@@ -1001,7 +1001,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.4,
+      "score": 13.3,
       "companies": [
         "Apple",
         "Google"
