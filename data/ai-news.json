@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T19:30:24.498711+00:00",
-  "count": 63,
+  "updated": "2026-12-19T20:00:26.792816+00:00",
+  "count": 62,
   "items": [
     {
       "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
@@ -137,7 +137,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.9,
+      "score": 40.8,
       "companies": []
     },
     {
@@ -154,7 +154,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.6,
+      "score": 40.5,
       "companies": []
     },
     {
@@ -171,7 +171,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.5,
+      "score": 40.4,
       "companies": []
     },
     {
@@ -188,7 +188,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.6,
+      "score": 37.5,
       "companies": [
         "Microsoft"
       ]
@@ -224,7 +224,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.5,
+      "score": 34.4,
       "companies": [
         "xAI"
       ]
@@ -243,7 +243,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.3,
+      "score": 34.2,
       "companies": [
         "Microsoft"
       ]
@@ -262,7 +262,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 34.1,
+      "score": 34.0,
       "companies": []
     },
     {
@@ -313,7 +313,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.7,
+      "score": 28.6,
       "companies": []
     },
     {
@@ -330,7 +330,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.2,
+      "score": 28.1,
       "companies": [
         "Anthropic"
       ]
@@ -349,7 +349,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 24.2,
+      "score": 24.1,
       "companies": []
     },
     {
@@ -383,7 +383,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 23.3,
+      "score": 23.2,
       "companies": []
     },
     {
@@ -468,27 +468,8 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 22.4,
+      "score": 22.3,
       "companies": []
-    },
-    {
-      "title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
-      "desc": "Access will run through a new Fairwind Beacon tier for critical infrastructure operators, allied governments and authorized red-team providers. The post Google debuts Titanium, a restricted-access AI model for cyber defense appeared first on CyberScoop .",
-      "link": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/",
-      "date": "2026-12-16T19:52:28+00:00",
-      "source": "CyberScoop",
-      "sources": [
-        {
-          "source": "CyberScoop",
-          "link": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 20.1,
-      "companies": [
-        "Google"
-      ]
     },
     {
       "title": "Corte di cassazione, Sezione III penale, sentenza n. 25455/2025",
@@ -612,7 +593,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": [
         "Google"
       ]
@@ -631,7 +612,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": [
         "Nvidia"
       ]
@@ -650,7 +631,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": [
         "OpenAI"
       ]
@@ -686,7 +667,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": []
     },
     {
@@ -703,7 +684,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.5,
+      "score": 16.4,
       "companies": []
     },
     {
@@ -720,7 +701,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": []
     },
     {
@@ -737,7 +718,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": []
     },
     {
@@ -754,7 +735,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -856,7 +837,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -890,7 +871,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": [
         "Nvidia"
       ]
@@ -909,7 +890,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": []
     },
     {
@@ -926,7 +907,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": [
         "Mistral"
       ]
@@ -945,7 +926,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -965,7 +946,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": [
         "Mistral"
       ]
@@ -984,7 +965,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": [
         "Apple",
         "Google"
@@ -1004,7 +985,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": [
         "Meta"
       ]
@@ -1042,7 +1023,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 13.7,
+      "score": 13.6,
       "companies": [
         "Nvidia"
       ]
@@ -1061,7 +1042,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.6,
+      "score": 13.5,
       "companies": [
         "Anthropic"
       ]
@@ -1080,7 +1061,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.6,
+      "score": 13.5,
       "companies": []
     },
     {
@@ -1097,7 +1078,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": [
         "Nvidia"
       ]
@@ -1116,7 +1097,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.6,
+      "score": 11.5,
       "companies": []
     }
   ]
