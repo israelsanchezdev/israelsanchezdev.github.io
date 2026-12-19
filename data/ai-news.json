@@ -1,7 +1,41 @@
 {
-  "updated": "2026-12-19T19:00:25.841700+00:00",
-  "count": 40,
+  "updated": "2026-12-19T19:30:24.498711+00:00",
+  "count": 63,
   "items": [
+    {
+      "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
+      "desc": "In October this year, an AI agent broke into a South American lender. The agent was able to forge a tunnel into the bank’s network via a service that turned documents into PDFs, but also accepted their malicious commands. Over the ensuing ... (https://incidentdatabase.ai/cite/190",
+      "link": "https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/",
+      "date": "2026-12-19T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 52.7,
+      "companies": []
+    },
+    {
+      "title": "Agente IA hacker per 54 ore in una finanziaria, Group-IB svela i log",
+      "desc": "Un agente IA ha lavorato per più di 54 ore dentro una finanziaria sudamericana, tra il 31 ottobre e il 3 novembre 2026, scrivendo oltre 2.000 modelli di attacco e circa 400 script fino a contare 15,6 milioni di record nelle sue banche dati. ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://pasqualepillitteri.it/news/42554/agente-ia-hacker-finanziaria-group-ib",
+      "date": "2026-12-19T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://pasqualepillitteri.it/news/42554/agente-ia-hacker-finanziaria-group-ib"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 52.7,
+      "companies": []
+    },
     {
       "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
       "desc": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
@@ -16,8 +50,78 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.4,
+      "score": 48.3,
       "companies": []
+    },
+    {
+      "title": "Statement by H.E. Ambassador Ruge on the Aftermath of the Russian Attack Near the German Embassy in Kyiv",
+      "desc": "Yesterday afternoon, a Russian drone hit a car park across from the Embassy, right in front of the Kyiv Opera. As far as we know, at least one person was killed and several were injured in this attack. In Kyiv yesterday, according to offici ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://ukraine.diplo.de/ua-de/2814292-2814292",
+      "date": "2026-12-17T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://ukraine.diplo.de/ua-de/2814292-2814292"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 44.7,
+      "companies": []
+    },
+    {
+      "title": "'Center of Kyiv burning' as Russian drones kill 10, including 16-year-old, injure 59 others in daytime attack",
+      "desc": "Continuous Russian daytime attacks on Kyiv have killed 10 people, injured 59 others, and sparked several fires in Ukraine's capital, including near the Opera House and the German Embassy, Ukrainian authorities and EU officials said on Dec. ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://kyivindependent.com/fire-in-9-story-kyiv-residential-building-as-russian-daytime-attack-kills-1-injures-7/",
+      "date": "2026-12-17T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://kyivindependent.com/fire-in-9-story-kyiv-residential-building-as-russian-daytime-attack-kills-1-injures-7/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 44.7,
+      "companies": []
+    },
+    {
+      "title": "Group-IB recovers logs of an AI agent that spent 54 hours inside a financial company, reaching 15.6 million records",
+      "desc": "Group-IB, a leading creator of predictive cybersecurity technologies to investigate, prevent, and fight digital crime, has today published Heist on Autopilot, a report on AI-driven attacks on financial organizations. In one investigation, a ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/",
+      "date": "2026-12-19T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 42.7,
+      "companies": []
+    },
+    {
+      "title": "OpenAI agents went the long way round for UN data",
+      "desc": "OpenAI agents apparently spent two months hammering a United Nations (UN) data API, trying increasingly creative ways to bypass the barriers they encountered. Researcher Rowan H-J uncovered the activity by analyzing roughly 16,500 scans of ... (report_number: 8764)",
+      "link": "https://www.theregister.com/ai-and-ml/2026/09/28/openai-agents-went-the-long-way-round-for-un-data/5299452",
+      "date": "2026-12-19T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.theregister.com/ai-and-ml/2026/09/28/openai-agents-went-the-long-way-round-for-un-data/5299452"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 42.7,
+      "companies": [
+        "OpenAI"
+      ]
     },
     {
       "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
@@ -33,7 +137,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 41.0,
+      "score": 40.9,
       "companies": []
     },
     {
@@ -50,7 +154,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.7,
+      "score": 40.6,
       "companies": []
     },
     {
@@ -67,7 +171,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.6,
+      "score": 40.5,
       "companies": []
     },
     {
@@ -84,10 +188,27 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.7,
+      "score": 37.6,
       "companies": [
         "Microsoft"
       ]
+    },
+    {
+      "title": "AI targeting by Russian drones puts Ukrainians in greater peril, experts warn",
+      "desc": "Summary Russia uses automatic target recognition to outsmart air defences Zelenskiy's adviser says drones used in Kyiv attacks relied on AI targeting System has around 80 foreign components, adviser says Experts warn AI targeting height ... (https://incidentdatabase.ai/cite/1907#",
+      "link": "https://www.reuters.com/business/aerospace-defense/ai-targeting-by-russian-drones-puts-ukrainians-greater-peril-experts-warn-2026-12-11/",
+      "date": "2026-12-17T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.reuters.com/business/aerospace-defense/ai-targeting-by-russian-drones-puts-ukrainians-greater-peril-experts-warn-2026-12-11/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 34.7,
+      "companies": []
     },
     {
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -122,7 +243,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.4,
+      "score": 34.3,
       "companies": [
         "Microsoft"
       ]
@@ -141,7 +262,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 34.2,
+      "score": 34.1,
       "companies": []
     },
     {
@@ -158,7 +279,24 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 32.8,
+      "score": 32.7,
+      "companies": []
+    },
+    {
+      "title": "CyberSuperMan’s Intrusion: How an AI Agent Targeted Micro-Lending Platforms",
+      "desc": "Introduction In early November 2026, Group-IB’s monitoring of malicious infrastructure flagged a group of servers exposing the consoles of AI offensive frameworks. Two of them answered with HTTP Basic-authentication realms named “ARTEX” on ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://www.group-ib.com/blog/cybersuperman-ai-agent/",
+      "date": "2026-12-19T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.group-ib.com/blog/cybersuperman-ai-agent/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 32.7,
       "companies": []
     },
     {
@@ -175,7 +313,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.8,
+      "score": 28.7,
       "companies": []
     },
     {
@@ -192,7 +330,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.3,
+      "score": 28.2,
       "companies": [
         "Anthropic"
       ]
@@ -228,7 +366,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 24.0,
+      "score": 23.9,
       "companies": []
     },
     {
@@ -245,7 +383,75 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 23.4,
+      "score": 23.3,
+      "companies": []
+    },
+    {
+      "title": "An AI agent spent 54 hours inside a lender. Its files show what the human kept for itself",
+      "desc": "Methodology & disclaimer How this piece was researched. The starting point was Group-IB's reconstruction of 10 December 2026, read in full, with its same-day press release. We set it beside every public account we could find of an intrusio ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://www.foliodefence.com/blog/an-ai-agent-spent-54-hours-inside-a-lender-its-files-show-what-the-human-kept/",
+      "date": "2026-12-19T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.foliodefence.com/blog/an-ai-agent-spent-54-hours-inside-a-lender-its-files-show-what-the-human-kept/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 22.7,
+      "companies": []
+    },
+    {
+      "title": "Agente de IA é usado em invasão com acesso potencial a 15,6 milhões de registros",
+      "desc": "Uma investigação da Group-IB descreveu o uso de um agente de inteligência artificial numa invasão a uma instituição financeira não bancária da América do Sul. A atividade documentada do agente durou cerca de 54 horas, e os pesquisadores ide ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://guiadeti.com.br/noticias/agente-ia-invasao-financeira-sul-americana-54-horas/",
+      "date": "2026-12-19T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://guiadeti.com.br/noticias/agente-ia-invasao-financeira-sul-americana-54-horas/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
+      "companies": []
+    },
+    {
+      "title": "Agente de IA contó 15,6 millones de registros financieros",
+      "desc": "Un agente de IA pasó 54 horas dentro de una financiera sudamericana y contó 15,6 millones de registros financieros antes de que el servicio atacado dejara de responder. No lo descubrió la víctima: lo contaron las notas del propio agente, re ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://tecnologiageek.com/agente-de-ia-registros-financieros/",
+      "date": "2026-12-19T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://tecnologiageek.com/agente-de-ia-registros-financieros/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
+      "companies": []
+    },
+    {
+      "title": "KI-Agent dringt 54 Stunden in Finanzinstitut ein und erreicht 15,6 Millionen Datensätze",
+      "desc": "Fakten auf einen Blick Group-IB veröffentlichte den Bericht „Heist on Autopilot“ über KI-gesteuerte Angriffe auf Finanzorganisationen. Ein KI-Agent war laut Group-IB 54 Stunden in einem Finanzunternehmen aktiv. Der Agent erreichte 15,6 M ... (https://incidentdatabase.ai/cite/1909",
+      "link": "https://kispotlight.de/artikel/ki-agent-dringt-54-stunden-in-finanzinstitut-ein-und-erreicht-15-6-millionen-datensaetze",
+      "date": "2026-12-19T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://kispotlight.de/artikel/ki-agent-dringt-54-stunden-in-finanzinstitut-ein-und-erreicht-15-6-millionen-datensaetze"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
       "companies": []
     },
     {
@@ -285,6 +491,114 @@
       ]
     },
     {
+      "title": "Corte di cassazione, Sezione III penale, sentenza n. 25455/2025",
+      "desc": "SENTENZA sul ricorso proposto da Di Rocco Isabelle, nata in Belgio il 29/04/1972, avverso la sentenza del 12/09/2024 della Corte di appello di Torino; visti gli atti, il provvedimento impugnato e il ricorso; udita la relazione svolta dal c ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://terzultimafermata.blog/wp-content/uploads/2025/10/cassazione-ia.pdf",
+      "date": "2026-12-18T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://terzultimafermata.blog/wp-content/uploads/2025/10/cassazione-ia.pdf"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.7,
+      "companies": []
+    },
+    {
+      "title": "Corte d'appello cita precedenti inesistenti, sentenza nulla",
+      "desc": "Precedenti giuridici mai affermati o riportati con il numero sbagliato: è la curiosa anomalia contenuta in una sentenza della Corte di appello di Torino che, anche per questa ragione, è stata annullata con rinvio dalla Cassazione. Lo si ric ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.ansa.it/piemonte/notizie/2025/10/25/corte-dappello-cita-precedenti-inesistenti-sentenza-nulla_252d4a2d-730c-4ab7-a025-b1e9259105ea.html",
+      "date": "2026-12-18T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.ansa.it/piemonte/notizie/2025/10/25/corte-dappello-cita-precedenti-inesistenti-sentenza-nulla_252d4a2d-730c-4ab7-a025-b1e9259105ea.html"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.7,
+      "companies": []
+    },
+    {
+      "title": "Cassazione annulla sentenza d’appello: citati precedenti giuridici inesistenti. Sospetti sull’IA",
+      "desc": "Un precedente che non esiste, citato come se fosse reale in una sentenza di condanna per frode fiscale. È da questo dettaglio — insolito e poco chiaro— che la Corte di Cassazione ha deciso di annullare la pronuncia della Corte d’appello di ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://torino.repubblica.it/cronaca/2025/10/26/news/cassazione_annulla_sentenza_d_appello_citati_precedenti_giuridici_inesistenti-424938566/",
+      "date": "2026-12-18T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://torino.repubblica.it/cronaca/2025/10/26/news/cassazione_annulla_sentenza_d_appello_citati_precedenti_giuridici_inesistenti-424938566/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.7,
+      "companies": []
+    },
+    {
+      "title": "«Ha scritto 27 sentenze con l’intelligenza artificiale», a processo la prima giudice in Italia: il caso citato che non esisteva e cosa rischia",
+      "desc": "Dice di aver usato l’intelligenza artificiale solo per sistemare i testi, ma la sua versione non ha convinto la Procura generale della Cassazione, che per lei chiede la censura. Al centro del caso c’è Annalisa Palomba, giudice della Corte d ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.open.online/2026/12/14/giudice-annalisa-palomba-sentenze-ai-processo-disciplinare-csm/",
+      "date": "2026-12-18T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.open.online/2026/12/14/giudice-annalisa-palomba-sentenze-ai-processo-disciplinare-csm/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.7,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "“Ha scritto 27 sentenze in sei mesi con ChatGpt”: giudice di Torino sanzionata dal Csm. “Citati precedenti inesistenti”",
+      "desc": "Ha redatto (almeno) 27 sentenze in sei mesi “aiutandosi” con ChatGpt, che però ha inserito nelle motivazioni errori e citazioni di precedenti giurisprudenziali inesistenti. Per questo motivo una giudice della Corte d’Appello di Torino, Anna ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.ilfattoquotidiano.it/2026/12/15/chatgpt-sentenze-giudice-torino-csm-notizie/8603082/",
+      "date": "2026-12-18T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.ilfattoquotidiano.it/2026/12/15/chatgpt-sentenze-giudice-torino-csm-notizie/8603082/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.7,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "Italian judge censured for using AI to help write rulings",
+      "desc": "An Italian judge has been censured for using ChatGPT to help write 27 appeals court judgments in 2024, a disciplinary proceeding that puts a fresh spotlight on the use of artificial intelligence in the legal system. The disciplinary ruling ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://www.ft.com/content/ff6fa6e4-b69a-413f-be3f-40e61c688275",
+      "date": "2026-12-18T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.ft.com/content/ff6fa6e4-b69a-413f-be3f-40e61c688275"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 18.7,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
       "desc": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
       "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
@@ -298,7 +612,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": [
         "Google"
       ]
@@ -317,7 +631,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": [
         "Nvidia"
       ]
@@ -336,7 +650,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": [
         "OpenAI"
       ]
@@ -355,7 +669,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -372,7 +686,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": []
     },
     {
@@ -389,7 +703,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": []
     },
     {
@@ -406,7 +720,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": []
     },
     {
@@ -423,7 +737,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -440,7 +754,92 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
+      "companies": []
+    },
+    {
+      "title": "\"Флеш\" пояснив, чому \"шахеди\" долітають до Києва, попри РЕБ та ППО",
+      "desc": "Росія застосовує нову систему оптичної навігації для дронів Shahed, на яку не діють українські засоби радіоелектронної боротьби (РЕБ), заявив у четвер, 3 грудня, радник президента з питань розвитку технологічних напрямів оборони Сергій \"Фле ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.dw.com/uk/fles-poasniv-comu-sahedi-dolitaut-do-kieva-popri-reb-ta-ppo/a-80131891",
+      "date": "2026-12-17T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.dw.com/uk/fles-poasniv-comu-sahedi-dolitaut-do-kieva-popri-reb-ta-ppo/a-80131891"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 14.7,
+      "companies": []
+    },
+    {
+      "title": "У Національній опері внаслідок російської атаки вибито 91 вікно: театр сподівається відновити роботу за тиждень",
+      "desc": "Унаслідок російської атаки на Київ 2 грудня в будівлі Національної опери України вибито 91 вікно, пошкоджено гримувальні кімнати, приміщення, в яких артисти готуються до виходу на сцену, та автомобілі працівників театру. П'ятеро працівників ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://suspilne.media/culture/1460728-u-nacionalnij-operi-pisla-rosijskoi-ataki-vibilo-91-vikno-teatr-spodivaetsa-vidnoviti-robotu-za-tizden/",
+      "date": "2026-12-17T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://suspilne.media/culture/1460728-u-nacionalnij-operi-pisla-rosijskoi-ataki-vibilo-91-vikno-teatr-spodivaetsa-vidnoviti-robotu-za-tizden/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 14.7,
+      "companies": []
+    },
+    {
+      "title": "Russian drone strikes near German Embassy and National Opera in central Kyiv – photos, video",
+      "desc": "A Russian drone struck near the building of the Embassy of Germany in Kyiv at around 16:00 on 2 December. Source: Ukrainska Pravda correspondents; Kyiv Mayor Vitali Klitschko; Interfax-Ukraine Details: There is currently no information on ... (https://incidentdatabase.ai/cite/190",
+      "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065684/",
+      "date": "2026-12-17T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065684/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 14.7,
+      "companies": []
+    },
+    {
+      "title": "Prime Minister meets diplomats outside the National Opera, struck by a Russian drone during preparations for a \"Shchedryk\" rehearsal",
+      "desc": "Prime Minister of Ukraine Sergii Koretskyi held an end-of-year meeting with diplomats outside the National Opera of Ukraine, which was hit by a Russian drone on 2 December. \"A pre-Christmas meeting with diplomats is not usually held in a c ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://www.kmu.gov.ua/en/news/premier-ministr-proviv-zustrich-z-dyplomatamy-bilia-natsionalnoi-opery-de-vluchyv-rosiiskyi-dron-pid-chas-repetytsii-shchedryka",
+      "date": "2026-12-17T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.kmu.gov.ua/en/news/premier-ministr-proviv-zustrich-z-dyplomatamy-bilia-natsionalnoi-opery-de-vluchyv-rosiiskyi-dron-pid-chas-repetytsii-shchedryka"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 14.7,
+      "companies": []
+    },
+    {
+      "title": "Dans les coulisses de l’Opéra de Kiev, le 2 décembre, à 15 h 52, au moment de l’attaque d’un drone russe",
+      "desc": "« Si, la, si, sol… » Ce mercredi 2 décembre est un jour glacé, et il fait souvent frisquet sur la grande scène de l’Opéra national d’Ukraine. Le chorégraphe Nikita Sukhorukov porte un collant bleu nuit, sa tenue de répétition ; le metteur e ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.lemonde.fr/international/article/2026/12/09/dans-les-coulisses-de-l-opera-de-kiev-le-2-decembre-a-15-h-52-au-moment-de-l-attaque-d-un-drone-russe_6819816_3210.html",
+      "date": "2026-12-17T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.lemonde.fr/international/article/2026/12/09/dans-les-coulisses-de-l-opera-de-kiev-le-2-decembre-a-15-h-52-au-moment-de-l-attaque-d-un-drone-russe_6819816_3210.html"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 14.7,
       "companies": []
     },
     {
@@ -457,7 +856,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": []
     },
     {
@@ -474,7 +873,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -491,7 +890,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": [
         "Nvidia"
       ]
@@ -510,7 +909,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": []
     },
     {
@@ -527,7 +926,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": [
         "Mistral"
       ]
@@ -546,7 +945,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -566,7 +965,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": [
         "Mistral"
       ]
@@ -585,7 +984,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": [
         "Apple",
         "Google"
@@ -624,7 +1023,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": [
         "Anthropic"
       ]
@@ -643,7 +1042,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": [
         "Nvidia"
       ]
@@ -662,7 +1061,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.7,
+      "score": 13.6,
       "companies": [
         "Anthropic"
       ]
@@ -681,7 +1080,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.7,
+      "score": 13.6,
       "companies": []
     },
     {
