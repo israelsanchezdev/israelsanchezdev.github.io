@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:30:24.035153+00:00",
+  "updated": "2026-12-19T18:49:19.005499+00:00",
   "count": 40,
   "items": [
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 41.1,
+      "score": 41.0,
       "companies": []
     },
     {
@@ -122,7 +122,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.5,
+      "score": 34.4,
       "companies": [
         "Microsoft"
       ]
@@ -175,7 +175,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.9,
+      "score": 28.8,
       "companies": []
     },
     {
@@ -192,7 +192,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.4,
+      "score": 28.3,
       "companies": [
         "Anthropic"
       ]
@@ -245,7 +245,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 23.5,
+      "score": 23.4,
       "companies": []
     },
     {
@@ -317,7 +317,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": [
         "Nvidia"
       ]
@@ -336,7 +336,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": [
         "OpenAI"
       ]
@@ -389,7 +389,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": []
     },
     {
@@ -406,7 +406,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -423,7 +423,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -440,7 +440,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -457,7 +457,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -491,7 +491,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": [
         "Nvidia"
       ]
@@ -510,7 +510,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": []
     },
     {
@@ -546,7 +546,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -566,7 +566,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": [
         "Mistral"
       ]
@@ -643,7 +643,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": [
         "Nvidia"
       ]
