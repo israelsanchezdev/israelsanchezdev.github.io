@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T21:30:20.305456+00:00",
-  "count": 36,
+  "updated": "2026-12-20T22:00:32.478037+00:00",
+  "count": 37,
   "items": [
     {
       "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.4,
+      "score": 48.3,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.4,
+      "score": 48.3,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.0,
+      "score": 43.9,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.4,
+      "score": 38.3,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.4,
+      "score": 38.3,
       "companies": [
         "OpenAI"
       ]
@@ -103,7 +103,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 36.6,
+      "score": 36.5,
       "companies": []
     },
     {
@@ -156,7 +156,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 31.3,
+      "score": 31.2,
       "companies": []
     },
     {
@@ -173,7 +173,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 30.1,
+      "score": 30.0,
       "companies": [
         "xAI"
       ]
@@ -192,7 +192,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.4,
+      "score": 28.3,
       "companies": []
     },
     {
@@ -209,7 +209,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.8,
+      "score": 27.7,
       "companies": [
         "Anthropic"
       ]
@@ -228,7 +228,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.4,
+      "score": 24.3,
       "companies": []
     },
     {
@@ -245,10 +245,27 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 23.9,
+      "score": 23.8,
       "companies": [
         "Anthropic"
       ]
+    },
+    {
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "desc": "\"If it replaces human creativity, then there's a problem.\"",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "date": "2026-12-20T21:48:42+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.0,
+      "companies": []
     },
     {
       "title": "US Senate passes new chip export controls",
@@ -264,7 +281,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": []
     },
     {
@@ -281,7 +298,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": []
     },
     {
@@ -298,7 +315,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": [
         "OpenAI"
       ]
@@ -317,7 +334,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -334,7 +351,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -351,7 +368,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -368,7 +385,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -385,7 +402,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -402,7 +419,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": []
     },
     {
@@ -419,7 +436,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": []
     },
     {
@@ -436,7 +453,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": []
     },
     {
@@ -453,7 +470,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": [
         "OpenAI"
       ]
@@ -472,7 +489,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": [
         "OpenAI"
       ]
@@ -491,7 +508,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": [
         "OpenAI"
       ]
@@ -529,7 +546,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": [
         "Nvidia"
       ]
@@ -548,7 +565,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": [
         "OpenAI"
       ]
@@ -567,7 +584,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.4,
+      "score": 12.3,
       "companies": []
     },
     {
@@ -601,7 +618,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.2,
+      "score": 12.1,
       "companies": []
     },
     {
@@ -618,7 +635,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.7,
+      "score": 10.6,
       "companies": []
     },
     {
@@ -635,7 +652,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.6,
+      "score": 10.5,
       "companies": []
     }
   ]
