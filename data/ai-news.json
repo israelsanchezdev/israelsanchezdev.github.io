@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T10:30:25.174245+00:00",
+  "updated": "2026-12-20T11:00:45.773636+00:00",
   "count": 52,
   "items": [
     {
@@ -103,7 +103,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.4,
+      "score": 38.3,
       "companies": []
     },
     {
@@ -120,7 +120,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.1,
+      "score": 38.0,
       "companies": []
     },
     {
@@ -137,7 +137,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.1,
+      "score": 35.0,
       "companies": [
         "Microsoft"
       ]
@@ -156,7 +156,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 32.0,
+      "score": 31.9,
       "companies": [
         "xAI"
       ]
@@ -175,7 +175,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 31.8,
+      "score": 31.7,
       "companies": [
         "Microsoft"
       ]
@@ -194,7 +194,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 31.6,
+      "score": 31.5,
       "companies": []
     },
     {
@@ -245,7 +245,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.6,
+      "score": 29.5,
       "companies": [
         "Anthropic"
       ]
@@ -264,7 +264,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 26.2,
+      "score": 26.1,
       "companies": []
     },
     {
@@ -281,9 +281,28 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 25.7,
+      "score": 25.6,
       "companies": [
         "Anthropic"
+      ]
+    },
+    {
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "desc": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "date": "2026-12-20T10:30:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": [
+        "OpenAI"
       ]
     },
     {
@@ -300,7 +319,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -334,7 +353,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -419,7 +438,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -544,7 +563,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": [
         "Google"
       ]
@@ -563,7 +582,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": [
         "Nvidia"
       ]
@@ -582,7 +601,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": [
         "OpenAI"
       ]
@@ -618,7 +637,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": []
     },
     {
@@ -635,7 +654,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": []
     },
     {
@@ -652,7 +671,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": []
     },
     {
@@ -669,7 +688,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 12.5,
+      "score": 12.4,
       "companies": []
     },
     {
@@ -686,7 +705,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.4,
+      "score": 12.3,
       "companies": []
     },
     {
@@ -703,7 +722,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 11.8,
+      "score": 11.7,
       "companies": []
     },
     {
@@ -737,7 +756,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.7,
+      "score": 11.6,
       "companies": [
         "Nvidia"
       ]
@@ -756,7 +775,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.5,
+      "score": 11.4,
       "companies": []
     },
     {
@@ -773,7 +792,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 11.4,
+      "score": 11.3,
       "companies": [
         "Mistral"
       ]
@@ -792,7 +811,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.3,
+      "score": 11.2,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -812,7 +831,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 11.3,
+      "score": 11.2,
       "companies": [
         "Mistral"
       ]
@@ -831,7 +850,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.3,
+      "score": 11.2,
       "companies": [
         "Apple",
         "Google"
@@ -851,7 +870,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.3,
+      "score": 11.2,
       "companies": [
         "Meta"
       ]
@@ -889,28 +908,9 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 11.2,
-      "companies": [
-        "Nvidia"
-      ]
-    },
-    {
-      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-      "desc": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
-      "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "date": "2026-12-17T17:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
       "score": 11.1,
       "companies": [
-        "Anthropic"
+        "Nvidia"
       ]
     },
     {
@@ -927,7 +927,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 11.1,
+      "score": 11.0,
       "companies": []
     }
   ]
