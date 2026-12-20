@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T06:00:24.210011+00:00",
-  "count": 52,
+  "updated": "2026-12-20T06:14:10.765808+00:00",
+  "count": 53,
   "items": [
     {
       "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
@@ -103,7 +103,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.2,
+      "score": 39.1,
       "companies": []
     },
     {
@@ -175,7 +175,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 32.6,
+      "score": 32.5,
       "companies": [
         "Microsoft"
       ]
@@ -264,7 +264,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.0,
+      "score": 26.9,
       "companies": []
     },
     {
@@ -281,7 +281,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 26.5,
+      "score": 26.4,
       "companies": [
         "Anthropic"
       ]
@@ -334,7 +334,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 21.6,
+      "score": 21.5,
       "companies": []
     },
     {
@@ -436,7 +436,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": []
     },
     {
@@ -580,7 +580,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": [
         "Nvidia"
       ]
@@ -599,7 +599,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": [
         "OpenAI"
       ]
@@ -656,6 +656,23 @@
       "companies": []
     },
     {
+      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
+      "desc": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]",
+      "link": "https://isc.sans.edu/diary/rss/33596",
+      "date": "2026-12-17T11:41:08+00:00",
+      "source": "SANS ISC",
+      "sources": [
+        {
+          "source": "SANS ISC",
+          "link": "https://isc.sans.edu/diary/rss/33596"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 13.9,
+      "companies": []
+    },
+    {
       "title": "Thinking Machines launches its real-time AI model in limited preview",
       "desc": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
       "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
@@ -669,7 +686,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.3,
+      "score": 13.2,
       "companies": []
     },
     {
@@ -686,7 +703,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": []
     },
     {
@@ -703,7 +720,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 12.6,
+      "score": 12.5,
       "companies": []
     },
     {
@@ -737,7 +754,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.5,
+      "score": 12.4,
       "companies": [
         "Nvidia"
       ]
@@ -756,7 +773,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.3,
+      "score": 12.2,
       "companies": []
     },
     {
@@ -769,25 +786,6 @@
         {
           "source": "Wired",
           "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 12.1,
-      "companies": [
-        "Mistral"
-      ]
-    },
-    {
-      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-      "desc": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "date": "2026-12-17T18:29:37+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
         }
       ],
       "cat": "Model Releases",
@@ -815,6 +813,25 @@
       "companies": [
         "Anthropic",
         "OpenAI"
+      ]
+    },
+    {
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
+      "desc": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "date": "2026-12-17T18:29:37+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 12.0,
+      "companies": [
+        "Mistral"
       ]
     },
     {
@@ -889,7 +906,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 12.0,
+      "score": 11.9,
       "companies": [
         "Nvidia"
       ]
