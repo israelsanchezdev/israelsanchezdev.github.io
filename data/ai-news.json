@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T23:30:23.839348+00:00",
-  "count": 61,
+  "updated": "2026-12-20T00:00:25.489915+00:00",
+  "count": 52,
   "items": [
     {
       "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 52.1,
+      "score": 52.0,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 52.1,
+      "score": 52.0,
       "companies": []
     },
     {
@@ -50,41 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.7,
-      "companies": []
-    },
-    {
-      "title": "Statement by H.E. Ambassador Ruge on the Aftermath of the Russian Attack Near the German Embassy in Kyiv",
-      "desc": "Yesterday afternoon, a Russian drone hit a car park across from the Embassy, right in front of the Kyiv Opera. As far as we know, at least one person was killed and several were injured in this attack. In Kyiv yesterday, according to offici ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://ukraine.diplo.de/ua-de/2814292-2814292",
-      "date": "2026-12-17T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://ukraine.diplo.de/ua-de/2814292-2814292"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 44.1,
-      "companies": []
-    },
-    {
-      "title": "'Center of Kyiv burning' as Russian drones kill 10, including 16-year-old, injure 59 others in daytime attack",
-      "desc": "Continuous Russian daytime attacks on Kyiv have killed 10 people, injured 59 others, and sparked several fires in Ukraine's capital, including near the Opera House and the German Embassy, Ukrainian authorities and EU officials said on Dec. ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://kyivindependent.com/fire-in-9-story-kyiv-residential-building-as-russian-daytime-attack-kills-1-injures-7/",
-      "date": "2026-12-17T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://kyivindependent.com/fire-in-9-story-kyiv-residential-building-as-russian-daytime-attack-kills-1-injures-7/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 44.1,
+      "score": 47.6,
       "companies": []
     },
     {
@@ -101,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 42.1,
+      "score": 42.0,
       "companies": []
     },
     {
@@ -118,7 +84,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 42.1,
+      "score": 42.0,
       "companies": [
         "OpenAI"
       ]
@@ -154,7 +120,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.9,
+      "score": 39.8,
       "companies": []
     },
     {
@@ -171,27 +137,10 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.9,
+      "score": 36.8,
       "companies": [
         "Microsoft"
       ]
-    },
-    {
-      "title": "AI targeting by Russian drones puts Ukrainians in greater peril, experts warn",
-      "desc": "Summary Russia uses automatic target recognition to outsmart air defences Zelenskiy's adviser says drones used in Kyiv attacks relied on AI targeting System has around 80 foreign components, adviser says Experts warn AI targeting height ... (https://incidentdatabase.ai/cite/1907#",
-      "link": "https://www.reuters.com/business/aerospace-defense/ai-targeting-by-russian-drones-puts-ukrainians-greater-peril-experts-warn-2026-12-11/",
-      "date": "2026-12-17T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.reuters.com/business/aerospace-defense/ai-targeting-by-russian-drones-puts-ukrainians-greater-peril-experts-warn-2026-12-11/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "med",
-      "score": 34.1,
-      "companies": []
     },
     {
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -207,7 +156,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.8,
+      "score": 33.7,
       "companies": [
         "xAI"
       ]
@@ -226,7 +175,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.7,
+      "score": 33.6,
       "companies": [
         "Microsoft"
       ]
@@ -245,7 +194,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 33.4,
+      "score": 33.3,
       "companies": []
     },
     {
@@ -262,7 +211,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 32.1,
+      "score": 32.0,
       "companies": []
     },
     {
@@ -279,7 +228,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 32.1,
+      "score": 32.0,
       "companies": []
     },
     {
@@ -296,7 +245,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 31.4,
+      "score": 31.3,
       "companies": [
         "Anthropic"
       ]
@@ -332,7 +281,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.6,
+      "score": 27.5,
       "companies": [
         "Anthropic"
       ]
@@ -351,7 +300,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 23.5,
+      "score": 23.4,
       "companies": []
     },
     {
@@ -368,7 +317,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 23.3,
+      "score": 23.2,
       "companies": []
     },
     {
@@ -402,7 +351,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 22.1,
+      "score": 22.0,
       "companies": []
     },
     {
@@ -419,7 +368,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.1,
+      "score": 22.0,
       "companies": []
     },
     {
@@ -436,7 +385,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.1,
+      "score": 22.0,
       "companies": []
     },
     {
@@ -453,7 +402,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.1,
+      "score": 22.0,
       "companies": []
     },
     {
@@ -470,7 +419,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -504,7 +453,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -521,7 +470,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -538,7 +487,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -555,7 +504,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": [
         "OpenAI"
       ]
@@ -574,7 +523,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": [
         "OpenAI"
       ]
@@ -593,7 +542,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": [
         "OpenAI"
       ]
@@ -612,7 +561,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": [
         "Google"
       ]
@@ -669,7 +618,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -686,7 +635,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -703,24 +652,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
-      "companies": []
-    },
-    {
-      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
-      "desc": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]",
-      "link": "https://isc.sans.edu/diary/rss/33596",
-      "date": "2026-12-17T11:41:08+00:00",
-      "source": "SANS ISC",
-      "sources": [
-        {
-          "source": "SANS ISC",
-          "link": "https://isc.sans.edu/diary/rss/33596"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 15.0,
+      "score": 15.7,
       "companies": []
     },
     {
@@ -754,92 +686,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
-      "companies": []
-    },
-    {
-      "title": "\"Флеш\" пояснив, чому \"шахеди\" долітають до Києва, попри РЕБ та ППО",
-      "desc": "Росія застосовує нову систему оптичної навігації для дронів Shahed, на яку не діють українські засоби радіоелектронної боротьби (РЕБ), заявив у четвер, 3 грудня, радник президента з питань розвитку технологічних напрямів оборони Сергій \"Фле ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.dw.com/uk/fles-poasniv-comu-sahedi-dolitaut-do-kieva-popri-reb-ta-ppo/a-80131891",
-      "date": "2026-12-17T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.dw.com/uk/fles-poasniv-comu-sahedi-dolitaut-do-kieva-popri-reb-ta-ppo/a-80131891"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "У Національній опері внаслідок російської атаки вибито 91 вікно: театр сподівається відновити роботу за тиждень",
-      "desc": "Унаслідок російської атаки на Київ 2 грудня в будівлі Національної опери України вибито 91 вікно, пошкоджено гримувальні кімнати, приміщення, в яких артисти готуються до виходу на сцену, та автомобілі працівників театру. П'ятеро працівників ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://suspilne.media/culture/1460728-u-nacionalnij-operi-pisla-rosijskoi-ataki-vibilo-91-vikno-teatr-spodivaetsa-vidnoviti-robotu-za-tizden/",
-      "date": "2026-12-17T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://suspilne.media/culture/1460728-u-nacionalnij-operi-pisla-rosijskoi-ataki-vibilo-91-vikno-teatr-spodivaetsa-vidnoviti-robotu-za-tizden/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Russian drone strikes near German Embassy and National Opera in central Kyiv – photos, video",
-      "desc": "A Russian drone struck near the building of the Embassy of Germany in Kyiv at around 16:00 on 2 December. Source: Ukrainska Pravda correspondents; Kyiv Mayor Vitali Klitschko; Interfax-Ukraine Details: There is currently no information on ... (https://incidentdatabase.ai/cite/190",
-      "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065684/",
-      "date": "2026-12-17T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065684/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Prime Minister meets diplomats outside the National Opera, struck by a Russian drone during preparations for a \"Shchedryk\" rehearsal",
-      "desc": "Prime Minister of Ukraine Sergii Koretskyi held an end-of-year meeting with diplomats outside the National Opera of Ukraine, which was hit by a Russian drone on 2 December. \"A pre-Christmas meeting with diplomats is not usually held in a c ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://www.kmu.gov.ua/en/news/premier-ministr-proviv-zustrich-z-dyplomatamy-bilia-natsionalnoi-opery-de-vluchyv-rosiiskyi-dron-pid-chas-repetytsii-shchedryka",
-      "date": "2026-12-17T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.kmu.gov.ua/en/news/premier-ministr-proviv-zustrich-z-dyplomatamy-bilia-natsionalnoi-opery-de-vluchyv-rosiiskyi-dron-pid-chas-repetytsii-shchedryka"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Dans les coulisses de l’Opéra de Kiev, le 2 décembre, à 15 h 52, au moment de l’attaque d’un drone russe",
-      "desc": "« Si, la, si, sol… » Ce mercredi 2 décembre est un jour glacé, et il fait souvent frisquet sur la grande scène de l’Opéra national d’Ukraine. Le chorégraphe Nikita Sukhorukov porte un collant bleu nuit, sa tenue de répétition ; le metteur e ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.lemonde.fr/international/article/2026/12/09/dans-les-coulisses-de-l-opera-de-kiev-le-2-decembre-a-15-h-52-au-moment-de-l-attaque-d-un-drone-russe_6819816_3210.html",
-      "date": "2026-12-17T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.lemonde.fr/international/article/2026/12/09/dans-les-coulisses-de-l-opera-de-kiev-le-2-decembre-a-15-h-52-au-moment-de-l-attaque-d-un-drone-russe_6819816_3210.html"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -873,7 +720,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.6,
+      "score": 13.5,
       "companies": []
     },
     {
@@ -890,7 +737,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.6,
+      "score": 13.5,
       "companies": [
         "Nvidia"
       ]
@@ -926,7 +773,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": [
         "Mistral"
       ]
@@ -945,7 +792,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": [
         "Mistral"
       ]
@@ -964,7 +811,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -984,7 +831,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": [
         "Apple",
         "Google"
@@ -1004,7 +851,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": [
         "Meta"
       ]
@@ -1023,7 +870,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": [
         "Anthropic"
       ]
@@ -1061,7 +908,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": [
         "Anthropic"
       ]
@@ -1080,7 +927,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": []
     }
   ]
