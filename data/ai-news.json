@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T20:00:29.375621+00:00",
-  "count": 40,
+  "updated": "2026-12-20T20:30:22.322203+00:00",
+  "count": 39,
   "items": [
     {
       "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.7,
+      "score": 48.6,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.7,
+      "score": 48.6,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.3,
+      "score": 44.2,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.7,
+      "score": 38.6,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.7,
+      "score": 38.6,
       "companies": [
         "OpenAI"
       ]
@@ -103,7 +103,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 36.8,
+      "score": 36.7,
       "companies": []
     },
     {
@@ -120,7 +120,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 36.5,
+      "score": 36.4,
       "companies": []
     },
     {
@@ -137,7 +137,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.5,
+      "score": 33.4,
       "companies": [
         "Microsoft"
       ]
@@ -156,7 +156,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 31.6,
+      "score": 31.5,
       "companies": []
     },
     {
@@ -173,7 +173,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 30.4,
+      "score": 30.3,
       "companies": [
         "xAI"
       ]
@@ -211,7 +211,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.7,
+      "score": 28.6,
       "companies": []
     },
     {
@@ -228,7 +228,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.0,
+      "score": 27.9,
       "companies": [
         "Anthropic"
       ]
@@ -247,7 +247,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.6,
+      "score": 24.5,
       "companies": []
     },
     {
@@ -283,7 +283,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -300,27 +300,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": [
         "OpenAI"
       ]
-    },
-    {
-      "title": "2026 Made the Irrefutable Case for AI Safety. 2027 Must Be the Year to Act on It",
-      "desc": "The post 2026 Made the Irrefutable Case for AI Safety. 2027 Must Be the Year to Act on It appeared first on Partnership on AI .",
-      "link": "https://partnershiponai.org/2026-made-the-irrefutable-case-for-ai-safety-2027-must-be-the-year-to-act-on-it/",
-      "date": "2026-12-17T20:29:07+00:00",
-      "source": "Partnership on AI",
-      "sources": [
-        {
-          "source": "Partnership on AI",
-          "link": "https://partnershiponai.org/2026-made-the-irrefutable-case-for-ai-safety-2027-must-be-the-year-to-act-on-it/"
-        }
-      ],
-      "cat": "AI Safety",
-      "sev": "low",
-      "score": 20.1,
-      "companies": []
     },
     {
       "title": "An AI agent spent 54 hours inside a lender. Its files show what the human kept for itself",
@@ -336,7 +319,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -353,7 +336,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -370,7 +353,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -387,7 +370,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -404,7 +387,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -421,7 +404,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -438,7 +421,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -455,7 +438,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -472,7 +455,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": [
         "OpenAI"
       ]
@@ -491,7 +474,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": [
         "OpenAI"
       ]
@@ -510,7 +493,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": [
         "OpenAI"
       ]
@@ -529,7 +512,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": [
         "Google"
       ]
@@ -548,7 +531,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 13.3,
+      "score": 13.2,
       "companies": [
         "Nvidia"
       ]
@@ -567,7 +550,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.3,
+      "score": 13.2,
       "companies": [
         "OpenAI"
       ]
@@ -586,7 +569,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.7,
+      "score": 12.6,
       "companies": []
     },
     {
@@ -603,7 +586,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.5,
+      "score": 12.4,
       "companies": []
     },
     {
@@ -620,7 +603,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.4,
+      "score": 12.3,
       "companies": []
     },
     {
@@ -637,7 +620,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.9,
+      "score": 10.8,
       "companies": []
     },
     {
@@ -671,7 +654,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 10.2,
+      "score": 10.1,
       "companies": []
     },
     {
@@ -688,7 +671,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.2,
+      "score": 10.1,
       "companies": []
     },
     {
