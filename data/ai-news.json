@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T17:17:28.169121+00:00",
-  "count": 49,
+  "updated": "2026-12-20T17:30:29.440438+00:00",
+  "count": 50,
   "items": [
     {
       "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
@@ -103,7 +103,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 37.3,
+      "score": 37.2,
       "companies": []
     },
     {
@@ -120,7 +120,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 37.0,
+      "score": 36.9,
       "companies": []
     },
     {
@@ -137,10 +137,27 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.0,
+      "score": 33.9,
       "companies": [
         "Microsoft"
       ]
+    },
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "desc": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "date": "2026-12-20T17:26:34+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+        }
+      ],
+      "cat": "AI Safety",
+      "sev": "low",
+      "score": 32.0,
+      "companies": []
     },
     {
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -228,7 +245,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.5,
+      "score": 28.4,
       "companies": [
         "Anthropic"
       ]
@@ -247,7 +264,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 25.1,
+      "score": 25.0,
       "companies": []
     },
     {
@@ -264,7 +281,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 24.6,
+      "score": 24.5,
       "companies": [
         "Anthropic"
       ]
@@ -300,7 +317,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": [
         "OpenAI"
       ]
@@ -421,7 +438,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -565,7 +582,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": [
         "Nvidia"
       ]
@@ -584,7 +601,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": [
         "OpenAI"
       ]
@@ -620,7 +637,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.0,
+      "score": 12.9,
       "companies": []
     },
     {
@@ -637,7 +654,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": []
     },
     {
@@ -654,7 +671,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 11.4,
+      "score": 11.3,
       "companies": []
     },
     {
@@ -688,7 +705,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 10.7,
+      "score": 10.6,
       "companies": []
     },
     {
@@ -741,7 +758,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.4,
+      "score": 10.3,
       "companies": []
     },
     {
@@ -754,6 +771,25 @@
         {
           "source": "Wired",
           "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 10.2,
+      "companies": [
+        "Mistral"
+      ]
+    },
+    {
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
+      "desc": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "date": "2026-12-17T18:29:37+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
         }
       ],
       "cat": "Model Releases",
@@ -777,29 +813,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.2,
+      "score": 10.1,
       "companies": [
         "Anthropic",
         "OpenAI"
-      ]
-    },
-    {
-      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-      "desc": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "date": "2026-12-17T18:29:37+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 10.2,
-      "companies": [
-        "Mistral"
       ]
     },
     {
@@ -874,7 +891,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 10.1,
+      "score": 10.0,
       "companies": [
         "Nvidia"
       ]
