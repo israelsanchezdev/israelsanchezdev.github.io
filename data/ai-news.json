@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T20:00:29.923460+00:00",
-  "count": 44,
+  "updated": "2026-12-21T20:30:35.266880+00:00",
+  "count": 46,
   "items": [
     {
       "title": "TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs",
@@ -16,7 +16,24 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 52.7,
+      "score": 52.6,
+      "companies": []
+    },
+    {
+      "title": "The AI-powered attack wave is real, but it’s built on old mistakes",
+      "desc": "Open-source AI hacking frameworks are speeding up attacks on outdated, insecure systems. Yet, defenders who keep up with basic security hygiene can blunt much of the damage. The post The AI-powered attack wave is real, but it’s built on old mistakes appeared first on CyberScoop .",
+      "link": "https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/",
+      "date": "2026-12-21T19:59:49+00:00",
+      "source": "CyberScoop",
+      "sources": [
+        {
+          "source": "CyberScoop",
+          "link": "https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 51.9,
       "companies": []
     },
     {
@@ -33,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.7,
+      "score": 44.6,
       "companies": []
     },
     {
@@ -50,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.7,
+      "score": 44.6,
       "companies": []
     },
     {
@@ -67,7 +84,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.7,
+      "score": 40.6,
       "companies": [
         "OpenAI"
       ]
@@ -103,7 +120,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.5,
+      "score": 40.4,
       "companies": []
     },
     {
@@ -120,7 +137,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.3,
+      "score": 40.2,
       "companies": []
     },
     {
@@ -137,7 +154,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.7,
+      "score": 34.6,
       "companies": []
     },
     {
@@ -154,7 +171,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.7,
+      "score": 34.6,
       "companies": [
         "OpenAI"
       ]
@@ -173,7 +190,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.7,
+      "score": 34.6,
       "companies": [
         "Anthropic"
       ]
@@ -192,7 +209,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 32.8,
+      "score": 32.7,
       "companies": []
     },
     {
@@ -209,7 +226,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 32.5,
+      "score": 32.4,
       "companies": []
     },
     {
@@ -226,7 +243,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 31.7,
+      "score": 31.6,
       "companies": [
         "Google"
       ]
@@ -245,7 +262,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.6,
+      "score": 27.5,
       "companies": []
     },
     {
@@ -262,7 +279,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.7,
+      "score": 24.6,
       "companies": []
     },
     {
@@ -279,9 +296,28 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 24.0,
+      "score": 23.9,
       "companies": [
         "Anthropic"
+      ]
+    },
+    {
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "desc": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "date": "2026-12-21T20:14:47+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.0,
+      "companies": [
+        "Google"
       ]
     },
     {
@@ -298,7 +334,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": [
         "Anthropic"
       ]
@@ -317,7 +353,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": [
         "Anthropic"
       ]
@@ -336,7 +372,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": [
         "OpenAI"
       ]
@@ -355,7 +391,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": [
         "Google"
       ]
@@ -374,7 +410,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": []
     },
     {
@@ -398,7 +434,7 @@
     },
     {
       "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "desc": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+      "desc": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
       "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
       "date": "2026-12-21T14:52:36+00:00",
       "source": "TechCrunch",
@@ -416,7 +452,7 @@
       ]
     },
     {
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
       "desc": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
       "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "date": "2026-12-21T14:34:10+00:00",
@@ -429,7 +465,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": [
         "OpenAI"
       ]
@@ -448,7 +484,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 20.6,
+      "score": 20.5,
       "companies": []
     },
     {
@@ -465,7 +501,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.6,
+      "score": 20.5,
       "companies": []
     },
     {
@@ -482,7 +518,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": []
     },
     {
@@ -499,7 +535,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": []
     },
     {
@@ -516,7 +552,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": [
         "Nvidia"
       ]
@@ -535,7 +571,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 20.1,
+      "score": 20.0,
       "companies": [
         "Anthropic"
       ]
@@ -554,7 +590,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -571,7 +607,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
@@ -588,7 +624,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": []
     },
     {
@@ -605,7 +641,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": []
     },
     {
@@ -622,7 +658,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": [
         "OpenAI"
       ]
@@ -641,7 +677,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -658,7 +694,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -675,7 +711,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -692,7 +728,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -709,7 +745,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -726,7 +762,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": [
         "Anthropic"
       ]
@@ -745,7 +781,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": [
         "Anthropic"
       ]
@@ -764,7 +800,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": []
     },
     {
@@ -781,7 +817,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.4,
+      "score": 10.3,
       "companies": [
         "Google"
       ]
