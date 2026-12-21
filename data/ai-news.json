@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T21:30:26.287557+00:00",
+  "updated": "2026-12-21T21:50:45.459569+00:00",
   "count": 45,
   "items": [
     {
@@ -103,7 +103,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.3,
+      "score": 40.2,
       "companies": []
     },
     {
@@ -120,24 +120,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.3,
-      "companies": []
-    },
-    {
-      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-      "desc": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-      "date": "2026-12-18T21:36:22+00:00",
-      "source": "Dark Reading",
-      "sources": [
-        {
-          "source": "Dark Reading",
-          "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 40.0,
+      "score": 40.2,
       "companies": []
     },
     {
@@ -209,7 +192,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 32.6,
+      "score": 32.5,
       "companies": []
     },
     {
@@ -230,6 +213,25 @@
       "companies": []
     },
     {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "desc": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "date": "2026-12-21T21:35:40+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 32.0,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
       "title": "Another AI employee leaves Google over frontier pacing concerns",
       "desc": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
       "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
@@ -243,7 +245,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 31.5,
+      "score": 31.4,
       "companies": [
         "Google"
       ]
@@ -296,7 +298,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 23.8,
+      "score": 23.7,
       "companies": [
         "Anthropic"
       ]
@@ -315,7 +317,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": [
         "Google"
       ]
@@ -334,7 +336,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": [
         "Anthropic"
       ]
@@ -353,7 +355,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": [
         "Anthropic"
       ]
@@ -391,7 +393,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": [
         "Google"
       ]
@@ -427,7 +429,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": [
         "OpenAI"
       ]
@@ -446,7 +448,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": [
         "Amazon"
       ]
@@ -484,7 +486,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 20.4,
+      "score": 20.3,
       "companies": []
     },
     {
@@ -505,23 +507,6 @@
       "companies": []
     },
     {
-      "title": "Why People Hate Data Centers This Time Around",
-      "desc": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-      "date": "2026-12-21T11:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 20.2,
-      "companies": []
-    },
-    {
       "title": "2026 Was the Year of ‘Too Big to Fire’",
       "desc": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
       "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
@@ -531,6 +516,23 @@
         {
           "source": "Wired",
           "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 20.2,
+      "companies": []
+    },
+    {
+      "title": "Why People Hate Data Centers This Time Around",
+      "desc": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "date": "2026-12-21T11:00:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/"
         }
       ],
       "cat": "Industry",
@@ -571,7 +573,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -588,7 +590,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -639,7 +641,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": [
         "OpenAI"
       ]
@@ -781,7 +783,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": []
     },
     {
