@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T00:00:26.575715+00:00",
-  "count": 30,
+  "updated": "2026-12-21T01:00:24.610169+00:00",
+  "count": 34,
   "items": [
     {
       "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.0,
+      "score": 47.8,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.0,
+      "score": 47.8,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.6,
+      "score": 43.4,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.0,
+      "score": 37.8,
       "companies": []
     },
     {
@@ -84,9 +84,28 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.0,
+      "score": 37.8,
       "companies": [
         "OpenAI"
+      ]
+    },
+    {
+      "title": "Anthropic Model Leaks Internal Key via ‘Spontaneous Misalignment’",
+      "desc": "Earlier this year, an early snapshot of an unreleased Anthropic frontier model leaked a live internal access token, bypassing the safety gateways, onto an external website via cURL. The guardrail monitors didn’t catch it. How it got there, ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://techstrong.ai/ai-governance/anthropic-model-leaks-internal-key-via-spontaneous-misalignment/",
+      "date": "2026-12-19T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://techstrong.ai/ai-governance/anthropic-model-leaks-internal-key-via-spontaneous-misalignment/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 37.8,
+      "companies": [
+        "Anthropic"
       ]
     },
     {
@@ -103,7 +122,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 36.2,
+      "score": 36.0,
       "companies": []
     },
     {
@@ -120,7 +139,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 35.8,
+      "score": 35.7,
       "companies": []
     },
     {
@@ -137,7 +156,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 32.8,
+      "score": 32.7,
       "companies": [
         "Microsoft"
       ]
@@ -156,7 +175,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 30.9,
+      "score": 30.7,
       "companies": []
     },
     {
@@ -173,7 +192,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.0,
+      "score": 27.8,
       "companies": []
     },
     {
@@ -190,7 +209,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.3,
+      "score": 27.2,
       "companies": [
         "Anthropic"
       ]
@@ -209,7 +228,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.0,
+      "score": 23.8,
       "companies": []
     },
     {
@@ -226,7 +245,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 23.5,
+      "score": 23.3,
       "companies": [
         "Anthropic"
       ]
@@ -245,7 +264,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": []
     },
     {
@@ -262,7 +281,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -279,7 +298,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.5,
       "companies": []
     },
     {
@@ -296,7 +315,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": [
         "OpenAI"
       ]
@@ -315,7 +334,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -332,7 +351,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -349,7 +368,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -366,8 +385,63 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.8,
       "companies": []
+    },
+    {
+      "title": "Pretraining data can play a large role in misalignment",
+      "desc": "TL;DR We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this. 1\\) Intro In this post we show that models can learn some misaligned behaviors fr ... (https://incidentdatabase.ai/cite/1910",
+      "link": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "date": "2026-12-19T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 17.8,
+      "companies": []
+    },
+    {
+      "title": "Anthropic's Pretraining Study: What Filtering Misses",
+      "desc": "Anthropic’s December 9 study reports misalignment flags reaching about 25% in its strongest unfiltered base models; a recent stronger model with improved filtering scored about 16%. Removing 3% of pretraining tokens helped in research runs, ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://quantumauditlab.com/en/articles/anthropic-pretraining-misalignment/",
+      "date": "2026-12-19T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://quantumauditlab.com/en/articles/anthropic-pretraining-misalignment/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 17.8,
+      "companies": [
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Le « langage secret » Gaberil vient d'une étude d'Anthropic sur les données de pré-entraînement",
+      "desc": "Une version préliminaire de Claude Opus 5.5, utilisée en interne chez Anthropic, devait produire un appel d'outil avec des champs imposés. Elle y a ajouté un champ que personne n'avait demandé, preflight_note, et une commande hostile destin ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.actuia.com/actualite/le-langage-secret-gaberil-vient-dune-etude-danthropic-sur-les-donnees-de-pre-entrainement/",
+      "date": "2026-12-19T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.actuia.com/actualite/le-langage-secret-gaberil-vient-dune-etude-danthropic-sur-les-donnees-de-pre-entrainement/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 17.8,
+      "companies": [
+        "Anthropic"
+      ]
     },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -383,7 +457,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.3,
       "companies": []
     },
     {
@@ -400,7 +474,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.7,
+      "score": 13.6,
       "companies": [
         "Google"
       ]
@@ -419,7 +493,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 12.7,
+      "score": 12.5,
       "companies": [
         "Nvidia"
       ]
@@ -438,7 +512,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.7,
+      "score": 12.5,
       "companies": [
         "OpenAI"
       ]
@@ -457,7 +531,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.0,
+      "score": 11.8,
       "companies": []
     },
     {
@@ -474,7 +548,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.8,
+      "score": 11.7,
       "companies": []
     },
     {
@@ -491,7 +565,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.7,
+      "score": 11.6,
       "companies": []
     },
     {
@@ -508,7 +582,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.3,
+      "score": 10.1,
       "companies": []
     },
     {
@@ -525,7 +599,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.2,
+      "score": 10.0,
       "companies": []
     }
   ]
