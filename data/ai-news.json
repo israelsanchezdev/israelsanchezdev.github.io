@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T01:00:24.610169+00:00",
+  "updated": "2026-12-21T01:30:23.927766+00:00",
   "count": 34,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.8,
+      "score": 47.7,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.8,
+      "score": 47.7,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.4,
+      "score": 43.3,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.8,
+      "score": 37.7,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.8,
+      "score": 37.7,
       "companies": [
         "OpenAI"
       ]
@@ -103,7 +103,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.8,
+      "score": 37.7,
       "companies": [
         "Anthropic"
       ]
@@ -122,7 +122,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 36.0,
+      "score": 35.9,
       "companies": []
     },
     {
@@ -139,7 +139,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 35.7,
+      "score": 35.6,
       "companies": []
     },
     {
@@ -156,7 +156,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 32.7,
+      "score": 32.6,
       "companies": [
         "Microsoft"
       ]
@@ -192,7 +192,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.8,
+      "score": 27.7,
       "companies": []
     },
     {
@@ -209,7 +209,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.2,
+      "score": 27.1,
       "companies": [
         "Anthropic"
       ]
@@ -228,7 +228,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.8,
+      "score": 23.7,
       "companies": []
     },
     {
@@ -245,10 +245,27 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 23.3,
+      "score": 23.2,
       "companies": [
         "Anthropic"
       ]
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "desc": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "date": "2026-12-21T01:00:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": []
     },
     {
       "title": "‘Dune’ director says ‘there’s no AI in the film’",
@@ -264,7 +281,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": []
     },
     {
@@ -298,7 +315,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": []
     },
     {
@@ -315,7 +332,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.6,
+      "score": 19.5,
       "companies": [
         "OpenAI"
       ]
@@ -334,7 +351,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -351,7 +368,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -368,7 +385,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -385,7 +402,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -402,7 +419,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -419,7 +436,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": [
         "Anthropic"
       ]
@@ -438,7 +455,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": [
         "Anthropic"
       ]
@@ -457,7 +474,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": []
     },
     {
@@ -474,7 +491,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.6,
+      "score": 13.5,
       "companies": [
         "Google"
       ]
@@ -493,7 +510,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 12.5,
+      "score": 12.4,
       "companies": [
         "Nvidia"
       ]
@@ -512,7 +529,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.5,
+      "score": 12.4,
       "companies": [
         "OpenAI"
       ]
@@ -531,7 +548,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.8,
+      "score": 11.7,
       "companies": []
     },
     {
@@ -548,7 +565,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.7,
+      "score": 11.6,
       "companies": []
     },
     {
@@ -565,7 +582,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.6,
+      "score": 11.5,
       "companies": []
     },
     {
@@ -581,23 +598,6 @@
         }
       ],
       "cat": "Model Releases",
-      "sev": "info",
-      "score": 10.1,
-      "companies": []
-    },
-    {
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "desc": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "date": "2026-12-18T01:02:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
-        }
-      ],
-      "cat": "Industry",
       "sev": "info",
       "score": 10.0,
       "companies": []
