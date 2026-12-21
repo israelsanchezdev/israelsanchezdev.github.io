@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T10:30:21.970463+00:00",
+  "updated": "2026-12-21T11:00:28.634083+00:00",
   "count": 32,
   "items": [
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 41.9,
+      "score": 41.8,
       "companies": []
     },
     {
@@ -122,7 +122,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 34.4,
+      "score": 34.3,
       "companies": []
     },
     {
@@ -139,7 +139,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 34.1,
+      "score": 34.0,
       "companies": []
     },
     {
@@ -156,7 +156,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 31.1,
+      "score": 31.0,
       "companies": [
         "Microsoft"
       ]
@@ -175,7 +175,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.2,
+      "score": 29.1,
       "companies": []
     },
     {
@@ -209,7 +209,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 25.6,
+      "score": 25.5,
       "companies": [
         "Anthropic"
       ]
@@ -228,8 +228,27 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 22.2,
+      "score": 22.1,
       "companies": []
+    },
+    {
+      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+      "desc": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+      "link": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+      "date": "2026-12-21T10:45:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.0,
+      "companies": [
+        "Nvidia"
+      ]
     },
     {
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
@@ -245,7 +264,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 21.7,
+      "score": 21.6,
       "companies": [
         "Anthropic"
       ]
@@ -264,7 +283,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": []
     },
     {
@@ -281,7 +300,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -298,7 +317,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": []
     },
     {
@@ -332,7 +351,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": [
         "OpenAI"
       ]
@@ -474,7 +493,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": []
     },
     {
@@ -491,7 +510,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 12.0,
+      "score": 11.9,
       "companies": [
         "Google"
       ]
@@ -510,7 +529,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 10.9,
+      "score": 10.8,
       "companies": [
         "Nvidia"
       ]
@@ -529,7 +548,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.9,
+      "score": 10.8,
       "companies": [
         "OpenAI"
       ]
@@ -549,23 +568,6 @@
       "cat": "Industry",
       "sev": "info",
       "score": 10.2,
-      "companies": []
-    },
-    {
-      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "desc": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
-      "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-      "date": "2026-12-18T11:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.1,
       "companies": []
     }
   ]
