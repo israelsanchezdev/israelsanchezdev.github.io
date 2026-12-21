@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T23:51:26.887615+00:00",
-  "count": 36,
+  "updated": "2026-12-21T00:00:26.575715+00:00",
+  "count": 30,
   "items": [
     {
       "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
@@ -120,7 +120,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 35.9,
+      "score": 35.8,
       "companies": []
     },
     {
@@ -137,7 +137,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 32.9,
+      "score": 32.8,
       "companies": [
         "Microsoft"
       ]
@@ -190,7 +190,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.4,
+      "score": 27.3,
       "companies": [
         "Anthropic"
       ]
@@ -245,7 +245,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -296,7 +296,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": [
         "OpenAI"
       ]
@@ -387,114 +387,6 @@
       "companies": []
     },
     {
-      "title": "Corte di cassazione, Sezione III penale, sentenza n. 25455/2025",
-      "desc": "SENTENZA sul ricorso proposto da Di Rocco Isabelle, nata in Belgio il 29/04/1972, avverso la sentenza del 12/09/2024 della Corte di appello di Torino; visti gli atti, il provvedimento impugnato e il ricorso; udita la relazione svolta dal c ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://terzultimafermata.blog/wp-content/uploads/2025/10/cassazione-ia.pdf",
-      "date": "2026-12-18T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://terzultimafermata.blog/wp-content/uploads/2025/10/cassazione-ia.pdf"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.0,
-      "companies": []
-    },
-    {
-      "title": "Corte d'appello cita precedenti inesistenti, sentenza nulla",
-      "desc": "Precedenti giuridici mai affermati o riportati con il numero sbagliato: è la curiosa anomalia contenuta in una sentenza della Corte di appello di Torino che, anche per questa ragione, è stata annullata con rinvio dalla Cassazione. Lo si ric ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.ansa.it/piemonte/notizie/2025/10/25/corte-dappello-cita-precedenti-inesistenti-sentenza-nulla_252d4a2d-730c-4ab7-a025-b1e9259105ea.html",
-      "date": "2026-12-18T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.ansa.it/piemonte/notizie/2025/10/25/corte-dappello-cita-precedenti-inesistenti-sentenza-nulla_252d4a2d-730c-4ab7-a025-b1e9259105ea.html"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.0,
-      "companies": []
-    },
-    {
-      "title": "Cassazione annulla sentenza d’appello: citati precedenti giuridici inesistenti. Sospetti sull’IA",
-      "desc": "Un precedente che non esiste, citato come se fosse reale in una sentenza di condanna per frode fiscale. È da questo dettaglio — insolito e poco chiaro— che la Corte di Cassazione ha deciso di annullare la pronuncia della Corte d’appello di ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://torino.repubblica.it/cronaca/2025/10/26/news/cassazione_annulla_sentenza_d_appello_citati_precedenti_giuridici_inesistenti-424938566/",
-      "date": "2026-12-18T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://torino.repubblica.it/cronaca/2025/10/26/news/cassazione_annulla_sentenza_d_appello_citati_precedenti_giuridici_inesistenti-424938566/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.0,
-      "companies": []
-    },
-    {
-      "title": "«Ha scritto 27 sentenze con l’intelligenza artificiale», a processo la prima giudice in Italia: il caso citato che non esisteva e cosa rischia",
-      "desc": "Dice di aver usato l’intelligenza artificiale solo per sistemare i testi, ma la sua versione non ha convinto la Procura generale della Cassazione, che per lei chiede la censura. Al centro del caso c’è Annalisa Palomba, giudice della Corte d ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.open.online/2026/12/14/giudice-annalisa-palomba-sentenze-ai-processo-disciplinare-csm/",
-      "date": "2026-12-18T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.open.online/2026/12/14/giudice-annalisa-palomba-sentenze-ai-processo-disciplinare-csm/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.0,
-      "companies": [
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "“Ha scritto 27 sentenze in sei mesi con ChatGpt”: giudice di Torino sanzionata dal Csm. “Citati precedenti inesistenti”",
-      "desc": "Ha redatto (almeno) 27 sentenze in sei mesi “aiutandosi” con ChatGpt, che però ha inserito nelle motivazioni errori e citazioni di precedenti giurisprudenziali inesistenti. Per questo motivo una giudice della Corte d’Appello di Torino, Anna ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.ilfattoquotidiano.it/2026/12/15/chatgpt-sentenze-giudice-torino-csm-notizie/8603082/",
-      "date": "2026-12-18T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.ilfattoquotidiano.it/2026/12/15/chatgpt-sentenze-giudice-torino-csm-notizie/8603082/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.0,
-      "companies": [
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "Italian judge censured for using AI to help write rulings",
-      "desc": "An Italian judge has been censured for using ChatGPT to help write 27 appeals court judgments in 2024, a disciplinary proceeding that puts a fresh spotlight on the use of artificial intelligence in the legal system. The disciplinary ruling ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://www.ft.com/content/ff6fa6e4-b69a-413f-be3f-40e61c688275",
-      "date": "2026-12-18T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.ft.com/content/ff6fa6e4-b69a-413f-be3f-40e61c688275"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 14.0,
-      "companies": [
-        "OpenAI"
-      ]
-    },
-    {
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
       "desc": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
       "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
@@ -582,7 +474,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.9,
+      "score": 11.8,
       "companies": []
     },
     {
@@ -599,7 +491,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.8,
+      "score": 11.7,
       "companies": []
     },
     {
