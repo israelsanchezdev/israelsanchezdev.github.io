@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-21T19:00:28.774803+00:00",
-  "count": 41,
+  "updated": "2026-12-21T19:30:23.072252+00:00",
+  "count": 42,
   "items": [
+    {
+      "title": "TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs",
+      "desc": "Executive Summary In July 2026, a cyberattack hit multiple water and wastewater facilities in the U.S. Some facilities switched to manual operations and issued boil water advisories. On December 9, Dragos published a report on TURNTAG, th ... (report_number: 8769)",
+      "link": "https://censys.com/blog/turntag-by-the-numbers-internet-scan-data-versus-attacker-logs/",
+      "date": "2026-12-21T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://censys.com/blog/turntag-by-the-numbers-internet-scan-data-versus-attacker-logs/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 52.7,
+      "companies": []
+    },
     {
       "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
       "desc": "In October this year, an AI agent broke into a South American lender. The agent was able to forge a tunnel into the bank’s network via a service that turned documents into PDFs, but also accepted their malicious commands. Over the ensuing ... (https://incidentdatabase.ai/cite/190",
@@ -16,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.8,
+      "score": 44.7,
       "companies": []
     },
     {
@@ -33,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.8,
+      "score": 44.7,
       "companies": []
     },
     {
@@ -50,7 +67,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.8,
+      "score": 40.7,
       "companies": [
         "OpenAI"
       ]
@@ -69,7 +86,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.7,
+      "score": 40.6,
       "companies": []
     },
     {
@@ -86,7 +103,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.7,
+      "score": 40.6,
       "companies": []
     },
     {
@@ -103,7 +120,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.4,
+      "score": 40.3,
       "companies": []
     },
     {
@@ -120,7 +137,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.8,
+      "score": 34.7,
       "companies": []
     },
     {
@@ -137,7 +154,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.8,
+      "score": 34.7,
       "companies": [
         "OpenAI"
       ]
@@ -156,7 +173,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.8,
+      "score": 34.7,
       "companies": [
         "Anthropic"
       ]
@@ -175,7 +192,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 33.0,
+      "score": 32.9,
       "companies": []
     },
     {
@@ -192,7 +209,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 32.7,
+      "score": 32.6,
       "companies": []
     },
     {
@@ -209,7 +226,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 31.9,
+      "score": 31.8,
       "companies": [
         "Google"
       ]
@@ -245,7 +262,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.8,
+      "score": 24.7,
       "companies": []
     },
     {
@@ -262,7 +279,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 24.2,
+      "score": 24.1,
       "companies": [
         "Anthropic"
       ]
@@ -300,13 +317,13 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": [
         "Google"
       ]
     },
     {
-      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
       "desc": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
       "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
       "date": "2026-12-21T17:00:00+00:00",
@@ -319,7 +336,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -336,7 +353,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": [
         "OpenAI"
       ]
@@ -355,7 +372,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": [
         "Amazon"
       ]
@@ -374,7 +391,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": [
         "OpenAI"
       ]
@@ -393,7 +410,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -406,23 +423,6 @@
         {
           "source": "Dark Reading",
           "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 20.8,
-      "companies": []
-    },
-    {
-      "title": "Why People Hate Data Centers This Time Around",
-      "desc": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-      "date": "2026-12-21T11:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/"
         }
       ],
       "cat": "Industry",
@@ -444,7 +444,24 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
+      "companies": []
+    },
+    {
+      "title": "Why People Hate Data Centers This Time Around",
+      "desc": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "date": "2026-12-21T11:00:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 20.6,
       "companies": []
     },
     {
@@ -461,7 +478,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.6,
+      "score": 20.5,
       "companies": [
         "Nvidia"
       ]
@@ -480,7 +497,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 20.3,
+      "score": 20.2,
       "companies": [
         "Anthropic"
       ]
@@ -499,7 +516,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": []
     },
     {
@@ -516,7 +533,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -550,7 +567,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": []
     },
     {
@@ -567,7 +584,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": [
         "OpenAI"
       ]
@@ -586,7 +603,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -603,7 +620,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -620,7 +637,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -637,7 +654,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -654,7 +671,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -671,7 +688,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": [
         "Anthropic"
       ]
@@ -690,7 +707,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": [
         "Anthropic"
       ]
@@ -709,7 +726,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -726,7 +743,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.6,
+      "score": 10.5,
       "companies": [
         "Google"
       ]
