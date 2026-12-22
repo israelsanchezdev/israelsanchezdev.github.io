@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T20:00:32.968772+00:00",
+  "updated": "2026-12-22T20:30:25.088883+00:00",
   "count": 39,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.3,
+      "score": 51.2,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.7,
+      "score": 48.6,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.0,
+      "score": 47.9,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.7,
+      "score": 41.6,
       "companies": [
         "Anthropic"
       ]
@@ -86,7 +86,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 40.9,
+      "score": 40.8,
       "companies": [
         "Meta"
       ]
@@ -105,7 +105,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 36.7,
+      "score": 36.6,
       "companies": [
         "OpenAI"
       ]
@@ -141,7 +141,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.5,
+      "score": 36.4,
       "companies": []
     },
     {
@@ -158,7 +158,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 32.0,
+      "score": 31.9,
       "companies": []
     },
     {
@@ -175,7 +175,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.3,
+      "score": 28.2,
       "companies": [
         "Microsoft"
       ]
@@ -194,7 +194,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.3,
+      "score": 28.2,
       "companies": [
         "OpenAI"
       ]
@@ -213,7 +213,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.7,
+      "score": 27.6,
       "companies": [
         "Google"
       ]
@@ -232,7 +232,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 23.6,
+      "score": 23.5,
       "companies": []
     },
     {
@@ -266,7 +266,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": [
         "Meta"
       ]
@@ -285,7 +285,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -302,7 +302,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": []
     },
     {
@@ -319,7 +319,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": []
     },
     {
@@ -336,7 +336,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": []
     },
     {
@@ -353,7 +353,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.6,
+      "score": 18.5,
       "companies": []
     },
     {
@@ -370,7 +370,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": [
         "Nvidia"
       ]
@@ -408,7 +408,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Anthropic"
       ]
@@ -427,7 +427,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Anthropic"
       ]
@@ -446,7 +446,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": [
         "OpenAI"
       ]
@@ -465,7 +465,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": [
         "Google"
       ]
@@ -484,7 +484,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": []
     },
     {
@@ -539,7 +539,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": [
         "OpenAI"
       ]
@@ -554,23 +554,6 @@
         {
           "source": "Dark Reading",
           "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 16.6,
-      "companies": []
-    },
-    {
-      "title": "2026 Was the Year of ‘Too Big to Fire’",
-      "desc": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
-      "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-      "date": "2026-12-21T11:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/"
         }
       ],
       "cat": "Industry",
@@ -592,7 +575,24 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.5,
+      "score": 16.4,
+      "companies": []
+    },
+    {
+      "title": "2026 Was the Year of ‘Too Big to Fire’",
+      "desc": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+      "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+      "date": "2026-12-21T11:00:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 16.4,
       "companies": []
     },
     {
@@ -609,7 +609,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.5,
+      "score": 16.4,
       "companies": [
         "Nvidia"
       ]
@@ -628,7 +628,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -645,7 +645,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -662,7 +662,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": []
     },
     {
@@ -679,7 +679,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.4,
+      "score": 13.3,
       "companies": []
     },
     {
@@ -696,7 +696,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.4,
+      "score": 12.3,
       "companies": [
         "OpenAI"
       ]
