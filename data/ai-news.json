@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T21:00:47.917818+00:00",
+  "updated": "2026-12-22T21:30:24.704187+00:00",
   "count": 39,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.1,
+      "score": 51.0,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.5,
+      "score": 48.4,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.8,
+      "score": 47.7,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.5,
+      "score": 41.4,
       "companies": [
         "Anthropic"
       ]
@@ -86,7 +86,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 40.8,
+      "score": 40.7,
       "companies": [
         "Meta"
       ]
@@ -105,7 +105,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 36.5,
+      "score": 36.4,
       "companies": [
         "OpenAI"
       ]
@@ -124,7 +124,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.4,
+      "score": 36.3,
       "companies": []
     },
     {
@@ -158,7 +158,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.8,
+      "score": 31.7,
       "companies": []
     },
     {
@@ -175,7 +175,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.2,
+      "score": 28.1,
       "companies": [
         "Microsoft"
       ]
@@ -194,7 +194,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.1,
+      "score": 28.0,
       "companies": [
         "OpenAI"
       ]
@@ -219,20 +219,20 @@
       ]
     },
     {
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "desc": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "date": "2026-12-20T17:26:34+00:00",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "desc": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "date": "2026-12-22T21:13:30+00:00",
       "source": "TechCrunch",
       "sources": [
         {
           "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+          "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
         }
       ],
-      "cat": "AI Safety",
-      "sev": "low",
-      "score": 23.4,
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.0,
       "companies": []
     },
     {
@@ -249,7 +249,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.0,
+      "score": 21.9,
       "companies": []
     },
     {
@@ -266,7 +266,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -283,7 +283,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": [
         "Meta"
       ]
@@ -302,7 +302,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": []
     },
     {
@@ -319,7 +319,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": []
     },
     {
@@ -336,7 +336,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": []
     },
     {
@@ -353,7 +353,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -370,7 +370,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -406,7 +406,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Google"
       ]
@@ -463,7 +463,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": [
         "OpenAI"
       ]
@@ -501,7 +501,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": []
     },
     {
@@ -518,7 +518,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": [
         "OpenAI"
       ]
@@ -537,7 +537,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": [
         "Amazon"
       ]
@@ -556,7 +556,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": [
         "OpenAI"
       ]
@@ -571,23 +571,6 @@
         {
           "source": "Dark Reading",
           "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 16.4,
-      "companies": []
-    },
-    {
-      "title": "Why People Hate Data Centers This Time Around",
-      "desc": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-      "date": "2026-12-21T11:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/"
         }
       ],
       "cat": "Industry",
@@ -609,7 +592,24 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
+      "companies": []
+    },
+    {
+      "title": "Why People Hate Data Centers This Time Around",
+      "desc": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "date": "2026-12-21T11:00:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 16.2,
       "companies": []
     },
     {
@@ -626,7 +626,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": [
         "Nvidia"
       ]
@@ -645,7 +645,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -679,7 +679,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": []
     },
     {
