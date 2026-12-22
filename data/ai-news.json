@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T23:30:28.524029+00:00",
-  "count": 46,
+  "updated": "2026-12-22T00:00:28.768177+00:00",
+  "count": 32,
   "items": [
     {
       "title": "TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 52.1,
+      "score": 52.0,
       "companies": []
     },
     {
@@ -33,41 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.4,
-      "companies": []
-    },
-    {
-      "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
-      "desc": "In October this year, an AI agent broke into a South American lender. The agent was able to forge a tunnel into the bank’s network via a service that turned documents into PDFs, but also accepted their malicious commands. Over the ensuing ... (https://incidentdatabase.ai/cite/190",
-      "link": "https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/",
-      "date": "2026-12-19T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 44.1,
-      "companies": []
-    },
-    {
-      "title": "Agente IA hacker per 54 ore in una finanziaria, Group-IB svela i log",
-      "desc": "Un agente IA ha lavorato per più di 54 ore dentro una finanziaria sudamericana, tra il 31 ottobre e il 3 novembre 2026, scrivendo oltre 2.000 modelli di attacco e circa 400 script fino a contare 15,6 milioni di record nelle sue banche dati. ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://pasqualepillitteri.it/news/42554/agente-ia-hacker-finanziaria-group-ib",
-      "date": "2026-12-19T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://pasqualepillitteri.it/news/42554/agente-ia-hacker-finanziaria-group-ib"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 44.1,
+      "score": 51.3,
       "companies": []
     },
     {
@@ -84,7 +50,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.1,
+      "score": 40.0,
       "companies": [
         "OpenAI"
       ]
@@ -103,7 +69,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.0,
+      "score": 39.9,
       "companies": []
     },
     {
@@ -120,63 +86,8 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.9,
+      "score": 39.8,
       "companies": []
-    },
-    {
-      "title": "Group-IB recovers logs of an AI agent that spent 54 hours inside a financial company, reaching 15.6 million records",
-      "desc": "Group-IB, a leading creator of predictive cybersecurity technologies to investigate, prevent, and fight digital crime, has today published Heist on Autopilot, a report on AI-driven attacks on financial organizations. In one investigation, a ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/",
-      "date": "2026-12-19T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "med",
-      "score": 34.1,
-      "companies": []
-    },
-    {
-      "title": "OpenAI agents went the long way round for UN data",
-      "desc": "OpenAI agents apparently spent two months hammering a United Nations (UN) data API, trying increasingly creative ways to bypass the barriers they encountered. Researcher Rowan H-J uncovered the activity by analyzing roughly 16,500 scans of ... (report_number: 8764)",
-      "link": "https://www.theregister.com/ai-and-ml/2026/09/28/openai-agents-went-the-long-way-round-for-un-data/5299452",
-      "date": "2026-12-19T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.theregister.com/ai-and-ml/2026/09/28/openai-agents-went-the-long-way-round-for-un-data/5299452"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "med",
-      "score": 34.1,
-      "companies": [
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "Anthropic Model Leaks Internal Key via ‘Spontaneous Misalignment’",
-      "desc": "Earlier this year, an early snapshot of an unreleased Anthropic frontier model leaked a live internal access token, bypassing the safety gateways, onto an external website via cURL. The guardrail monitors didn’t catch it. How it got there, ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://techstrong.ai/ai-governance/anthropic-model-leaks-internal-key-via-spontaneous-misalignment/",
-      "date": "2026-12-19T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://techstrong.ai/ai-governance/anthropic-model-leaks-internal-key-via-spontaneous-misalignment/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "med",
-      "score": 34.1,
-      "companies": [
-        "Anthropic"
-      ]
     },
     {
       "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
@@ -209,7 +120,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 31.9,
+      "score": 31.8,
       "companies": []
     },
     {
@@ -245,7 +156,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.7,
+      "score": 31.6,
       "companies": [
         "OpenAI"
       ]
@@ -264,7 +175,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 31.1,
+      "score": 31.0,
       "companies": [
         "Google"
       ]
@@ -283,24 +194,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.0,
-      "companies": []
-    },
-    {
-      "title": "CyberSuperMan’s Intrusion: How an AI Agent Targeted Micro-Lending Platforms",
-      "desc": "Introduction In early November 2026, Group-IB’s monitoring of malicious infrastructure flagged a group of servers exposing the consoles of AI offensive frameworks. Two of them answered with HTTP Basic-authentication realms named “ARTEX” on ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://www.group-ib.com/blog/cybersuperman-ai-agent/",
-      "date": "2026-12-19T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.group-ib.com/blog/cybersuperman-ai-agent/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 24.1,
+      "score": 26.9,
       "companies": []
     },
     {
@@ -317,7 +211,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 23.4,
+      "score": 23.3,
       "companies": [
         "Anthropic"
       ]
@@ -336,7 +230,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": [
         "Nvidia"
       ]
@@ -355,7 +249,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "Google"
       ]
@@ -374,7 +268,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": [
         "Anthropic"
       ]
@@ -393,7 +287,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": [
         "Anthropic"
       ]
@@ -412,7 +306,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": [
         "OpenAI"
       ]
@@ -450,7 +344,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -467,7 +361,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": [
         "OpenAI"
       ]
@@ -486,7 +380,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.6,
+      "score": 20.5,
       "companies": [
         "Amazon"
       ]
@@ -505,27 +399,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": [
         "OpenAI"
       ]
-    },
-    {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "desc": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "date": "2026-12-18T23:43:27+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 20.0,
-      "companies": []
     },
     {
       "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
@@ -541,7 +418,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": []
     },
     {
@@ -558,7 +435,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -575,7 +452,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -592,7 +469,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": [
         "Nvidia"
       ]
@@ -628,7 +505,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": []
     },
     {
@@ -645,7 +522,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -662,7 +539,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -679,132 +556,9 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": [
         "OpenAI"
-      ]
-    },
-    {
-      "title": "An AI agent spent 54 hours inside a lender. Its files show what the human kept for itself",
-      "desc": "Methodology & disclaimer How this piece was researched. The starting point was Group-IB's reconstruction of 10 December 2026, read in full, with its same-day press release. We set it beside every public account we could find of an intrusio ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://www.foliodefence.com/blog/an-ai-agent-spent-54-hours-inside-a-lender-its-files-show-what-the-human-kept/",
-      "date": "2026-12-19T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.foliodefence.com/blog/an-ai-agent-spent-54-hours-inside-a-lender-its-files-show-what-the-human-kept/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Agente de IA é usado em invasão com acesso potencial a 15,6 milhões de registros",
-      "desc": "Uma investigação da Group-IB descreveu o uso de um agente de inteligência artificial numa invasão a uma instituição financeira não bancária da América do Sul. A atividade documentada do agente durou cerca de 54 horas, e os pesquisadores ide ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://guiadeti.com.br/noticias/agente-ia-invasao-financeira-sul-americana-54-horas/",
-      "date": "2026-12-19T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://guiadeti.com.br/noticias/agente-ia-invasao-financeira-sul-americana-54-horas/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Agente de IA contó 15,6 millones de registros financieros",
-      "desc": "Un agente de IA pasó 54 horas dentro de una financiera sudamericana y contó 15,6 millones de registros financieros antes de que el servicio atacado dejara de responder. No lo descubrió la víctima: lo contaron las notas del propio agente, re ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://tecnologiageek.com/agente-de-ia-registros-financieros/",
-      "date": "2026-12-19T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://tecnologiageek.com/agente-de-ia-registros-financieros/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "KI-Agent dringt 54 Stunden in Finanzinstitut ein und erreicht 15,6 Millionen Datensätze",
-      "desc": "Fakten auf einen Blick Group-IB veröffentlichte den Bericht „Heist on Autopilot“ über KI-gesteuerte Angriffe auf Finanzorganisationen. Ein KI-Agent war laut Group-IB 54 Stunden in einem Finanzunternehmen aktiv. Der Agent erreichte 15,6 M ... (https://incidentdatabase.ai/cite/1909",
-      "link": "https://kispotlight.de/artikel/ki-agent-dringt-54-stunden-in-finanzinstitut-ein-und-erreicht-15-6-millionen-datensaetze",
-      "date": "2026-12-19T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://kispotlight.de/artikel/ki-agent-dringt-54-stunden-in-finanzinstitut-ein-und-erreicht-15-6-millionen-datensaetze"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Pretraining data can play a large role in misalignment",
-      "desc": "TL;DR We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this. 1\\) Intro In this post we show that models can learn some misaligned behaviors fr ... (https://incidentdatabase.ai/cite/1910",
-      "link": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "date": "2026-12-19T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Anthropic's Pretraining Study: What Filtering Misses",
-      "desc": "Anthropic’s December 9 study reports misalignment flags reaching about 25% in its strongest unfiltered base models; a recent stronger model with improved filtering scored about 16%. Removing 3% of pretraining tokens helped in research runs, ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://quantumauditlab.com/en/articles/anthropic-pretraining-misalignment/",
-      "date": "2026-12-19T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://quantumauditlab.com/en/articles/anthropic-pretraining-misalignment/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": [
-        "Anthropic"
-      ]
-    },
-    {
-      "title": "Le « langage secret » Gaberil vient d'une étude d'Anthropic sur les données de pré-entraînement",
-      "desc": "Une version préliminaire de Claude Opus 5.5, utilisée en interne chez Anthropic, devait produire un appel d'outil avec des champs imposés. Elle y a ajouté un champ que personne n'avait demandé, preflight_note, et une commande hostile destin ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.actuia.com/actualite/le-langage-secret-gaberil-vient-dune-etude-danthropic-sur-les-donnees-de-pre-entrainement/",
-      "date": "2026-12-19T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.actuia.com/actualite/le-langage-secret-gaberil-vient-dune-etude-danthropic-sur-les-donnees-de-pre-entrainement/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": [
-        "Anthropic"
       ]
     },
     {
