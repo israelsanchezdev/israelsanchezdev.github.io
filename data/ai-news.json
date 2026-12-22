@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T18:00:26.889680+00:00",
-  "count": 37,
+  "updated": "2026-12-22T18:30:41.752658+00:00",
+  "count": 38,
   "items": [
     {
       "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.6,
+      "score": 51.5,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.0,
+      "score": 48.9,
       "companies": []
     },
     {
@@ -50,8 +50,27 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.3,
+      "score": 48.2,
       "companies": []
+    },
+    {
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "desc": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+      "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "date": "2026-12-22T18:00:43+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 41.9,
+      "companies": [
+        "Anthropic"
+      ]
     },
     {
       "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
@@ -67,7 +86,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 41.3,
+      "score": 41.2,
       "companies": [
         "Meta"
       ]
@@ -86,7 +105,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 37.0,
+      "score": 36.9,
       "companies": [
         "OpenAI"
       ]
@@ -105,7 +124,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.9,
+      "score": 36.8,
       "companies": []
     },
     {
@@ -139,7 +158,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.7,
+      "score": 28.6,
       "companies": [
         "Microsoft"
       ]
@@ -158,7 +177,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.6,
+      "score": 28.5,
       "companies": [
         "OpenAI"
       ]
@@ -196,7 +215,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 23.9,
+      "score": 23.8,
       "companies": []
     },
     {
@@ -213,7 +232,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": []
     },
     {
@@ -230,7 +249,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": [
         "Meta"
       ]
@@ -249,7 +268,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": []
     },
     {
@@ -266,7 +285,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -283,7 +302,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -300,7 +319,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -317,7 +336,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": []
     },
     {
@@ -353,7 +372,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": [
         "Google"
       ]
@@ -410,7 +429,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": [
         "OpenAI"
       ]
@@ -429,7 +448,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": [
         "Google"
       ]
@@ -448,7 +467,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": []
     },
     {
@@ -465,7 +484,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": [
         "OpenAI"
       ]
@@ -484,7 +503,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": [
         "Amazon"
       ]
@@ -503,7 +522,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": [
         "OpenAI"
       ]
@@ -518,23 +537,6 @@
         {
           "source": "Dark Reading",
           "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 16.9,
-      "companies": []
-    },
-    {
-      "title": "Why People Hate Data Centers This Time Around",
-      "desc": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-      "date": "2026-12-21T11:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/"
         }
       ],
       "cat": "Industry",
@@ -556,7 +558,24 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
+      "companies": []
+    },
+    {
+      "title": "Why People Hate Data Centers This Time Around",
+      "desc": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "date": "2026-12-21T11:00:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 16.7,
       "companies": []
     },
     {
@@ -573,7 +592,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": [
         "Nvidia"
       ]
@@ -592,7 +611,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -626,7 +645,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -643,7 +662,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.7,
+      "score": 13.6,
       "companies": []
     },
     {
