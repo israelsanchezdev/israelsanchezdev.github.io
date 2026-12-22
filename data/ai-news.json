@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:57:35.707159+00:00",
+  "updated": "2026-12-22T18:00:26.889680+00:00",
   "count": 37,
   "items": [
     {
@@ -122,7 +122,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.9,
+      "score": 36.8,
       "companies": []
     },
     {
@@ -334,7 +334,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": [
         "Nvidia"
       ]
@@ -359,25 +359,6 @@
       ]
     },
     {
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "desc": "Pricing will remain the same for both models.",
-      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "date": "2026-12-21T19:30:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 18.3,
-      "companies": [
-        "Anthropic"
-      ]
-    },
-    {
       "title": "Why biologists sense an AI reckoning ahead",
       "desc": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseas",
       "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
@@ -387,6 +368,25 @@
         {
           "source": "MIT Tech Review",
           "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+        }
+      ],
+      "cat": "Model Releases",
+      "sev": "info",
+      "score": 18.2,
+      "companies": [
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "desc": "Pricing will remain the same for both models.",
+      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "date": "2026-12-21T19:30:00+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
         }
       ],
       "cat": "Model Releases",
@@ -660,7 +660,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.8,
+      "score": 12.7,
       "companies": [
         "OpenAI"
       ]
