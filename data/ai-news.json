@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-23T16:30:26.815873+00:00",
-  "count": 41,
+  "updated": "2026-12-23T17:00:29.159409+00:00",
+  "count": 42,
   "items": [
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "desc": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "date": "2026-12-23T16:43:29+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 52.0,
+      "companies": []
+    },
     {
       "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
       "desc": "The intruders relied on automated tooling that abused the platform's legitimate functions rather than a known flaw, and Ivanti has not set a date to restore service. The post Ivanti takes ITSM cloud offline after automated attack using AI tools appeared first on CyberScoop .",
@@ -16,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.9,
+      "score": 47.8,
       "companies": []
     },
     {
@@ -50,7 +67,24 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.6,
+      "score": 44.5,
+      "companies": []
+    },
+    {
+      "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
+      "desc": "The deal would add software that attacks like a real adversary, testing for flaws faster than human teams can fix them. The post Palo Alto Networks to buy offensive AI security startup Terra Security appeared first on CyberScoop .",
+      "link": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
+      "date": "2026-12-23T16:55:31+00:00",
+      "source": "CyberScoop",
+      "sources": [
+        {
+          "source": "CyberScoop",
+          "link": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 42.0,
       "companies": []
     },
     {
@@ -67,7 +101,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.3,
+      "score": 38.2,
       "companies": [
         "Anthropic"
       ]
@@ -86,7 +120,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 37.5,
+      "score": 37.4,
       "companies": [
         "Meta"
       ]
@@ -124,7 +158,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.1,
+      "score": 33.0,
       "companies": []
     },
     {
@@ -141,7 +175,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.1,
+      "score": 33.0,
       "companies": []
     },
     {
@@ -175,7 +209,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.9,
+      "score": 24.8,
       "companies": [
         "Microsoft"
       ]
@@ -213,7 +247,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 24.3,
+      "score": 24.2,
       "companies": [
         "Google"
       ]
@@ -232,7 +266,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": []
     },
     {
@@ -249,7 +283,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": []
     },
     {
@@ -266,7 +300,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -283,7 +317,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -300,7 +334,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -317,7 +351,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -334,7 +368,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Meta"
       ]
@@ -370,7 +404,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": []
     },
     {
@@ -387,7 +421,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": []
     },
     {
@@ -404,7 +438,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -438,7 +472,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": [
         "Nvidia"
       ]
@@ -457,7 +491,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": [
         "Google"
       ]
@@ -476,7 +510,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": [
         "Anthropic"
       ]
@@ -495,7 +529,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": [
         "Anthropic"
       ]
@@ -514,7 +548,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": [
         "OpenAI"
       ]
@@ -533,7 +567,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": [
         "Google"
       ]
@@ -552,7 +586,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": []
     },
     {
@@ -569,7 +603,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": [
         "OpenAI"
       ]
@@ -588,7 +622,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.7,
+      "score": 13.6,
       "companies": [
         "Amazon"
       ]
@@ -607,7 +641,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.7,
+      "score": 13.6,
       "companies": [
         "OpenAI"
       ]
@@ -626,7 +660,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": []
     },
     {
@@ -643,7 +677,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": []
     },
     {
@@ -660,7 +694,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": []
     },
     {
@@ -696,7 +730,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.4,
+      "score": 11.3,
       "companies": []
     },
     {
@@ -712,23 +746,6 @@
         }
       ],
       "cat": "Industry",
-      "sev": "info",
-      "score": 10.9,
-      "companies": []
-    },
-    {
-      "title": "US Senate passes new chip export controls",
-      "desc": "The House could take up the bill on Monday.",
-      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "date": "2026-12-20T21:05:06+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
-        }
-      ],
-      "cat": "AI Policy",
       "sev": "info",
       "score": 10.8,
       "companies": []
