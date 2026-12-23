@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T10:30:26.534114+00:00",
-  "count": 39,
+  "updated": "2026-12-23T10:54:24.056646+00:00",
+  "count": 40,
   "items": [
     {
       "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.9,
+      "score": 48.8,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.6,
+      "score": 45.5,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.3,
+      "score": 39.2,
       "companies": [
         "Anthropic"
       ]
@@ -86,7 +86,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 38.5,
+      "score": 38.4,
       "companies": [
         "Meta"
       ]
@@ -141,7 +141,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.1,
+      "score": 34.0,
       "companies": []
     },
     {
@@ -175,7 +175,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 25.9,
+      "score": 25.8,
       "companies": [
         "Microsoft"
       ]
@@ -213,10 +213,27 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 25.3,
+      "score": 25.2,
       "companies": [
         "Google"
       ]
+    },
+    {
+      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+      "desc": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+      "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "date": "2026-12-23T10:30:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": []
     },
     {
       "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
@@ -232,7 +249,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -249,7 +266,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": []
     },
     {
@@ -266,7 +283,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -300,7 +317,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": [
         "Meta"
       ]
@@ -336,7 +353,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -353,7 +370,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -370,7 +387,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -404,7 +421,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": [
         "Nvidia"
       ]
@@ -442,7 +459,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.5,
+      "score": 15.4,
       "companies": [
         "Anthropic"
       ]
@@ -461,7 +478,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.5,
+      "score": 15.4,
       "companies": [
         "Anthropic"
       ]
@@ -480,7 +497,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.3,
+      "score": 15.2,
       "companies": [
         "OpenAI"
       ]
@@ -499,7 +516,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": [
         "Google"
       ]
@@ -518,7 +535,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -573,7 +590,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": [
         "OpenAI"
       ]
@@ -592,7 +609,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": []
     },
     {
@@ -609,7 +626,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": []
     },
     {
@@ -626,7 +643,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": []
     },
     {
@@ -662,7 +679,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.4,
+      "score": 12.3,
       "companies": []
     },
     {
@@ -679,7 +696,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.9,
+      "score": 11.8,
       "companies": []
     },
     {
@@ -696,7 +713,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 11.8,
+      "score": 11.7,
       "companies": []
     }
   ]
