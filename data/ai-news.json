@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T20:30:28.114536+00:00",
-  "count": 44,
+  "updated": "2026-12-23T21:00:42.068336+00:00",
+  "count": 45,
   "items": [
     {
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.4,
+      "score": 51.3,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.2,
+      "score": 47.1,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.6,
+      "score": 44.5,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.9,
+      "score": 43.8,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 41.4,
+      "score": 41.3,
       "companies": []
     },
     {
@@ -101,7 +101,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 41.4,
+      "score": 41.3,
       "companies": []
     },
     {
@@ -118,7 +118,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.4,
+      "score": 41.3,
       "companies": []
     },
     {
@@ -135,7 +135,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.6,
+      "score": 37.5,
       "companies": [
         "Anthropic"
       ]
@@ -173,7 +173,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 32.6,
+      "score": 32.5,
       "companies": [
         "OpenAI"
       ]
@@ -192,7 +192,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 32.5,
+      "score": 32.4,
       "companies": []
     },
     {
@@ -209,7 +209,24 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 32.4,
+      "score": 32.3,
+      "companies": []
+    },
+    {
+      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+      "desc": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+      "date": "2026-12-23T20:00:16+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 31.8,
       "companies": []
     },
     {
@@ -226,7 +243,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.9,
+      "score": 27.8,
       "companies": []
     },
     {
@@ -262,7 +279,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.2,
+      "score": 24.1,
       "companies": [
         "OpenAI"
       ]
@@ -281,7 +298,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 23.6,
+      "score": 23.5,
       "companies": [
         "Google"
       ]
@@ -300,7 +317,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": [
         "Anthropic"
       ]
@@ -319,7 +336,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.3,
+      "score": 20.2,
       "companies": []
     },
     {
@@ -353,7 +370,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": []
     },
     {
@@ -370,7 +387,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -404,7 +421,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": []
     },
     {
@@ -421,7 +438,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.2,
+      "score": 17.1,
       "companies": [
         "Meta"
       ]
@@ -440,7 +457,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": []
     },
     {
@@ -457,7 +474,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -474,7 +491,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -508,7 +525,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -525,7 +542,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": [
         "Nvidia"
       ]
@@ -544,7 +561,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": [
         "Google"
       ]
@@ -563,7 +580,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": [
         "Anthropic"
       ]
@@ -582,7 +599,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": [
         "Anthropic"
       ]
@@ -601,7 +618,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.6,
+      "score": 13.5,
       "companies": [
         "OpenAI"
       ]
@@ -620,7 +637,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": [
         "Google"
       ]
@@ -639,7 +656,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.4,
+      "score": 13.3,
       "companies": []
     },
     {
@@ -656,7 +673,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.4,
+      "score": 13.3,
       "companies": [
         "OpenAI"
       ]
@@ -675,7 +692,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": [
         "Amazon"
       ]
@@ -694,7 +711,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.0,
+      "score": 12.9,
       "companies": [
         "OpenAI"
       ]
@@ -713,7 +730,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.5,
+      "score": 12.4,
       "companies": []
     },
     {
@@ -730,7 +747,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.4,
+      "score": 12.3,
       "companies": []
     },
     {
@@ -747,7 +764,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.4,
+      "score": 12.3,
       "companies": []
     },
     {
@@ -764,7 +781,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.4,
+      "score": 12.3,
       "companies": [
         "Nvidia"
       ]
