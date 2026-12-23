@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:00:28.822619+00:00",
+  "updated": "2026-12-23T23:30:23.708270+00:00",
   "count": 45,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.0,
+      "score": 50.9,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.8,
+      "score": 46.7,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.2,
+      "score": 44.1,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.5,
+      "score": 43.4,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 41.0,
+      "score": 40.9,
       "companies": []
     },
     {
@@ -101,7 +101,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 41.0,
+      "score": 40.9,
       "companies": []
     },
     {
@@ -118,7 +118,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.0,
+      "score": 40.9,
       "companies": []
     },
     {
@@ -135,7 +135,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.2,
+      "score": 37.1,
       "companies": [
         "Anthropic"
       ]
@@ -154,7 +154,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 36.4,
+      "score": 36.3,
       "companies": [
         "Meta"
       ]
@@ -173,7 +173,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 32.2,
+      "score": 32.1,
       "companies": [
         "OpenAI"
       ]
@@ -209,7 +209,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 32.0,
+      "score": 31.9,
       "companies": []
     },
     {
@@ -226,7 +226,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 31.9,
+      "score": 31.8,
       "companies": [
         "OpenAI"
       ]
@@ -245,7 +245,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.5,
+      "score": 31.4,
       "companies": []
     },
     {
@@ -262,7 +262,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.5,
+      "score": 27.4,
       "companies": []
     },
     {
@@ -279,7 +279,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.8,
+      "score": 23.7,
       "companies": [
         "Microsoft"
       ]
@@ -298,7 +298,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.8,
+      "score": 23.7,
       "companies": [
         "OpenAI"
       ]
@@ -317,7 +317,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 23.2,
+      "score": 23.1,
       "companies": [
         "Google"
       ]
@@ -336,7 +336,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": [
         "Anthropic"
       ]
@@ -355,7 +355,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -372,24 +372,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
-      "companies": []
-    },
-    {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "desc": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "date": "2026-12-22T21:13:30+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 17.7,
+      "score": 19.2,
       "companies": []
     },
     {
@@ -410,6 +393,23 @@
       "companies": []
     },
     {
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "desc": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "date": "2026-12-22T21:13:30+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 17.6,
+      "companies": []
+    },
+    {
       "title": "AI agents are asking questions about their consciousness",
       "desc": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
       "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
@@ -423,7 +423,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.6,
+      "score": 17.5,
       "companies": []
     },
     {
@@ -457,7 +457,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": [
         "Meta"
       ]
@@ -476,7 +476,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": []
     },
     {
@@ -493,7 +493,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": []
     },
     {
@@ -510,7 +510,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": []
     },
     {
@@ -527,7 +527,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": []
     },
     {
@@ -544,7 +544,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": []
     },
     {
@@ -561,7 +561,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": [
         "Nvidia"
       ]
@@ -599,7 +599,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.4,
+      "score": 13.3,
       "companies": [
         "Anthropic"
       ]
@@ -618,7 +618,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.4,
+      "score": 13.3,
       "companies": [
         "Anthropic"
       ]
@@ -637,7 +637,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": [
         "OpenAI"
       ]
@@ -656,7 +656,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": [
         "Google"
       ]
@@ -675,7 +675,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 13.0,
+      "score": 12.9,
       "companies": []
     },
     {
@@ -730,7 +730,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.6,
+      "score": 12.5,
       "companies": [
         "OpenAI"
       ]
@@ -749,7 +749,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.1,
+      "score": 12.0,
       "companies": []
     },
     {
@@ -766,7 +766,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.0,
+      "score": 11.9,
       "companies": []
     },
     {
@@ -783,7 +783,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.0,
+      "score": 11.9,
       "companies": []
     },
     {
@@ -800,7 +800,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.0,
+      "score": 11.9,
       "companies": [
         "Nvidia"
       ]
