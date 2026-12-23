@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T04:00:37.288944+00:00",
+  "updated": "2026-12-23T04:30:24.993126+00:00",
   "count": 39,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.0,
+      "score": 49.9,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.3,
+      "score": 47.2,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.7,
+      "score": 46.6,
       "companies": []
     },
     {
@@ -86,7 +86,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 39.6,
+      "score": 39.5,
       "companies": [
         "Meta"
       ]
@@ -105,7 +105,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 35.3,
+      "score": 35.2,
       "companies": [
         "OpenAI"
       ]
@@ -124,7 +124,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.2,
+      "score": 35.1,
       "companies": []
     },
     {
@@ -141,7 +141,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.2,
+      "score": 35.1,
       "companies": []
     },
     {
@@ -158,7 +158,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 30.6,
+      "score": 30.5,
       "companies": []
     },
     {
@@ -175,7 +175,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.0,
+      "score": 26.9,
       "companies": [
         "Microsoft"
       ]
@@ -194,7 +194,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 26.9,
+      "score": 26.8,
       "companies": [
         "OpenAI"
       ]
@@ -213,7 +213,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 26.4,
+      "score": 26.3,
       "companies": [
         "Google"
       ]
@@ -232,7 +232,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -249,7 +249,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -266,7 +266,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": []
     },
     {
@@ -283,7 +283,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": [
         "Meta"
       ]
@@ -302,7 +302,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.8,
+      "score": 19.7,
       "companies": []
     },
     {
@@ -319,7 +319,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -336,7 +336,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": []
     },
     {
@@ -353,7 +353,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": []
     },
     {
@@ -370,7 +370,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.2,
+      "score": 17.1,
       "companies": []
     },
     {
@@ -387,7 +387,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": [
         "Nvidia"
       ]
@@ -406,7 +406,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": [
         "Google"
       ]
@@ -425,7 +425,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": [
         "Anthropic"
       ]
@@ -444,7 +444,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": [
         "Anthropic"
       ]
@@ -482,7 +482,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": [
         "Google"
       ]
@@ -501,7 +501,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": []
     },
     {
@@ -518,7 +518,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": [
         "OpenAI"
       ]
@@ -537,7 +537,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": [
         "Amazon"
       ]
@@ -556,44 +556,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": [
         "OpenAI"
       ]
-    },
-    {
-      "title": "2026 Was the Year of ‘Too Big to Fire’",
-      "desc": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
-      "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-      "date": "2026-12-21T11:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 15.2,
-      "companies": []
-    },
-    {
-      "title": "Why People Hate Data Centers This Time Around",
-      "desc": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-      "date": "2026-12-21T11:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 15.2,
-      "companies": []
     },
     {
       "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
@@ -613,6 +579,40 @@
       "companies": []
     },
     {
+      "title": "2026 Was the Year of ‘Too Big to Fire’",
+      "desc": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+      "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+      "date": "2026-12-21T11:00:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 15.1,
+      "companies": []
+    },
+    {
+      "title": "Why People Hate Data Centers This Time Around",
+      "desc": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "date": "2026-12-21T11:00:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 15.1,
+      "companies": []
+    },
+    {
       "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
       "desc": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
       "link": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
@@ -626,7 +626,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": [
         "Nvidia"
       ]
@@ -645,7 +645,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": []
     },
     {
@@ -662,7 +662,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.0,
+      "score": 12.9,
       "companies": []
     },
     {
@@ -696,7 +696,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.1,
+      "score": 11.0,
       "companies": [
         "OpenAI"
       ]
