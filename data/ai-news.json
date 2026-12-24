@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T22:11:40.954038+00:00",
+  "updated": "2026-12-24T22:30:24.712308+00:00",
   "count": 34,
   "items": [
     {
@@ -71,7 +71,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.1,
+      "score": 47.0,
       "companies": []
     },
     {
@@ -105,7 +105,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.5,
+      "score": 41.4,
       "companies": []
     },
     {
@@ -192,7 +192,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 32.6,
+      "score": 32.5,
       "companies": [
         "Meta"
       ]
@@ -211,7 +211,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 30.8,
+      "score": 30.7,
       "companies": []
     },
     {
@@ -264,7 +264,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.6,
+      "score": 23.5,
       "companies": []
     },
     {
@@ -281,7 +281,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": []
     },
     {
@@ -298,7 +298,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -352,7 +352,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": [
         "Anthropic"
       ]
@@ -407,7 +407,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -424,24 +424,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.5,
-      "companies": []
-    },
-    {
-      "title": "Identity Security 2027: Four Predictions and Recommendations",
-      "desc": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
-      "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
-      "date": "2026-12-22T21:30:16+00:00",
-      "source": "Dark Reading",
-      "sources": [
-        {
-          "source": "Dark Reading",
-          "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 13.9,
+      "score": 15.4,
       "companies": []
     },
     {
@@ -454,6 +437,23 @@
         {
           "source": "TechCrunch",
           "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 13.8,
+      "companies": []
+    },
+    {
+      "title": "Identity Security 2027: Four Predictions and Recommendations",
+      "desc": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
+      "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+      "date": "2026-12-22T21:30:16+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations"
         }
       ],
       "cat": "Industry",
@@ -475,7 +475,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": []
     },
     {
@@ -492,7 +492,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": []
     },
     {
@@ -528,7 +528,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.8,
+      "score": 12.7,
       "companies": []
     },
     {
@@ -579,7 +579,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.0,
+      "score": 11.9,
       "companies": []
     },
     {
@@ -596,7 +596,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.2,
+      "score": 10.1,
       "companies": []
     }
   ]
