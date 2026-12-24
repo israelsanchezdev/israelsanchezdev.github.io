@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T16:30:24.763032+00:00",
-  "count": 42,
+  "updated": "2026-12-24T17:00:32.229544+00:00",
+  "count": 41,
   "items": [
     {
       "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 61.6,
+      "score": 61.5,
       "companies": []
     },
     {
@@ -37,7 +37,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 56.3,
+      "score": 56.2,
       "companies": []
     },
     {
@@ -71,11 +71,11 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.9,
+      "score": 43.8,
       "companies": []
     },
     {
-      "title": "Healthcare Sector Gets New AI-Focused Playbooks",
+      "title": "Healthcare Gets New AI-Focused Playbooks",
       "desc": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
       "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
       "date": "2026-12-23T18:49:38+00:00",
@@ -88,7 +88,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.4,
+      "score": 38.3,
       "companies": []
     },
     {
@@ -105,7 +105,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.1,
+      "score": 38.0,
       "companies": []
     },
     {
@@ -122,7 +122,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.1,
+      "score": 38.0,
       "companies": []
     },
     {
@@ -139,7 +139,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.3,
+      "score": 34.2,
       "companies": [
         "Anthropic"
       ]
@@ -158,7 +158,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 33.5,
+      "score": 33.4,
       "companies": [
         "Meta"
       ]
@@ -194,7 +194,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.0,
+      "score": 28.9,
       "companies": [
         "OpenAI"
       ]
@@ -213,7 +213,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.6,
+      "score": 28.5,
       "companies": []
     },
     {
@@ -247,7 +247,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": []
     },
     {
@@ -284,7 +284,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": []
     },
     {
@@ -301,7 +301,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.1,
+      "score": 21.0,
       "companies": []
     },
     {
@@ -318,28 +318,9 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 20.9,
+      "score": 20.8,
       "companies": [
         "Microsoft"
-      ]
-    },
-    {
-      "title": "AI is giving people an extreme case of future shock",
-      "desc": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a ",
-      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "date": "2026-12-24T10:00:00+00:00",
-      "source": "MIT Tech Review",
-      "sources": [
-        {
-          "source": "MIT Tech Review",
-          "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 20.9,
-      "companies": [
-        "Anthropic"
       ]
     },
     {
@@ -362,6 +343,25 @@
       ]
     },
     {
+      "title": "AI is giving people an extreme case of future shock",
+      "desc": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a ",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "date": "2026-12-24T10:00:00+00:00",
+      "source": "MIT Tech Review",
+      "sources": [
+        {
+          "source": "MIT Tech Review",
+          "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 20.8,
+      "companies": [
+        "Anthropic"
+      ]
+    },
+    {
       "title": "Another AI employee leaves Google over frontier pacing concerns",
       "desc": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
       "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
@@ -375,13 +375,13 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 20.3,
+      "score": 20.2,
       "companies": [
         "Google"
       ]
     },
     {
-      "title": "F5 Bets Agent Intent will Become a Critical Security Control",
+      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
       "desc": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
       "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
       "date": "2026-12-23T22:51:14+00:00",
@@ -394,7 +394,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.1,
+      "score": 19.0,
       "companies": []
     },
     {
@@ -411,7 +411,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": [
         "Anthropic"
       ]
@@ -430,7 +430,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -447,7 +447,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -464,7 +464,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -481,7 +481,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -498,7 +498,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -515,7 +515,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": []
     },
     {
@@ -532,7 +532,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": [
         "Meta"
       ]
@@ -568,7 +568,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": []
     },
     {
@@ -585,7 +585,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": []
     },
     {
@@ -602,7 +602,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": []
     },
     {
@@ -636,7 +636,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 10.9,
+      "score": 10.8,
       "companies": [
         "Nvidia"
       ]
@@ -655,7 +655,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.6,
+      "score": 10.5,
       "companies": [
         "Google"
       ]
@@ -674,7 +674,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.5,
+      "score": 10.4,
       "companies": [
         "Anthropic"
       ]
@@ -693,7 +693,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.5,
+      "score": 10.4,
       "companies": [
         "Anthropic"
       ]
@@ -712,7 +712,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.3,
+      "score": 10.2,
       "companies": [
         "OpenAI"
       ]
@@ -731,27 +731,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.2,
+      "score": 10.1,
       "companies": [
         "Google"
       ]
-    },
-    {
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "desc": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "date": "2026-12-21T17:00:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
-        }
-      ],
-      "cat": "Model Releases",
-      "sev": "info",
-      "score": 10.1,
-      "companies": []
     }
   ]
 }
