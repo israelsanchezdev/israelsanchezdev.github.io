@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T17:30:24.905735+00:00",
+  "updated": "2026-12-24T18:00:25.764011+00:00",
   "count": 41,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 61.4,
+      "score": 61.3,
       "companies": []
     },
     {
@@ -37,7 +37,24 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 56.1,
+      "score": 56.0,
+      "companies": []
+    },
+    {
+      "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
+      "desc": "The long-awaited document was signed off by Secretary of Defense Pete Hegseth. The post Pentagon unveils new cyber strategy that highlights AI threats and opportunities appeared first on CyberScoop .",
+      "link": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
+      "date": "2026-12-24T17:36:29+00:00",
+      "source": "CyberScoop",
+      "sources": [
+        {
+          "source": "CyberScoop",
+          "link": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 51.9,
       "companies": []
     },
     {
@@ -54,7 +71,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.9,
+      "score": 47.8,
       "companies": []
     },
     {
@@ -71,7 +88,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.7,
+      "score": 43.6,
       "companies": []
     },
     {
@@ -88,7 +105,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.2,
+      "score": 38.1,
       "companies": []
     },
     {
@@ -105,7 +122,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 37.9,
+      "score": 37.8,
       "companies": []
     },
     {
@@ -122,7 +139,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 37.9,
+      "score": 37.8,
       "companies": []
     },
     {
@@ -139,7 +156,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.1,
+      "score": 34.0,
       "companies": [
         "Anthropic"
       ]
@@ -177,7 +194,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.6,
+      "score": 31.5,
       "companies": []
     },
     {
@@ -194,7 +211,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 28.8,
+      "score": 28.7,
       "companies": [
         "OpenAI"
       ]
@@ -213,7 +230,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.4,
+      "score": 28.3,
       "companies": []
     },
     {
@@ -230,7 +247,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.4,
+      "score": 24.3,
       "companies": []
     },
     {
@@ -247,7 +264,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": []
     },
     {
@@ -264,7 +281,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -284,7 +301,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -301,7 +318,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -324,25 +341,6 @@
       ]
     },
     {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "desc": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "date": "2026-12-21T21:35:40+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 20.7,
-      "companies": [
-        "OpenAI"
-      ]
-    },
-    {
       "title": "AI is giving people an extreme case of future shock",
       "desc": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a ",
       "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -362,6 +360,25 @@
       ]
     },
     {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "desc": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "date": "2026-12-21T21:35:40+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 20.6,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
       "title": "Another AI employee leaves Google over frontier pacing concerns",
       "desc": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
       "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
@@ -375,7 +392,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 20.1,
+      "score": 20.0,
       "companies": [
         "Google"
       ]
@@ -394,7 +411,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": []
     },
     {
@@ -411,7 +428,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": [
         "Anthropic"
       ]
@@ -430,7 +447,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -464,7 +481,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -481,7 +498,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": []
     },
     {
@@ -515,7 +532,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": []
     },
     {
@@ -532,7 +549,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.7,
+      "score": 13.6,
       "companies": [
         "Meta"
       ]
@@ -551,7 +568,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.6,
+      "score": 13.5,
       "companies": []
     },
     {
@@ -568,7 +585,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": []
     },
     {
@@ -585,7 +602,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": []
     },
     {
@@ -619,7 +636,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.0,
+      "score": 10.9,
       "companies": []
     },
     {
@@ -636,7 +653,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 10.7,
+      "score": 10.6,
       "companies": [
         "Nvidia"
       ]
@@ -655,7 +672,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.5,
+      "score": 10.4,
       "companies": [
         "Google"
       ]
@@ -674,7 +691,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.3,
+      "score": 10.2,
       "companies": [
         "Anthropic"
       ]
@@ -693,7 +710,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.3,
+      "score": 10.2,
       "companies": [
         "Anthropic"
       ]
@@ -712,28 +729,9 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.1,
-      "companies": [
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "desc": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "date": "2026-12-21T17:42:29+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
       "score": 10.0,
       "companies": [
-        "Google"
+        "OpenAI"
       ]
     }
   ]
