@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T14:30:27.686306+00:00",
+  "updated": "2026-12-24T15:00:28.913049+00:00",
   "count": 40,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 61.9,
+      "score": 61.8,
       "companies": []
     },
     {
@@ -37,7 +37,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 56.6,
+      "score": 56.5,
       "companies": []
     },
     {
@@ -54,7 +54,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.4,
+      "score": 48.3,
       "companies": []
     },
     {
@@ -71,24 +71,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.2,
-      "companies": []
-    },
-    {
-      "title": "The AI-powered attack wave is real, but it’s built on old mistakes",
-      "desc": "Open-source AI hacking frameworks are speeding up attacks on outdated, insecure systems. Yet, defenders who keep up with basic security hygiene can blunt much of the damage. The post The AI-powered attack wave is real, but it’s built on old mistakes appeared first on CyberScoop .",
-      "link": "https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/",
-      "date": "2026-12-21T19:59:49+00:00",
-      "source": "CyberScoop",
-      "sources": [
-        {
-          "source": "CyberScoop",
-          "link": "https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 40.9,
+      "score": 44.1,
       "companies": []
     },
     {
@@ -105,7 +88,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.4,
+      "score": 38.3,
       "companies": []
     },
     {
@@ -122,7 +105,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.4,
+      "score": 38.3,
       "companies": []
     },
     {
@@ -139,7 +122,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.6,
+      "score": 34.5,
       "companies": [
         "Anthropic"
       ]
@@ -164,6 +147,23 @@
       ]
     },
     {
+      "title": "Trump’s AI task force tells agencies to address risks with existing laws",
+      "desc": "The task force identified existing statutes for agencies to leverage in their enforcement actions related to AI systems across the government. The post Trump’s AI task force tells agencies to address risks with existing laws appeared first on CyberScoop .",
+      "link": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
+      "date": "2026-12-24T14:56:44+00:00",
+      "source": "CyberScoop",
+      "sources": [
+        {
+          "source": "CyberScoop",
+          "link": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 32.0,
+      "companies": []
+    },
+    {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "desc": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
       "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
@@ -177,7 +177,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.3,
+      "score": 29.2,
       "companies": [
         "OpenAI"
       ]
@@ -196,7 +196,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.9,
+      "score": 28.8,
       "companies": []
     },
     {
@@ -213,7 +213,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.9,
+      "score": 24.8,
       "companies": []
     },
     {
@@ -230,7 +230,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -247,7 +247,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -270,25 +270,6 @@
       ]
     },
     {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "desc": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "date": "2026-12-21T21:35:40+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 21.2,
-      "companies": [
-        "OpenAI"
-      ]
-    },
-    {
       "title": "AI is giving people an extreme case of future shock",
       "desc": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a ",
       "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -308,6 +289,25 @@
       ]
     },
     {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "desc": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "date": "2026-12-21T21:35:40+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 21.1,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
       "title": "Another AI employee leaves Google over frontier pacing concerns",
       "desc": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
       "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
@@ -321,10 +321,27 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 20.6,
+      "score": 20.5,
       "companies": [
         "Google"
       ]
+    },
+    {
+      "title": "F5 Bets Agent Intent will Become a Critical Security Control",
+      "desc": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
+      "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+      "date": "2026-12-23T22:51:14+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 19.3,
+      "companies": []
     },
     {
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -340,7 +357,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": [
         "Anthropic"
       ]
@@ -359,7 +376,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": []
     },
     {
@@ -393,7 +410,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -410,7 +427,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -444,7 +461,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": []
     },
     {
@@ -461,7 +478,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": [
         "Meta"
       ]
@@ -480,7 +497,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": []
     },
     {
@@ -497,7 +514,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.4,
+      "score": 13.3,
       "companies": []
     },
     {
@@ -514,7 +531,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.4,
+      "score": 13.3,
       "companies": []
     },
     {
@@ -548,7 +565,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.5,
+      "score": 11.4,
       "companies": []
     },
     {
@@ -565,7 +582,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 11.2,
+      "score": 11.1,
       "companies": [
         "Nvidia"
       ]
@@ -584,7 +601,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.0,
+      "score": 10.9,
       "companies": [
         "Google"
       ]
@@ -603,7 +620,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.8,
+      "score": 10.7,
       "companies": [
         "Anthropic"
       ]
@@ -622,7 +639,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.8,
+      "score": 10.7,
       "companies": [
         "Anthropic"
       ]
@@ -641,7 +658,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.6,
+      "score": 10.5,
       "companies": [
         "OpenAI"
       ]
@@ -679,7 +696,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.4,
+      "score": 10.3,
       "companies": []
     },
     {
@@ -696,28 +713,9 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.4,
+      "score": 10.3,
       "companies": [
         "OpenAI"
-      ]
-    },
-    {
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "desc": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-      "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "date": "2026-12-21T14:52:36+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.1,
-      "companies": [
-        "Amazon"
       ]
     }
   ]
