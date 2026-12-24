@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T16:00:29.996330+00:00",
-  "count": 41,
+  "updated": "2026-12-24T16:30:24.763032+00:00",
+  "count": 42,
   "items": [
     {
       "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 61.7,
+      "score": 61.6,
       "companies": []
     },
     {
@@ -37,7 +37,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 56.4,
+      "score": 56.3,
       "companies": []
     },
     {
@@ -54,7 +54,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.1,
+      "score": 48.0,
       "companies": []
     },
     {
@@ -71,7 +71,24 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.0,
+      "score": 43.9,
+      "companies": []
+    },
+    {
+      "title": "Healthcare Sector Gets New AI-Focused Playbooks",
+      "desc": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
+      "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+      "date": "2026-12-23T18:49:38+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 38.4,
       "companies": []
     },
     {
@@ -88,7 +105,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.2,
+      "score": 38.1,
       "companies": []
     },
     {
@@ -105,7 +122,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.2,
+      "score": 38.1,
       "companies": []
     },
     {
@@ -141,7 +158,7 @@
       ],
       "cat": "AI Policy",
       "sev": "med",
-      "score": 33.6,
+      "score": 33.5,
       "companies": [
         "Meta"
       ]
@@ -160,7 +177,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.8,
+      "score": 31.7,
       "companies": []
     },
     {
@@ -177,7 +194,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.1,
+      "score": 29.0,
       "companies": [
         "OpenAI"
       ]
@@ -196,7 +213,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.7,
+      "score": 28.6,
       "companies": []
     },
     {
@@ -213,7 +230,24 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.6,
+      "score": 24.5,
+      "companies": []
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "desc": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "date": "2026-12-24T16:01:28+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
       "companies": []
     },
     {
@@ -230,7 +264,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -250,7 +284,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -267,7 +301,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -284,7 +318,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 21.0,
+      "score": 20.9,
       "companies": [
         "Microsoft"
       ]
@@ -303,7 +337,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": [
         "Anthropic"
       ]
@@ -322,7 +356,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 20.9,
+      "score": 20.8,
       "companies": [
         "OpenAI"
       ]
@@ -341,7 +375,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 20.4,
+      "score": 20.3,
       "companies": [
         "Google"
       ]
@@ -377,7 +411,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": [
         "Anthropic"
       ]
@@ -396,7 +430,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": []
     },
     {
@@ -413,7 +447,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.5,
+      "score": 16.4,
       "companies": []
     },
     {
@@ -430,7 +464,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -447,7 +481,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -464,7 +498,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -481,7 +515,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": []
     },
     {
@@ -498,7 +532,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": [
         "Meta"
       ]
@@ -517,7 +551,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": []
     },
     {
@@ -534,7 +568,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": []
     },
     {
@@ -551,7 +585,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": []
     },
     {
@@ -568,7 +602,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.0,
+      "score": 12.9,
       "companies": []
     },
     {
@@ -585,7 +619,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.2,
+      "score": 11.1,
       "companies": []
     },
     {
@@ -602,7 +636,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 11.0,
+      "score": 10.9,
       "companies": [
         "Nvidia"
       ]
@@ -621,7 +655,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.7,
+      "score": 10.6,
       "companies": [
         "Google"
       ]
@@ -640,7 +674,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.6,
+      "score": 10.5,
       "companies": [
         "Anthropic"
       ]
@@ -659,7 +693,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.6,
+      "score": 10.5,
       "companies": [
         "Anthropic"
       ]
@@ -697,7 +731,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.3,
+      "score": 10.2,
       "companies": [
         "Google"
       ]
@@ -716,27 +750,8 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 10.2,
-      "companies": []
-    },
-    {
-      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "desc": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "date": "2026-12-21T16:42:11+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
       "score": 10.1,
-      "companies": [
-        "OpenAI"
-      ]
+      "companies": []
     }
   ]
 }
