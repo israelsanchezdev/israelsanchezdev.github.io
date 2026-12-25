@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T19:30:26.861012+00:00",
-  "count": 25,
+  "updated": "2026-12-25T20:00:43.950662+00:00",
+  "count": 24,
   "items": [
     {
       "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 57.1,
+      "score": 57.0,
       "companies": []
     },
     {
@@ -37,7 +37,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.8,
+      "score": 51.7,
       "companies": []
     },
     {
@@ -54,7 +54,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.7,
+      "score": 47.6,
       "companies": []
     },
     {
@@ -88,7 +88,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.9,
+      "score": 37.8,
       "companies": []
     },
     {
@@ -105,7 +105,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.9,
+      "score": 33.8,
       "companies": []
     },
     {
@@ -122,7 +122,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 33.6,
+      "score": 33.5,
       "companies": []
     },
     {
@@ -139,7 +139,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 33.6,
+      "score": 33.5,
       "companies": []
     },
     {
@@ -173,7 +173,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 24.5,
+      "score": 24.4,
       "companies": [
         "OpenAI"
       ]
@@ -192,24 +192,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.1,
-      "companies": []
-    },
-    {
-      "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
-      "desc": "The post AI agents are accelerating cyberattacks against states. Can they keep up? appeared first on CyberScoop .",
-      "link": "https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/",
-      "date": "2026-12-22T19:43:22+00:00",
-      "source": "CyberScoop",
-      "sources": [
-        {
-          "source": "CyberScoop",
-          "link": "https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 20.0,
+      "score": 24.0,
       "companies": []
     },
     {
@@ -226,7 +209,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": [
         "OpenAI"
       ]
@@ -245,7 +228,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": []
     },
     {
@@ -282,7 +265,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": []
     },
     {
@@ -299,7 +282,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": []
     },
     {
@@ -316,7 +299,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": [
         "Anthropic"
       ]
@@ -335,7 +318,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": []
     },
     {
@@ -352,7 +335,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": [
         "Anthropic"
       ]
@@ -371,7 +354,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.5,
+      "score": 12.4,
       "companies": []
     },
     {
@@ -388,7 +371,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.9,
+      "score": 11.8,
       "companies": []
     },
     {
@@ -405,7 +388,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.3,
+      "score": 10.2,
       "companies": []
     },
     {
@@ -422,7 +405,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.3,
+      "score": 10.2,
       "companies": []
     },
     {
@@ -439,7 +422,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.2,
+      "score": 10.1,
       "companies": []
     }
   ]
