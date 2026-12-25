@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T15:30:27.505886+00:00",
-  "count": 29,
+  "updated": "2026-12-25T16:00:29.795683+00:00",
+  "count": 27,
   "items": [
     {
       "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 57.8,
+      "score": 57.7,
       "companies": []
     },
     {
@@ -54,7 +54,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.4,
+      "score": 48.3,
       "companies": []
     },
     {
@@ -71,24 +71,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.2,
-      "companies": []
-    },
-    {
-      "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
-      "desc": "The intruders relied on automated tooling that abused the platform's legitimate functions rather than a known flaw, and Ivanti has not set a date to restore service. The post Ivanti takes ITSM cloud offline after automated attack using AI tools appeared first on CyberScoop .",
-      "link": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
-      "date": "2026-12-22T15:46:05+00:00",
-      "source": "CyberScoop",
-      "sources": [
-        {
-          "source": "CyberScoop",
-          "link": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 40.0,
+      "score": 44.1,
       "companies": []
     },
     {
@@ -105,7 +88,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.6,
+      "score": 38.5,
       "companies": []
     },
     {
@@ -122,7 +105,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.6,
+      "score": 34.5,
       "companies": []
     },
     {
@@ -173,7 +156,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 30.4,
+      "score": 30.3,
       "companies": [
         "Anthropic"
       ]
@@ -192,7 +175,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.9,
+      "score": 27.8,
       "companies": []
     },
     {
@@ -245,7 +228,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -262,7 +245,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.2,
+      "score": 19.1,
       "companies": [
         "OpenAI"
       ]
@@ -281,7 +264,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -298,7 +281,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -352,7 +335,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": [
         "Anthropic"
       ]
@@ -371,7 +354,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -388,7 +371,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": [
         "Anthropic"
       ]
@@ -407,7 +390,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": []
     },
     {
@@ -424,7 +407,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.6,
+      "score": 12.5,
       "companies": []
     },
     {
@@ -441,7 +424,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.0,
+      "score": 10.9,
       "companies": []
     },
     {
@@ -458,7 +441,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.0,
+      "score": 10.9,
       "companies": []
     },
     {
@@ -475,7 +458,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.9,
+      "score": 10.8,
       "companies": []
     },
     {
@@ -492,27 +475,8 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.2,
+      "score": 10.1,
       "companies": []
-    },
-    {
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "desc": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "date": "2026-12-22T15:45:15+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.0,
-      "companies": [
-        "Meta"
-      ]
     }
   ]
 }
