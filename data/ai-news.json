@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T14:30:30.245148+00:00",
-  "count": 30,
+  "updated": "2026-12-25T15:00:28.643112+00:00",
+  "count": 29,
   "items": [
     {
       "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 57.9,
+      "score": 57.8,
       "companies": []
     },
     {
@@ -37,7 +37,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 52.6,
+      "score": 52.5,
       "companies": []
     },
     {
@@ -54,7 +54,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.5,
+      "score": 48.4,
       "companies": []
     },
     {
@@ -71,7 +71,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.4,
+      "score": 44.3,
       "companies": []
     },
     {
@@ -88,7 +88,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.2,
+      "score": 40.1,
       "companies": []
     },
     {
@@ -122,7 +122,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.7,
+      "score": 34.6,
       "companies": []
     },
     {
@@ -139,7 +139,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 34.4,
+      "score": 34.3,
       "companies": []
     },
     {
@@ -156,7 +156,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 34.4,
+      "score": 34.3,
       "companies": []
     },
     {
@@ -173,7 +173,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 30.6,
+      "score": 30.5,
       "companies": [
         "Anthropic"
       ]
@@ -192,7 +192,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.1,
+      "score": 28.0,
       "companies": []
     },
     {
@@ -209,7 +209,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 25.3,
+      "score": 25.2,
       "companies": [
         "OpenAI"
       ]
@@ -228,7 +228,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.9,
+      "score": 24.8,
       "companies": []
     },
     {
@@ -245,7 +245,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -281,7 +281,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": []
     },
     {
@@ -298,7 +298,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -318,7 +318,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": []
     },
     {
@@ -335,7 +335,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": []
     },
     {
@@ -371,7 +371,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.4,
+      "score": 15.3,
       "companies": []
     },
     {
@@ -388,7 +388,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": [
         "Anthropic"
       ]
@@ -407,7 +407,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.3,
+      "score": 13.2,
       "companies": []
     },
     {
@@ -441,7 +441,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.2,
+      "score": 11.1,
       "companies": []
     },
     {
@@ -458,7 +458,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.1,
+      "score": 11.0,
       "companies": []
     },
     {
@@ -492,7 +492,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.4,
+      "score": 10.3,
       "companies": []
     },
     {
@@ -509,27 +509,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.2,
+      "score": 10.1,
       "companies": [
         "Meta"
       ]
-    },
-    {
-      "title": "Are we in the middle of the next crypto war?",
-      "desc": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "date": "2026-12-22T15:00:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.1,
-      "companies": []
     }
   ]
 }
