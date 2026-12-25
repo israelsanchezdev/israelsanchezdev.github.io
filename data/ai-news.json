@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T23:00:29.272252+00:00",
-  "count": 21,
+  "updated": "2026-12-25T23:30:21.965336+00:00",
+  "count": 22,
   "items": [
     {
       "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 56.5,
+      "score": 56.4,
       "companies": []
     },
     {
@@ -37,7 +37,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.2,
+      "score": 51.1,
       "companies": []
     },
     {
@@ -54,7 +54,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.1,
+      "score": 47.0,
       "companies": []
     },
     {
@@ -71,7 +71,24 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.0,
+      "score": 42.9,
+      "companies": []
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "desc": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "date": "2026-12-25T23:25:29+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+        }
+      ],
+      "cat": "AI Safety",
+      "sev": "med",
+      "score": 42.0,
       "companies": []
     },
     {
@@ -88,7 +105,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.3,
+      "score": 37.2,
       "companies": []
     },
     {
@@ -105,7 +122,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.3,
+      "score": 33.2,
       "companies": []
     },
     {
@@ -122,7 +139,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 33.0,
+      "score": 32.9,
       "companies": []
     },
     {
@@ -139,7 +156,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 33.0,
+      "score": 32.9,
       "companies": []
     },
     {
@@ -156,7 +173,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 26.7,
+      "score": 26.6,
       "companies": []
     },
     {
@@ -173,7 +190,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 23.9,
+      "score": 23.8,
       "companies": [
         "OpenAI"
       ]
@@ -192,7 +209,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.5,
+      "score": 23.4,
       "companies": []
     },
     {
@@ -209,7 +226,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "OpenAI"
       ]
@@ -245,7 +262,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -265,7 +282,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": []
     },
     {
@@ -282,7 +299,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": []
     },
     {
@@ -299,7 +316,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": [
         "Anthropic"
       ]
@@ -318,7 +335,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": []
     },
     {
@@ -335,7 +352,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.3,
+      "score": 13.2,
       "companies": [
         "Anthropic"
       ]
@@ -354,7 +371,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.9,
+      "score": 11.8,
       "companies": []
     },
     {
@@ -371,7 +388,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.3,
+      "score": 11.2,
       "companies": []
     }
   ]
