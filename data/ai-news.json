@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T16:51:10.166173+00:00",
+  "updated": "2026-12-25T17:00:23.283572+00:00",
   "count": 26,
   "items": [
     {
@@ -264,7 +264,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -335,7 +335,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": [
         "Anthropic"
       ]
@@ -407,24 +407,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.4,
-      "companies": []
-    },
-    {
-      "title": "Identity Security 2027: Four Predictions and Recommendations",
-      "desc": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
-      "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
-      "date": "2026-12-22T21:30:16+00:00",
-      "source": "Dark Reading",
-      "sources": [
-        {
-          "source": "Dark Reading",
-          "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.8,
+      "score": 12.3,
       "companies": []
     },
     {
@@ -437,6 +420,23 @@
         {
           "source": "TechCrunch",
           "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 10.7,
+      "companies": []
+    },
+    {
+      "title": "Identity Security 2027: Four Predictions and Recommendations",
+      "desc": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
+      "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+      "date": "2026-12-22T21:30:16+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations"
         }
       ],
       "cat": "Industry",
