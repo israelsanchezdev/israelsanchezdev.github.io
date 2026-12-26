@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T10:00:27.374333+00:00",
+  "updated": "2026-12-26T10:30:31.174709+00:00",
   "count": 21,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 54.7,
+      "score": 54.6,
       "companies": []
     },
     {
@@ -37,7 +37,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.4,
+      "score": 49.3,
       "companies": []
     },
     {
@@ -54,8 +54,28 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.3,
+      "score": 45.2,
       "companies": []
+    },
+    {
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "desc": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+      "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "date": "2026-12-26T10:00:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "med",
+      "score": 41.9,
+      "companies": [
+        "Apple",
+        "Google"
+      ]
     },
     {
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -71,7 +91,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 41.1,
+      "score": 41.0,
       "companies": []
     },
     {
@@ -105,7 +125,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.5,
+      "score": 35.4,
       "companies": []
     },
     {
@@ -122,7 +142,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 31.5,
+      "score": 31.4,
       "companies": []
     },
     {
@@ -139,7 +159,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 31.2,
+      "score": 31.1,
       "companies": []
     },
     {
@@ -156,7 +176,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 31.2,
+      "score": 31.1,
       "companies": []
     },
     {
@@ -173,7 +193,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.8,
+      "score": 24.7,
       "companies": []
     },
     {
@@ -190,7 +210,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 22.1,
+      "score": 22.0,
       "companies": [
         "OpenAI"
       ]
@@ -209,7 +229,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -226,7 +246,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": [
         "OpenAI"
       ]
@@ -245,7 +265,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": []
     },
     {
@@ -262,7 +282,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -282,7 +302,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": []
     },
     {
@@ -299,7 +319,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": []
     },
     {
@@ -316,7 +336,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": [
         "Anthropic"
       ]
@@ -352,27 +372,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.5,
+      "score": 11.4,
       "companies": [
         "Anthropic"
       ]
-    },
-    {
-      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-      "desc": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-      "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "date": "2026-12-23T10:30:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.1,
-      "companies": []
     }
   ]
 }
