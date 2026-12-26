@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T22:30:26.223049+00:00",
-  "count": 16,
+  "updated": "2026-12-26T23:00:09.493886+00:00",
+  "count": 15,
   "items": [
     {
       "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 52.6,
+      "score": 52.5,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.2,
+      "score": 43.1,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.9,
+      "score": 39.8,
       "companies": [
         "Apple",
         "Google"
@@ -87,7 +87,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 38.2,
+      "score": 38.1,
       "companies": []
     },
     {
@@ -104,7 +104,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.4,
+      "score": 33.3,
       "companies": []
     },
     {
@@ -138,7 +138,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -155,7 +155,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": [
         "Google"
       ]
@@ -174,7 +174,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": [
         "OpenAI"
       ]
@@ -193,7 +193,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": []
     },
     {
@@ -230,7 +230,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.1,
+      "score": 12.0,
       "companies": []
     },
     {
@@ -247,7 +247,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.1,
+      "score": 12.0,
       "companies": []
     },
     {
@@ -264,27 +264,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.9,
+      "score": 11.8,
       "companies": [
         "Anthropic"
       ]
-    },
-    {
-      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
-      "desc": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
-      "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
-      "date": "2026-12-23T22:51:14+00:00",
-      "source": "Dark Reading",
-      "sources": [
-        {
-          "source": "Dark Reading",
-          "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.1,
-      "companies": []
     }
   ]
 }
