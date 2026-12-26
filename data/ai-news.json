@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T16:30:22.739695+00:00",
-  "count": 22,
+  "updated": "2026-12-26T17:00:27.351277+00:00",
+  "count": 19,
   "items": [
     {
       "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
@@ -16,28 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 53.6,
-      "companies": []
-    },
-    {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "desc": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "date": "2026-12-23T18:12:10+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
-        },
-        {
-          "source": "CyberScoop",
-          "link": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 48.3,
+      "score": 53.5,
       "companies": []
     },
     {
@@ -54,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.2,
+      "score": 44.1,
       "companies": []
     },
     {
@@ -71,27 +50,27 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.9,
+      "score": 40.8,
       "companies": [
         "Apple",
         "Google"
       ]
     },
     {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "desc": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "date": "2026-12-23T16:43:29+00:00",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "desc": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "date": "2026-12-23T18:12:10+00:00",
       "source": "TechCrunch",
       "sources": [
         {
           "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+          "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
         }
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.0,
+      "score": 40.2,
       "companies": []
     },
     {
@@ -108,7 +87,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 39.2,
+      "score": 39.1,
       "companies": []
     },
     {
@@ -125,7 +104,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.4,
+      "score": 34.3,
       "companies": []
     },
     {
@@ -142,41 +121,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 30.4,
-      "companies": []
-    },
-    {
-      "title": "See the data behind our investigation of deaths at the border",
-      "desc": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe",
-      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "date": "2026-12-23T17:00:00+00:00",
-      "source": "MIT Tech Review",
-      "sources": [
-        {
-          "source": "MIT Tech Review",
-          "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "med",
-      "score": 30.1,
-      "companies": []
-    },
-    {
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "desc": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that",
-      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "date": "2026-12-23T17:00:00+00:00",
-      "source": "MIT Tech Review",
-      "sources": [
-        {
-          "source": "MIT Tech Review",
-          "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "med",
-      "score": 30.1,
+      "score": 30.3,
       "companies": []
     },
     {
@@ -210,7 +155,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 21.0,
+      "score": 20.9,
       "companies": [
         "OpenAI"
       ]
@@ -229,7 +174,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.0,
+      "score": 20.9,
       "companies": [
         "Google"
       ]
@@ -248,7 +193,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 20.6,
+      "score": 20.5,
       "companies": []
     },
     {
@@ -265,7 +210,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": [
         "OpenAI"
       ]
@@ -284,7 +229,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": []
     },
     {
@@ -321,7 +266,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": []
     },
     {
@@ -338,7 +283,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": []
     },
     {
@@ -355,7 +300,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": [
         "Anthropic"
       ]
@@ -374,7 +319,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.1,
+      "score": 11.0,
       "companies": []
     },
     {
@@ -391,7 +336,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.4,
+      "score": 10.3,
       "companies": [
         "Anthropic"
       ]
