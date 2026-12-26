@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T10:30:31.174709+00:00",
-  "count": 21,
+  "updated": "2026-12-26T11:00:27.803307+00:00",
+  "count": 22,
   "items": [
     {
       "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 54.6,
+      "score": 54.5,
       "companies": []
     },
     {
@@ -37,7 +37,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.3,
+      "score": 49.2,
       "companies": []
     },
     {
@@ -54,7 +54,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.2,
+      "score": 45.1,
       "companies": []
     },
     {
@@ -71,7 +71,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 41.9,
+      "score": 41.8,
       "companies": [
         "Apple",
         "Google"
@@ -108,7 +108,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 40.2,
+      "score": 40.1,
       "companies": []
     },
     {
@@ -125,7 +125,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.4,
+      "score": 35.3,
       "companies": []
     },
     {
@@ -142,7 +142,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 31.4,
+      "score": 31.3,
       "companies": []
     },
     {
@@ -159,7 +159,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 31.1,
+      "score": 31.0,
       "companies": []
     },
     {
@@ -176,7 +176,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 31.1,
+      "score": 31.0,
       "companies": []
     },
     {
@@ -210,9 +210,28 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 22.0,
+      "score": 21.9,
       "companies": [
         "OpenAI"
+      ]
+    },
+    {
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "desc": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "date": "2026-12-26T10:30:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": [
+        "Google"
       ]
     },
     {
@@ -229,7 +248,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 21.6,
+      "score": 21.5,
       "companies": []
     },
     {
@@ -246,7 +265,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": [
         "OpenAI"
       ]
@@ -265,7 +284,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -302,7 +321,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": []
     },
     {
@@ -319,7 +338,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": []
     },
     {
@@ -336,7 +355,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": [
         "Anthropic"
       ]
@@ -355,7 +374,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.1,
+      "score": 12.0,
       "companies": []
     },
     {
@@ -372,7 +391,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.4,
+      "score": 11.3,
       "companies": [
         "Anthropic"
       ]
