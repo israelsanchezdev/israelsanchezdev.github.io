@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:00:38.923240+00:00",
+  "updated": "2026-12-26T21:30:23.538039+00:00",
   "count": 16,
   "items": [
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.2,
+      "score": 40.1,
       "companies": [
         "Apple",
         "Google"
@@ -70,7 +70,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 38.4,
+      "score": 38.3,
       "companies": []
     },
     {
@@ -87,7 +87,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.7,
+      "score": 33.6,
       "companies": []
     },
     {
@@ -104,7 +104,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.0,
+      "score": 22.9,
       "companies": []
     },
     {
@@ -121,27 +121,8 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": []
-    },
-    {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "desc": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "date": "2026-12-23T22:19:38+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-        }
-      ],
-      "cat": "AI Safety",
-      "sev": "low",
-      "score": 20.2,
-      "companies": [
-        "OpenAI"
-      ]
     },
     {
       "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
@@ -163,6 +144,25 @@
       ]
     },
     {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "desc": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "date": "2026-12-23T22:19:38+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        }
+      ],
+      "cat": "AI Safety",
+      "sev": "low",
+      "score": 20.1,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "desc": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
       "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -176,7 +176,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": [
         "OpenAI"
       ]
@@ -195,7 +195,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.2,
+      "score": 13.1,
       "companies": []
     },
     {
@@ -212,7 +212,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.0,
+      "score": 12.9,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -232,7 +232,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.3,
+      "score": 12.2,
       "companies": []
     },
     {
@@ -249,7 +249,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.3,
+      "score": 12.2,
       "companies": []
     },
     {
@@ -266,7 +266,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.2,
+      "score": 12.1,
       "companies": [
         "Anthropic"
       ]
@@ -285,7 +285,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.3,
+      "score": 10.2,
       "companies": []
     }
   ]
