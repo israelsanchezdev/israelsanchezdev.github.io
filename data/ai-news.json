@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T15:39:55.533460+00:00",
+  "updated": "2026-12-26T16:00:25.893050+00:00",
   "count": 22,
   "items": [
     {
@@ -71,7 +71,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 41.1,
+      "score": 41.0,
       "companies": [
         "Apple",
         "Google"
@@ -91,7 +91,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.2,
+      "score": 40.1,
       "companies": []
     },
     {
@@ -108,7 +108,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 39.3,
+      "score": 39.2,
       "companies": []
     },
     {
@@ -193,7 +193,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.9,
+      "score": 23.8,
       "companies": []
     },
     {
@@ -284,7 +284,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.1,
+      "score": 14.0,
       "companies": []
     },
     {
@@ -301,7 +301,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -355,7 +355,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": [
         "Anthropic"
       ]
@@ -374,7 +374,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.2,
+      "score": 11.1,
       "companies": []
     },
     {
