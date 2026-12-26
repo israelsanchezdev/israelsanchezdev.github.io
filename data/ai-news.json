@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T08:30:25.593208+00:00",
+  "updated": "2026-12-26T09:00:23.271421+00:00",
   "count": 21,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 54.9,
+      "score": 54.8,
       "companies": []
     },
     {
@@ -37,7 +37,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.6,
+      "score": 49.5,
       "companies": []
     },
     {
@@ -54,7 +54,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.5,
+      "score": 45.4,
       "companies": []
     },
     {
@@ -71,7 +71,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 41.4,
+      "score": 41.3,
       "companies": []
     },
     {
@@ -88,7 +88,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 40.5,
+      "score": 40.4,
       "companies": []
     },
     {
@@ -122,7 +122,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 31.7,
+      "score": 31.6,
       "companies": []
     },
     {
@@ -139,7 +139,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 31.4,
+      "score": 31.3,
       "companies": []
     },
     {
@@ -156,7 +156,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 31.4,
+      "score": 31.3,
       "companies": []
     },
     {
@@ -173,7 +173,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 25.1,
+      "score": 25.0,
       "companies": []
     },
     {
@@ -190,7 +190,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 22.3,
+      "score": 22.2,
       "companies": [
         "OpenAI"
       ]
@@ -209,7 +209,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 21.9,
+      "score": 21.8,
       "companies": []
     },
     {
@@ -245,7 +245,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.3,
+      "score": 15.2,
       "companies": []
     },
     {
@@ -262,7 +262,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -282,7 +282,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": []
     },
     {
@@ -299,7 +299,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": []
     },
     {
@@ -335,7 +335,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.4,
+      "score": 12.3,
       "companies": []
     },
     {
@@ -352,7 +352,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.7,
+      "score": 11.6,
       "companies": [
         "Anthropic"
       ]
@@ -371,7 +371,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.3,
+      "score": 10.2,
       "companies": []
     }
   ]
