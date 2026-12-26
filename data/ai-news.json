@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:30:25.768141+00:00",
+  "updated": "2026-12-26T13:00:29.710957+00:00",
   "count": 22,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 54.3,
+      "score": 54.2,
       "companies": []
     },
     {
@@ -54,7 +54,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.9,
+      "score": 44.8,
       "companies": []
     },
     {
@@ -71,7 +71,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 41.6,
+      "score": 41.5,
       "companies": [
         "Apple",
         "Google"
@@ -91,7 +91,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.7,
+      "score": 40.6,
       "companies": []
     },
     {
@@ -108,7 +108,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 39.8,
+      "score": 39.7,
       "companies": []
     },
     {
@@ -125,7 +125,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.1,
+      "score": 35.0,
       "companies": []
     },
     {
@@ -142,7 +142,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 31.1,
+      "score": 31.0,
       "companies": []
     },
     {
@@ -193,27 +193,8 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.4,
+      "score": 24.3,
       "companies": []
-    },
-    {
-      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "desc": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-      "date": "2026-12-26T10:30:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.7,
-      "companies": [
-        "Google"
-      ]
     },
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -232,6 +213,25 @@
       "score": 21.6,
       "companies": [
         "OpenAI"
+      ]
+    },
+    {
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "desc": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "date": "2026-12-26T10:30:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.6,
+      "companies": [
+        "Google"
       ]
     },
     {
@@ -265,7 +265,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.7,
+      "score": 15.6,
       "companies": [
         "OpenAI"
       ]
@@ -284,7 +284,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": []
     },
     {
@@ -301,7 +301,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.4,
+      "score": 14.3,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -355,7 +355,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.6,
+      "score": 13.5,
       "companies": [
         "Anthropic"
       ]
@@ -374,7 +374,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.7,
+      "score": 11.6,
       "companies": []
     },
     {
@@ -391,7 +391,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.1,
+      "score": 11.0,
       "companies": [
         "Anthropic"
       ]
