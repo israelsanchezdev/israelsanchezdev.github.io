@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T19:30:26.957532+00:00",
+  "updated": "2026-12-26T19:42:28.854945+00:00",
   "count": 17,
   "items": [
     {
@@ -70,7 +70,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 38.7,
+      "score": 38.6,
       "companies": []
     },
     {
@@ -125,25 +125,6 @@
       "companies": []
     },
     {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "desc": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "date": "2026-12-23T22:19:38+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-        }
-      ],
-      "cat": "AI Safety",
-      "sev": "low",
-      "score": 20.5,
-      "companies": [
-        "OpenAI"
-      ]
-    },
-    {
       "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
       "desc": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
       "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
@@ -163,6 +144,25 @@
       ]
     },
     {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "desc": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "date": "2026-12-23T22:19:38+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        }
+      ],
+      "cat": "AI Safety",
+      "sev": "low",
+      "score": 20.4,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
       "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
       "desc": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
@@ -176,7 +176,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 20.1,
+      "score": 20.0,
       "companies": []
     },
     {
@@ -249,7 +249,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.6,
+      "score": 12.5,
       "companies": []
     },
     {
@@ -266,7 +266,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.6,
+      "score": 12.5,
       "companies": []
     },
     {
@@ -302,7 +302,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.6,
+      "score": 10.5,
       "companies": []
     }
   ]
