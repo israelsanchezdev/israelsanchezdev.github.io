@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T22:30:25.548410+00:00",
-  "count": 31,
+  "updated": "2026-12-27T23:00:30.091583+00:00",
+  "count": 30,
   "items": [
     {
       "title": "Australian companies grapple with cyber breaches in 2026",
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 52.0,
+      "score": 51.9,
       "companies": []
     },
     {
@@ -152,7 +152,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.1,
+      "score": 41.0,
       "companies": []
     },
     {
@@ -169,7 +169,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 35.9,
+      "score": 35.8,
       "companies": [
         "Apple",
         "Google"
@@ -189,7 +189,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 34.2,
+      "score": 34.1,
       "companies": []
     },
     {
@@ -206,7 +206,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 31.5,
+      "score": 31.4,
       "companies": [
         "Google"
       ]
@@ -463,7 +463,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": []
     },
     {
@@ -480,7 +480,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.0,
+      "score": 19.9,
       "companies": [
         "Anthropic"
       ]
@@ -499,7 +499,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": []
     },
     {
@@ -516,28 +516,9 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": [
         "Google"
-      ]
-    },
-    {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "desc": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "date": "2026-12-24T22:32:42+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.0,
-      "companies": [
-        "OpenAI"
       ]
     }
   ]
