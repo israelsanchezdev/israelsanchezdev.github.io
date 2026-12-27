@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T10:30:31.442215+00:00",
-  "count": 14,
+  "updated": "2026-12-27T11:00:29.170288+00:00",
+  "count": 13,
   "items": [
     {
       "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 50.6,
+      "score": 50.5,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 41.2,
+      "score": 41.1,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 37.9,
+      "score": 37.8,
       "companies": [
         "Apple",
         "Google"
@@ -87,7 +87,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 36.2,
+      "score": 36.1,
       "companies": []
     },
     {
@@ -104,8 +104,27 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 31.4,
+      "score": 31.3,
       "companies": []
+    },
+    {
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "desc": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "date": "2026-12-27T10:30:00+00:00",
+      "source": "Wired",
+      "sources": [
+        {
+          "source": "Wired",
+          "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 21.9,
+      "companies": [
+        "Anthropic"
+      ]
     },
     {
       "title": "Trump’s AI task force tells agencies to address risks with existing laws",
@@ -138,7 +157,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": []
     },
     {
@@ -155,7 +174,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": [
         "Google"
       ]
@@ -174,7 +193,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.0,
+      "score": 11.9,
       "companies": [
         "OpenAI"
       ]
@@ -193,7 +212,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.9,
+      "score": 10.8,
       "companies": []
     },
     {
@@ -215,40 +234,6 @@
         "Anthropic",
         "OpenAI"
       ]
-    },
-    {
-      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "desc": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-      "date": "2026-12-24T11:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.1,
-      "companies": []
-    },
-    {
-      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-      "desc": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-      "date": "2026-12-24T11:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.1,
-      "companies": []
     }
   ]
 }
