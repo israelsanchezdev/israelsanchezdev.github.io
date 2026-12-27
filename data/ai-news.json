@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T02:30:35.534545+00:00",
+  "updated": "2026-12-27T02:32:19.881330+00:00",
   "count": 15,
   "items": [
     {
@@ -138,7 +138,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -193,7 +193,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.3,
+      "score": 12.2,
       "companies": []
     },
     {
