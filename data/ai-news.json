@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T14:30:25.385203+00:00",
-  "count": 13,
+  "updated": "2026-12-27T15:00:25.063454+00:00",
+  "count": 11,
   "items": [
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.2,
+      "score": 49.1,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.5,
+      "score": 40.4,
       "companies": []
     },
     {
@@ -70,7 +70,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 35.5,
+      "score": 35.4,
       "companies": []
     },
     {
@@ -104,7 +104,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.4,
+      "score": 21.3,
       "companies": []
     },
     {
@@ -121,27 +121,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": [
         "Anthropic"
       ]
-    },
-    {
-      "title": "Trump’s AI task force tells agencies to address risks with existing laws",
-      "desc": "The task force identified existing statutes for agencies to leverage in their enforcement actions related to AI systems across the government. The post Trump’s AI task force tells agencies to address risks with existing laws appeared first on CyberScoop .",
-      "link": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
-      "date": "2026-12-24T14:56:44+00:00",
-      "source": "CyberScoop",
-      "sources": [
-        {
-          "source": "CyberScoop",
-          "link": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 20.1,
-      "companies": []
     },
     {
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -157,7 +140,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -174,7 +157,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": [
         "Google"
       ]
@@ -212,28 +195,8 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.3,
+      "score": 10.2,
       "companies": []
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "desc": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "date": "2026-12-24T15:00:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.1,
-      "companies": [
-        "Anthropic",
-        "OpenAI"
-      ]
     }
   ]
 }
