@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T17:30:24.390795+00:00",
+  "updated": "2026-12-27T18:00:27.586155+00:00",
   "count": 10,
   "items": [
     {
@@ -16,24 +16,24 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.7,
+      "score": 48.6,
       "companies": []
     },
     {
-      "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
-      "desc": "The long-awaited document was signed off by Secretary of Defense Pete Hegseth. The post Pentagon unveils new cyber strategy that highlights AI threats and opportunities appeared first on CyberScoop .",
-      "link": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
-      "date": "2026-12-24T17:36:29+00:00",
-      "source": "CyberScoop",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "desc": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "date": "2026-12-27T17:00:00+00:00",
+      "source": "TechCrunch",
       "sources": [
         {
-          "source": "CyberScoop",
-          "link": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/"
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
         }
       ],
       "cat": "AI Security",
-      "sev": "high",
-      "score": 40.0,
+      "sev": "med",
+      "score": 41.8,
       "companies": []
     },
     {
@@ -70,7 +70,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 35.0,
+      "score": 34.9,
       "companies": []
     },
     {
@@ -104,7 +104,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -121,7 +121,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": [
         "Anthropic"
       ]
@@ -140,7 +140,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": []
     },
     {
@@ -157,7 +157,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": [
         "Google"
       ]
