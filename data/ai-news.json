@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T10:30:25.529206+00:00",
+  "updated": "2026-12-28T11:00:26.562053+00:00",
   "count": 31,
   "items": [
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.9,
+      "score": 51.8,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.0,
+      "score": 49.9,
       "companies": []
     },
     {
@@ -169,7 +169,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.1,
+      "score": 39.0,
       "companies": []
     },
     {
@@ -186,7 +186,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 33.9,
+      "score": 33.8,
       "companies": [
         "Apple",
         "Google"
@@ -206,7 +206,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 32.2,
+      "score": 32.1,
       "companies": []
     },
     {
@@ -223,7 +223,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.5,
+      "score": 29.4,
       "companies": [
         "Google"
       ]
@@ -480,7 +480,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -497,7 +497,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": [
         "Anthropic"
       ]
@@ -516,7 +516,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.3,
+      "score": 15.2,
       "companies": []
     },
     {
@@ -533,7 +533,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.0,
+      "score": 13.9,
       "companies": [
         "Google"
       ]
