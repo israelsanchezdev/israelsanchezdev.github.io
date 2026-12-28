@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T22:30:36.991224+00:00",
-  "count": 37,
+  "updated": "2026-12-28T23:00:29.632937+00:00",
+  "count": 38,
   "items": [
     {
       "title": "Australian companies grapple with cyber breaches in 2026",
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.9,
+      "score": 49.8,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.0,
+      "score": 47.9,
       "companies": []
     },
     {
@@ -102,6 +102,23 @@
       "cat": "AI Security",
       "sev": "high",
       "score": 43.8,
+      "companies": []
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "desc": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "date": "2026-12-28T22:30:28+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 41.9,
       "companies": []
     },
     {
@@ -169,7 +186,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.1,
+      "score": 37.0,
       "companies": []
     },
     {
@@ -186,7 +203,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 31.9,
+      "score": 31.8,
       "companies": [
         "Apple",
         "Google"
@@ -206,7 +223,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.1,
+      "score": 31.0,
       "companies": [
         "Google"
       ]
@@ -225,7 +242,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 30.6,
+      "score": 30.5,
       "companies": []
     },
     {
@@ -242,7 +259,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 30.2,
+      "score": 30.1,
       "companies": []
     },
     {
@@ -259,7 +276,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.5,
+      "score": 27.4,
       "companies": [
         "Google"
       ]
@@ -278,7 +295,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": []
     },
     {
@@ -295,7 +312,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -315,7 +332,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.4,
+      "score": 20.3,
       "companies": []
     },
     {
@@ -332,7 +349,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.1,
+      "score": 20.0,
       "companies": []
     },
     {
@@ -587,7 +604,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": []
     },
     {
@@ -604,7 +621,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": [
         "Anthropic"
       ]
@@ -623,7 +640,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.3,
+      "score": 13.2,
       "companies": []
     },
     {
@@ -640,7 +657,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.0,
+      "score": 11.9,
       "companies": [
         "Google"
       ]
