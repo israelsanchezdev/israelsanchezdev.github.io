@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T20:00:28.086396+00:00",
+  "updated": "2026-12-28T20:30:28.338634+00:00",
   "count": 35,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 58.7,
+      "score": 58.6,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.3,
+      "score": 50.2,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Safety",
       "sev": "high",
-      "score": 48.7,
+      "score": 48.6,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.7,
+      "score": 48.6,
       "companies": []
     },
     {
@@ -84,12 +84,12 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.4,
+      "score": 48.3,
       "companies": []
     },
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "desc": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "desc": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
       "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "date": "2026-12-26T21:30:32+00:00",
       "source": "TechCrunch",
@@ -101,7 +101,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.3,
+      "score": 44.2,
       "companies": []
     },
     {
@@ -118,7 +118,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.7,
+      "score": 38.6,
       "companies": []
     },
     {
@@ -135,7 +135,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.7,
+      "score": 38.6,
       "companies": []
     },
     {
@@ -152,7 +152,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.7,
+      "score": 38.6,
       "companies": []
     },
     {
@@ -169,7 +169,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.5,
+      "score": 37.4,
       "companies": []
     },
     {
@@ -186,7 +186,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 32.3,
+      "score": 32.2,
       "companies": [
         "Apple",
         "Google"
@@ -206,7 +206,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.5,
+      "score": 31.4,
       "companies": [
         "Google"
       ]
@@ -225,7 +225,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.0,
+      "score": 30.9,
       "companies": []
     },
     {
@@ -242,7 +242,7 @@
       ],
       "cat": "AI Safety",
       "sev": "med",
-      "score": 30.6,
+      "score": 30.5,
       "companies": []
     },
     {
@@ -259,7 +259,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 27.9,
+      "score": 27.8,
       "companies": [
         "Google"
       ]
@@ -295,7 +295,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": []
     },
     {
@@ -312,7 +312,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -329,7 +329,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -346,7 +346,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -363,7 +363,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -380,7 +380,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -397,7 +397,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -414,7 +414,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -431,7 +431,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -448,7 +448,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -465,7 +465,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -482,7 +482,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -499,7 +499,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -516,7 +516,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -533,7 +533,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -550,7 +550,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.5,
+      "score": 16.4,
       "companies": []
     },
     {
@@ -567,7 +567,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": [
         "Anthropic"
       ]
@@ -603,7 +603,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.4,
+      "score": 12.3,
       "companies": [
         "Google"
       ]
