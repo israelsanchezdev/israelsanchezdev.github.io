@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T17:30:24.273816+00:00",
-  "count": 41,
+  "updated": "2026-12-29T17:56:44.707395+00:00",
+  "count": 43,
   "items": [
     {
       "title": "Australian companies grapple with cyber breaches in 2026",
@@ -16,8 +16,27 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 55.1,
+      "score": 55.0,
       "companies": []
+    },
+    {
+      "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
+      "desc": "Attackers in the holiday heist made off with copies of Gemini 4 Hydrogen and Gemini 4 Carbon, Google said. The post Hackers made off with Google’s AI code, company says in SEC disclosure appeared first on CyberScoop .",
+      "link": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+      "date": "2026-12-29T17:37:06+00:00",
+      "source": "CyberScoop",
+      "sources": [
+        {
+          "source": "CyberScoop",
+          "link": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 51.9,
+      "companies": [
+        "Google"
+      ]
     },
     {
       "title": "The Worst Hacks of 2026",
@@ -67,7 +86,7 @@
       ],
       "cat": "AI Safety",
       "sev": "high",
-      "score": 45.1,
+      "score": 45.0,
       "companies": []
     },
     {
@@ -84,7 +103,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.1,
+      "score": 45.0,
       "companies": []
     },
     {
@@ -101,7 +120,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.8,
+      "score": 44.7,
       "companies": []
     },
     {
@@ -118,7 +137,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.5,
+      "score": 41.4,
       "companies": []
     },
     {
@@ -135,7 +154,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.7,
+      "score": 40.6,
       "companies": []
     },
     {
@@ -169,7 +188,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.1,
+      "score": 35.0,
       "companies": []
     },
     {
@@ -186,7 +205,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.1,
+      "score": 35.0,
       "companies": []
     },
     {
@@ -203,7 +222,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 35.1,
+      "score": 35.0,
       "companies": []
     },
     {
@@ -220,8 +239,27 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.9,
+      "score": 33.8,
       "companies": []
+    },
+    {
+      "title": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
+      "desc": "As cyber and privacy experts questioned the breadth of information being collected on users, Anthropic apologized and said it’s deleting the data. The post Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices appeared first on CyberScoop .",
+      "link": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/",
+      "date": "2026-12-29T17:34:19+00:00",
+      "source": "CyberScoop",
+      "sources": [
+        {
+          "source": "CyberScoop",
+          "link": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 31.9,
+      "companies": [
+        "Anthropic"
+      ]
     },
     {
       "title": "Google is putting crypto-cracking guardrails on Gemini",
@@ -237,7 +275,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.9,
+      "score": 27.8,
       "companies": [
         "Google"
       ]
@@ -256,7 +294,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.4,
+      "score": 27.3,
       "companies": []
     },
     {
@@ -292,7 +330,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": [
         "Nvidia"
       ]
@@ -311,7 +349,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.7,
+      "score": 21.6,
       "companies": []
     },
     {
@@ -328,7 +366,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -345,7 +383,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": []
     },
     {
@@ -362,7 +400,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -379,7 +417,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -399,7 +437,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": []
     },
     {
@@ -416,7 +454,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -433,7 +471,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -450,7 +488,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -467,7 +505,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -484,7 +522,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -501,7 +539,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -518,7 +556,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -535,7 +573,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -552,7 +590,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -569,7 +607,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -586,7 +624,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -603,7 +641,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -620,7 +658,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -637,7 +675,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -654,7 +692,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -671,7 +709,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.9,
+      "score": 12.8,
       "companies": []
     },
     {
@@ -707,7 +745,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.2,
+      "score": 10.1,
       "companies": []
     }
   ]
