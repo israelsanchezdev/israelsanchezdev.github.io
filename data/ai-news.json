@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T19:00:28.927630+00:00",
+  "updated": "2026-12-29T19:30:23.420230+00:00",
   "count": 49,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 58.8,
+      "score": 58.7,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 54.8,
+      "score": 54.7,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.8,
+      "score": 51.7,
       "companies": [
         "Google"
       ]
@@ -69,7 +69,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.5,
+      "score": 50.4,
       "companies": []
     },
     {
@@ -86,7 +86,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.8,
+      "score": 48.7,
       "companies": []
     },
     {
@@ -103,7 +103,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.5,
+      "score": 46.4,
       "companies": []
     },
     {
@@ -120,7 +120,7 @@
       ],
       "cat": "AI Safety",
       "sev": "high",
-      "score": 44.8,
+      "score": 44.7,
       "companies": []
     },
     {
@@ -137,7 +137,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.8,
+      "score": 44.7,
       "companies": []
     },
     {
@@ -188,7 +188,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.4,
+      "score": 40.3,
       "companies": []
     },
     {
@@ -205,7 +205,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.6,
+      "score": 38.5,
       "companies": []
     },
     {
@@ -222,7 +222,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.8,
+      "score": 34.7,
       "companies": []
     },
     {
@@ -239,7 +239,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.8,
+      "score": 34.7,
       "companies": []
     },
     {
@@ -256,7 +256,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 34.8,
+      "score": 34.7,
       "companies": []
     },
     {
@@ -273,7 +273,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.7,
+      "score": 33.6,
       "companies": []
     },
     {
@@ -290,7 +290,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.8,
+      "score": 31.7,
       "companies": [
         "Anthropic"
       ]
@@ -309,7 +309,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.8,
+      "score": 28.7,
       "companies": []
     },
     {
@@ -326,7 +326,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.7,
+      "score": 27.6,
       "companies": [
         "Google"
       ]
@@ -345,7 +345,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.2,
+      "score": 27.1,
       "companies": []
     },
     {
@@ -362,7 +362,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 24.1,
+      "score": 24.0,
       "companies": [
         "Google"
       ]
@@ -381,7 +381,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": [
         "Nvidia"
       ]
@@ -400,7 +400,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.5,
+      "score": 21.4,
       "companies": []
     },
     {
@@ -417,7 +417,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -434,7 +434,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -451,7 +451,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -468,7 +468,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -485,7 +485,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -502,7 +502,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -519,7 +519,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -536,7 +536,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -553,7 +553,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -570,7 +570,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -587,7 +587,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -604,7 +604,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -621,7 +621,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -638,7 +638,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -655,7 +655,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -672,7 +672,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -689,7 +689,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -706,7 +706,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.8,
+      "score": 18.7,
       "companies": []
     },
     {
@@ -723,7 +723,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -740,7 +740,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -760,7 +760,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -777,7 +777,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": []
     },
     {
@@ -794,7 +794,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -811,7 +811,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": []
     },
     {
@@ -828,7 +828,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.7,
+      "score": 12.6,
       "companies": []
     },
     {
@@ -845,7 +845,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.6,
+      "score": 12.5,
       "companies": [
         "Anthropic"
       ]
