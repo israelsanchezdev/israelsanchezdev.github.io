@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-29T18:30:25.473758+00:00",
-  "count": 42,
+  "updated": "2026-12-29T19:00:28.927630+00:00",
+  "count": 49,
   "items": [
+    {
+      "title": "Information about a data breach at our e-commerce platform provider",
+      "desc": "Norce, which provides our e-commerce platform, has had a data breach. An unauthorised party gained access to personal data belonging to some of our customers. We are sorry this has happened and take it very seriously. What happened? Betwe ... (https://incidentdatabase.ai/cite/192",
+      "link": "https://rum21.dixa.help/no/article/ffc583-information-about-a-data-breach-at-our-e-commerce-platform-provider",
+      "date": "2026-12-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://rum21.dixa.help/no/article/ffc583-information-about-a-data-breach-at-our-e-commerce-platform-provider"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "crit",
+      "score": 58.8,
+      "companies": []
+    },
     {
       "title": "Australian companies grapple with cyber breaches in 2026",
       "desc": "December 24 - Australia's Praemium (PPS.AX) said on Thursday a cybersecurity incident had affected a secondary data environment of its wealth management platform Powerwrap, potentially exposing personal information. The breach is the lates ... (https://incidentdatabase.ai/cite/19",
@@ -16,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 54.9,
+      "score": 54.8,
       "companies": []
     },
     {
@@ -33,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 51.9,
+      "score": 51.8,
       "companies": [
         "Google"
       ]
@@ -52,7 +69,24 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.6,
+      "score": 50.5,
+      "companies": []
+    },
+    {
+      "title": "Attack drabbar Teknikmagasinet – uppgifter läckta",
+      "desc": "Hackare har kommit åt uppgifter från Teknikmagasinets kunder, uppger bolaget i ett mejlutskick. Enligt bolaget har deras leverantör Norce drabbats av ett intrång, vilket lett till att uppgifter från teknikjättens kunder läckt. ”En obehöri ... (https://incidentdatabase.ai/cite/192",
+      "link": "https://www.aftonbladet.se/nyheter/a/Rr77qd/aftonbladet-direkt?pinnedEntry=1515877",
+      "date": "2026-12-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.aftonbladet.se/nyheter/a/Rr77qd/aftonbladet-direkt?pinnedEntry=1515877"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 48.8,
       "companies": []
     },
     {
@@ -69,7 +103,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.6,
+      "score": 46.5,
       "companies": []
     },
     {
@@ -86,7 +120,7 @@
       ],
       "cat": "AI Safety",
       "sev": "high",
-      "score": 44.9,
+      "score": 44.8,
       "companies": []
     },
     {
@@ -103,7 +137,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.9,
+      "score": 44.8,
       "companies": []
     },
     {
@@ -120,7 +154,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.6,
+      "score": 44.5,
       "companies": []
     },
     {
@@ -137,7 +171,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.3,
+      "score": 41.2,
       "companies": []
     },
     {
@@ -154,7 +188,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.5,
+      "score": 40.4,
       "companies": []
     },
     {
@@ -171,7 +205,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.7,
+      "score": 38.6,
       "companies": []
     },
     {
@@ -188,7 +222,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.9,
+      "score": 34.8,
       "companies": []
     },
     {
@@ -205,7 +239,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.9,
+      "score": 34.8,
       "companies": []
     },
     {
@@ -222,7 +256,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 34.9,
+      "score": 34.8,
       "companies": []
     },
     {
@@ -260,6 +294,23 @@
       "companies": [
         "Anthropic"
       ]
+    },
+    {
+      "title": "Företaget använde AI – för att stoppa AI-baserad cyberattack",
+      "desc": "Statistik från Integritetsskyddsmyndigheten, IMY, visar hur antalet dataintrång med läckta personuppgifter som följd, inom privat sektor, har gått från i genomsnitt 0,9 incidenter per dag första halvåret – till 19 per dag hittills i decembe ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.svt.se/nyheter/inrikes/foretaget-anvande-ai-for-att-stoppa-ai-baserad-cyberattack",
+      "date": "2026-12-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.svt.se/nyheter/inrikes/foretaget-anvande-ai-for-att-stoppa-ai-baserad-cyberattack"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 28.8,
+      "companies": []
     },
     {
       "title": "Google is putting crypto-cracking guardrails on Gemini",
@@ -311,7 +362,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 24.2,
+      "score": 24.1,
       "companies": [
         "Google"
       ]
@@ -330,7 +381,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.6,
+      "score": 21.5,
       "companies": [
         "Nvidia"
       ]
@@ -387,6 +438,278 @@
       "companies": []
     },
     {
+      "title": "Sneed, Adams Urge Allstate to Protect Policyholders Amid Outage",
+      "desc": "OKLAHOMA CITY – House Insurance Committee Chair Rep. Chris Sneed, R-Fort Gibson, and Vice Chair Rep. Stacy Jo Adams, R-Duncan, are calling on Allstate Insurance to ensure Oklahoma policyholders are not penalized or left without coverage due ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.okhouse.gov/posts/news-20261125_1",
+      "date": "2026-12-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.okhouse.gov/posts/news-20261125_1"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.8,
+      "companies": []
+    },
+    {
+      "title": "Allstate Statement on Customer Service Availability",
+      "desc": "Update – Dec. 1, 2026: Virtually all of Allstate’s customer support services are back up and running. We’re also addressing any outstanding customer service issues from last week’s outages. Nov. 25, 2026: Allstate issued the following st ... (https://incidentdatabase.ai/cite/1921",
+      "link": "https://www.allstatenewsroom.com/news/allstate-statement-on-customer-service-availability/",
+      "date": "2026-12-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.allstatenewsroom.com/news/allstate-statement-on-customer-service-availability/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.8,
+      "companies": []
+    },
+    {
+      "title": "Allstate suffers multiday tech outage ahead of Thanksgiving",
+      "desc": "U.S. insurer Allstate has been experiencing a tech outage since Monday morning, leaving customers nationwide unable to access their accounts, review their policy information, file claims, pay their bills, and more, just ahead of the U.S. Th ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/",
+      "date": "2026-12-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 18.8,
+      "companies": []
+    },
+    {
+      "title": "Allstate says virtually all company systems now working, over a week after tech outage",
+      "desc": "The Allstate insurance company said Tuesday that the mayhem that hit the firm on Nov. 23 has been \"virtually\" fixed. An updated statement posted Tuesday on the company website said: \"Virtually all of Allstate’s customer support services ar ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://www.wgcu.org/science-tech/2026-12-01/allstate-says-virtually-all-company-systems-working-over-a-week-after-tech-outage",
+      "date": "2026-12-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.wgcu.org/science-tech/2026-12-01/allstate-says-virtually-all-company-systems-working-over-a-week-after-tech-outage"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.8,
+      "companies": []
+    },
+    {
+      "title": "Allstate to pay agents up to $15,000 each after week-long outage",
+      "desc": "Allstate will pay its agents a total of $10 million for business they lost during a technology outage that began November 23 and lasted more than a week. For much of Thanksgiving week, the outage stopped agents from writing new policies. I ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://www.insurancebusinessmag.com/us/news/breaking-news/allstate-to-pay-agents-up-to-15000-each-after-weeklong-outage-600191.aspx",
+      "date": "2026-12-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.insurancebusinessmag.com/us/news/breaking-news/allstate-to-pay-agents-up-to-15000-each-after-weeklong-outage-600191.aspx"
+        }
+      ],
+      "cat": "AI Policy",
+      "sev": "info",
+      "score": 18.8,
+      "companies": []
+    },
+    {
+      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+      "desc": "Allstate’s lengthy tech outage, which disrupted the insurance giant’s operations for more than a week, was the result of a deliberate decision to shut down its systems, CEO Tom Wilson told agency owners during an internal company event, a v ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "date": "2026-12-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.8,
+      "companies": []
+    },
+    {
+      "title": "Allstate’s website is down again, while agents complain of continued outages",
+      "desc": "At the beginning of this month, Allstate said its lengthy tech outage was essentially over, as “virtually” all its systems were back online. But Allstate agents tell TechCrunch that’s not the case at all — not only have some of their system ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+      "date": "2026-12-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.8,
+      "companies": []
+    },
+    {
+      "title": "The Allstate Corporation Form 8-K, December 15, 2026",
+      "desc": "Section 8 - Other Events Item 8.01. Other Events. Beginning November 18, 2026, The Allstate Corporation (the “Company” or “Allstate”) identified periods of suspicious activity in its technology environment, which the Company now believes ... (https://incidentdatabase.ai/cite/1921",
+      "link": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
+      "date": "2026-12-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.8,
+      "companies": []
+    },
+    {
+      "title": "Protecting Allstate's Customers",
+      "desc": "To our customers, Artificial intelligence advances are here and offer both benefits and risks to our daily lives. Allstate has the technology expertise to protect and deliver value to our customers in this new world. Over the last several ... (https://incidentdatabase.ai/cite/192",
+      "link": "https://www.allstate.com/serviceupdate",
+      "date": "2026-12-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.allstate.com/serviceupdate"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.8,
+      "companies": []
+    },
+    {
+      "title": "Consumer Alert: Allstate Insurance Co. Service Interruptions and Claims Assistance",
+      "desc": "DOVER, Del. (December 17, 2026)–The Delaware Department of Insurance is aware of significant service interruptions affecting Allstate Insurance and is closely monitoring the situation given the impact these disruptions may have on Delaware ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://news.delaware.gov/2026/12/17/consumer-alert-allstate-insurance-co-service-interruptions-and-claims-assistance/",
+      "date": "2026-12-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://news.delaware.gov/2026/12/17/consumer-alert-allstate-insurance-co-service-interruptions-and-claims-assistance/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.8,
+      "companies": []
+    },
+    {
+      "title": "E-handelsplattform drabbad av dataintrång – vd:n bekräftar",
+      "desc": "I ett kundmejl som Ehandel.se tagit del av skriver Norce att en extern aktör tog sig in i Norce Commerce med giltiga inloggningsuppgifter som läckt utanför bolaget. Intrånget berör både Norce Commerce och Norce Checkout. På frågan om hur m ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://www.ehandel.se/dataintrang-hos-norce-ett-30-tal-e-handlare-berors",
+      "date": "2026-12-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.ehandel.se/dataintrang-hos-norce-ett-30-tal-e-handlare-berors"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.8,
+      "companies": []
+    },
+    {
+      "title": "Okej, det här är anledningen till att jag valde att berätta öppet för Breakit och Emil om intrånget hos Norce förra veckan.",
+      "desc": "Okej, det här är anledningen till att jag valde att berätta öppet för Breakit och Emil om intrånget hos Norce förra veckan. Inte för att det är roligt, för det är det verkligen inte. Men jag tror att fler behöver höra hur det faktiskt går t ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://se.linkedin.com/posts/fredriklindros_okej-det-h%C3%A4r-%C3%A4r-anledningen-till-att-jag-activity-7541427404926287872-Bm0F",
+      "date": "2026-12-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://se.linkedin.com/posts/fredriklindros_okej-det-h%C3%A4r-%C3%A4r-anledningen-till-att-jag-activity-7541427404926287872-Bm0F"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.8,
+      "companies": []
+    },
+    {
+      "title": "Sentencia 2408/2026 de 26 de mayo de 2026, recurso de suplicación 5472/2025",
+      "desc": "ANTECEDENTES DE HECHO PRIMERO: D/Dª MUTUA UNIVERSAL - MUGENAT presentó demanda contra Fausto, IMASA INGENIERIA Y PROYECTOS S A , INSTITUTO NACIONAL DE LA SEGURIDAD SOCIAL , TESORERIA GENERAL DE LA SEGURIDAD SOCIAL , RESONAC GRAPHITE SPAIN ... (https://incidentdatabase.ai/cite/192",
+      "link": "https://websitedc.s3.amazonaws.com/documents/RSU_5472-25_anonimizada.pdf",
+      "date": "2026-12-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://websitedc.s3.amazonaws.com/documents/RSU_5472-25_anonimizada.pdf"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.8,
+      "companies": []
+    },
+    {
+      "title": "El TSXG abre una pieza por \"mala fe procesal\" contra un abogado por el uso sin verificar de IA en un recurso",
+      "desc": "La Sala de lo Social del Tribunal Superior de Xustiza de Galicia (TSXG) ha acordado formar una pieza separada \"por mala fe procesal\", a fin depurar las responsabilidades en que haya podido incurrir un abogado firmante de un recurso con reit ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.europapress.es/galicia/noticia-tsxg-abre-pieza-mala-fe-procesal-contra-abogado-uso-verificar-ia-recurso-20260604160522.html",
+      "date": "2026-12-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.europapress.es/galicia/noticia-tsxg-abre-pieza-mala-fe-procesal-contra-abogado-uso-verificar-ia-recurso-20260604160522.html"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.8,
+      "companies": []
+    },
+    {
+      "title": "Auto 61/2026 de 7 de julio de 2026, pieza separada del recurso 5472/2025",
+      "desc": "Vistas las actuaciones seguidas en la pieza separada dimanante del Recurso de Suplicación núm. 5472/2025, en relación con la eventual imposición de multa al Letrado D. XXX, ha sido Magistrado Ponente D. Luis Fernando de Castro Mejuto, se di ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://zytk3mcoaiv9yvqy.public.blob.vercel-storage.com/cl-uploads/wp-content/uploads/2026/07/Vea-sentencia-Tribunal-Superior-de-Xustiza-de-Galicia-OTjpuLAicSc0kAjDGkfeDqYOjahaxF.pdf",
+      "date": "2026-12-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://zytk3mcoaiv9yvqy.public.blob.vercel-storage.com/cl-uploads/wp-content/uploads/2026/07/Vea-sentencia-Tribunal-Superior-de-Xustiza-de-Galicia-OTjpuLAicSc0kAjDGkfeDqYOjahaxF.pdf"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.8,
+      "companies": []
+    },
+    {
+      "title": "El TSXG fija el primer estándar judicial sobre el uso de la IA por los abogados",
+      "desc": "El Tribunal Superior de Justicia de Galicia (TSXG) fija un estándar de diligencia para la abogacía en cuanto al uso de la Inteligencia Artificial en ejercicio de la profesión. La IA puede asistir al abogado, pero nunca sustituir su juicio ... (https://incidentdatabase.ai/cite/192",
+      "link": "https://confilegal.com/20260721-el-tsxg-fija-el-primer-estandar-judicial-sobre-el-uso-de-la-ia-por-los-abogados/",
+      "date": "2026-12-28T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://confilegal.com/20260721-el-tsxg-fija-el-primer-estandar-judicial-sobre-el-uso-de-la-ia-por-los-abogados/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 18.8,
+      "companies": []
+    },
+    {
       "title": "Can a word-guessing game keep AI under control?",
       "desc": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
       "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
@@ -400,7 +723,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -437,7 +760,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": []
     },
     {
@@ -471,7 +794,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -488,211 +811,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.9,
-      "companies": []
-    },
-    {
-      "title": "Bescheid 2026-0.396.500",
-      "desc": "\\[Anmerkung Bearbeiter/in: Namen und Firmen, Rechtsformen und Produktbezeichnungen, Adressen (inkl. URLs, IP- und E-Mail-Adressen), Aktenzahlen (und dergleichen), statistische Angaben etc., sowie deren Initialen und Abkürzungen können aus P ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://ris.bka.gv.at/Dokumente/Dsk/DSBT_20260722_2026_0_396_500_00/DSBT_20260722_2026_0_396_500_00.html",
-      "date": "2026-12-27T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://ris.bka.gv.at/Dokumente/Dsk/DSBT_20260722_2026_0_396_500_00/DSBT_20260722_2026_0_396_500_00.html"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.9,
-      "companies": []
-    },
-    {
-      "title": "Keine Rechtsgrundlage, kein Problem? Polizei kämpft um ihre Gesichtserkennung",
-      "desc": "Im März 2023 fotografierte die Polizei bei einer Klimademo in Wien einen Teilnehmer und ließ das Bild automatisiert durch ihre Gesichtsdatenbank mit mehr als einer halben Million Gesichtern laufen. Wir haben dagegen Beschwerde eingebracht, ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://epicenter.works/content/keine-rechtsgrundlage-kein-problem-polizei-kaempft-um-ihre-gesichtserkennung",
-      "date": "2026-12-27T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://epicenter.works/content/keine-rechtsgrundlage-kein-problem-polizei-kaempft-um-ihre-gesichtserkennung"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.9,
-      "companies": []
-    },
-    {
-      "title": "Kritik an Gesichtserkennung bei Demos",
-      "desc": "Rund 140 Personen wurden rund um die Demonstration gegen die Gaskonferenz von 27. bis 29. März 2023 in Wien festgenommen. Die Protestierenden warfen der Polizei vor, besonders rigoros vorgegangen zu sein, es sei bei dem Einsatz zu überschie ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://wien.orf.at/stories/3310896/",
-      "date": "2026-12-27T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://wien.orf.at/stories/3310896/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.9,
-      "companies": []
-    },
-    {
-      "title": "DSB erklärt Einsatz von Gesichtserkennung durch Polizei für rechtswidrig",
-      "desc": "Update: Die LPD Wien hat Bescheidbeschwerde eingelegt und die Thematik vor Gericht geholt. Wir waren bei der öffentlichen Verhandlung und warten jetzt aufs Urteil. Mehr dazu hier. Im März 2023 nahm ein Mann an einer Klimademo in Wien teil. ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://epicenter.works/content/dsb-erklaert-einsatz-von-gesichtserkennung-durch-polizei-fuer-rechtswidrig",
-      "date": "2026-12-27T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://epicenter.works/content/dsb-erklaert-einsatz-von-gesichtserkennung-durch-polizei-fuer-rechtswidrig"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.9,
-      "companies": []
-    },
-    {
-      "title": "Experts of the Human Rights Committee Praise Austria’s Efforts to Identify Victims of Trafficking, Raise Questions on Dealing with Extreme Heat and the High Proportion of Women in Part-Time Work",
-      "desc": "The Human Rights Committee today concluded its consideration of the sixth periodic report of Austria on how the State implements the provisions of the International Covenant on Civil and Political Rights. Committee Experts praised Austria’s ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/10/experts-human-rights-committee-praise-austrias-efforts-identify",
-      "date": "2026-12-27T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/10/experts-human-rights-committee-praise-austrias-efforts-identify"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.9,
-      "companies": []
-    },
-    {
-      "title": "Kampf um Entschädigung nach Fehler der Gesichtserkennung",
-      "desc": "Seit vier Jahren setzt die heimische Polizei zur Aufklärung von Verbrechen auch die digitale Gesichtserkennung ein. Das Bundeskriminalamt, die Landeskriminalämter und der Verfassungsschutz dürfen Bilder, die zum Beispiel von Überwachungskam ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.derstandard.at/story/3000000215580/kampf-um-entschaedigung-nach-fehler-der-gesichtserkennung",
-      "date": "2026-12-27T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.derstandard.at/story/3000000215580/kampf-um-entschaedigung-nach-fehler-der-gesichtserkennung"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.9,
-      "companies": []
-    },
-    {
-      "title": "KI-Fehler: Das Tagebuch aus dem Horror-Knast",
-      "desc": "David P.s Drama sorgt für Aufregung. Wie am Sonntag von der „Krone“ in einer ausführlichen Reportage berichtet, war der junge Wiener im Frühjahr 2023 von einem polizeilichen KI-Gesichtsfelderkennungsprogramm fälschlicherweise als der gesuch ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.krone.at/3235486",
-      "date": "2026-12-27T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.krone.at/3235486"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.9,
-      "companies": []
-    },
-    {
-      "title": "Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (17798/J)",
-      "desc": "Am 4.2.2023 wurde in der Krone ein Bericht veröffentlicht, in welchem geschildert wird, dass sich ein unbeteiligter Bürger aufgrund fehlerhafter Gesichtserkennungssoftware plötzlich im Gefängnis wiederfindet. Die Geschichte beginnt am 23.05 ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.parlament.gv.at/dokument/XXVII/J/17798/fnameorig_1609765.html",
-      "date": "2026-12-27T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.parlament.gv.at/dokument/XXVII/J/17798/fnameorig_1609765.html"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.9,
-      "companies": []
-    },
-    {
-      "title": "Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (17229/AB)",
-      "desc": "Der Abgeordnete zum Nationalrat Dr. Nikolaus Scherak, MA, Kolleginnen und Kollegen haben am 9. Februar 2024 unter der Nr. 17797/J an mich eine schriftliche parlamentarische Anfrage betreffend „Falsche Beschuldigung aufgrund fehlerhafter Ges ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.parlament.gv.at/dokument/XXVII/AB/17229/imfname_1621805.pdf",
-      "date": "2026-12-27T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.parlament.gv.at/dokument/XXVII/AB/17229/imfname_1621805.pdf"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.9,
-      "companies": []
-    },
-    {
-      "title": "Wenn eine KI unsere Gesichter scannt",
-      "desc": "An der ungarisch-serbischen Grenze wird David P. im Oktober 2023 festgenommen. Gegen ihn liegt ein internationaler Haftbefehl vor, ausgestellt von der Staatsanwaltschaft Graz. Das Video einer Supermarktüberwachungskamera belastete ihn. Der ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://oe1.orf.at/programm/20250919/807463/Wenn-eine-KI-unsere-Gesichter-scannt",
-      "date": "2026-12-27T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://oe1.orf.at/programm/20250919/807463/Wenn-eine-KI-unsere-Gesichter-scannt"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.9,
-      "companies": []
-    },
-    {
-      "title": "El TSJ de Canarias multa a un abogado por citar hasta 48 sentencias falsas sugeridas por IA",
-      "desc": "La Sala de lo Penal del Tribunal Superior de Justicia de Canarias (TSJC) ha impuesto una multa de 420 euros a un abogado como autor de una actuación contraria al deber de veracidad y a las reglas de la buena fe con abuso del servicio públic ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Canarias/Oficina-de-Comunicacion/Notas-de-prensa/El-TSJ-de-Canarias-multa-a-un-abogado-por-citar-hasta-48-sentencias-falsas-sugeridas-por-IA",
-      "date": "2026-12-27T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Canarias/Oficina-de-Comunicacion/Notas-de-prensa/El-TSJ-de-Canarias-multa-a-un-abogado-por-citar-hasta-48-sentencias-falsas-sugeridas-por-IA"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.9,
-      "companies": []
-    },
-    {
-      "title": "Sentencia Penal 126/2025 Tribunal Superior de Justicia de Canarias . Sala de lo Civil y Penal, Rec. 140/2025 de 20 de diciembre del 2025",
-      "desc": "Encabezamiento Visto el recurso de apelación n.º 0000140/2025 de esta Sala, correspondiente al procedimiento sumario ordinario 0000885/2022 del Juzgado de Instrucción n.º 2 de Santa Cruz de Tenerife, en el que por la Sección Segunda de la ... (https://incidentdatabase.ai/cite/192",
-      "link": "https://www.iberley.es/jurisprudencia/sentencia-penal-tribunal-superior-justicia-sala-lo-civil-y-penal-20-12-25-840738701",
-      "date": "2026-12-27T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.iberley.es/jurisprudencia/sentencia-penal-tribunal-superior-justicia-sala-lo-civil-y-penal-20-12-25-840738701"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.9,
+      "score": 14.8,
       "companies": []
     },
     {
@@ -726,7 +845,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.7,
+      "score": 12.6,
       "companies": [
         "Anthropic"
       ]
