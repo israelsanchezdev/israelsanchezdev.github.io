@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T10:00:29.072753+00:00",
-  "count": 44,
+  "updated": "2026-12-30T10:30:20.685141+00:00",
+  "count": 43,
   "items": [
     {
       "title": "Information about a data breach at our e-commerce platform provider",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 56.3,
+      "score": 56.2,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.3,
+      "score": 49.2,
       "companies": [
         "Google"
       ]
@@ -52,7 +52,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.0,
+      "score": 47.9,
       "companies": []
     },
     {
@@ -69,7 +69,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.3,
+      "score": 46.2,
       "companies": []
     },
     {
@@ -86,7 +86,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.0,
+      "score": 43.9,
       "companies": []
     },
     {
@@ -137,7 +137,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.1,
+      "score": 36.0,
       "companies": []
     },
     {
@@ -154,7 +154,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 31.2,
+      "score": 31.1,
       "companies": []
     },
     {
@@ -171,7 +171,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 30.2,
+      "score": 30.1,
       "companies": []
     },
     {
@@ -188,7 +188,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.3,
+      "score": 29.2,
       "companies": [
         "Anthropic"
       ]
@@ -207,7 +207,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 26.3,
+      "score": 26.2,
       "companies": []
     },
     {
@@ -224,7 +224,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 25.2,
+      "score": 25.1,
       "companies": [
         "Google"
       ]
@@ -243,7 +243,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.7,
+      "score": 24.6,
       "companies": []
     },
     {
@@ -260,7 +260,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 21.6,
+      "score": 21.5,
       "companies": [
         "Google"
       ]
@@ -279,7 +279,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -315,7 +315,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.7,
+      "score": 19.6,
       "companies": []
     },
     {
@@ -332,7 +332,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": [
         "Nvidia"
       ]
@@ -351,7 +351,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.0,
+      "score": 18.9,
       "companies": []
     },
     {
@@ -368,7 +368,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": []
     },
     {
@@ -385,7 +385,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.2,
+      "score": 18.1,
       "companies": []
     },
     {
@@ -402,7 +402,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -419,7 +419,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -436,7 +436,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -453,7 +453,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -470,7 +470,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -487,7 +487,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -504,7 +504,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -521,7 +521,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -538,7 +538,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -555,7 +555,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -572,7 +572,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -589,7 +589,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -606,7 +606,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -623,7 +623,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -640,7 +640,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -657,7 +657,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -674,7 +674,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -691,7 +691,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -711,7 +711,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.5,
+      "score": 14.4,
       "companies": []
     },
     {
@@ -728,7 +728,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": []
     },
     {
@@ -745,27 +745,8 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.2,
-      "companies": []
-    },
-    {
-      "title": "It’s Official. I’m a Widget Guy Now",
-      "desc": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
-      "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "date": "2026-12-27T10:30:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
       "score": 10.1,
-      "companies": [
-        "Anthropic"
-      ]
+      "companies": []
     }
   ]
 }
