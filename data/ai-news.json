@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T18:28:31.488705+00:00",
+  "updated": "2026-12-30T18:30:27.839005+00:00",
   "count": 45,
   "items": [
     {
@@ -154,7 +154,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 30.8,
+      "score": 30.7,
       "companies": []
     },
     {
@@ -241,7 +241,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.8,
+      "score": 23.7,
       "companies": [
         "Google"
       ]
@@ -260,7 +260,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.3,
+      "score": 23.2,
       "companies": []
     },
     {
@@ -296,7 +296,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.8,
+      "score": 20.7,
       "companies": []
     },
     {
@@ -332,7 +332,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.3,
+      "score": 19.2,
       "companies": []
     },
     {
@@ -421,7 +421,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -438,7 +438,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": []
     },
     {
@@ -781,7 +781,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.8,
+      "score": 12.7,
       "companies": []
     }
   ]
