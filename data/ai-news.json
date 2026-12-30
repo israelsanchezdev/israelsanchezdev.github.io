@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T22:00:27.232573+00:00",
-  "count": 44,
+  "updated": "2026-12-30T22:30:26.156785+00:00",
+  "count": 43,
   "items": [
     {
       "title": "Information about a data breach at our e-commerce platform provider",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "crit",
-      "score": 54.3,
+      "score": 54.2,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.3,
+      "score": 47.2,
       "companies": [
         "Google"
       ]
@@ -52,7 +52,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.0,
+      "score": 45.9,
       "companies": []
     },
     {
@@ -69,7 +69,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.3,
+      "score": 44.2,
       "companies": []
     },
     {
@@ -86,24 +86,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 42.0,
-      "companies": []
-    },
-    {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "desc": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "date": "2026-12-27T22:15:00+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 40.0,
+      "score": 41.9,
       "companies": []
     },
     {
@@ -137,7 +120,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.1,
+      "score": 34.0,
       "companies": []
     },
     {
@@ -154,7 +137,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 30.2,
+      "score": 30.1,
       "companies": []
     },
     {
@@ -171,7 +154,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.2,
+      "score": 28.1,
       "companies": []
     },
     {
@@ -188,7 +171,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.3,
+      "score": 27.2,
       "companies": [
         "Anthropic"
       ]
@@ -207,7 +190,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.3,
+      "score": 24.2,
       "companies": []
     },
     {
@@ -224,7 +207,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 24.0,
+      "score": 23.9,
       "companies": []
     },
     {
@@ -241,7 +224,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.2,
+      "score": 23.1,
       "companies": [
         "Google"
       ]
@@ -260,7 +243,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 22.7,
+      "score": 22.6,
       "companies": []
     },
     {
@@ -277,7 +260,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.9,
+      "score": 20.8,
       "companies": [
         "Google"
       ]
@@ -296,7 +279,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.2,
+      "score": 20.1,
       "companies": []
     },
     {
@@ -313,7 +296,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": []
     },
     {
@@ -349,7 +332,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": []
     },
     {
@@ -366,7 +349,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": [
         "Nvidia"
       ]
@@ -385,7 +368,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -402,7 +385,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": []
     },
     {
@@ -419,7 +402,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.2,
+      "score": 16.1,
       "companies": []
     },
     {
@@ -436,7 +419,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -453,7 +436,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -470,7 +453,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -487,7 +470,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -504,7 +487,7 @@
       ],
       "cat": "AI Policy",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -521,7 +504,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -538,7 +521,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -555,7 +538,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -572,7 +555,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -589,7 +572,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -606,7 +589,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -623,7 +606,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -640,7 +623,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -657,7 +640,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -674,7 +657,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -691,7 +674,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.3,
+      "score": 14.2,
       "companies": []
     },
     {
@@ -708,7 +691,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": []
     },
     {
@@ -725,7 +708,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -745,7 +728,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.5,
+      "score": 12.4,
       "companies": []
     },
     {
@@ -762,7 +745,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.2,
+      "score": 12.1,
       "companies": []
     }
   ]
