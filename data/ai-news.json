@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T06:30:22.237104+00:00",
-  "count": 24,
+  "updated": "2026-12-31T07:00:26.934155+00:00",
+  "count": 23,
   "items": [
     {
       "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.9,
+      "score": 45.8,
       "companies": [
         "Google"
       ]
@@ -35,7 +35,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.6,
+      "score": 44.5,
       "companies": []
     },
     {
@@ -52,7 +52,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.6,
+      "score": 40.5,
       "companies": []
     },
     {
@@ -69,7 +69,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.3,
+      "score": 35.2,
       "companies": []
     },
     {
@@ -86,7 +86,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 32.7,
+      "score": 32.6,
       "companies": []
     },
     {
@@ -120,7 +120,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 26.8,
+      "score": 26.7,
       "companies": []
     },
     {
@@ -141,23 +141,6 @@
       "companies": [
         "Anthropic"
       ]
-    },
-    {
-      "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
-      "desc": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J! At first, when I sat down to write this, it was going to be a harsh rant on physical security and human behavior, staring at the copious volumes of books I overpaid for, on my shelves and seeing how long I",
-      "link": "https://isc.sans.edu/diary/rss/33662",
-      "date": "2026-12-30T15:45:03+00:00",
-      "source": "SANS ISC",
-      "sources": [
-        {
-          "source": "SANS ISC",
-          "link": "https://isc.sans.edu/diary/rss/33662"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 22.5,
-      "companies": []
     },
     {
       "title": "Google is putting crypto-cracking guardrails on Gemini",
@@ -209,7 +192,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": [
         "Google"
       ]
@@ -262,7 +245,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": [
         "Meta"
       ]
@@ -281,7 +264,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.3,
+      "score": 16.2,
       "companies": []
     },
     {
@@ -298,7 +281,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.6,
+      "score": 15.5,
       "companies": [
         "Nvidia"
       ]
@@ -368,7 +351,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.5,
+      "score": 12.4,
       "companies": []
     },
     {
@@ -405,7 +388,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.1,
+      "score": 11.0,
       "companies": []
     },
     {
