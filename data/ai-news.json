@@ -1,24 +1,7 @@
 {
-  "updated": "2026-12-30T23:30:24.501424+00:00",
-  "count": 43,
+  "updated": "2026-12-31T00:00:26.006861+00:00",
+  "count": 24,
   "items": [
-    {
-      "title": "Information about a data breach at our e-commerce platform provider",
-      "desc": "Norce, which provides our e-commerce platform, has had a data breach. An unauthorised party gained access to personal data belonging to some of our customers. We are sorry this has happened and take it very seriously. What happened? Betwe ... (https://incidentdatabase.ai/cite/192",
-      "link": "https://rum21.dixa.help/no/article/ffc583-information-about-a-data-breach-at-our-e-commerce-platform-provider",
-      "date": "2026-12-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://rum21.dixa.help/no/article/ffc583-information-about-a-data-breach-at-our-e-commerce-platform-provider"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "crit",
-      "score": 54.1,
-      "companies": []
-    },
     {
       "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
       "desc": "Attackers in the holiday heist made off with copies of Gemini 4 Hydrogen and Gemini 4 Carbon, Google said. The post Hackers made off with Google’s AI code, company says in SEC disclosure appeared first on CyberScoop .",
@@ -33,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 47.0,
+      "score": 46.9,
       "companies": [
         "Google"
       ]
@@ -53,23 +36,6 @@
       "cat": "AI Security",
       "sev": "high",
       "score": 45.7,
-      "companies": []
-    },
-    {
-      "title": "Attack drabbar Teknikmagasinet – uppgifter läckta",
-      "desc": "Hackare har kommit åt uppgifter från Teknikmagasinets kunder, uppger bolaget i ett mejlutskick. Enligt bolaget har deras leverantör Norce drabbats av ett intrång, vilket lett till att uppgifter från teknikjättens kunder läckt. ”En obehöri ... (https://incidentdatabase.ai/cite/192",
-      "link": "https://www.aftonbladet.se/nyheter/a/Rr77qd/aftonbladet-direkt?pinnedEntry=1515877",
-      "date": "2026-12-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.aftonbladet.se/nyheter/a/Rr77qd/aftonbladet-direkt?pinnedEntry=1515877"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 44.1,
       "companies": []
     },
     {
@@ -103,7 +69,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.5,
+      "score": 36.4,
       "companies": []
     },
     {
@@ -137,7 +103,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.9,
+      "score": 29.8,
       "companies": []
     },
     {
@@ -154,7 +120,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.0,
+      "score": 27.9,
       "companies": []
     },
     {
@@ -171,27 +137,10 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.0,
+      "score": 26.9,
       "companies": [
         "Anthropic"
       ]
-    },
-    {
-      "title": "Företaget använde AI – för att stoppa AI-baserad cyberattack",
-      "desc": "Statistik från Integritetsskyddsmyndigheten, IMY, visar hur antalet dataintrång med läckta personuppgifter som följd, inom privat sektor, har gått från i genomsnitt 0,9 incidenter per dag första halvåret – till 19 per dag hittills i decembe ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.svt.se/nyheter/inrikes/foretaget-anvande-ai-for-att-stoppa-ai-baserad-cyberattack",
-      "date": "2026-12-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.svt.se/nyheter/inrikes/foretaget-anvande-ai-for-att-stoppa-ai-baserad-cyberattack"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 24.1,
-      "companies": []
     },
     {
       "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
@@ -207,7 +156,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 23.7,
+      "score": 23.6,
       "companies": []
     },
     {
@@ -224,7 +173,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 22.9,
+      "score": 22.8,
       "companies": [
         "Google"
       ]
@@ -243,7 +192,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 22.4,
+      "score": 22.3,
       "companies": []
     },
     {
@@ -260,7 +209,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": [
         "Google"
       ]
@@ -279,7 +228,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.9,
+      "score": 19.8,
       "companies": []
     },
     {
@@ -296,7 +245,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.4,
+      "score": 18.3,
       "companies": []
     },
     {
@@ -313,7 +262,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": [
         "Meta"
       ]
@@ -332,7 +281,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": []
     },
     {
@@ -349,7 +298,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.8,
+      "score": 16.7,
       "companies": [
         "Nvidia"
       ]
@@ -368,7 +317,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": []
     },
     {
@@ -385,7 +334,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -402,279 +351,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
-      "companies": []
-    },
-    {
-      "title": "Sneed, Adams Urge Allstate to Protect Policyholders Amid Outage",
-      "desc": "OKLAHOMA CITY – House Insurance Committee Chair Rep. Chris Sneed, R-Fort Gibson, and Vice Chair Rep. Stacy Jo Adams, R-Duncan, are calling on Allstate Insurance to ensure Oklahoma policyholders are not penalized or left without coverage due ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.okhouse.gov/posts/news-20261125_1",
-      "date": "2026-12-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.okhouse.gov/posts/news-20261125_1"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Allstate Statement on Customer Service Availability",
-      "desc": "Update – Dec. 1, 2026: Virtually all of Allstate’s customer support services are back up and running. We’re also addressing any outstanding customer service issues from last week’s outages. Nov. 25, 2026: Allstate issued the following st ... (https://incidentdatabase.ai/cite/1921",
-      "link": "https://www.allstatenewsroom.com/news/allstate-statement-on-customer-service-availability/",
-      "date": "2026-12-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.allstatenewsroom.com/news/allstate-statement-on-customer-service-availability/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Allstate suffers multiday tech outage ahead of Thanksgiving",
-      "desc": "U.S. insurer Allstate has been experiencing a tech outage since Monday morning, leaving customers nationwide unable to access their accounts, review their policy information, file claims, pay their bills, and more, just ahead of the U.S. Th ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/",
-      "date": "2026-12-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Allstate says virtually all company systems now working, over a week after tech outage",
-      "desc": "The Allstate insurance company said Tuesday that the mayhem that hit the firm on Nov. 23 has been \"virtually\" fixed. An updated statement posted Tuesday on the company website said: \"Virtually all of Allstate’s customer support services ar ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://www.wgcu.org/science-tech/2026-12-01/allstate-says-virtually-all-company-systems-working-over-a-week-after-tech-outage",
-      "date": "2026-12-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.wgcu.org/science-tech/2026-12-01/allstate-says-virtually-all-company-systems-working-over-a-week-after-tech-outage"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Allstate to pay agents up to $15,000 each after week-long outage",
-      "desc": "Allstate will pay its agents a total of $10 million for business they lost during a technology outage that began November 23 and lasted more than a week. For much of Thanksgiving week, the outage stopped agents from writing new policies. I ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://www.insurancebusinessmag.com/us/news/breaking-news/allstate-to-pay-agents-up-to-15000-each-after-weeklong-outage-600191.aspx",
-      "date": "2026-12-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.insurancebusinessmag.com/us/news/breaking-news/allstate-to-pay-agents-up-to-15000-each-after-weeklong-outage-600191.aspx"
-        }
-      ],
-      "cat": "AI Policy",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
-      "desc": "Allstate’s lengthy tech outage, which disrupted the insurance giant’s operations for more than a week, was the result of a deliberate decision to shut down its systems, CEO Tom Wilson told agency owners during an internal company event, a v ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "date": "2026-12-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Allstate’s website is down again, while agents complain of continued outages",
-      "desc": "At the beginning of this month, Allstate said its lengthy tech outage was essentially over, as “virtually” all its systems were back online. But Allstate agents tell TechCrunch that’s not the case at all — not only have some of their system ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
-      "date": "2026-12-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "The Allstate Corporation Form 8-K, December 15, 2026",
-      "desc": "Section 8 - Other Events Item 8.01. Other Events. Beginning November 18, 2026, The Allstate Corporation (the “Company” or “Allstate”) identified periods of suspicious activity in its technology environment, which the Company now believes ... (https://incidentdatabase.ai/cite/1921",
-      "link": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
-      "date": "2026-12-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Protecting Allstate's Customers",
-      "desc": "To our customers, Artificial intelligence advances are here and offer both benefits and risks to our daily lives. Allstate has the technology expertise to protect and deliver value to our customers in this new world. Over the last several ... (https://incidentdatabase.ai/cite/192",
-      "link": "https://www.allstate.com/serviceupdate",
-      "date": "2026-12-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.allstate.com/serviceupdate"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Consumer Alert: Allstate Insurance Co. Service Interruptions and Claims Assistance",
-      "desc": "DOVER, Del. (December 17, 2026)–The Delaware Department of Insurance is aware of significant service interruptions affecting Allstate Insurance and is closely monitoring the situation given the impact these disruptions may have on Delaware ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://news.delaware.gov/2026/12/17/consumer-alert-allstate-insurance-co-service-interruptions-and-claims-assistance/",
-      "date": "2026-12-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://news.delaware.gov/2026/12/17/consumer-alert-allstate-insurance-co-service-interruptions-and-claims-assistance/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "E-handelsplattform drabbad av dataintrång – vd:n bekräftar",
-      "desc": "I ett kundmejl som Ehandel.se tagit del av skriver Norce att en extern aktör tog sig in i Norce Commerce med giltiga inloggningsuppgifter som läckt utanför bolaget. Intrånget berör både Norce Commerce och Norce Checkout. På frågan om hur m ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://www.ehandel.se/dataintrang-hos-norce-ett-30-tal-e-handlare-berors",
-      "date": "2026-12-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.ehandel.se/dataintrang-hos-norce-ett-30-tal-e-handlare-berors"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Okej, det här är anledningen till att jag valde att berätta öppet för Breakit och Emil om intrånget hos Norce förra veckan.",
-      "desc": "Okej, det här är anledningen till att jag valde att berätta öppet för Breakit och Emil om intrånget hos Norce förra veckan. Inte för att det är roligt, för det är det verkligen inte. Men jag tror att fler behöver höra hur det faktiskt går t ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://se.linkedin.com/posts/fredriklindros_okej-det-h%C3%A4r-%C3%A4r-anledningen-till-att-jag-activity-7541427404926287872-Bm0F",
-      "date": "2026-12-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://se.linkedin.com/posts/fredriklindros_okej-det-h%C3%A4r-%C3%A4r-anledningen-till-att-jag-activity-7541427404926287872-Bm0F"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Sentencia 2408/2026 de 26 de mayo de 2026, recurso de suplicación 5472/2025",
-      "desc": "ANTECEDENTES DE HECHO PRIMERO: D/Dª MUTUA UNIVERSAL - MUGENAT presentó demanda contra Fausto, IMASA INGENIERIA Y PROYECTOS S A , INSTITUTO NACIONAL DE LA SEGURIDAD SOCIAL , TESORERIA GENERAL DE LA SEGURIDAD SOCIAL , RESONAC GRAPHITE SPAIN ... (https://incidentdatabase.ai/cite/192",
-      "link": "https://websitedc.s3.amazonaws.com/documents/RSU_5472-25_anonimizada.pdf",
-      "date": "2026-12-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://websitedc.s3.amazonaws.com/documents/RSU_5472-25_anonimizada.pdf"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "El TSXG abre una pieza por \"mala fe procesal\" contra un abogado por el uso sin verificar de IA en un recurso",
-      "desc": "La Sala de lo Social del Tribunal Superior de Xustiza de Galicia (TSXG) ha acordado formar una pieza separada \"por mala fe procesal\", a fin depurar las responsabilidades en que haya podido incurrir un abogado firmante de un recurso con reit ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.europapress.es/galicia/noticia-tsxg-abre-pieza-mala-fe-procesal-contra-abogado-uso-verificar-ia-recurso-20260604160522.html",
-      "date": "2026-12-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://www.europapress.es/galicia/noticia-tsxg-abre-pieza-mala-fe-procesal-contra-abogado-uso-verificar-ia-recurso-20260604160522.html"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "Auto 61/2026 de 7 de julio de 2026, pieza separada del recurso 5472/2025",
-      "desc": "Vistas las actuaciones seguidas en la pieza separada dimanante del Recurso de Suplicación núm. 5472/2025, en relación con la eventual imposición de multa al Letrado D. XXX, ha sido Magistrado Ponente D. Luis Fernando de Castro Mejuto, se di ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://zytk3mcoaiv9yvqy.public.blob.vercel-storage.com/cl-uploads/wp-content/uploads/2026/07/Vea-sentencia-Tribunal-Superior-de-Xustiza-de-Galicia-OTjpuLAicSc0kAjDGkfeDqYOjahaxF.pdf",
-      "date": "2026-12-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://zytk3mcoaiv9yvqy.public.blob.vercel-storage.com/cl-uploads/wp-content/uploads/2026/07/Vea-sentencia-Tribunal-Superior-de-Xustiza-de-Galicia-OTjpuLAicSc0kAjDGkfeDqYOjahaxF.pdf"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
-      "companies": []
-    },
-    {
-      "title": "El TSXG fija el primer estándar judicial sobre el uso de la IA por los abogados",
-      "desc": "El Tribunal Superior de Justicia de Galicia (TSXG) fija un estándar de diligencia para la abogacía en cuanto al uso de la Inteligencia Artificial en ejercicio de la profesión. La IA puede asistir al abogado, pero nunca sustituir su juicio ... (https://incidentdatabase.ai/cite/192",
-      "link": "https://confilegal.com/20260721-el-tsxg-fija-el-primer-estandar-judicial-sobre-el-uso-de-la-ia-por-los-abogados/",
-      "date": "2026-12-28T00:00:00+00:00",
-      "source": "AI Incident DB",
-      "sources": [
-        {
-          "source": "AI Incident DB",
-          "link": "https://confilegal.com/20260721-el-tsxg-fija-el-primer-estandar-judicial-sobre-el-uso-de-la-ia-por-los-abogados/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 14.1,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -691,7 +368,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.7,
+      "score": 13.6,
       "companies": []
     },
     {
@@ -708,7 +385,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -728,7 +405,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.3,
+      "score": 12.2,
       "companies": []
     },
     {
@@ -745,7 +422,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.9,
+      "score": 11.8,
       "companies": []
     }
   ]
