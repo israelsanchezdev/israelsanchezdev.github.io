@@ -1,7 +1,75 @@
 {
-  "updated": "2026-12-31T19:00:23.906397+00:00",
-  "count": 25,
+  "updated": "2026-12-31T19:30:40.683704+00:00",
+  "count": 35,
   "items": [
+    {
+      "title": "Russian-language operator leverages Agentic Offensive Framework to swap downloads on ROM, game-mod, and software sites for malware",
+      "desc": "A Russian-language operator used the Agentic Offensive Framework to replace ROM, game-mod, and software downloads with malware. Censys traced the campaign through files left on the operator’s server. Executive Summary Focus: Download subs ... (https://incidentdatabase.ai/cite/192",
+      "link": "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/",
+      "date": "2026-12-31T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 52.7,
+      "companies": []
+    },
+    {
+      "title": "Vimm’s Lair downloads taken offline after hacker turns ROMs into malware",
+      "desc": "Vimm’s Lair, one of the internet’s oldest ROM sites, has disabled downloads after hackers replaced its game files with malware on December 21. The site has been preserving classic games since 1997 and is a popular destination for retro emu ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://www.dexerto.com/gaming/vimms-lair-downloads-taken-offline-after-hacker-turns-roms-into-malware-3438803/",
+      "date": "2026-12-31T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.dexerto.com/gaming/vimms-lair-downloads-taken-offline-after-hacker-turns-roms-into-malware-3438803/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 52.7,
+      "companies": []
+    },
+    {
+      "title": "Anche Vaudoise vittima degli hacker, rubati dati personali",
+      "desc": "Gli hacker hanno utilizzato agenti di intelligenza artificiale per penetrare nei sistemi aziendali attraverso un’applicazione. L’intrusione è stata individuata il 10 dicembre. La maggior parte delle informazioni trafugate riguarda i recapi ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://www.swissinfo.ch/ita/anche-vaudoise-vittima-degli-hacker%2c-rubati-dati-personali/92585255",
+      "date": "2026-12-30T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.swissinfo.ch/ita/anche-vaudoise-vittima-degli-hacker%2c-rubati-dati-personali/92585255"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 48.7,
+      "companies": []
+    },
+    {
+      "title": "Swiss insurer Vaudoise says hackers used AI agents to steal customer data, including bank details",
+      "desc": "In its press release, Vaudoise said most of the stolen information consisted of contact details. It also listed dates of birth and policyholder numbers and said the thieves took a limited amount of information from insurance claims. Vaudoi ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://hacked.com/news/vaudoise-ai-agents-data-theft/",
+      "date": "2026-12-30T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://hacked.com/news/vaudoise-ai-agents-data-theft/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 48.7,
+      "companies": []
+    },
     {
       "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
       "desc": "Attackers in the holiday heist made off with copies of Gemini 4 Hydrogen and Gemini 4 Carbon, Google said. The post Hackers made off with Google’s AI code, company says in SEC disclosure appeared first on CyberScoop .",
@@ -16,10 +84,44 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.8,
+      "score": 43.7,
       "companies": [
         "Google"
       ]
+    },
+    {
+      "title": "Vimm's Lair: News",
+      "desc": "On December 21 Vimm's Lair was targeted by a cyberattack using generative AI. The attacker placed a virus on the server and redirected all downloads in the Emulation Lair and The Vault to serve it. While the initial attack was thwarted, fur ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://vimm.net/news",
+      "date": "2026-12-31T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://vimm.net/news"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 42.7,
+      "companies": []
+    },
+    {
+      "title": "Crédit Mutuel Arkéa annonce avoir été victime d’une attaque",
+      "desc": "Le Crédit Mutuel Arkéa annonce avoir été victime d’une attaque ayant permis la réalisation d’opérations frauduleuses. Dès la détection de cette attaque, et conformément aux procédures usuelles, le Groupe s’est rapproché des instances compé ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://www.cm-arkea.com/arkea/banque/assurances/pa_38367/fr/credit-mutuel-arkea-annonce-avoir-ete-victime-d-une-attaque",
+      "date": "2026-12-31T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.cm-arkea.com/arkea/banque/assurances/pa_38367/fr/credit-mutuel-arkea-annonce-avoir-ete-victime-d-une-attaque"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "med",
+      "score": 42.7,
+      "companies": []
     },
     {
       "title": "The Worst Hacks of 2026",
@@ -35,7 +137,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 42.5,
+      "score": 42.4,
       "companies": []
     },
     {
@@ -52,7 +154,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.7,
+      "score": 40.6,
       "companies": []
     },
     {
@@ -86,7 +188,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 31.2,
+      "score": 31.1,
       "companies": []
     },
     {
@@ -103,7 +205,58 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 30.6,
+      "score": 30.5,
+      "companies": []
+    },
+    {
+      "title": "La Vaudoise Assurances confrontée à un vol de données",
+      "desc": "La Vaudoise Assurances a subi un vol de données personnelles. Des cybercriminels ayant utilisé des agents d’intelligence artificielle ont extrait ces données via une application connectée à ses systèmes. Dès la découverte de l’incident, le ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://www.eqs-news.com/news/category/la-vaudoise-assurances-confrontee-a-un-vol-de-donnees/d0236286-2de2-4258-a425-1cb411b5a6b7_fr",
+      "date": "2026-12-30T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.eqs-news.com/news/category/la-vaudoise-assurances-confrontee-a-un-vol-de-donnees/d0236286-2de2-4258-a425-1cb411b5a6b7_fr"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 28.7,
+      "companies": []
+    },
+    {
+      "title": "Cyberattaque chez la Vaudoise: des données sensibles dérobées par IA",
+      "desc": "C'est au tour de la Vaudoise Assurances d'être la cible des pirates. Des données personnelles et bancaires se retrouvent ainsi dans la nature à la suite d’un vol constaté par l'assureur le 10 décembre dernier. Des pirates informatiques ont ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://www.lematin.ch/story/cyberattaque-la-vaudoise-assurances-victime-d-un-vol-de-donnees-par-ia-103690233",
+      "date": "2026-12-30T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.lematin.ch/story/cyberattaque-la-vaudoise-assurances-victime-d-un-vol-de-donnees-par-ia-103690233"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 28.7,
+      "companies": []
+    },
+    {
+      "title": "Cyberattacken: Jetzt trifft es die Vaudoise",
+      "desc": "Erst vor wenigen Tagen hatte das Bundesamt für Cybersicherheit (BACS) vor einer massiven Verschärfung der Bedrohungslage gewarnt. Während die Betreiber kritischer Infrastrukturen normalerweise rund 40 Cyberangriffe pro Monat melden, waren e ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.finews.ch/news/versicherungen/75179-serie-von-cyberangriffen-schweizer-finanzplatz-maerki-baumann-avaloq-und-abacus-vaudoise-datendiebstahl-kuenstliche-intelligenz",
+      "date": "2026-12-30T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.finews.ch/news/versicherungen/75179-serie-von-cyberangriffen-schweizer-finanzplatz-maerki-baumann-avaloq-und-abacus-vaudoise-datendiebstahl-kuenstliche-intelligenz"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 28.7,
       "companies": []
     },
     {
@@ -120,7 +273,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 26.7,
+      "score": 26.6,
       "companies": []
     },
     {
@@ -137,7 +290,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 24.7,
+      "score": 24.6,
       "companies": []
     },
     {
@@ -154,10 +307,27 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.8,
+      "score": 23.7,
       "companies": [
         "Anthropic"
       ]
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "desc": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "date": "2026-12-31T19:27:58+00:00",
+      "source": "TechCrunch",
+      "sources": [
+        {
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.0,
+      "companies": []
     },
     {
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -173,7 +343,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": [
         "Apple",
         "OpenAI"
@@ -193,7 +363,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -210,7 +380,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -227,7 +397,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.6,
+      "score": 20.5,
       "companies": []
     },
     {
@@ -244,7 +414,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 20.5,
+      "score": 20.4,
       "companies": []
     },
     {
@@ -261,7 +431,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": [
         "Google"
       ]
@@ -280,7 +450,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": []
     },
     {
@@ -297,7 +467,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.2,
+      "score": 15.1,
       "companies": []
     },
     {
@@ -333,7 +503,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.2,
+      "score": 14.1,
       "companies": []
     },
     {
@@ -350,7 +520,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": [
         "Nvidia"
       ]
@@ -369,7 +539,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": []
     },
     {
@@ -386,7 +556,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.7,
+      "score": 12.6,
       "companies": []
     },
     {
@@ -403,7 +573,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.7,
+      "score": 12.6,
       "companies": []
     },
     {
@@ -420,7 +590,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.4,
+      "score": 10.3,
       "companies": []
     },
     {
@@ -437,7 +607,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.3,
+      "score": 10.2,
       "companies": [
         "Anthropic",
         "OpenAI"
