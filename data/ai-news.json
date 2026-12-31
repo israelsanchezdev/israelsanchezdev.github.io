@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T11:30:24.709718+00:00",
-  "count": 25,
+  "updated": "2026-12-31T12:00:30.527270+00:00",
+  "count": 24,
   "items": [
     {
       "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.0,
+      "score": 44.9,
       "companies": [
         "Google"
       ]
@@ -52,7 +52,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 41.9,
+      "score": 41.8,
       "companies": []
     },
     {
@@ -69,7 +69,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 34.5,
+      "score": 34.4,
       "companies": []
     },
     {
@@ -86,7 +86,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 31.8,
+      "score": 31.7,
       "companies": []
     },
     {
@@ -103,7 +103,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.9,
+      "score": 27.8,
       "companies": []
     },
     {
@@ -120,7 +120,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 26.0,
+      "score": 25.9,
       "companies": []
     },
     {
@@ -137,7 +137,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 25.0,
+      "score": 24.9,
       "companies": [
         "Anthropic"
       ]
@@ -156,7 +156,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.9,
+      "score": 21.8,
       "companies": []
     },
     {
@@ -169,23 +169,6 @@
         {
           "source": "Wired",
           "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 21.8,
-      "companies": []
-    },
-    {
-      "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
-      "desc": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J! At first, when I sat down to write this, it was going to be a harsh rant on physical security and human behavior, staring at the copious volumes of books I overpaid for, on my shelves and seeing how long I",
-      "link": "https://isc.sans.edu/diary/rss/33662",
-      "date": "2026-12-30T15:45:03+00:00",
-      "source": "SANS ISC",
-      "sources": [
-        {
-          "source": "SANS ISC",
-          "link": "https://isc.sans.edu/diary/rss/33662"
         }
       ],
       "cat": "Industry",
@@ -207,7 +190,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 20.9,
+      "score": 20.8,
       "companies": [
         "Google"
       ]
@@ -226,7 +209,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 20.4,
+      "score": 20.3,
       "companies": []
     },
     {
@@ -243,7 +226,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.7,
+      "score": 18.6,
       "companies": [
         "Google"
       ]
@@ -262,7 +245,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": []
     },
     {
@@ -279,7 +262,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -296,7 +279,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.1,
+      "score": 16.0,
       "companies": [
         "Meta"
       ]
@@ -315,7 +298,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.5,
+      "score": 15.4,
       "companies": []
     },
     {
@@ -332,7 +315,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.8,
+      "score": 14.7,
       "companies": [
         "Nvidia"
       ]
@@ -351,7 +334,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 14.7,
+      "score": 14.6,
       "companies": []
     },
     {
@@ -368,7 +351,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": []
     },
     {
@@ -385,7 +368,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": []
     },
     {
@@ -402,7 +385,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.7,
+      "score": 11.6,
       "companies": []
     },
     {
@@ -419,7 +402,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.5,
+      "score": 11.4,
       "companies": [
         "Anthropic",
         "OpenAI"
@@ -439,7 +422,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.3,
+      "score": 10.2,
       "companies": []
     }
   ]
