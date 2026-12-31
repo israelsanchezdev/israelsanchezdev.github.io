@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T14:24:58.632108+00:00",
-  "count": 24,
+  "updated": "2026-12-31T14:30:27.122128+00:00",
+  "count": 25,
   "items": [
     {
       "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
@@ -35,7 +35,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 43.3,
+      "score": 43.2,
       "companies": []
     },
     {
@@ -158,6 +158,23 @@
       "companies": [
         "Anthropic"
       ]
+    },
+    {
+      "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+      "desc": "",
+      "link": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+      "date": "2026-12-31T14:30:54+00:00",
+      "source": "Dark Reading",
+      "sources": [
+        {
+          "source": "Dark Reading",
+          "link": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.0,
+      "companies": []
     },
     {
       "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
