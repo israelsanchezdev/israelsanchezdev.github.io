@@ -1,107 +1,226 @@
 {
-  "updated": "2027-01-01T19:00:24.266542+00:00",
-  "count": 25,
+  "updated": "2027-01-01T19:30:42.314184+00:00",
+  "count": 40,
   "items": [
     {
-      "title": "Russian-language operator leverages Agentic Offensive Framework to swap downloads on ROM, game-mod, and software sites for malware",
-      "desc": "A Russian-language operator used the Agentic Offensive Framework to replace ROM, game-mod, and software downloads with malware. Censys traced the campaign through files left on the operator’s server. Executive Summary Focus: Download subs ... (https://incidentdatabase.ai/cite/192",
-      "link": "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/",
-      "date": "2026-12-31T00:00:00+00:00",
+      "title": "AI hacking tool blamed for cyberattack on the DWP",
+      "desc": "An AI-powered tool that the security services had warned about days earlier is believed to have been used in a cyberattack on the Department for Work and Pensions (DWP). Insiders say Artex, an open-source tool designed to help organisation ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://www.thetimes.com/uk/technology-uk/article/ai-hacking-tool-artex-cyberattack-dwp-2vz553nrr",
+      "date": "2027-01-01T00:00:00+00:00",
       "source": "AI Incident DB",
       "sources": [
         {
           "source": "AI Incident DB",
-          "link": "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/"
+          "link": "https://www.thetimes.com/uk/technology-uk/article/ai-hacking-tool-artex-cyberattack-dwp-2vz553nrr"
         }
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.8,
+      "score": 52.7,
       "companies": []
     },
     {
-      "title": "Vimm’s Lair downloads taken offline after hacker turns ROMs into malware",
-      "desc": "Vimm’s Lair, one of the internet’s oldest ROM sites, has disabled downloads after hackers replaced its game files with malware on December 21. The site has been preserving classic games since 1997 and is a popular destination for retro emu ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://www.dexerto.com/gaming/vimms-lair-downloads-taken-offline-after-hacker-turns-roms-into-malware-3438803/",
-      "date": "2026-12-31T00:00:00+00:00",
+      "title": "Universal credit online platform available again after DWP hack",
+      "desc": "A key part of the UK’s benefits system is up and running again, six days after an AI-enabled hack that disrupted online access for millions of the most vulnerable people. The platform for universal credit was brought back online on Wednesd ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack",
+      "date": "2027-01-01T00:00:00+00:00",
       "source": "AI Incident DB",
       "sources": [
         {
           "source": "AI Incident DB",
-          "link": "https://www.dexerto.com/gaming/vimms-lair-downloads-taken-offline-after-hacker-turns-roms-into-malware-3438803/"
+          "link": "https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack"
         }
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 48.8,
+      "score": 52.7,
       "companies": []
     },
     {
-      "title": "Anche Vaudoise vittima degli hacker, rubati dati personali",
-      "desc": "Gli hacker hanno utilizzato agenti di intelligenza artificiale per penetrare nei sistemi aziendali attraverso un’applicazione. L’intrusione è stata individuata il 10 dicembre. La maggior parte delle informazioni trafugate riguarda i recapi ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://www.swissinfo.ch/ita/anche-vaudoise-vittima-degli-hacker%2c-rubati-dati-personali/92585255",
-      "date": "2026-12-30T00:00:00+00:00",
+      "title": "DWP cyber-attack: update for Arun residents",
+      "desc": "A recent cyber-attack on the Department for Work and Pensions (DWP) briefly delayed the information Arun District Council uses to process and update Housing Benefit and Council Tax Reduction claims. The DWP resolved the data-sharing issue, ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://www.arun.gov.uk/news-archive/dwp-cyberattack-update-for-arun-residents-10954/",
+      "date": "2027-01-01T00:00:00+00:00",
       "source": "AI Incident DB",
       "sources": [
         {
           "source": "AI Incident DB",
-          "link": "https://www.swissinfo.ch/ita/anche-vaudoise-vittima-degli-hacker%2c-rubati-dati-personali/92585255"
+          "link": "https://www.arun.gov.uk/news-archive/dwp-cyberattack-update-for-arun-residents-10954/"
         }
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.8,
+      "score": 52.7,
       "companies": []
     },
     {
-      "title": "Swiss insurer Vaudoise says hackers used AI agents to steal customer data, including bank details",
-      "desc": "In its press release, Vaudoise said most of the stolen information consisted of contact details. It also listed dates of birth and policyholder numbers and said the thieves took a limited amount of information from insurance claims. Vaudoi ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://hacked.com/news/vaudoise-ai-agents-data-theft/",
-      "date": "2026-12-30T00:00:00+00:00",
+      "title": "Nächster Angriff: Hacker greifen auch bei Transa auf Kundendaten zu",
+      "desc": "Das hat das Unternehmen am Freitagabend mitgeteilt. Es handle sich mutmasslich um einen KI-gestützten Angriff. Möglicherweise sind Namen, Rechnungs- und Lieferadressen, E-Mail-Adressen, Telefonnummern, Geburtsdaten, Kundennummern, Membersta ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.watson.ch/schweiz/digital/357588854-auch-transa-gehackt-moeglicherweise-sind-kundendaten-abgeflossen",
+      "date": "2027-01-01T00:00:00+00:00",
       "source": "AI Incident DB",
       "sources": [
         {
           "source": "AI Incident DB",
-          "link": "https://hacked.com/news/vaudoise-ai-agents-data-theft/"
+          "link": "https://www.watson.ch/schweiz/digital/357588854-auch-transa-gehackt-moeglicherweise-sind-kundendaten-abgeflossen"
         }
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 44.8,
+      "score": 52.7,
       "companies": []
     },
     {
-      "title": "Vimm's Lair: News",
-      "desc": "On December 21 Vimm's Lair was targeted by a cyberattack using generative AI. The attacker placed a virus on the server and redirected all downloads in the Emulation Lair and The Vault to serve it. While the initial attack was thwarted, fur ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://vimm.net/news",
-      "date": "2026-12-31T00:00:00+00:00",
+      "title": "HelloFresh Joins Growing List of Brands Hit by Hackers",
+      "desc": "HelloFresh has become the latest big brand to tell customers their personal information may have been caught up in a data breach. The meal kit company emailed Australian customers today, Saturday 26 December, five days after it discovered ... (https://incidentdatabase.ai/cite/193",
+      "link": "https://gcmag.com.au/hellofresh-joins-growing-list-of-brands-hit-by-hackers/",
+      "date": "2027-01-01T00:00:00+00:00",
       "source": "AI Incident DB",
       "sources": [
         {
           "source": "AI Incident DB",
-          "link": "https://vimm.net/news"
+          "link": "https://gcmag.com.au/hellofresh-joins-growing-list-of-brands-hit-by-hackers/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 52.7,
+      "companies": []
+    },
+    {
+      "title": "HelloFresh Confirms Hack Days After Leak Claims",
+      "desc": "HelloFresh has confirmed hackers used artificial intelligence tools to access customer information, nine days after claims emerged online that more than 12 million of the company's customer records had been leaked. The meal kit delivery gi ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://www.miragenews.com/hellofresh-confirms-hack-days-after-leak-claims-1800321/",
+      "date": "2027-01-01T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.miragenews.com/hellofresh-confirms-hack-days-after-leak-claims-1800321/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 52.7,
+      "companies": []
+    },
+    {
+      "title": "Hackeři zaútočili na ČVUT. Univerzita musela odstavila část svých systémů, pracuje na obnově",
+      "desc": "České vysoké učení technické (ČVUT) v Praze čelilo kybernetickému útoku. Univerzita odstavila část systémů, útok se jí podařilo zastavit. Nyní pracuje na řešení problému a obnově. ČVUT to uvedl na síti Facebook. Podle školy útok souvisí s c ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.irozhlas.cz/zpravy-domov/cvut-hackersky-utok-hackeri-php-praha_2610221422_ako",
+      "date": "2027-01-01T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.irozhlas.cz/zpravy-domov/cvut-hackersky-utok-hackeri-php-praha_2610221422_ako"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "high",
+      "score": 52.7,
+      "companies": []
+    },
+    {
+      "title": "Temporary disruption to some DWP online services",
+      "desc": "What’s the latest on the DWP cyber-attack? The Government’s Tell Us Once Service in now back online meaning we have restored the vast majority of our public-facing services following the cyber-attack on Thursday 26 November 2026. Tell Us ... (https://incidentdatabase.ai/cite/1931",
+      "link": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+      "date": "2027-01-01T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
         }
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 38.8,
+      "score": 42.7,
       "companies": []
     },
     {
-      "title": "Crédit Mutuel Arkéa annonce avoir été victime d’une attaque",
-      "desc": "Le Crédit Mutuel Arkéa annonce avoir été victime d’une attaque ayant permis la réalisation d’opérations frauduleuses. Dès la détection de cette attaque, et conformément aux procédures usuelles, le Groupe s’est rapproché des instances compé ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://www.cm-arkea.com/arkea/banque/assurances/pa_38367/fr/credit-mutuel-arkea-annonce-avoir-ete-victime-d-une-attaque",
-      "date": "2026-12-31T00:00:00+00:00",
+      "title": "Cyber-incident: Department for Work and Pensions",
+      "desc": "5.13pm The Secretary of State for Work and Pensions (Pat McFadden) With permission, Madam Deputy Speaker, I would like to make a statement on the cyber-attack on the Department for Work and Pensions. The payment systems operated by the D ... (https://incidentdatabase.ai/cite/1931",
+      "link": "https://hansard.parliament.uk/Commons/2026-11-30/debates/4D6FC562-14F0-41C9-AB72-C30012F1A274/CyberincidentDepartmentForWorkAndPensions",
+      "date": "2027-01-01T00:00:00+00:00",
       "source": "AI Incident DB",
       "sources": [
         {
           "source": "AI Incident DB",
-          "link": "https://www.cm-arkea.com/arkea/banque/assurances/pa_38367/fr/credit-mutuel-arkea-annonce-avoir-ete-victime-d-une-attaque"
+          "link": "https://hansard.parliament.uk/Commons/2026-11-30/debates/4D6FC562-14F0-41C9-AB72-C30012F1A274/CyberincidentDepartmentForWorkAndPensions"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 42.7,
+      "companies": []
+    },
+    {
+      "title": "Investigation underway into DWP cyber incident as services taken offline",
+      "desc": "The UK’s largest government department, the Department for Work and Pensions (DWP), has taken services offline following a cyber incident. DWP, which administers disability and health benefits, state pensions and child maintenance payments ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://www.computerweekly.com/news/366655538/Investigation-underway-into-DWP-cyber-security-incident-as-services-taken-offline",
+      "date": "2027-01-01T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.computerweekly.com/news/366655538/Investigation-underway-into-DWP-cyber-security-incident-as-services-taken-offline"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 42.7,
+      "companies": []
+    },
+    {
+      "title": "UK pensions department says cyberattack hit services, payments unaffected",
+      "desc": "LONDON, Nov 28 (Reuters) - The British government department that administers pensions and welfare payments said ​on Saturday that a cyberattack had prompted it ‌to take services offline, in the latest hacking incident targeting British com ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.reuters.com/business/finance/uk-pensions-department-says-it-was-targeted-cyberattack-2026-11-28/",
+      "date": "2027-01-01T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.reuters.com/business/finance/uk-pensions-department-says-it-was-targeted-cyberattack-2026-11-28/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 42.7,
+      "companies": []
+    },
+    {
+      "title": "Teen charged after Winnipeg teacher bombarded with disturbing images",
+      "desc": "A Grade 12 student has been charged after a police investigation into harassment against a teacher who was bombarded with sexually explicit messages — including intimate images of her generated by artificial intelligence. The Winnipeg Poli ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://www.winnipegfreepress.com/breakingnews/2026/06/28/teen-charged-for-bombarding-city-teacher-with-disturbing-images",
+      "date": "2027-01-01T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.winnipegfreepress.com/breakingnews/2026/06/28/teen-charged-for-bombarding-city-teacher-with-disturbing-images"
         }
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 38.8,
+      "score": 42.7,
+      "companies": []
+    },
+    {
+      "title": "HelloFresh says some customer information accessed in AI cyberattack",
+      "desc": "Customers of HelloFresh may have had some of their information breached in a recent cybersecurity incident, the company says. Full payment details and passwords were not exposed, according to the HelloFresh Group. An email sent to HelloFr ... (https://incidentdatabase.ai/cite/193",
+      "link": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/",
+      "date": "2027-01-01T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "med",
+      "score": 42.7,
       "companies": []
     },
     {
@@ -118,7 +237,75 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.7,
+      "score": 36.6,
+      "companies": []
+    },
+    {
+      "title": "Department for Work and Pensions: Cybersecurity",
+      "desc": "Question To ask the Secretary of State for Work and Pensions, which group is responsible for identifying the source of the cyberattack which affected his Department this month. Answer Under the Government Cyber Incident Response Plan, NC ... (https://incidentdatabase.ai/cite/1931",
+      "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51594",
+      "date": "2027-01-01T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51594"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 32.7,
+      "companies": []
+    },
+    {
+      "title": "Former student pleads guilty in AI nudes case",
+      "desc": "A recent graduate within the River East Transcona School Division has pleaded guilty in a criminal harassment case involving AI-generated deepfakes of one of his teachers. With the youth set for a Jan. 29 court appearance, the school divis ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://www.winnipegfreepress.com/breakingnews/2026/12/10/student-artificial-intelligence-nudes-deepfakes-retsd-teacher",
+      "date": "2027-01-01T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.winnipegfreepress.com/breakingnews/2026/12/10/student-artificial-intelligence-nudes-deepfakes-retsd-teacher"
+        }
+      ],
+      "cat": "AI Safety",
+      "sev": "low",
+      "score": 32.7,
+      "companies": []
+    },
+    {
+      "title": "KI macht Anlagebetrug glaubwürdiger: Polizei warnt vor Deepfakes",
+      "desc": "KI-Videos machen Anlagebetrug immer glaubwürdiger. Nach dem Video beginnt der eigentliche Betrug. Wer Geld überwiesen hat, sollte sofort Bank und Polizei informieren. 250 Euro, dann knapp 10.000, später in einer einzigen Überweisung mehr ... (https://incidentdatabase.ai/cite/1933",
+      "link": "https://www.mdr.de/nachrichten/sachsen/deepfakes-anlagebetrug-polizei-,ki-cyberkriminalitaet-100.html",
+      "date": "2027-01-01T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.mdr.de/nachrichten/sachsen/deepfakes-anlagebetrug-polizei-,ki-cyberkriminalitaet-100.html"
+        }
+      ],
+      "cat": "AI Safety",
+      "sev": "low",
+      "score": 32.7,
+      "companies": []
+    },
+    {
+      "title": "Cyberattaque chez HelloFresh : les pirates ont utilisé l’intelligence artificielle pour accéder aux données des clients",
+      "desc": "HelloFresh piraté à l'aide de l'intelligence artificielle : les données de ses clients français exposées Le géant mondial de la livraison de box repas HelloFresh confirme avoir été victime d'une cyberattaque utilisant des outils d'intellig ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://frenchbreaches.com/alertes/hellofresh-cyberattaque-ia-fuite-donnees-clients-france-my1jd2exba2nu312",
+      "date": "2027-01-01T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://frenchbreaches.com/alertes/hellofresh-cyberattaque-ia-fuite-donnees-clients-france-my1jd2exba2nu312"
+        }
+      ],
+      "cat": "AI Security",
+      "sev": "low",
+      "score": 32.7,
       "companies": []
     },
     {
@@ -135,58 +322,126 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.2,
+      "score": 27.1,
       "companies": []
     },
     {
-      "title": "La Vaudoise Assurances confrontée à un vol de données",
-      "desc": "La Vaudoise Assurances a subi un vol de données personnelles. Des cybercriminels ayant utilisé des agents d’intelligence artificielle ont extrait ces données via une application connectée à ses systèmes. Dès la découverte de l’incident, le ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://www.eqs-news.com/news/category/la-vaudoise-assurances-confrontee-a-un-vol-de-donnees/d0236286-2de2-4258-a425-1cb411b5a6b7_fr",
-      "date": "2026-12-30T00:00:00+00:00",
+      "title": "Oral evidence: Evidence from the Prime Minister, HC 695",
+      "desc": "Examination of witness Witness: Rt Hon. Andy Burnham MP, Prime Minister. Chair: Welcome to the Liaison Committee on Monday 30 November 2026. We are delighted to welcome the right hon. Andy Burnham, Prime Minister of the United Kingdom and ... (https://incidentdatabase.ai/cite/193",
+      "link": "https://committees.parliament.uk/oralevidence/18397/html",
+      "date": "2027-01-01T00:00:00+00:00",
       "source": "AI Incident DB",
       "sources": [
         {
           "source": "AI Incident DB",
-          "link": "https://www.eqs-news.com/news/category/la-vaudoise-assurances-confrontee-a-un-vol-de-donnees/d0236286-2de2-4258-a425-1cb411b5a6b7_fr"
+          "link": "https://committees.parliament.uk/oralevidence/18397/html"
         }
       ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 24.8,
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
       "companies": []
     },
     {
-      "title": "Cyberattaque chez la Vaudoise: des données sensibles dérobées par IA",
-      "desc": "C'est au tour de la Vaudoise Assurances d'être la cible des pirates. Des données personnelles et bancaires se retrouvent ainsi dans la nature à la suite d’un vol constaté par l'assureur le 10 décembre dernier. Des pirates informatiques ont ... (https://incidentdatabase.ai/cite/19",
-      "link": "https://www.lematin.ch/story/cyberattaque-la-vaudoise-assurances-victime-d-un-vol-de-donnees-par-ia-103690233",
-      "date": "2026-12-30T00:00:00+00:00",
+      "title": "Frau verliert eine Million Euro wegen KI-Video von Lanz",
+      "desc": "Lichtenberg (Sachsen) – Die Finanzexpertin erschien glaubwürdig. Der Rahmen, in dem sie über die lukrative Geldanlage sprach, war vermeintlich vertrauenswürdig: die ZDF-Talkrunde von Markus Lanz. Doch all das war betrügerischer Fake. Ein Vi ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.bild.de/regional/sachsen/deepfake-gefaelschtes-video-mit-markus-lanz-bringt-frau-um-million-6a4b968fbfe786e9bb64cd43",
+      "date": "2027-01-01T00:00:00+00:00",
       "source": "AI Incident DB",
       "sources": [
         {
           "source": "AI Incident DB",
-          "link": "https://www.lematin.ch/story/cyberattaque-la-vaudoise-assurances-victime-d-un-vol-de-donnees-par-ia-103690233"
+          "link": "https://www.bild.de/regional/sachsen/deepfake-gefaelschtes-video-mit-markus-lanz-bringt-frau-um-million-6a4b968fbfe786e9bb64cd43"
         }
       ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 24.8,
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
       "companies": []
     },
     {
-      "title": "Cyberattacken: Jetzt trifft es die Vaudoise",
-      "desc": "Erst vor wenigen Tagen hatte das Bundesamt für Cybersicherheit (BACS) vor einer massiven Verschärfung der Bedrohungslage gewarnt. Während die Betreiber kritischer Infrastrukturen normalerweise rund 40 Cyberangriffe pro Monat melden, waren e ... (https://incidentdatabase.ai/cite/1",
-      "link": "https://www.finews.ch/news/versicherungen/75179-serie-von-cyberangriffen-schweizer-finanzplatz-maerki-baumann-avaloq-und-abacus-vaudoise-datendiebstahl-kuenstliche-intelligenz",
-      "date": "2026-12-30T00:00:00+00:00",
+      "title": "Eine Million Euro verloren: Frau fällt auf KI-Betrug herein",
+      "desc": "Eine Frau aus Lichtenberg in Mittelsachsen ist auf ein gefälschtes KI-Video hereingefallen. Dabei verlor sie mehr als eine Million Euro. Wie die Polizei mitteilte, wirkte das Video wie ein Ausschnitt aus der ZDF-Talkshow \"Markus Lanz\". Dar ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://www.mdr.de/nachrichten/sachsen/chemnitz/brand-erbisdorf-marienberg/markus-lanz-video--polizeisprecher-ermittlungen-,eine-million-euro-ki-betrug-lichtenberg-100.html",
+      "date": "2027-01-01T00:00:00+00:00",
       "source": "AI Incident DB",
       "sources": [
         {
           "source": "AI Incident DB",
-          "link": "https://www.finews.ch/news/versicherungen/75179-serie-von-cyberangriffen-schweizer-finanzplatz-maerki-baumann-avaloq-und-abacus-vaudoise-datendiebstahl-kuenstliche-intelligenz"
+          "link": "https://www.mdr.de/nachrichten/sachsen/chemnitz/brand-erbisdorf-marienberg/markus-lanz-video--polizeisprecher-ermittlungen-,eine-million-euro-ki-betrug-lichtenberg-100.html"
         }
       ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 24.8,
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
+      "companies": []
+    },
+    {
+      "title": "Wichtige Information zur Sicherheit deiner Kundendaten",
+      "desc": "Was ist passiert? Wir haben festgestellt, dass es einen mutmasslich KI-gestützten Angriff auf unser System gab. Der unbefugte Zugriff wurde unterbunden und die betroffene Sicherheitslücke geschlossen. Gemeinsam mit externen Sicherheitsex ... (https://incidentdatabase.ai/cite/1934",
+      "link": "https://www.transa.ch/de/lp/information-sicherheit-kundendaten/",
+      "date": "2027-01-01T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.transa.ch/de/lp/information-sicherheit-kundendaten/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
+      "companies": []
+    },
+    {
+      "title": "Transa gehackt: Codes von Geschenkkarten und Kundendaten möglicherweise gestohlen",
+      "desc": "Zahlt die Versicherung? eingeschränkt Für gestohlene Kundendaten allein zahlt keine Versicherung Geld. Bei einer leergeräumten Geschenkkarte ist zuerst der Händler Ihr Ansprechpartner. Rechnen Sie nicht mit Ihrer Versicherung: Mehrere Pol ... (https://incidentdatabase.ai/cite/193",
+      "link": "https://www.cyberversicherung.ch/news/transa-cyberangriff-geschenkkarten-kundendaten-2026/",
+      "date": "2027-01-01T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.cyberversicherung.ch/news/transa-cyberangriff-geschenkkarten-kundendaten-2026/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
+      "companies": []
+    },
+    {
+      "title": "Stanovisko k aktuální situaci",
+      "desc": "ČVUT v současnosti řeší kybernetický útok na svou IT infrastrukturu. Jedná se o součást celosvětových pokusů zasáhnout weby s technologií PHP. Aktivní útok se podařilo zastavit a probíhají práce na řešení a obnově. Do vyřešení byly preventi ... (https://incidentdatabase.ai/cite/1",
+      "link": "https://www.facebook.com/CVUTPraha/posts/pfbid02VX7u27NiTWSNaRNoXLZE5zUoSzLa1KDcdgubcHM9pK4VUEwe5MNc95omr3a8Khxjl",
+      "date": "2027-01-01T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.facebook.com/CVUTPraha/posts/pfbid02VX7u27NiTWSNaRNoXLZE5zUoSzLa1KDcdgubcHM9pK4VUEwe5MNc95omr3a8Khxjl"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
+      "companies": []
+    },
+    {
+      "title": "Šlo nejspíš o útok s využitím AI agentů. Podívejte se do zákulisí velkého kyberincidentu na ČVUT",
+      "desc": "Na deset dní odstavené IT systémy a jejich kompletní obnovování ze záloh. To byl důsledek patrně dosud nejvážnějšího útoku na infrastrukturu Českého vysokého učení technického (ČVUT). Odehrál se v době, kdy většina IT světa řešila kritické ... (https://incidentdatabase.ai/cite/19",
+      "link": "https://www.lupa.cz/clanky/slo-nejspis-o-utok-s-vyuzitim-ai-agentu-podivejte-se-do-zakulisi-velkeho-kyberincidentu-na-cvut/",
+      "date": "2027-01-01T00:00:00+00:00",
+      "source": "AI Incident DB",
+      "sources": [
+        {
+          "source": "AI Incident DB",
+          "link": "https://www.lupa.cz/clanky/slo-nejspis-o-utok-s-vyuzitim-ai-agentu-podivejte-se-do-zakulisi-velkeho-kyberincidentu-na-cvut/"
+        }
+      ],
+      "cat": "Industry",
+      "sev": "info",
+      "score": 22.7,
       "companies": []
     },
     {
@@ -203,7 +458,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 22.7,
+      "score": 22.6,
       "companies": []
     },
     {
@@ -220,7 +475,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.8,
+      "score": 21.7,
       "companies": []
     },
     {
@@ -237,7 +492,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 20.7,
+      "score": 20.6,
       "companies": []
     },
     {
@@ -254,7 +509,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -271,7 +526,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.9,
+      "score": 17.8,
       "companies": [
         "Apple",
         "OpenAI"
@@ -291,7 +546,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": []
     },
     {
@@ -308,7 +563,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.7,
+      "score": 16.6,
       "companies": []
     },
     {
@@ -325,7 +580,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": []
     },
     {
@@ -342,7 +597,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.5,
+      "score": 16.4,
       "companies": []
     },
     {
@@ -359,7 +614,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.4,
+      "score": 13.3,
       "companies": [
         "Google"
       ]
@@ -378,7 +633,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.7,
+      "score": 12.6,
       "companies": []
     },
     {
@@ -395,7 +650,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.2,
+      "score": 11.1,
       "companies": []
     },
     {
@@ -431,7 +686,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.2,
+      "score": 10.1,
       "companies": []
     }
   ]
