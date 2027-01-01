@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T09:42:15.124821+00:00",
-  "count": 32,
+  "updated": "2027-01-01T10:00:20.766864+00:00",
+  "count": 31,
   "items": [
     {
       "title": "Russian-language operator leverages Agentic Offensive Framework to swap downloads on ROM, game-mod, and software sites for malware",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.4,
+      "score": 50.3,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 50.4,
+      "score": 50.3,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.4,
+      "score": 46.3,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 46.4,
+      "score": 46.3,
       "companies": []
     },
     {
@@ -103,7 +103,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 40.4,
+      "score": 40.3,
       "companies": []
     },
     {
@@ -120,24 +120,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 40.4,
-      "companies": []
-    },
-    {
-      "title": "The Worst Hacks of 2026",
-      "desc": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
-      "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-      "date": "2026-12-29T10:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/the-worst-hacks-of-2026/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "high",
-      "score": 40.0,
+      "score": 40.3,
       "companies": []
     },
     {
@@ -171,7 +154,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 30.8,
+      "score": 30.7,
       "companies": []
     },
     {
@@ -205,7 +188,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 26.4,
+      "score": 26.3,
       "companies": []
     },
     {
@@ -222,7 +205,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 26.4,
+      "score": 26.3,
       "companies": []
     },
     {
@@ -239,7 +222,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 26.4,
+      "score": 26.3,
       "companies": []
     },
     {
@@ -273,7 +256,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 22.3,
+      "score": 22.2,
       "companies": []
     },
     {
@@ -326,7 +309,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": [
         "Apple",
         "OpenAI"
@@ -414,7 +397,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.0,
+      "score": 14.9,
       "companies": [
         "Google"
       ]
@@ -467,7 +450,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.4,
+      "score": 12.3,
       "companies": [
         "Meta"
       ]
@@ -486,7 +469,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.8,
+      "score": 11.7,
       "companies": []
     },
     {
@@ -503,7 +486,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.1,
+      "score": 11.0,
       "companies": [
         "Nvidia"
       ]
