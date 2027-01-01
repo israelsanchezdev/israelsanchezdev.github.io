@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T16:30:20.697707+00:00",
+  "updated": "2027-01-01T17:00:23.543385+00:00",
   "count": 26,
   "items": [
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.2,
+      "score": 40.1,
       "companies": [
         "Google"
       ]
@@ -137,7 +137,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.1,
+      "score": 37.0,
       "companies": []
     },
     {
@@ -154,7 +154,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.6,
+      "score": 27.5,
       "companies": []
     },
     {
@@ -222,7 +222,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.1,
+      "score": 23.0,
       "companies": []
     },
     {
@@ -256,7 +256,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 20.2,
+      "score": 20.1,
       "companies": [
         "Anthropic"
       ]
@@ -275,7 +275,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -292,7 +292,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 18.3,
+      "score": 18.2,
       "companies": [
         "Apple",
         "OpenAI"
@@ -312,7 +312,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.7,
+      "score": 17.6,
       "companies": []
     },
     {
@@ -329,7 +329,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.1,
+      "score": 17.0,
       "companies": []
     },
     {
@@ -346,7 +346,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.0,
+      "score": 16.9,
       "companies": []
     },
     {
@@ -363,7 +363,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.9,
+      "score": 16.8,
       "companies": []
     },
     {
@@ -380,7 +380,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.8,
+      "score": 13.7,
       "companies": [
         "Google"
       ]
@@ -399,7 +399,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.1,
+      "score": 13.0,
       "companies": []
     },
     {
@@ -416,7 +416,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.6,
+      "score": 11.5,
       "companies": []
     },
     {
@@ -433,7 +433,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.3,
+      "score": 11.2,
       "companies": [
         "Meta"
       ]
@@ -452,7 +452,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.6,
+      "score": 10.5,
       "companies": []
     }
   ]
