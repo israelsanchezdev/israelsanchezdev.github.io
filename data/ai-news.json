@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T19:30:42.314184+00:00",
+  "updated": "2027-01-01T20:00:21.464754+00:00",
   "count": 40,
   "items": [
     {
@@ -237,7 +237,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.6,
+      "score": 36.5,
       "companies": []
     },
     {
@@ -322,7 +322,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 27.1,
+      "score": 27.0,
       "companies": []
     },
     {
@@ -458,7 +458,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 22.6,
+      "score": 22.5,
       "companies": []
     },
     {
@@ -509,7 +509,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.0,
+      "score": 17.9,
       "companies": []
     },
     {
@@ -526,7 +526,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 17.8,
+      "score": 17.7,
       "companies": [
         "Apple",
         "OpenAI"
@@ -546,7 +546,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.2,
+      "score": 17.1,
       "companies": []
     },
     {
@@ -563,7 +563,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": []
     },
     {
@@ -580,7 +580,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.5,
+      "score": 16.4,
       "companies": []
     },
     {
@@ -597,7 +597,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.4,
+      "score": 16.3,
       "companies": []
     },
     {
@@ -614,7 +614,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.3,
+      "score": 13.2,
       "companies": [
         "Google"
       ]
@@ -633,7 +633,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.6,
+      "score": 12.5,
       "companies": []
     },
     {
@@ -650,7 +650,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.1,
+      "score": 11.0,
       "companies": []
     },
     {
@@ -667,7 +667,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.8,
+      "score": 10.7,
       "companies": [
         "Meta"
       ]
@@ -686,7 +686,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.1,
+      "score": 10.0,
       "companies": []
     }
   ]
