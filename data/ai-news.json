@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T14:00:25.029950+00:00",
-  "count": 29,
+  "updated": "2027-01-01T14:30:17.342954+00:00",
+  "count": 28,
   "items": [
     {
       "title": "Russian-language operator leverages Agentic Offensive Framework to swap downloads on ROM, game-mod, and software sites for malware",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.7,
+      "score": 49.6,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.7,
+      "score": 49.6,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.7,
+      "score": 45.6,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 45.7,
+      "score": 45.6,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 40.6,
+      "score": 40.5,
       "companies": [
         "Google"
       ]
@@ -103,7 +103,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.7,
+      "score": 39.6,
       "companies": []
     },
     {
@@ -120,7 +120,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.7,
+      "score": 39.6,
       "companies": []
     },
     {
@@ -137,24 +137,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 37.5,
-      "companies": []
-    },
-    {
-      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
-      "desc": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
-      "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
-      "date": "2026-12-29T14:30:00+00:00",
-      "source": "Dark Reading",
-      "sources": [
-        {
-          "source": "Dark Reading",
-          "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "med",
-      "score": 30.1,
+      "score": 37.4,
       "companies": []
     },
     {
@@ -171,7 +154,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 28.0,
+      "score": 27.9,
       "companies": []
     },
     {
@@ -188,7 +171,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 25.7,
+      "score": 25.6,
       "companies": []
     },
     {
@@ -205,7 +188,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 25.7,
+      "score": 25.6,
       "companies": []
     },
     {
@@ -222,7 +205,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 25.7,
+      "score": 25.6,
       "companies": []
     },
     {
@@ -239,7 +222,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.5,
+      "score": 23.4,
       "companies": []
     },
     {
@@ -256,7 +239,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 21.6,
+      "score": 21.5,
       "companies": []
     },
     {
@@ -273,7 +256,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 20.6,
+      "score": 20.5,
       "companies": [
         "Anthropic"
       ]
@@ -292,7 +275,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.9,
+      "score": 18.8,
       "companies": []
     },
     {
@@ -329,7 +312,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.1,
+      "score": 18.0,
       "companies": []
     },
     {
@@ -346,7 +329,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.5,
+      "score": 17.4,
       "companies": []
     },
     {
@@ -363,7 +346,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": []
     },
     {
@@ -380,7 +363,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.3,
+      "score": 17.2,
       "companies": []
     },
     {
@@ -416,7 +399,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.5,
+      "score": 13.4,
       "companies": []
     },
     {
@@ -433,7 +416,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.0,
+      "score": 11.9,
       "companies": []
     },
     {
@@ -450,7 +433,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.7,
+      "score": 11.6,
       "companies": [
         "Meta"
       ]
@@ -505,7 +488,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.3,
+      "score": 10.2,
       "companies": []
     }
   ]
