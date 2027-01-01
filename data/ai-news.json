@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T23:00:24.558033+00:00",
-  "count": 39,
+  "updated": "2027-01-01T23:30:18.265732+00:00",
+  "count": 38,
   "items": [
     {
       "title": "AI hacking tool blamed for cyberattack on the DWP",
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 52.2,
+      "score": 52.1,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 52.2,
+      "score": 52.1,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 52.2,
+      "score": 52.1,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 52.2,
+      "score": 52.1,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 52.2,
+      "score": 52.1,
       "companies": []
     },
     {
@@ -101,7 +101,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 52.2,
+      "score": 52.1,
       "companies": []
     },
     {
@@ -118,7 +118,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 52.2,
+      "score": 52.1,
       "companies": []
     },
     {
@@ -135,7 +135,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 42.2,
+      "score": 42.1,
       "companies": []
     },
     {
@@ -152,7 +152,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 42.2,
+      "score": 42.1,
       "companies": []
     },
     {
@@ -169,7 +169,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 42.2,
+      "score": 42.1,
       "companies": []
     },
     {
@@ -186,7 +186,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 42.2,
+      "score": 42.1,
       "companies": []
     },
     {
@@ -203,7 +203,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 42.2,
+      "score": 42.1,
       "companies": []
     },
     {
@@ -220,7 +220,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 42.2,
+      "score": 42.1,
       "companies": []
     },
     {
@@ -237,7 +237,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 36.0,
+      "score": 35.9,
       "companies": []
     },
     {
@@ -254,7 +254,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 32.2,
+      "score": 32.1,
       "companies": []
     },
     {
@@ -271,7 +271,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 32.2,
+      "score": 32.1,
       "companies": []
     },
     {
@@ -288,7 +288,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 32.2,
+      "score": 32.1,
       "companies": []
     },
     {
@@ -305,7 +305,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 32.2,
+      "score": 32.1,
       "companies": []
     },
     {
@@ -322,7 +322,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 26.5,
+      "score": 26.4,
       "companies": []
     },
     {
@@ -339,7 +339,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.2,
+      "score": 22.1,
       "companies": []
     },
     {
@@ -356,7 +356,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.2,
+      "score": 22.1,
       "companies": []
     },
     {
@@ -373,7 +373,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.2,
+      "score": 22.1,
       "companies": []
     },
     {
@@ -390,7 +390,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.2,
+      "score": 22.1,
       "companies": []
     },
     {
@@ -407,7 +407,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.2,
+      "score": 22.1,
       "companies": []
     },
     {
@@ -424,7 +424,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.2,
+      "score": 22.1,
       "companies": []
     },
     {
@@ -441,7 +441,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 22.2,
+      "score": 22.1,
       "companies": []
     },
     {
@@ -458,7 +458,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 22.0,
+      "score": 21.9,
       "companies": []
     },
     {
@@ -475,24 +475,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 21.2,
-      "companies": []
-    },
-    {
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "desc": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "date": "2026-12-29T23:23:56+00:00",
-      "source": "TechCrunch",
-      "sources": [
-        {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 20.1,
+      "score": 21.1,
       "companies": []
     },
     {
@@ -509,7 +492,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 17.4,
+      "score": 17.3,
       "companies": []
     },
     {
@@ -546,7 +529,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.6,
+      "score": 16.5,
       "companies": []
     },
     {
@@ -563,7 +546,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 16.0,
+      "score": 15.9,
       "companies": []
     },
     {
@@ -580,7 +563,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.9,
+      "score": 15.8,
       "companies": []
     },
     {
@@ -597,7 +580,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.8,
+      "score": 15.7,
       "companies": []
     },
     {
@@ -633,7 +616,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 12.0,
+      "score": 11.9,
       "companies": []
     },
     {
@@ -650,7 +633,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.5,
+      "score": 10.4,
       "companies": []
     },
     {
@@ -667,7 +650,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.2,
+      "score": 10.1,
       "companies": [
         "Meta"
       ]
