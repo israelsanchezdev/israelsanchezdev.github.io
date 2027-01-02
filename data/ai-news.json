@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T03:25:13.673612+00:00",
+  "updated": "2027-01-02T03:30:40.668859+00:00",
   "count": 36,
   "items": [
     {
@@ -237,7 +237,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 35.3,
+      "score": 35.2,
       "companies": []
     },
     {
@@ -322,7 +322,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 25.8,
+      "score": 25.7,
       "companies": []
     },
     {
@@ -458,7 +458,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 21.3,
+      "score": 21.2,
       "companies": []
     },
     {
@@ -546,7 +546,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.3,
+      "score": 15.2,
       "companies": []
     },
     {
@@ -580,7 +580,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 15.1,
+      "score": 15.0,
       "companies": []
     },
     {
@@ -616,7 +616,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 11.3,
+      "score": 11.2,
       "companies": []
     }
   ]
