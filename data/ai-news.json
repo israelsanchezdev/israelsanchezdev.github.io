@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-02T10:50:03.315999+00:00",
-  "count": 36,
+  "updated": "2027-01-02T11:00:21.664119+00:00",
+  "count": 33,
   "items": [
     {
       "title": "AI hacking tool blamed for cyberattack on the DWP",
@@ -445,23 +445,6 @@
       "companies": []
     },
     {
-      "title": "How AI can help federal cyber defenders outpace adversaries",
-      "desc": "Federal security teams can use AI to piece together evidence across fragmented systems, helping agencies contain AI-enabled intrusions quickly without unnecessarily shutting down critical government services. The post How AI can help federal cyber defenders outpace adversaries ap",
-      "link": "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/",
-      "date": "2026-12-30T11:00:00+00:00",
-      "source": "CyberScoop",
-      "sources": [
-        {
-          "source": "CyberScoop",
-          "link": "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/"
-        }
-      ],
-      "cat": "AI Security",
-      "sev": "low",
-      "score": 20.0,
-      "companies": []
-    },
-    {
       "title": "How to regain control of your feed if you’re sticking with social media",
       "desc": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
       "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
@@ -509,7 +492,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 15.3,
+      "score": 15.2,
       "companies": [
         "Apple",
         "OpenAI"
@@ -567,23 +550,6 @@
       "companies": []
     },
     {
-      "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
-      "desc": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J! At first, when I sat down to write this, it was going to be a harsh rant on physical security and human behavior, staring at the copious volumes of books I overpaid for, on my shelves and seeing how long I",
-      "link": "https://isc.sans.edu/diary/rss/33662",
-      "date": "2026-12-30T15:45:03+00:00",
-      "source": "SANS ISC",
-      "sources": [
-        {
-          "source": "SANS ISC",
-          "link": "https://isc.sans.edu/diary/rss/33662"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 13.8,
-      "companies": []
-    },
-    {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "desc": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
       "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
@@ -597,27 +563,10 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.8,
+      "score": 10.7,
       "companies": [
         "Google"
       ]
-    },
-    {
-      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-      "desc": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-      "date": "2026-12-30T11:00:00+00:00",
-      "source": "Wired",
-      "sources": [
-        {
-          "source": "Wired",
-          "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/"
-        }
-      ],
-      "cat": "Industry",
-      "sev": "info",
-      "score": 10.0,
-      "companies": []
     }
   ]
 }
