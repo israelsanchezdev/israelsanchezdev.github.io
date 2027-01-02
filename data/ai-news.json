@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T15:00:22.907239+00:00",
+  "updated": "2027-01-02T15:30:17.446352+00:00",
   "count": 33,
   "items": [
     {
@@ -16,7 +16,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.5,
+      "score": 49.4,
       "companies": []
     },
     {
@@ -33,7 +33,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.5,
+      "score": 49.4,
       "companies": []
     },
     {
@@ -50,7 +50,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.5,
+      "score": 49.4,
       "companies": []
     },
     {
@@ -67,7 +67,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.5,
+      "score": 49.4,
       "companies": []
     },
     {
@@ -84,7 +84,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.5,
+      "score": 49.4,
       "companies": []
     },
     {
@@ -101,7 +101,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.5,
+      "score": 49.4,
       "companies": []
     },
     {
@@ -118,7 +118,7 @@
       ],
       "cat": "AI Security",
       "sev": "high",
-      "score": 49.5,
+      "score": 49.4,
       "companies": []
     },
     {
@@ -135,7 +135,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.5,
+      "score": 39.4,
       "companies": []
     },
     {
@@ -152,7 +152,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.5,
+      "score": 39.4,
       "companies": []
     },
     {
@@ -169,7 +169,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.5,
+      "score": 39.4,
       "companies": []
     },
     {
@@ -186,7 +186,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.5,
+      "score": 39.4,
       "companies": []
     },
     {
@@ -203,7 +203,7 @@
       ],
       "cat": "Industry",
       "sev": "med",
-      "score": 39.5,
+      "score": 39.4,
       "companies": []
     },
     {
@@ -220,7 +220,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 39.5,
+      "score": 39.4,
       "companies": []
     },
     {
@@ -237,7 +237,7 @@
       ],
       "cat": "AI Security",
       "sev": "med",
-      "score": 33.3,
+      "score": 33.2,
       "companies": []
     },
     {
@@ -254,7 +254,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.5,
+      "score": 29.4,
       "companies": []
     },
     {
@@ -271,7 +271,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.5,
+      "score": 29.4,
       "companies": []
     },
     {
@@ -288,7 +288,7 @@
       ],
       "cat": "AI Safety",
       "sev": "low",
-      "score": 29.5,
+      "score": 29.4,
       "companies": []
     },
     {
@@ -305,7 +305,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 29.5,
+      "score": 29.4,
       "companies": []
     },
     {
@@ -322,7 +322,7 @@
       ],
       "cat": "AI Security",
       "sev": "low",
-      "score": 23.8,
+      "score": 23.7,
       "companies": []
     },
     {
@@ -339,7 +339,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": []
     },
     {
@@ -356,7 +356,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": []
     },
     {
@@ -373,7 +373,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": []
     },
     {
@@ -390,7 +390,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": []
     },
     {
@@ -407,7 +407,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": []
     },
     {
@@ -424,7 +424,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": []
     },
     {
@@ -441,7 +441,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 19.5,
+      "score": 19.4,
       "companies": []
     },
     {
@@ -458,7 +458,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 18.5,
+      "score": 18.4,
       "companies": []
     },
     {
@@ -492,7 +492,7 @@
       ],
       "cat": "Model Releases",
       "sev": "info",
-      "score": 14.6,
+      "score": 14.5,
       "companies": [
         "Apple",
         "OpenAI"
@@ -512,7 +512,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.9,
+      "score": 13.8,
       "companies": []
     },
     {
@@ -529,7 +529,7 @@
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 13.3,
+      "score": 13.2,
       "companies": []
     },
     {
@@ -550,23 +550,21 @@
       "companies": []
     },
     {
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "desc": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "date": "2026-12-30T15:27:00+00:00",
-      "source": "TechCrunch",
+      "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+      "desc": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J! At first, when I sat down to write this, it was going to be a harsh rant on physical security and human behavior, staring at the copious volumes of books I overpaid for, on my shelves and seeing how long I",
+      "link": "https://isc.sans.edu/diary/rss/33662",
+      "date": "2026-12-30T15:45:03+00:00",
+      "source": "SANS ISC",
       "sources": [
         {
-          "source": "TechCrunch",
-          "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+          "source": "SANS ISC",
+          "link": "https://isc.sans.edu/diary/rss/33662"
         }
       ],
       "cat": "Industry",
       "sev": "info",
-      "score": 10.1,
-      "companies": [
-        "Google"
-      ]
+      "score": 13.0,
+      "companies": []
     }
   ]
 }
